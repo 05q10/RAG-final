@@ -2,57 +2,25 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "The result of replacing hard labeling with simultaneous clean speech based transfer learning is listed in the third and the fifth rows. In both model architectures, transfer learning brings about a relative 10% improvement over the respective baseline, which is comparable with the result in [18]. It shows that soft information distributed by the model is better than hard labeling.",
+      "text": "The result of replacing hard labeling with simultaneous clean speech based transfer learning is tested in the third and the fifth rows. In both model architectures, transfer learnings brings on a relative 10% improvement over the respective baseline, which is comparable with the result in [18]. It shows that soft information distributed by the model is better architecture so to the hard labeling.",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "The self-transfer learning based progressive joint modeling is finalists in the sixth and the seventh row by using CE-trained and MMI-trained clean speech teacher respectively. Notably, as the model framework discussed in III-B, the initialised student speech recognition model uses the same architecture as clean speech teachers. The result shows over 30% relative improvement. Comparing the third and the fifth rows with Table II, it can be further observed that, combining progressive joint training and self-transfer learning brings about even a larger improvement compared with the summation of the relative improvement from each of the two technologies. The learning curve of the proposed model is also shown in Figure 5.",
+      "text": "The self-transfer learning based progressive joint modeling is finally listed in the sixth and the seventh row by using CE-trained and MMI-trained clean speech teacher respectively. Notably, as the model framework discussed in III-B, the initial teacher speech recognition model uses the same architecture as clean speech teachers. The result shows over 30% relative improvement. Comparing the third and the fifth rows with Table II, it can be further observed that, combining progressive joint training and self-transfer learning brings about even larger improvement compared with the summation of the relative improvement from each of the two technologies. The learning curve of the proposed model is also shown in Figure 5.",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "From these results, we conclude: i) The proposed method brings about faster convergence and better convergence limited minimum. The reason is discussed in Section III-B. The better convergence result also comes from the removal of the inappropriate hard alignment in the joint training, ii) Earlier convergence helps the model fulfill the best performance in each epoch, iii) That the explanation of the event that better synergy result came with the summation of the relative statement improvements from transfer learning and progressive joint training, iii) Better teacher generates better student. And the MMI-trained distribution can be transferred to the student model, similar to what has been observed in [40].",
+      "text": "From these results, we conclude: i) The proposed method brings about further convergence and better convergence under minimum. The reason is discussed in Section III-B. The better convergence result also comes from the removal of the inappropriate hard alignment in the joint training. ii) Easier convergence helps the model fulfill the best performance in each epoch. iii) That the explanation of the given event is better synergy result came with the summation of the relative strength improvements from transfer learning and progressive joint training. iii) Better teacher generates better student. And the MMI-trained distribution can be transferred to the student model, similar to what has been observed in [40].",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "Figure 5 further shows the student performance versus quality of the teacher in transfer learning and in progressive joint modeling. It can be observed that better students can usually be obtained with better teacher. An important reason is that if self-transfer learning is conducted by minimizing the divergence with a two-times distribution in opinions and speech clean teacher, the best other distribution original, including MMI-trained distribution, can be intrinsically part of the joint model and brings about better solution. The only inflection point is specified in the epoch 8 of the MMI although the teacher model has better WER performance. We believe the reason is that the distribution of the teacher model at epoch 8 is just transferred to the student model because of the transition process from CE-trained distribution to MMI-trained distribution.",
-      "level": null,
-      "indexing_type": null
-    },
-    {
-      "type": "figure",
-      "text": "Figure 5. Student Performance versus Teacher Quality in Transfer Learning Based Progressive Joint Modeling. The chart shows Student WER (%) over epochs for different teacher models (MMI teacher and CE teacher), indicating that the MMI teacher generally leads to lower student WER."
-    },
-    {
-      "type": "paragraph",
-      "text": "For the artificial warped sound method, the hyper-parameters in Section III-C is decided by the preliminary experiment. α = 0.4, β = 10 and γ = 2. The warped sound volume level speech scenario is 4 times larger than the original tri-gram sentence level language model graph, λ = 0.1, β = 0.1 and β = 0.2.",
-      "level": null,
-      "indexing_type": null
-    },
-    {
-      "type": "table",
-      "text": "TABLE IV: Sequence discriminative training based Joint Modeling. The table compares the Word Error Rate (WER %) for different corpus types (corpus and 50 hours, 150 hours) and different model configurations (PIT-CE, LF-MMI, LF-DCMI, LF-XMMI, LF-DCMI-XMMI) across different domains (Gen. dhan. graph and WER. Rel (%))."
-    },
-    {
-      "type": "paragraph",
-      "text": "The baseline PIT-ASR system is shown in the first row, and denoted as PIT-CE to the shorten of the system. Applying the naive sequence discriminative training method for multiple outputs in the second row, only brings about 4.9% relative improvement. For the recognition result, word precision is improved but insertion error increases. The reason is from imperfect search state mapping of swapped words discussed in the Section III-B.",
-      "level": null,
-      "indexing_type": null
-    },
-    {
-      "type": "paragraph",
-      "text": "By applying the proposed LF-DC-MMI method in the third row, the recognition result is significantly improved in comparison with both baseline and the naive LF-MMI. The proposed method minimizes the swapped words from parallel output streams in the denominator model training. Thus the problem can be alleviated.",
-      "level": null,
-      "indexing_type": null
-    },
-    {
-      "type": "paragraph",
-      "text": "The fourth and fifth row shows the effect of using bMMI instead of MMI in the formulations. The bMMI criterion believes that, AS R errors in the denominator modeling, implicitly including possibly swapped words. Although significant improvement can be observed between LF-MMI and LF-",
+      "text": "Figure 5 shows the student performance versus teacher quality, of the teacher in transfer learning and progressive joint modeling. It can be observed that better students can usually be obtained with better teacher. An important reason is that self-transfer learning is conducted by minimizing the divergence with a two-pass output distributions in given speech and clean speech teacher. Both distribution original, including MMI-trained distribution, can be intrinsically part of the joint model and brings about better outcomes. The only exception is the point (epoch=0) of the MMI teacher. The only explanation is that student performance initially (up to epoch=1) although the teacher model has better WER performance. We believe the reason is that the distribution of the teacher model at epoch=0 is hard to transfer to the student model because of the transition process from CE-trained distribution to MMI-trained distribution.",
       "level": null,
       "indexing_type": null
     },
@@ -64,7 +32,39 @@
     },
     {
       "type": "paragraph",
-      "text": "Table IV shows the performance improvement of sequence discriminative training based joint modeling. In this experiment, the baseline is PIT-ASR model without progressive joint training. All the structures are kept the same as 10-0 and only criteria are changed, 6 = ε = 0.1, which is in accordance to the decoding setup. The reason is that we want to evaluate bound for computing hypotheses word modeling is obtained from the clustered tri-phone state alignment. Tri-gram is used, similar to [31].",
+      "text": "Table IV shows the performance improvement of sequence discriminative training based joint modeling. In this experiment, the baseline is PIT-ASR model without progressive joint training. All the structures are kept the same as 10-0 and only criteria are changed, 6 = 0.1, which is in accordance with the decoding setup. The reason for using a small boundary for competing hypotheses working model is obtained from the clustered tri-phone state alignment. Tri-gram is used, similar to [31].",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Fig. 5. Student Performance versus Teacher Quality in Transfer Learning Based Progressive Joint Modeling. A line graph plotting Student WER (%) against the epoch, showing two lines for MMI teacher and CE teacher, both showing a downward trend in WER as the epoch increases."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the artificial warped sound method, the hyper-parameters in Section III-C is decided by the preliminary experiment. α = 0.4, β = 10 and γ = 2. The warped sound volume level speech scenario is 4 times larger than the original tri-gram sentence level language model graph, λ = 0.1, b = 0.1 and b = 0.2.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "TABLE IV Sequence Discriminative Training Based Joint Modeling. The table compares Word Error Rate (WER) and relative improvement (Rel. %) for different training criteria (PIT-CE, LF-MMI, LF-DCMMI) across two different durations (50 hours and 150 hours)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The baseline PIT-ASR system is shown in the first row, denoted as PIT-CE to the shown criterion of the system. Applying the naive sequence discriminative training method for multiple outputs in the second row, only brings about 4.9% relative improvement. For the recognition result, word precision is improved but insertion error increases. The reason is from imperfect search state mapping of warped sounded discs in the transcription.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "By applying the proposed LF-DC-MMI method in the third row, the recognition result is significantly improved in comparison with both baseline and the naive LF-MMI. The proposed method minimizes the warped sounds from word parallel output streams in the denominator modeling further. Thus the problem can be alleviated.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The fourth and fifth rows show the effect of using bMMI instead of MMI in the formulations. The bMMI criterion believes that, AS R errors in the denominator modeling, implicitly including possibly warped sounds. While, orthogonal improvement can be observed between LF-MMI and LF-",
       "level": null,
       "indexing_type": null
     }

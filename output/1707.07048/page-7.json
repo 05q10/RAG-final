@@ -2,77 +2,87 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "The second problem is the swapped word modeling in multiple outputs. Swapped word results in both cross talk errors and assignment errors. Thus bad swapped word modeling hurts the ASR performance. Generally, the linguistic search space is estimated from the transcription of the training dataset. And then sequence criterion is calculated in this search space. Because there's no swapped word phenomenon in the transcription, thus the search space doesn't contain a swapped word cases, which results in overestimating the sequence criterion. Especially for the multiple output streams, the swapped words error are critical to the ASR performance. Three methods are proposed to cope with the problem."
+      "text": "The second problem is the swappped word modeling in multiple outputs. Swappped word results in both cross talk errors and assignment errors. Thus bad swappped word modeling hurts the ASR performance. Generally, the linguistic search space is estimated from the transcription of the training dataset. And then sequence criterion is calculated in this search space. Because there's no swappped word phenomenon in the transcription, thus the search space doesn't contain a swappped word cases, which results in overestimating the sequence criterion. Especially for the multiple output streams, the swappped words error are critical to the ASR performance. Three methods are proposed to cope with the problem.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "heading",
-      "text": "Artificial swapped words.",
-      "level": 3,
+      "text": "Artificial swappped words.",
+      "level": 4,
       "indexing_type": "none"
     },
     {
       "type": "paragraph",
-      "text": "A very simple method is to generate several copies of the transcription with artificially swapped words in each copy. And then the language model extended on the re-generated transcription. With this methods some of the swapped word cases can still exist in the search space. Thus the problem is alleviated. Empirically, the sentence level language model obtain is estimated from the sentence level transcription, namely clustered transcription phone state alignment. In case of significant increasing return in the search space because of the swapped word, we set a rule that in each frame, the probability of sentence swapping is alpha. But the definition of alpha varies, depending on the sequence of the transcription are generated."
+      "text": "A very simple method is to generate several copies of the transcription with artificially swappped words in each copy. And then the language model is estimated on the re-generated transcription. With this methods some of the swappped word cases can still exist in the search space. Thus the problem is alleviated. Empirically, the sentence level language model obtainable is estimated from the sentence level transcription, namely clustered transcription phone state alignment. In case of significantly increasing res in the search space because of the swappped word, we set a rule that in each frame, the probability of sentence swapping is α. But the problem of β frames won't be solved. And γ copies of the transcriptions are generated.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "heading",
-      "text": "Decor-relation lattice free MMI (LF-DC-MMI).",
-      "level": 3,
+      "text": "Decorrelation lattice free MMI (LF-DC-MMI).",
+      "level": 4,
       "indexing_type": "none"
     },
     {
       "type": "paragraph",
-      "text": "The motivation is that swapped words come from the other output streams. Thus using the additive terms that describe the search space and mixing denominador to the term of discrimination giving discriminative training can alleviate the problem."
+      "text": "The motivation is that swappped words come from the other output streams. Thus these additional output streams create in the search space and minimizing the denominator in the term of discrimination driving can alleviate the problem.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "JLF-DC-MMI = sum (log ( sum ( P(OnL u) P(L u) ) / sum ( P(OnL P(L) P(L) ) ) ) - lambda sum ( P(L u) P(L u) )"
+      "text": "J_{nLF-DC-MMI} = ∑ σς λσ ∑ P(Oσ) “ P(Lσ) / (∑ P(Oσ) P(Lσ) P“) − ς (15)",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "(15)"
-    },
-    {
-      "type": "paragraph",
-      "text": "In Equation (15), the other output streams are denoted as L u. An interpolation weight lambda is added with the augmented term in the denominator."
+      "text": "In Equation (15), the other output streams are denoted as Lσ“. An interpolation weight λ is added with the augmented term in the denominator.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "heading",
-      "text": "Decor-relation lattice free boost MMI (LF-DC-bMMI).",
-      "level": 3,
+      "text": "Decorrelation lattice free boosted MMI (LF-DC-BMMI).",
+      "level": 4,
       "indexing_type": "none"
     },
     {
       "type": "paragraph",
-      "text": "Analogous to boosted MMI [32] an Equation (16),"
+      "text": "Analogous to the boosted MMI [32] as Equation (16),",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "JLF-bMMI = sum ( log ( sum ( P(OnL u) P(L u) ) / sum ( P(OnL P(L) P(L) ) ) )^beta - max ( L u, A(L u) - b max ( L u, A(L u) ) )"
+      "text": "J_{LF-BMMI} = ∑ σ λσ ∑ P(Oσ) P(Lσ) / ∑ P(Oσ) P(Lσ) P“ − β ∑ P(Oσ) P(Lσ) − β max_{Lσ“} A(Lσ, Lσ“) (16)",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "(16)"
+      "text": "we propose deco-relation lattice free boosted MMI (LF-DC-BMMI) as Equation (17). Here, β is the boosting factor, A(Lσ, Lσ“) is the state level accuracy between sequence L and Lσ“. By this method, the ASR error hypotheses can be further minimized in the denominator. In the proposed method, some, both the ASR errors between the target inference sequence, and the target reference, and the falsely-recognition of the interfeere streams, are boosted.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "we propose decor-relation lattice free boosted MMI (LF-DC-bMMI) as Equation (17). Here, b is the boosting factor, A(L u, L u) is the state level accuracy between sequence L and L u. By this method, the ASR error hypotheses can be further minimized in the denominator. In the proposed term between the target sequence, and the target reference, and the falsely-recognition of the interfe streams, are boosted."
+      "text": "J_{LF-DC-BMMI} = ∑ σ λσ ∑ P(Oσ) P(Lσ) / ∑ P(Oσ) P(Lσ) P“ − β max_{Lσ“} A(Lσ, Lσ“) − β max_{Lσ“} (1-A(Lσ, Lσ“)) (17)",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "JLF-DC-bMMI = sum ( log ( sum ( P(OnL u) P(L u) ) / sum ( P(OnL P(L) P(L) ) ) )^beta - max ( L u, A(L u) - b max ( L u, A(L u) ) (1 - A(L u, L u) )"
+      "text": "where β is the de-correlation boosted factor and A(Lσ, Lσ“) measures how many falsely recognitions of the interfeere streams.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "(17)"
-    },
-    {
-      "type": "paragraph",
-      "text": "where b is the de-correlation boosted factoring and A(L u, L u) measures how many falsy recognitions of the interfe streams."
-    },
-    {
-      "type": "paragraph",
-      "text": "Experiments are conducted on all three methods in Section IV-D and the first method can be further combined with the other two."
+      "text": "Experiments are conducted on all three methods in Section IV-D and the first method can be further combined with the other two.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "heading",
@@ -82,7 +92,9 @@
     },
     {
       "type": "paragraph",
-      "text": "The experimental results are reported in artificial overlapped Switchboard corpus and Eval2000 hub5e-swb set test. Although the methods presented here are valid for any number of overlapped speakers, we focus on the two-talker scenario."
+      "text": "The experimental results are reported in artificial overlapped Switchboard corpus and Eval2000 hub5e-swb test set. Although the methods presented here are valid for any number of overlapped speakers, we focus on the two-talker scenario.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "heading",
@@ -92,15 +104,15 @@
     },
     {
       "type": "paragraph",
-      "text": "For training, the Switchboard corpus [33] is used, which contains about 300 hours of speech. Evaluation is carried out on the Switchboard (SWB) subset of the NIST 2000 CTS (hub5e-swb) test set. We various language emulation (PEM) file, depending on the NIST partition available evaluation (PEM) file. Two-talker overlapped speech is artificially generated by mixing two-talker speech segments. To summarize the speech overlap, we develop a procedure to maximize the overlapped size segments at around 0dB. First, we sort the speech segments by length. Then, we take segments in pairs, zero-padding the shorter segment so both have the same length. These pairs are then mixed together to create the overlapped speech data. The overlapping procedure is similar to [14] except that we make the average overlap of the signal be 50% of the length. After overlapping, there's 150 hours in the training data, called 150 hours dataset, and 915 utterances in the test set. After decoding, there are 1830 utterances for evaluation, and, the shortest utterance in the hub5e-swb dataset is discarded. Additionally, we define a small training set, the 50 hours dataset, as a random 500 hour of the 150 hours dataset. Reference transcriptions for both datasets are provided."
+      "text": "For training, the Switchboard corpus [33] is used, which contains about 300 hours of speech. Evaluation is carried out on the Switchboard (SWB) subset of the NIST 2000 CTS (hub5e-swb) test set. We waveforms alignment (EM) phase. Following the NIST standardization pipeline evaluated, we generate two-talker overlapped speech, is artificially generated by mixing two-talker overlapped speech. To summarize the speech overlap, we developed a procedure to maximize the overlapped segments at around 0dB. First, we sort the speech segments by length. Then, we take segments in pairs, zero-padding the shorter segment so both have the same length. These pairs are then mixed together to create the overlapped speech data. The overlapping procedure is similar to [14] except that we maximize the overlapped part of the signal to simulate real-world. After overlapping, there's 150 hours data in the training, called 150 hours dataset, and 915 utterances in the test set. After decoding, there are 1830 utterances for evaluation, and, the shortest utterance in the hub5e-swb dataset is discarded. Additionally, we define a small training set, the 50 hours dataset, as a random 500 hour of the 150 hours dataset. Results of the proposed method on both datasets are reported. In the training stage, 80-dimension log-filterbank features were extracted to 10y milliseconds, using a 25-ms windowed analysis window. The convolutional neural network (CNN) models use 41 context frames (20 in both left and right) and the long short term memory networks (LSTM) processed one frame of input at a time. All neural networks were trained with the Microsoft Cognitive Toolkit (CNTK). The acoustic model setup of CNN is listed in Section IV-B. The acoustic model is based on three state left-to-right transition phone models with 9000 tid states (senones). The individual senone alignments for the two-talkers in each mixed speech utterance are from the single-speaker ASR alignment [31]. For compatibility, the alignment of the shorter utterance within the mixed speech is padded",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "In the training stage, 80-dimension log-filterbank features were extracted every 10 milliseconds, using a 25-ms cosine-window analysis window. The convolution neural network (CNN) models use 41 context frames (20 in both left and right) and the long short term memory networks (LSTM) processed one frame of input at a time. All neural networks were trained with the Microsoft Cognitive Toolkit (CNTK). The-SVD-based setup of CNN is listed in Section IV-B. The acoustic model is based on three state left-to-right phone triphone models with 9000 tid states (senones). The individual senone alignments for the two-talkers in each mixed speech utterance are from the single-speaker ASR alignment [31]. For compatibility, the alignment of the shorter utterance within the mixed speech is padded"
-    },
-    {
-      "type": "paragraph",
-      "text": "*We try to realize this process that the creating data in the training future."
+      "text": "*We try to realize this process that the training data in the future.",
+      "level": null,
+      "indexing_type": null
     }
   ]
 }

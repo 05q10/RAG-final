@@ -8,13 +8,13 @@
     },
     {
       "type": "paragraph",
-      "text": "In this paper, progressive joint modeling is proposed to divide the single channel overlapped speech recognition problem into three sub-problems for initialization: frame-wise interpreting, speaker trace and speech recognition (Figure 1). Each module is initialized by putting it into a series of networks that solve progressively more difficult problems. After the initialization, modules are jointly trained with two novel strategies, namely self-transformer learning and multi-output discriminative training. The former is introduced in the problem, which leverages parallel single-channel speech to improve the training targets for the network. Our discriminative training is a modification of standard formulations, that also penalizes competing outputs of the system. The proposed framework achieves 30% relative improvement over both a strong jointly trained system, PIT-ASR, and a separately optimized system, PIT for separation and a separately optimized system, ASR. The framework comes from better model generation, training effectiveness and the use of the sequence level linguistic knowledge integration.",
+      "text": "In this paper, progressive joint modeling is proposed to divide the single channel overlapped speech recognition problem into three sub-problems for initialization: frame-wise interpreting, speaker tracing and speech recognition (Figure 1). Each module is initialized by placing it into a series of networks that solve progressively more difficult problems. After the initialization, modules are jointly trained with two novel strategies, namely transfer learning and multi-output sequence discriminative training. Transfer learning is introduced in the problem, whereas progressively parallel clean speech to improve the training targets for the network. Our discriminative training is a modification of an existing standard formulations, that also penalizes competing outputs of the system. The proposed framework achieves 30% relative improvement over both a strongly joint trained system, PIT-ASR, and a sequentially optimal system, PIT for speech separation and a clean speech ASR. The framework can learn from better model generation, training effectiveness and the sequence level linguistic knowledge integration.",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "The rest of the paper is organized as follows. In Section II, the unsupervised single-channel overlapped speech recognition problem is briefly reviewed. In Section III-A, the modular initialization and progressive joint training is proposed. In Section III-B, the self-transformer learning is proposed and in Section III-C, multi-output sequence discriminative training is proposed. In Section IV, the experimental results are reported at artificial overlapped Speech Butterworth corpus and Eval2000 hub5e-swb test set, followed by the conclusions in Section V.",
+      "text": "The rest of the paper is organized as follows. In Section II, the unsupervised single-channel overlapped speech recognition problem is briefly reviewed. In Section III-A, the modular initialization and progressive joint training is proposed. In Section III-B, the transfer learning is proposed and in Section III-C, multi-output sequence discriminative training is proposed. In Section IV, the experimental results are reported for artificial overlapped Swisschorte Corpus and Eval2000 hub5e-sw0 sub-set twofold, set followed by the conclusions in Section V.",
       "level": null,
       "indexing_type": null
     },
@@ -38,67 +38,67 @@
     },
     {
       "type": "paragraph",
-      "text": "O^{(u)} = \\sum_{n=1}^{N} O^{(u_n)} (1)",
+      "text": "O^(n) = sum_{n=1}^N O_n^(n) (1)",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "where O^{(u_n)} is the clean signal stream of speaker n at utterance u and O^{(u)} is the overlapped speech stream of utterance u. N is the number of streams. Single channel ASR is always formulated as a supervised sequence learning problem that maximizes P(L_{u_n}|O^{(u)}), which is the posterior probability of transcription sequence L_{u_n} given the feature sequence O^{(u)} in the utterance u. Nevertheless, the multi-speaker problem is to model the joint distribution of N streams of transcriptions given the overlapped speech signal, P(L_{u_1}, ..., L_{u_N}|O^{(u)}). Due to the symmetric nature of speech given the mixture signals, it is no longer a supervised optimization problem. One branch of methods assumes the inference streams are conditionally independent, and tries to assign the correct transcription stream L_{u_n} to the corresponding output stream n,",
+      "text": "where O_n^(n) is the clean signal stream of speaker n at utterance u and O^(n) is the overlapped speech stream of utterance u. N is the number of streams. Single channel ASR is always formulated as a supervised sequence learning problem where P(L_n|O^(n)) is the posterior probability of transcription sequence L_n given the feature sequence O^(n) in the utterance u. Nevertheless, the multi-speaker problem is no to the joint distribution of N streams of transcriptions given the overlapped speech signal, P(L_1, ..., L_N|O^(n)). Due to the symmetric labels given the mixture signal, it is no longer a supervised optimization problem. One branch of methods assumes the inference streams are conditionally independent, and tries to assign the correct transcription stream L_n to the corresponding output stream n,",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "P(L_{u_1}, ..., L_{u_N}|O^{(u)}) \\approx \\prod_{n=1}^{N} P(L_{u_n}|O^{(u)}_n) (2)",
+      "text": "P(L_1, ..., L_N|O^(n)) approx sum_{n=1}^N P(L_n|O_n^(n)) (2)",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "Another branch of methods assume the overlapped signal can be separated to O^{(u_1)} ... O^{(u_N)} \\approx O^{(u)}. Because the original streams O^{(u_n)} are conditionally independent with each other, the separated signal streams O^{(u_1)} ... O^{(u_N)} are also assumed to be conditionally independent. Thus Equation (2) can be derived to Equation (3),",
+      "text": "Another branch of methods assumes the overlapped signal can be separated to O_n^(n) or O_n^(n) approx O_n^(n). Because the original streams O_n^(n) are conditionally independent with each other, the separated signal streams O_n^(n) are also assumed to be conditionally independent. Thus Equation (2) can be derived to Equation (3),",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "P(L_{u_1}, ..., L_{u_N}|O^{(u)}) \\approx \\prod_{n=1}^{N} P(L_{u_n}|O^{(u)}_n) (3)",
+      "text": "P(L_1, ..., L_N|O^(n)) approx sum_{n=1}^N P(L_n|O_n^(n)) (3)",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "However, neither assumption is precise. For the first assumption, there is no pre-determined number to obtain the ideal label assignment, which is called the speaker tracing problem. The second assumption is that the speech separation problem and recognition are independent processes, which introduces an artificial bottleneck information turbulence.",
+      "text": "However, neither assumption is precise. For the first assumption, there is no pre-determined motion to obtain the ideal label, which is called the speaker tracing problem. The second assumption is that the speech separation and recognition are independent processes, which introduces an artificial bottleneck information turbulence.",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "In [13], the reference streams are treated as an unordered set in PIT framework to proposed in address the speech separation problem by firstly determining the assignment of the reference stream and inference stream that minimizes the error at the utterance level based on the forward-pass result. This is followed by minimizing the error given the utterance level best assignment. [14] extends this by integrating the speech recognition into the neural network with a unified cross entropy (CE) training criterion.",
+      "text": "In [13], the reference streams are treated as an unordered set. PIT framework is proposed to address the speech separation by firstly determining the assignment of the reference stream and inference stream that minimizes the error at the utterance level based on the forward-pass result. This is followed by minimizing the error given the utterance level best assignment. [14] extends this by integrating the speech recognition into the neural network with a unified cross entropy (CE) training criterion.",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "J_{CE,PIT} = \\sum_{n=1}^{N} \\sum_{t} \\sum_{u\\in{1,N}} CE(t^{(u_n)}, u^{(u_n)}) (4)",
+      "text": "J_{CE, PIT} = sum_{u=1}^U sum_{n=1}^N CE(t_u^(n), y_u^(n)) (4)",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "Here, S is the permutation set of the reference representation and the inference representation. u^{(u_n)} is the n-th reference label of permutation s^t at frame t in utterance u and u_{u_n} is the corresponding transcription label obtained by clean speech source-folded assignment [15].",
+      "text": "Here, S is the permutation set of the reference representation and the inference representation. t_u^(n) is the n-th reference label of permutation s at frame t in utterance u and y_u^(n) is the corresponding transcription label obtained by clean speech postcard-aligned [15].",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "The PIT criterion [14] elegantly integrates speech separation, separating trace and speech recognition together as Figure 2a). Its joint modeling approach eliminates the artificial bottleneck between the speech separation and speech recognition tasks. But the method suffers from several disadvantages which deteriorates the performance:",
+      "text": "The aforementioned criterion [14] elegantly integrates speech separation, separating trace and speech recognition together as Figure 2a). Its joint modeling approach eliminates the artificial bottleneck between the speech separation and speech recognition tasks. But the method suffers from several disadvantages which deteriorate the performance:",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "heading",
-      "text": "Previous PIT-ASR work attempts to solve three of the most difficult problems in speech processing with one large-scale neural network. Over-sized model can lead to poor generalization and slow training.",
+      "text": "Previous PIT-ASR work attempts to solve three of the most difficult problems in speech processing with one large neural network. An over-sized model can lead to poor generalization and slow training.",
       "level": 2,
       "indexing_type": "none"
     },
@@ -110,7 +110,7 @@
     },
     {
       "type": "heading",
-      "text": "PIT-ASR with a monolithic model is difficult to integrate with other speech separation and separation technologies. For instance, although linguistic information can be valuable for solving the speaker tracing problem [6], there is no natural way to incorporate it into a joint PIT-ASR.",
+      "text": "PIT-ASR with a monolithic model is difficult to integrate with other speech separation and segmentation technologies. For instance, although linguistic information can be valuable for solving the speaker tracing problem [6], there is no natural way to incorporate it into a joint PIT-ASR.",
       "level": 2,
       "indexing_type": "none"
     }

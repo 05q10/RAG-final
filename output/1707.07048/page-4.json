@@ -2,17 +2,11 @@
   "blocks": [
     {
       "type": "figure",
-      "text": "Figure 2. PIT-ASR Joint Training versus the Modular Initialization and Progressive Joint Training. The dash-dot blocks indicate the learnable model parameters. The dot-dot blocks indicate the learnable and shared model parameters. Includes sub-figures (a) PIT-ASR Joint Training, (b) Frame-wise Interpretation, (c) Speaker Tracing, and (d) Speech Recognition."
+      "text": "Figure 2. (a) PIT-ASR Joint Training; (b) Frame-wise Interpretation; (c) Speaker Tracing; (d) Speech Recognition. The figure illustrates the modular architecture and the flow of data between different components of the PIT-ASR system, including frame-wise modules and speaker-specific processing."
     },
     {
       "type": "paragraph",
-      "text": "less time compared with the joint training 2."
-    },
-    {
-      "type": "heading",
-      "text": "Potential to integrate with other technologies. State-of-the art-technologies in each field can be applied to the initialization of each module.",
-      "level": 3,
-      "indexing_type": "none"
+      "text": "less time compared with the joint training 2. • Potential to integrate with other technologies. State-of-the-art technologies in each field can be applied to the initialization of each module."
     },
     {
       "type": "heading",
@@ -32,15 +26,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Transfer learning has been proposed to solve the distribution mismatch in the feature space [17]. To use this method in single-output ASR domain adaptation, data must be available from a source domain and a target domain. A fully trained model in the source domain (the teacher) processes data and generates posterior probabilities, which are sometimes referred to as \"soft labels.\" These soft labels then replace or augment the usual \"hard labels\" when training the student model with parallel data in the target domain [18].\nTo train the student, the Kullback-Leibler divergence (KLD) between the output distributions of the teacher and the student models is minimized as below."
+      "text": "Transfer learning has been proposed to solve the distribution mismatch between source and target space [17]. To use this method in single-output ASR domain adaptation, data must be available from a source domain and a target domain. A fully trained model in the source domain (the teacher) processes data and generates posterior probabilities, which are sometimes referred to as \"soft labels.\" These soft labels then replace or augment the usual \"hard labels\" when training the student model with parallel data in the target domain [18]. To train the student, the Kullback-Leibler divergence (KLD) between the output distributions of the teacher and the student models is minimized as below."
+    },
+    {
+      "type": "table",
+      "text": "Equation showing the Kullback-Leibler divergence (KLD) calculation between the teacher distribution y(T) and student distribution y(S), denoted as KLD(y(T), y(S))."
     },
     {
       "type": "paragraph",
-      "text": "KLD(y(T), y(S)) = sum_{i} y(T)_{log} (y(T)_{i} / y(S)_{i}) (7)\n= sum_{i} [y(T)_{i} log y(T)_{i} - y(T)_{i} log y(S)_{i}]\n= -sum_{i} y(T)_{i} log y(S)_{i} (8)"
-    },
-    {
-      "type": "paragraph",
-      "text": "where y(T) and y(S) is the teacher and student distributions respectively. Because the first term is not related to the student model optimization, only the second term is used for optimization. Comparing Equation (8) to CE criterion in ASR, the hard labeling is replaced by the soft distribution inferred from source domain by the teacher model."
+      "text": "where y(T) and y(S) is the teacher and student distributions respectively. Because the first term is not related to the student model optimization, only the second term is used for optimization. Comparing Equation (8) with CE criterion in ASR, the hard labeling is replaced by the soft distribution inferred from source domain by the teacher model."
     },
     {
       "type": "heading",
@@ -50,29 +44,11 @@
     },
     {
       "type": "paragraph",
-      "text": "In light of above discussion, self-transfer learning can be extended to the training of any multi-channel speech recognition system. The student is, of course, the multi-channel speech recognition system. It operates in the target domain of mixed speech acoustic data, and must produce separate outputs for each speaker in the mixture. The teacher also must produce separate outputs for each speaker, however, the teacher is to the source domain: un-mixed clean speech. The teacher model is a set of clean speech acoustic models operating independently on the separate channels of clean speech."
+      "text": "In light of above discussion, self-transfer learning can be described as the training of any multi-channel speech recognition system. The system is, of course, the multi-channel speech recognition system. It operates in the target domain of mixed speech acoustic data, and must produce separate outputs for each speaker in the mixture. The teacher also must produce separate outputs for each speaker in the mixture. The teacher model is a set of clean speech acoustic models operating independently on the separate channels of clean speech."
     },
     {
       "type": "paragraph",
       "text": "The self-transfer learning method then minimizes the KLD between the output distribution of the mixed speech model and the set of clean speech models. The KL divergence defined for"
-    },
-    {
-      "type": "paragraph",
-      "text": "experiments, the performance gap between sharing and independent parameters is less than 3%. Thus to make the comparison fair, without specific explanation, the shared structure is used."
-    },
-    {
-      "type": "paragraph",
-      "text": "The advantage of the progressive joint training includes:"
-    },
-    {
-      "type": "heading",
-      "text": "Decreased model complexity leading to better system generalization and data efficiency. By separating system into proper modules, the model complexity is less than the all-in-one system in PIT-ASR. As unsupervised single-channel overlapped speech recognition contains several tones of the hardest components in speech recognition, the model complexity is reduced by decomposition of the model performance.",
-      "level": 3,
-      "indexing_type": "none"
-    },
-    {
-      "type": "heading",
-      "text": "Faster convergence of the training process and better quality of the local minimum. Curriculum learning improves both the training speed and the performance of the model [16]. As shown in Figure 4, the progressive joint training needs fewer epochs to converge, and it converges to a better local minimum. An additional benefit is that the module initializations all take much"
     },
     {
       "type": "paragraph",

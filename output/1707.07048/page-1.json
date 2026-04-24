@@ -8,21 +8,17 @@
     },
     {
       "type": "paragraph",
-      "text": "Zhuahai Chen, Student Member, IEEE,, Jasha Droppo, Senior Member, IEEE,, Jinyu Li, Member, IEEE,, Wayne Xiong, Member, IEEE,,",
-      "level": null,
-      "indexing_type": null
+      "text": "Zhehuai Chen, Student Member, IEEE,, Jasha Droppo, Senior Member, IEEE,, Jinyu Li, Member, IEEE,, Wayne Xiong, Member, IEEE,,"
     },
     {
       "type": "paragraph",
-      "text": "Abstract—Unsupervised single-channel overlapped speech recognition (OSR) is one of the hardest problems in automatic speech recognition (ASR). Formulation constraints trainingally it is usually cast as one of the art model-based approach, which applies a single neural network to solve this single-input, multiple-output modeling problem. We propose to advance the current state of the art by imposing a modular structure on the neural network, applying a multi-task learning paradigm for joint registration and discriminative training criterion. The modular structure splits the problem into three sub-tasks: frame-wise interpreting, utterance-level speaker tying, and sequence recognition. We show that the joint training of these modules to solve progressively harder tasks. Transfer learning leverages parallel clean speech to improve the training target quality. Additionally, we propose a new loss function, which is a modification of standard formulations that also penalizes competing outputs of the system. Experiments are conducted on the artificial overlapped Switchboard and hub55-sw la dataset. The proposed model outperforms the state-of-the-art baseline in terms of WER over both a strong jointly trained system, PIT for the ASR, and a separately optimized system, PIT for speech separation which clean speech. The improvement comes from better model fusion, training dramatization, and training the efficiency & the sequence level linguistic knowledge interpretation.",
-      "level": null,
-      "indexing_type": null
+      "text": "Abstract—Unsupervised single-channel overlapped speech recognition (OSR) is one of the hardest problems in automatic speech recognition (ASR). Formation intersection training (FIT) is one of the art of the model-based approach, which applies a single neural network to solve this single-input, multiple-output modeling problem. We propose to advance the current state of the art by imposing a modular structure on the neural network, applying a joint training regime prioritizing recognition and discriminative training criterion. The modular structure splits the problem into three sub-tasks: frame-wise interpreting, utterance-level speaker tying, and recognition. We recognize that the current FIT-based methods use to solve progressively harder tasks. Transfer learning leverages parallel clean speech to improve the training regime of target overlapped speech. We propose a progressive joint modeling, is a modification of standardization formats that selanjutnya also penalizes competing outputs of the system. Experiments are conducted on the artificial overlapped Switchboard and hub55-swb dataset. The proposed method outperforms the baseline FIT and the state-of-the-art WER over both a strong jointly trained system, PIT for ASR, and a separately optimized system, PIT for speech separation with clean target. The improvement comes from better model form, training dramatization, training efficiency and the science level of linguistic knowledge interpretation."
     },
     {
-      "type": "paragraph",
-      "text": "Index Terms—unsupervised single channel overlapped speech recognition, speech recognition, permutation invariant training, progressive joint training, transfer learning, sequence discriminative training",
-      "level": null,
-      "indexing_type": null
+      "type": "heading",
+      "text": "Index Terms—unsupervised single channel overlapped speech recognition, speech separation, permutation invariant training, progressive joint training, transfer learning, sequence discriminative training",
+      "level": 2,
+      "indexing_type": "none"
     },
     {
       "type": "heading",
@@ -32,51 +28,35 @@
     },
     {
       "type": "paragraph",
-      "text": "The cocktail party problem [1], [2], referring to multi-talker overlapped speech recognition, is critical to enable automatic speech recognition (ASR) scenarios such as automatic meeting transcription, automatic captioning for audio/video recordings, and multi-party human-machine interactions, where overlapping speech is commonly observed and all streams need to be transcribed. The problem is still one of the hardest problems in ASR, despite encouraging progress [3], [4], [5], [6].",
-      "level": null,
-      "indexing_type": null
+      "text": "The cocktail party problem [1], [2], referring to multi-talker overlapped speech recognition, is critical to enable automatic speech recognition (ASR) scenarios such as automatic meeting transcription, automatic captioning for audio/video recordings, and multi-party human-machine interactions, where overlapping speech is commonly observed and all streams need to be transcribed. The problem is still one of the hardest problems in ASR, despite encouraging progresses [3], [4], [5], [6]."
     },
     {
       "type": "paragraph",
-      "text": "In this paper, we address the speech recognition problem when multiple people speak at the same time and only a single stream of overlapped speech is available. This is unless a system is present, or when microphone",
-      "level": null,
-      "indexing_type": null
+      "text": "In this paper, we address the speech recognition problem when multiple people speak at the same time and only a single channel of overlapped speech is available. This is unless a system is present, or when microphone"
     },
     {
       "type": "paragraph",
-      "text": "array based algorithms fail to perfectly separate the speech. Specifically, the paper focuses on an unsupervised inference method, which does not need any prior knowledge of speakers. To obtain transcriptions of all speakers from the overlapped speech, joint inference is conducted based on multiple knowledge sources: frequency domain voice discrimination, temporal speaker tracing, linguistic information and speech recognition sequence.",
-      "level": null,
-      "indexing_type": null
+      "text": "array based algorithms fail to perfectly separate the speech. Specifically, the paper focuses on an unsupervised inference method, which does not need any prior knowledge of speakers. To obtain transcriptions of all speakers from the overlapped speech, joint inference is conducted based on multiple knowledge sources: frequency domain voice discrimination, temporal speaker tracing, linguistic information and speech recognition."
     },
     {
       "type": "paragraph",
-      "text": "Prior work in unsupervised single-channel overlapped speech recognition generally separates the problem into speech separation and recognition stages. Before the deep learning era, the most popular speech separation technique is computational auditory scene analysis (CASA) [3]. There are two main stages in CASA: approaches segmentation and grouping. The segmentation stage decomposes mixed speech into\n\nindividual streams, and the grouping stage assembles the corresponding speakers based on perceptual grouping cues [7]. The grouping stage mainly utilizes simultaneousness and concatenates the segments to generate independent streams for each speaker. Non-negative matrix factorization (NMF) [8] is another popular technique which aims to learn a set of non-negative bases that can be used to estimate mixing factors during reconstruction. Recently, several deep learning-based techniques have been proposed but seldom concentrate on the unsupervised case, which is more applicable in practice. In [9], [10], [11], the authors propose deep clustering (DPCL), in which a deep network is trained to produce speaker embedding representations that discriminate per partition given labels in training data. The discriminative so that in the neural network embedding, the speaker time frames that belong to the same speaker are closer and those of different speakers are farther away. Speech segmentations are therefore implicitly encoded in the embeddings, and can be obtained by clustering algorithm. In [12], a DNN-based l-group detection system is trained and three general-purpose deep separation systems are constructed. The latter ones directly infer the interface streamlines of the speaker embeddings. For all these methods, speech separation and recognition are two separate components and the latter is applied to the separated feature streams. The mismatched feature in the speech recognition stage is one of the limitation in the these methods.",
-      "level": null,
-      "indexing_type": null
+      "text": "Pit work in unsupervised single-channel overlapped speech recognition generally separates the problem into speech separation and recognition stages. Before the deep learning era, the most popular speech separation technique is computational auditory scene analysis (CASA) [3]. There are two main stages in CASA approaches: segmentation and grouping. The segmentation stage decomposes mixed speech into several streams, and the grouping stage assigns each stream to the corresponding speakers based on perceptual grouping cues [7]. The grouping stage systematically analyzes and concatenates the segments to generate independent streams for each speaker. Non-negative matrix factorization (NMF) [8] is another popular technique which aims to learn a set of non-negative bases that can be used to estimate mixing factors during reconstruction. Recently, several deep learning-based techniques have been proposed but seldom concentrate on the unsupervised case, which is more applicable in a real-world scenario. In [9], [10], [11], the authors propose deep clustering (DPCL), in which a deep network is trained to produce speaker embedding representations that determine for classification in partitioning given labels in the training data. The semi-supervised zoo that in the neural network embedding, the speaker time-frequency bins belonging to the same speaker are closer and those of different speakers are farther away. Speech segmentations are therefore implicitly encoded in the embeddings, and can beB obtained by clustering algorithm. In [12], a DNN-based gender distinction meter is used to switch and three gender-dependent speech separation systems are constructed. The latter ones directly infer the interface structures of the speaker-dependent spectra. For all these methods, speech separation and recognition are two separate components and the latter is applied to the separated feature streams. The mismatched feature in the speech recognition stage is one of the limitation in these methods."
     },
     {
       "type": "paragraph",
-      "text": "In light of permutation invariant training (PIT) proposed in speech separation [13] originally, the PIT-ASR model [14] is the first attempt in joint modeling of unsupervised single-channel mixed speech recognition. Whereas the original PIT technique jointly models the voice discrimination and speaker tracing, PIT-ASR further integrates speech recognition into the",
-      "level": null,
-      "indexing_type": null
+      "text": "In light of permutation invariant training (PIT) proposed in speech separation [13] originally, the PIT-ASR model [14] is the first attempt in joint modeling of unsupervised single-channel mixed speech recognition. Whereas the original PIT technique jointly models the voice discrimination and speaker tracing, PIT-ASR further integrates speech recognition into the"
     },
     {
       "type": "paragraph",
-      "text": "Zhuahai Chen is with the Computer Science and Engineering Department, Shanghai Jiao Tong University, Shanghai 200420, China. He conducted this work while working as an intern at Microsoft Research, email: chenzhuahai@sjtu.edu.cn",
-      "level": null,
-      "indexing_type": null
+      "text": "Zhehuai Chen is with the Computer Science and Engineering Department, Shanghai Jiao Tong University, Shanghai 200400, China. He conducted this work while working as an intern at Microsoft Research, email: chenzhehuai@sjtu.edu.cn."
     },
     {
       "type": "paragraph",
-      "text": "Jasha Droppo, Jinyu Li and Wayne Xiong are with Microsoft AI and Research, One Microsoft Way, Redmond, WA 98052, U.S.A. (e-mail: {jdroppo,jinyuli,wayne.xiong}@microsoft.com)",
-      "level": null,
-      "indexing_type": null
+      "text": "Jasha Droppo, Jinyu Li and Wayne Xiong are with Microsoft AI and Research, 1560 Nob Hill Way, Redmond, WA 98052, U.S.A. (e-mail: {jdroppo,jinyuli,wayne.xiong}@microsoft.com)"
     },
     {
       "type": "paragraph",
-      "text": "Corresponding authors are Jasha Droppo and Zhuahai Chen (Email: droppo@microsoft.com, chenzhuahai@sju.edu.cn; Phone: +1 425 703 7114).",
-      "level": null,
-      "indexing_type": null
+      "text": "Corresponding authors are Jasha Droppo and Zhehuai Chen (email: jdroppo@microsoft.com, chenzhehuai@sjtu.edu.cn, Phone: +1 425 703-7114)."
     }
   ]
 }
