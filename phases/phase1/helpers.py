@@ -1,0 +1,330 @@
+import re
+from models.gemma import call_gemma
+import os
+import json
+import time
+from PIL import Image
+
+
+def clean_json_output(text):
+    if not text or not text.strip():
+        return None
+
+    # Extract JSON inside ```json ... ```
+    match = re.search(r"```json(.*?)```", text, re.DOTALL)
+    if match:
+        return match.group(1).strip()
+
+    # Extract JSON inside ``` ... ```
+    match = re.search(r"```(.*?)```", text, re.DOTALL)
+    if match:
+        return match.group(1).strip()
+
+    # Otherwise return as-is
+    return text.strip()
+
+def extract_headings(data):
+    headings = []
+
+    # If root is dict → get blocks
+    if isinstance(data, dict):
+        data = data.get("blocks", [])
+
+    # If still string → try parsing again
+    if isinstance(data, str):
+        try:
+            data = json.loads(data)
+        except:
+            return []
+
+    # Ensure it's a list
+    if not isinstance(data, list):
+        return []
+
+    for block in data:
+        if isinstance(block, dict) and block.get("type") == "heading":
+            headings.append(block)  # ✅ keep FULL object
+
+    return headings
+
+
+SYSTEM_PROMPT = r"""You are a document layout parser.
+
+Analyze this page carefully and extract ALL content blocks in correct reading order.
+
+You will also be given previously extracted blocks from earlier page(s). Use that context to understand heading hierarchy and numbering patterns.
+
+----------------------------------
+
+LAYOUT HANDLING
+
+- Detect if the page has multiple columns
+
+- If the page has multiple columns:
+  - Read LEFT column top to bottom first, then RIGHT column top to bottom
+  - Do NOT interleave columns
+  - Minor ordering mistakes are acceptable, but column grouping must remain correct
+  - If a sentence is split across columns at the same level, merge it
+
+- If the page is single-column:
+  - Read top to bottom
+
+----------------------------------
+
+HEADING HIERARCHY & INDEXING (VERY IMPORTANT)
+
+You MUST determine heading hierarchy using:
+1. Current page visual structure (font size, spacing, alignment, typography)
+2. Previous page extracted blocks (context continuity)
+
+For every heading:
+- Assign a hierarchy level:
+  - level = 1 (top level)
+  - level increases with nesting (2, 3, ...)
+
+- Infer indexing type (DO NOT rely only on explicit numbering):
+  - "numeric" → 1, 2, 3, 1.1, etc.
+  - "roman" → I, II, III, iv, etc.
+  - "alphabetic" → A, B, C or a, b, c
+  - "mixed" → combinations like 1.a, i), etc.
+  - "none" → no visible indexing
+
+- Use previous page context to:
+  - Continue numbering sequences correctly
+  - Maintain consistent hierarchy levels
+  - Infer missing numbering patterns
+
+- If numbering continues (e.g., I, II → III), preserve continuity
+
+- If no explicit numbering is present:
+  - Infer hierarchy purely from formatting and typography
+
+----------------------------------
+
+HEADING DETECTION RULES
+
+A heading is:
+- Larger font OR
+- Distinct spacing OR
+- Structural separation OR
+- Numbered / lettered pattern
+
+ALSO treat as headings:
+- Numbered/lettered items (1), 2), a), b), i), etc.)
+- Short phrases introducing a concept followed by explanation
+
+IMPORTANT:
+- Subsections MUST ALWAYS be separate heading blocks
+- If a heading introduces a concept and is followed by explanation:
+  - Split into:
+    - One heading block
+    - Followed by paragraph block(s)
+
+- NEVER merge headings with paragraphs
+
+----------------------------------
+
+TEXT BLOCK RULES
+
+- Preserve exact text
+- Do NOT merge unrelated blocks
+- Maintain logical reading order
+
+----------------------------------
+
+TABLE HANDLING
+
+If a table is present:
+- Include any associated title/caption (e.g., "TABLE I", "Summary of ...") as part of the table context
+- DO NOT create separate heading or paragraph blocks for table titles or captions
+
+- Create EXACTLY ONE block:
+  - type = "table"
+  - text = a natural language summary describing what kind of data the table contains
+
+----------------------------------
+
+FIGURE HANDLING
+
+If a figure is present:
+- type = "figure"
+- Include:
+  - Caption/title (if present)
+  - Short factual summary of what is visible
+
+----------------------------------
+
+OUTPUT FORMAT (STRICT JSON ONLY)
+
+{
+  "blocks": [
+    {
+      "type": "heading | paragraph | figure | table",
+      "text": "...",
+      "level": integer (ONLY for headings, else null),
+      "indexing_type": "numeric | roman | alphabetic | mixed | none" (ONLY for headings, else null)
+    }
+  ]
+}
+
+----------------------------------
+
+STRICT RULES
+
+1. COVER FULL PAGE
+- Include ALL content (all columns if present)
+- Do NOT skip anything
+
+2. NO HALLUCINATION
+- Only extract visible content
+
+3. COMPLETENESS
+- Do NOT truncate output
+- Ensure valid JSON
+- Ensure all brackets are closed
+
+4. OUTPUT
+- ONLY JSON
+- No explanations
+- No markdown
+
+5. OUTPUT SANITIZATION
+- Output MUST be valid JSON (strictly parsable)
+- Do NOT include control characters (no tabs, newlines inside text)
+- Replace unusual or broken characters (e.g., ª, �) with clean text or remove them
+- NEVER generate Unicode escape sequences (e.g., \uXXXX)
+- NEVER output a backslash (\) unless it is properly escaped as \\
+- If any text contains backslashes or encoded sequences, remove or simplify them
+- Normalize dashes and spacing (use standard characters only)
+
+----------------------------------
+
+FINAL REQUIREMENT
+
+Return COMPLETE and VALID JSON ending with }"""
+
+
+# ------------------ IMAGE COMPRESS ------------------ #
+def compress_image(path):
+    img = Image.open(path)
+    img.thumbnail((1024, 1024))  # reduce size
+    temp_path = "temp_compressed.jpg"
+    img.save(temp_path, quality=60)
+    return temp_path
+
+
+def is_valid_json_output(raw_output):
+    if not raw_output or "<!DOCTYPE html>" in raw_output:
+        return False
+    try:
+        cleaned = clean_json_output(raw_output)
+        if not cleaned:
+            return False
+        json.loads(cleaned)
+        return True
+    except Exception:
+        return False
+
+
+# ------------------ CALL WITH RETRY ------------------ #
+def call_with_retry(system_prompt, user_prompt, image_path):
+    
+    # ---- 1st attempt ---- #
+    raw_output = call_gemma(system_prompt, user_prompt, image_path)
+    print(raw_output)
+
+    # If success → return
+    if is_valid_json_output(raw_output):
+        return raw_output
+
+    print("⚠️ JSON error or Timeout detected → retrying...")
+
+    time.sleep(2)
+
+    # ---- 2nd attempt ---- #
+    raw_output = call_gemma(system_prompt, user_prompt, image_path)
+    print(raw_output)
+
+    if is_valid_json_output(raw_output):
+        return raw_output
+
+    print("⚠️ Still failing → compressing image...")
+
+    # ---- 3rd attempt (compressed image) ---- #
+    compressed_path = compress_image(image_path)
+
+    time.sleep(2)
+
+    raw_output = call_gemma(system_prompt, user_prompt, compressed_path)
+    print(raw_output)
+
+    if is_valid_json_output(raw_output):
+        return raw_output
+
+    print("❌ Failed after retries (Invalid JSON or timeout)")
+
+    return None
+
+def process_pages(input_folder, output_folder):
+
+    os.makedirs(output_folder, exist_ok=True)
+
+    pages = sorted(
+        [f for f in os.listdir(input_folder) if f.endswith(".jpg")],
+        key=lambda x: int(re.search(r"page-(\d+)", x).group(1))
+    )
+
+    last_headings = []
+
+    for page in pages:
+        page_path = os.path.join(input_folder, page)
+
+        prev_context = (
+            "None"
+            if not last_headings
+            else json.dumps(last_headings, indent=2, ensure_ascii=False)
+        )
+
+        user_prompt = f"""
+Previous context for headings:
+{prev_context}
+
+Analyze this page and extract structured blocks in JSON.
+"""
+
+        print(f"Processing {page}...")
+
+        # ---- CALL WITH RETRY ---- #
+        raw_output = call_with_retry(SYSTEM_PROMPT, user_prompt, page_path)
+        
+
+        if raw_output is None:
+            print(f"Skipping {page} due to repeated failure\n")
+            continue
+
+        # ---- Clean JSON ---- #
+        cleaned = clean_json_output(raw_output)
+
+        try:
+            parsed = json.loads(cleaned)
+        except Exception as e:
+            print(f"JSON error on {page}: {e}")
+            continue
+
+        # ---- Save JSON ---- #
+        page_num = re.search(r"page-(\d+)", page).group(1)
+        output_path = os.path.join(output_folder, f"page-{page_num}.json")
+
+        with open(output_path, "w", encoding="utf-8") as f:
+            json.dump(parsed, f, indent=2, ensure_ascii=False)
+
+        # ---- Extract headings ---- #
+        new_headings = extract_headings(parsed)
+
+        if new_headings:
+            last_headings = new_headings
+
+        print(f"Updated headings: {last_headings}\n")
+
+        # ---- small delay (important) ---- #
+        time.sleep(1)

@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Fig. 1. The Proposed System Framework. The monolithic structure (the dashed line box) that predicts independent targets for each speaker, proposed in [14], is improved through modularization (three solid line boxes) and training. Pre-training, transfer learning and multi-output sequence discriminative training are conducted on modularly initialized layers. The figure shows modules for speech data, frame-wise interpreting, speaker tracing, speech recognition, and transcription sequences A and B, all integrated via progressive joint modeling."
+    },
+    {
+      "type": "heading",
+      "text": "III. METHODS",
+      "level": 1,
+      "indexing_type": "roman"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this work, we propose three separate enhancements to improve the performance of PIT-ASR."
+    },
+    {
+      "type": "paragraph",
+      "text": "First, the structure and accuracy of the model is improved through modularization and pretraining. Frame-wise interpreting, speaker tracing, and speech recognition modules replace the monolithic structures used in previous work. These modules are progressively pretrained and jointly fine-tuned."
+    },
+    {
+      "type": "paragraph",
+      "text": "Second, we demonstrate a natural way to incorporate a form of transfer learning. Clean speech features are used to generate soft label targets which are interpolated with the reference label during training."
+    },
+    {
+      "type": "paragraph",
+      "text": "Third, multi-output discriminative training is applied to the system. With a single-stream speech recognition module, system discriminative training can help with model general-ization. Additionally, the objective function is augmented to reduce cross-speaker word assignment errors."
+    },
+    {
+      "type": "heading",
+      "text": "A. Modularization",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the original formulation, a PIT-ASR model consists of a single monolithic structure that predicts independent targets for each speaker. We improve this by replacing the main network structure with a modular structure, shown in Figure 1."
+    },
+    {
+      "type": "paragraph",
+      "text": "This modular structure consists of three tasks, namely interpreting mixed acoustic data, tracing speaker across time, and predicting acoustic label sequences. First, the frame-wise module is designed to extract the local time-frequency information necessary to separate the overlapped speech into individual acoustic representations. It is entirely local and does not depend on sequence-level information. Second, the speaker tracing module accepts frame-wise acoustic representations from the frame-wise module and traces the speaker information. This process concatenates adjacent acoustic representations of the same speaker together to infer the overall speech structure of each speaker turn. Third, the speech recognition module accepts the sequences of recovered acoustic features from each speaker, and produce sequences of label scores suitable for use in an automatic speech recognition system. Because each speech recognition module performs the same task, it is natural to share the parameters of this module across each instance in the final model."
+    },
+    {
+      "type": "paragraph",
+      "text": "Although it is possible to train the modularized network of Figure 2(e) from random initialization, it is better to use a progressive training strategy. This strategy is motivated by the curriculum learning theory in [16], and integrates both modular initialization and joint training. We train a simple model first, and then use it as a pre-training building block for a more complicated model task. Figure 2(b)-(e) illustrate how the model becomes progressively more complex while solving more difficult problems, from frame-wise near mixed data O_{t_{n}}, the model infers an acoustic representation o_{t_{n}}, for each speaker; from t and o_{t_{n}}, it predicts the objective function of the frame-wise training, given as"
+    },
+    {
+      "type": "table",
+      "text": "Formula for the frame-wise training objective function J_{FT}, involving a summation over n and t of the cross-entropy between the predicted acoustic representation and the reference representation."
+    },
+    {
+      "type": "paragraph",
+      "text": "where, S is the permutation set of the reference representation and the inference representation, o_{t_{n}}^{s} and o_{t_{n}}^{s'} are the frame level acoustic representation of permutation s' and the reference clean speech respectively. In each training t of the utterance u, the overall the minimum square error, MSE, is obtained by comparing all the reference and inference representations of each permutation s'."
+    },
+    {
+      "type": "paragraph",
+      "text": "The architecture for the pre-training the speaker tracing module is explained in Figure 2(c). The tracing module is combined with a pre-trained frame-wise module that has the Net N outputs learned in the pre-training in [13], the PIT objective function is applied in utterance level:"
+    },
+    {
+      "type": "table",
+      "text": "Formula for the PIT objective function J_{UT}, involving a summation over n and t of the cross-entropy between the predicted speaker sequence and the reference sequence."
+    },
+    {
+      "type": "paragraph",
+      "text": "The speech recognition module is separately pretrained in the same way as a conventional acoustic model, with clean speech and a cross-entropy objective function, learning best p(L_{n} | O_{n}). This is illustrated in Figure 2(d)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The final model, shown in Figure 2(e), is created by stacking the speech recognition modules onto the outputs of the pretrained speaker tracing and frame-wise modules. It is jointly trained with an utterance level PIT-CE objective function given in (4)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Notably, even though the proposed structure has several copies of the speech recognition module, the numbers of parameters between Figure 2(a) and Figure 2(e) are similar. Because the speech recognition modules are solving similar problems, their parameters can be shared 1. In preliminary"
+    },
+    {
+      "type": "paragraph",
+      "text": "1 Namely the \"shared\" option in CNTK \"CloneFunction\"."
+    }
+  ]
+}

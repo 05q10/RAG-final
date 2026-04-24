@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Fig. 4. Validation Curves of Naive Joint Modeling and the Proposed Methods. Joint modeling, progressive joint modeling and transfer learning based progressive joint modeling are denoted as Joint Model, Pro. Joint Model and Pro. Joint Model + Transf., in the figure. Each epoch contains 24 hours of data."
+    },
+    {
+      "type": "paragraph",
+      "text": "the acoustic model with modules focusing on different scales and take advantage of the complementarity of CNN, LSTM and DNN. The difference is that, to fulfill the respective advantages in modeling, the proposed method puts further implementation improvement and modularization and initialization is much larger in 1 LACE + 5.4 BLSTM, it shows that module-wise initialization is important to fulfill the modeling power of neural networks especially with different structures and scales."
+    },
+    {
+      "type": "paragraph",
+      "text": "To further analyze the frame-wise interpreting ability of CNN and BLSTM, experiments without frame-wise interpreting initialization are conducted in the first and sixth rows. This time, the performances of Joint Model, 5.4 BLSTM and 1 LACE + 5.4 BLSTM, it shows that initialization of the speaker training mode block, both BLSTM and CNN can spontaneously learn the frame-wise interpreting ability. We notice that in [13], frame-wise PIT training doesn't show good performance, which is similar to our observation."
+    },
+    {
+      "type": "table",
+      "text": "TABLE II: Progressive Joint Modeling based on Modular Initialization. Initializations of frame-wise interpreting, speaker training and speech recognition are denoted as FI, ST and RS respectively. The table compares performance (WER and Rel. %) across different model configurations: Modular Init., including Joint Model and FI+ST+RS (with 5.4 BLSTM and 1 LACE + 5.4 BLSTM) and ST+RS (with 5.4 BLSTM and 1 LACE + 5.4 BLSTM)."
+    },
+    {
+      "type": "paragraph",
+      "text": "for each output in the top, i.e. 6 4 in Table I. Layer-wise context expansion with attention (LACE) model is used for CNN [37], which is a TDNN [38] variant where each higher layer is a weighted sum of number of nonlinear transformations of a window of a lower layer frame. Each LACE block starts with a convolution with layer weight 2 since this sub-sample the input and increases the number of channels. This layer is followed by relu-CONV-relu convolution layers with jump links. The challenge is that 4.8 % the similarity between training and testing observation with [31] is make to partner mmere of one LACE block comparable with one layer of bidirectional LSTM with 768 memory cells, i.e. 5M parameters. Only one block of LACE is used to replace one layer of BLSTM as the frame-wise interpreting module, because the speaker training and speech recognition modules are the hardest parts in the problem. On the other parts of the structure are the same, and the proposed structure is 1 LACE + 5.4 BLSTM. From the table, it can be observed that there's no improvement by merely stacking this kind of neural networks together and jointly training them."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the third and fourth row, the models is firstly initialized with frame-wise interpreting, Figure 2(b), speaker training, Figure 2(c), and speech recognition, Figure 2(d), tasks respectively and then jointly trained. Comparing the fourth row to the third row, 1 LACE + 5.4 BLSTM shows larger improvement than 6-4 BLSTM. Two conclusions can be derived from the results: i) CNN structure is more suitable for the frame-wise interpreting module because it focuses on the local context and has better modeling power of frequency variations [39]. Meanwhile, LSTM is good at temporal modeling, which is more suitable for the speaker training and speech recognition module. The architecture with 1 LACE + 5.4 BLSTM layers combines their strengths. Notably, [39] proposes a similar structure, called CDLNN, to form"
+    },
+    {
+      "type": "heading",
+      "text": "C. Self-transfer Learning based Joint Modeling Center",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table III shows the performance improvement of the transfer learning applied to joint modeling. For transfer learning, the interpolation weight between hard and soft labels is 0.5 ."
+    },
+    {
+      "type": "table",
+      "text": "TABLE III: Transfer Learning based Joint Modeling Center. The table lists the Word Error Rate (WER) and Relative improvement (Rel. %) for different layer configurations (10-0 and 6-4) using different teacher settings (9 1-6 4, etc.) and MMI clean data."
+    },
+    {
+      "type": "paragraph",
+      "text": "The original PIT-AS system is the first row in the bottom and a better PIT-AS baseline with 6-4 structure in Table I is also included in the fourth row."
+    },
+    {
+      "type": "paragraph",
+      "text": "The ensemble-based transfer learning proposed in Section III-B3 is tested in the second row. In the ensemble baseline 3 types of structure, 9-1, 6-4 and 3-7, where the left number denotes the bottom stream-independent layers and the right number denotes the top stream-dependent layers. The student network learns from each teacher one-by-one. Although it's not a large gain, it shows improvement after learning from each teacher."
+    }
+  ]
+}

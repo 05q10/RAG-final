@@ -1,0 +1,90 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "bmmI, the LF-DC-bmmI explicitly swapped the words and achieves an even better result.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The proposed artificial swapped word method is shown in the sixth and seventh rows. By comparing the sixth row with the second row, and comparing the seventh row with the fifth row, it shows slight but consistent improvement in solving the swapped word problem. And the method can be combined with LF-DC-bmmI to achieve 8.2% relative improvement versus the CE-trained PIT-ASR baseline.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In the eighth to tenths rows, experiments are conducted on 150 corpus hours. The results are similar, and LF-DC-bmmI criteria shows consistent improvement versus PIT-CE and the sequence discriminative training criterion. In Section IV-E, it is shown that sequence discriminative training can be combined with other technologies and achieves further consistent and significant improvement.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The discriminative training criterion helps the system training in two ways. Firstly, sequence level criterion helps the sequence level speaker tracking problem in PIT modeling. Specifically, linguistic information is encoded in the sentence level language modeling in discriminative training. Thus, the procedure implicitly integrates linguistic information in the speaker tracking problem. Secondly, sequence discriminative training improves the speech recognition module. Notably, all the sequence discriminative training procedures are applied after CE initialization as in [31]. With initialization, it also helps Equation (13) to reach a better minimum.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "E. Combination and Extension to Larger Corpus",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table V summarizes the performance improvement of integrating all the proposed methods.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "TABLE V: Performance Summary in SWBD 150 Hours Dataset. The table compares Word Error Rate (WER) percentages for different models (10-0 BLSTM, 6-4 BLSTM, 1 LACE + 5-4 BLSTM) and training criteria (PIT-CE, progressive joint training, and variations with clean teachers and LF-DC-bmmI)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The PIT-ASR model [14], denoted as PIT-CE, is taken as the baseline of maju jointly training in the first row. The separately optimized system, namely PIT+SS-ASR, is not included here. As shown in Table II, the performance deteriorates because of feature mismatch. Instead, the proposed progressive joint training model in the second row can be taken as a stronger separately optimized system with fine-tuning. The proposed self-supervised learning based joint training model shows further significant improvement in the third and fourth rows. Finally, the multi-output sequence discriminative training is applied and achieves moderate improvement, although the teacher model is already MMI-trained, similar to what has been observed in [41]. Figure 6 shows decoding examples of",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "the proposed methods versus the PIT baseline. The baseline contains many errors due to bad model generalization with limited size of dataset. With the proposed methods, errors are significantly reduced. Notably, in this example, the self-transfer learning based progressive joint training mainly removes errors from similar pronunciations, while sequence discriminative training mainly reduces explicit syntax or linguistic errors, which is in line with the expectation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "With similar number of parameters but different neural networks, namely 1 LACE + 5-4 BLSTM, the system can be compromised efficiently in the sixth to ninth rows. We believe the further improvement comes from the proper combination of the problem, which is discussed in Section IV-B.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "TABLE VI: Performance Summary in SWBD 150 Hours Dataset. The table compares Word Error Rate (WER) for different neural network architectures (10-0 BLSTM, 6-4 BLSTM, 1 LACE + 5-4 BLSTM) using different training methods including PIT-CE and progressive joint training with clean teachers and LF-DC-bmmI."
+    },
+    {
+      "type": "paragraph",
+      "text": "The main zeitgeist in the baseline row is first significantly the progressive joint training model in the second row. However, it is still evidently worse than the self-transfer learning and the sequence discriminative training based joint model trained in 50 hours data in Table V. It again shows the disadvantages of large scale dataset. As indicated by the result of the ablation discussion in Section II, there are i.e. compared with merely increasing data, the better method to solve the problem is to improve the model generalization. Besides, the convergence speed of naive joint training model in the darker dataset is even slower, namely 4 times more epochs versus the proposed method.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Comparing Table VI with Table V, the proposed self-transfer learning based joint training model is more impactful sequence discriminative training show consistent relative improvement versus the progressive joint training. Compared with Table V, sequence discriminative training achieves larger relative improvement on the CE-trained teacher based system.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In both 50 and 150 hours corpus, the proposed model achieves over 30% relative improvement respectively, versus the PIT-ASR system and the PIT+SS-ASR system. The improvement comes from the better model generalization, training efficiency and the sequence level loss function, knowledge integration.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Although this paper addresses the case of simultaneous speech of two people talking at a relative offset of 0dB, we believe it will be straightforward to extend the system to the more realistic conditions. The case where one speaker is louder than the other has already been observed to be easier for PIT-style models than the 0dB data explored in this paper [14]. For more than two speakers, extensions of",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}
