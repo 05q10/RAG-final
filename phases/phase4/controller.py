@@ -18,13 +18,15 @@ class Controller:
     deterministic backtracking
     """
 
-    def __init__(self):
+    def __init__(self, paper_name):
 
         # Core components
 
         self.traversal_engine = TraversalEngine()
 
-        self.image_loader = ImageLoader()
+        self.image_loader = ImageLoader(
+            paper_name=paper_name
+        )
 
         self.verifier = Verifier()
 

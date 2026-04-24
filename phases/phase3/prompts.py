@@ -1,5 +1,5 @@
 from typing import List
-from node import Node
+from schema.node import Node
 
 
 def build_scoring_prompt(

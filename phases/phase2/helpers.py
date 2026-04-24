@@ -77,6 +77,7 @@ def build_tree_from_pages(folder):
 
                 # ✅ FIX 2: correct Node constructor
                 node = Node("heading", text=title, level=level)
+                node.update_page_range(page_number, page_number)
 
                 # move up stack to correct parent
                 while stack and stack[-1].level >= level:

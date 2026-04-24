@@ -1,0 +1,138 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "score": 0.0375
+      },
+      {
+        "heading": "I. INTRODUCTION",
+        "score": 0.05
+      },
+      {
+        "heading": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+        "score": 0.0375
+      },
+      {
+        "heading": "III. METHODS",
+        "score": 0.025
+      },
+      {
+        "heading": "IV. EXPERIMENT",
+        "score": 0.69
+      },
+      {
+        "heading": "ACKNOWLEDGEMENT",
+        "score": 0.025
+      },
+      {
+        "heading": "V. CONCLUSION",
+        "score": 0.505
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0375
+      }
+    ],
+    "selected": "IV. EXPERIMENT",
+    "timestamp": "2026-04-24T23:09:58.359035"
+  },
+  {
+    "step": 2,
+    "current_node": "IV. EXPERIMENT",
+    "candidates": [
+      {
+        "heading": "The experimental results are reported in artificial overlapped Switchboard corpus and Eval2000 hub5e-swb test set. Although the methods presented here are valid for any number of overlapped speakers, we focus on the two-talker scenario.",
+        "score": 0.1375
+      },
+      {
+        "heading": "A. Experimental Setup",
+        "score": 0.025
+      },
+      {
+        "heading": "B. Separate Optimization v.s. Joint Modeling",
+        "score": 0.05
+      },
+      {
+        "heading": "C. Self-transfer Learning Based Joint Modeling",
+        "score": 0.0375
+      },
+      {
+        "heading": "D. Sequence Discriminative Training",
+        "score": 0.0125
+      },
+      {
+        "heading": "E. Combination and Extension to Larger Corpus",
+        "score": 0.6775
+      }
+    ],
+    "selected": "E. Combination and Extension to Larger Corpus",
+    "timestamp": "2026-04-24T23:10:02.548148"
+  },
+  {
+    "step": 3,
+    "current_node": "V. CONCLUSION",
+    "candidates": [
+      {
+        "heading": "In this work, we proposed to divide the single channel overlapped speech recognition problem into three subproblems: frame-wise super-interesting, speaker training and speech recognition. Each module is firstly optimized separately with singled speech recognition data, which significantly improves the system and reduces the computation complexity. After the initialization, modules are jointly trained with two new strategies: self-transfers learning and multi-output sequence discriminative training. Specifically, in the joint training stage, the clean speech model fine-tunes its parameters with other modules in overlapped speech to fit its own distribution in the simultaneous clean speech. Then a sequence discriminative training designed for multiple outputs is applied to integrate information from sequence information. The proposed framework achieves 30% relative improvement over both a strongly tuned stream system, PIT-ASX and a separately optimized system, PIT-SS+ASR.",
+        "score": 0.8575
+      },
+      {
+        "heading": "The proposed framework shows promising perspectives of future improvements, which are: i) Integrating state-of-the-art technologies in each module in the initialization stage, e.g., DPCL [9]. ii) Applying other sequence learning strategy to improve the speaker training and speech recognition modules, i.e. contextual transformer elapsed classification (CTC) [45]. iii) Explicit integration of language model in the joint training module, e.g. joint decoding [6] and end-to-end modeling [46].",
+        "score": 0.4575
+      }
+    ],
+    "selected": "In this work, we proposed to divide the single channel overlapped speech recognition problem into three subproblems: frame-wise super-interesting, speaker training and speech recognition. Each module is firstly optimized separately with singled speech recognition data, which significantly improves the system and reduces the computation complexity. After the initialization, modules are jointly trained with two new strategies: self-transfers learning and multi-output sequence discriminative training. Specifically, in the joint training stage, the clean speech model fine-tunes its parameters with other modules in overlapped speech to fit its own distribution in the simultaneous clean speech. Then a sequence discriminative training designed for multiple outputs is applied to integrate information from sequence information. The proposed framework achieves 30% relative improvement over both a strongly tuned stream system, PIT-ASX and a separately optimized system, PIT-SS+ASR.",
+    "timestamp": "2026-04-24T23:10:05.817665"
+  },
+  {
+    "step": 4,
+    "current_node": "E. Combination and Extension to Larger Corpus",
+    "candidates": [
+      {
+        "heading": "Table V summarizes the performance improvement of integrating all the proposed methods.",
+        "score": 0.125
+      },
+      {
+        "heading": "TABLE V Performance Summary in SWBD 150 Hours Dataset. The table compares WER for different models: 10-0 BLSTM, 6-4 BLSTM with various enhancements (clean teacher, MMI clean teacher, LF-DC-bMMI), and 1 LACE + 5-4 BLSTM with clean teacher and LF-DC-bMMI.",
+        "score": 0.765
+      },
+      {
+        "heading": "The PIT-ASR model [14], denoted as PIT-CE, is taken as the baseline of majuing in the novel training for the first row. The separately optimized system, namely PIT+SS+ASR, is not included here. As shown in Table II, the performance deteriorates because of feature mismatch. Instead, the proposed progressive joint training model in the second row can be taken as a stronger separately optimized system with fine-tuning. The proposed self-transfer learning based joint training model shows further significant improvement in the third and fourth rows. Finally, the multi-output sequence discriminative training is applied and achieves moderate improvement, although the teacher model is already MMI-trained, similar to what has been observed in [41]. Figure 6 shows decoding examples of the proposed methods versus the PIT baseline. The baseline contains many errors due to bad model generalization with limited size of dataset. With the proposed methods, errors are significantly reduced. Notably, in this example, the self-transfer learning based progressive joint training mainly removes errors from similar pronunciation, while sequence discriminative training mainly reduces explicit syntax or linguistic errors, which is in line with the expectation.",
+        "score": 0.8825
+      },
+      {
+        "heading": "With similar number of parameters but different neural networks, namely 1 LACE + 5-4 BLSTM, the system can be compromised slightly in the fifth to ninth rows. We believe the further improvement comes from the proper combination of the problem, which is discussed in Section IV-B.",
+        "score": 0.285
+      },
+      {
+        "heading": "TABLE VI Performance Summary in SWBD 150 Hours Dataset. The table compares WER for Neural network models including 10-0 BLSTM, 6-4 BLSTM (with progressive joint training and LF-DC-bMMI), and 1 LACE + 5-4 BLSTM (with progressive joint training and LF-DC-bMMI).",
+        "score": 0.685
+      },
+      {
+        "heading": "The naive joint training in the baseline row is firstly proven by progressive joint training model in the second row. However, it still exists significantly worse than the self-transfer learning and sequence discriminative training based joint model trained in 50 hours data in Table V. It again shows the disadvantages of large-scale data without sufficient regularization, which is discussed in section II. There in 1, compared with more intensity data, the better method to solve the problem is to improve the model generalization. Besides, the convergence speed of naive joint training model in the larger dataset is even slower, namely 4 times more epochs versus the proposed method.",
+        "score": 0.765
+      },
+      {
+        "heading": "Comparing Table VI with Table V, the proposed self-transfer learning based joint training model is computationally simpler sequence discriminative training show consistent relative improvement versus the progressive joint training. Compared with Table V, sequence discriminative training achieves larger relative improvement on the CE-trained teacher based system. Model achieves over 30% relative improvement respectively, versus the PIT-ASR system and the PIT+SS+ASR system. The improvement comes from the better model generalization, training efficiency and sequence level features. For knowledge integration, this is a key.",
+        "score": 0.845
+      },
+      {
+        "heading": "Although this paper addresses the case of simultaneous speech of two people talking at a relative ratio of 0dB, we believe it will be straightforward to extend the system to be more realistic conditions. The case where one speaker is louder than the other has already been observed to be easier for PIT-style models than the 0dB data explored in this paper [14]. For more than two speakers, extensions of",
+        "score": 0.4575
+      },
+      {
+        "heading": "Fig. 6. Some datasets documenting examples of the proposed methods versus the PIT baseline. The upper part is from stream A and the lower part is from stream B. C. S. D. I refer to correct, substitution, deletion and insertion.",
+        "score": 0.3775
+      },
+      {
+        "heading": "the proposed system should follow the same construction described in [35]. Finally, we expect robustness to background noise and reverberation to come from standard techniques such as multi-condition training [43].",
+        "score": 0.1925
+      }
+    ],
+    "selected": "The PIT-ASR model [14], denoted as PIT-CE, is taken as the baseline of majuing in the novel training for the first row. The separately optimized system, namely PIT+SS+ASR, is not included here. As shown in Table II, the performance deteriorates because of feature mismatch. Instead, the proposed progressive joint training model in the second row can be taken as a stronger separately optimized system with fine-tuning. The proposed self-transfer learning based joint training model shows further significant improvement in the third and fourth rows. Finally, the multi-output sequence discriminative training is applied and achieves moderate improvement, although the teacher model is already MMI-trained, similar to what has been observed in [41]. Figure 6 shows decoding examples of the proposed methods versus the PIT baseline. The baseline contains many errors due to bad model generalization with limited size of dataset. With the proposed methods, errors are significantly reduced. Notably, in this example, the self-transfer learning based progressive joint training mainly removes errors from similar pronunciation, while sequence discriminative training mainly reduces explicit syntax or linguistic errors, which is in line with the expectation.",
+    "timestamp": "2026-04-24T23:10:09.935397"
+  }
+]

@@ -3,7 +3,7 @@
 import re
 from typing import List
 
-from node import Node
+from schema.node import Node
 from phase3.models import NodeScore
 
 

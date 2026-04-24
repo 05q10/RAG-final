@@ -22,7 +22,7 @@ import argparse
 import json
 import sys
 
-from extract_tree import load_tree
+from utils.tree import load_tree
 from phase4.controller import Controller
 
 
@@ -61,6 +61,77 @@ def format_natural_output(result):
     print(
         f"Pages: {result['page_start']} to {result['page_end']}"
     )
+
+
+def run_query_pipeline(paper_name, query, is_json=False, reason=False):
+
+    tree_path = f"trees/{paper_name}.json"
+
+    if reason:
+
+        print("\nQuery:")
+
+        print(query)
+
+        print("\nLoading tree...")
+
+    try:
+
+        root = load_tree(tree_path)
+
+    except Exception as e:
+
+        print(
+
+            "Failed to load tree:",
+
+            str(e)
+
+        )
+
+        sys.exit(1)
+
+    if reason:
+
+        print("Tree loaded.")
+
+        print("\nRunning system...")
+
+    controller = Controller(
+        paper_name=paper_name
+    )
+
+    result = controller.run(
+
+        root,
+
+        query
+
+    )
+
+    if is_json:
+
+        print(
+
+            json.dumps(
+
+                result,
+
+                indent=2
+
+            )
+
+        )
+
+    else:
+
+        format_natural_output(
+
+            result
+
+        )
+
+    return result
 
 
 def main():

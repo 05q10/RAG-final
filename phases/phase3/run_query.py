@@ -22,7 +22,7 @@ sys.path.append(PROJECT_ROOT)
 # IMPORTS
 # =========================
 
-from extract_tree import load_tree
+from utils.tree import load_tree
 from phase3.traversal import TraversalEngine
 
 

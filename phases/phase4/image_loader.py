@@ -11,14 +11,17 @@ class ImageLoader:
 
     Phase-4 uses these images for
     Gemma Vision verification.
+
+    Paths are resolved as:
+        evaluation/{paper_name}/page-{number}.jpg
     """
 
     def __init__(
         self,
-        images_folder="rag-paper"
+        paper_name
     ):
 
-        self.images_folder = images_folder
+        self.paper_name = paper_name
 
     # =========================
     # LOAD IMAGE RANGE
@@ -63,13 +66,10 @@ class ImageLoader:
             page_end + 1
         ):
 
-            filename = (
-                f"page-{page_num}.jpg"
-            )
-
             filepath = os.path.join(
-                self.images_folder,
-                filename
+                "evaluation",
+                self.paper_name,
+                f"page-{page_num}.jpg"
             )
 
             if not os.path.exists(filepath):
