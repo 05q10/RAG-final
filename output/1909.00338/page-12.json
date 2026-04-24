@@ -1,0 +1,54 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kunneman et al.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Page 12 of 16",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 10 Examples of tweets that were classified by the best ML system and/or pattern as 'Negative' (for privacy reasons, user mentions are replaced with '@USER'). The table lists tweets in Dutch, their predicted category ('Negative' or 'Pattern only'), and whether they were classified by the ML system, a pattern, or both."
+    },
+    {
+      "type": "paragraph",
+      "text": "trade-off.png",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 2 Balance between precision and recall of predicting tweets with a negative stance when applying the best ML system, alternating the prediction threshold for this category."
+    },
+    {
+      "type": "paragraph",
+      "text": "prediction. The last tweet advocates an alternative to vaccination, which implicitly can be explained as a negative stance towards vaccination. Such implicitly packaged viewpoints also lump the prediction of negative stance. Both sarcasm and implicity stance could be addressed by specific modules.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Improving recall",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "For monitoring the number of Twitter messages over time that are negative towards vaccination, it is arguably more important to detect them at a high recall than at a high precision. False positives (messages incorrectly flagged as Negative) could be filtered manually by a human end user, while False Negatives (messages with a negative stance that are not detected) will be missed. We set out to improve recall, making use of classifier confidence scores and the complementary classifications of Pattern and the best ML system. A first recall-improving approach is to alter the prediction threshold for the Negative category. For any given instance, the SVM classifier estimates the probability of all categories it was trained on. It will predict the Negative category for an instance if its probability exceeds the probabilities of the other categories. This prediction can be altered by changing the threshold: setting the threshold higher will generally mean that fewer instances will be predicted as a Negative category (improving precision, but lowering higher precision), whereas setting it lower will mean more instances will be predicted as such (corresponding to a higher recall). Thus, the balance between precision and recall can be set as desired, to farv one or another. However, in many cases, changing the threshold will not lead to a (strong) increase in overall performance.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 2 presents the balance between recall and precision as a result of predicting the Negative category with the best ML system, when the threshold for this category is",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

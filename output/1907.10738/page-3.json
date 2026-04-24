@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1: An approach. A flow chart showing the relationship between Question AnswerOptions, Open Book, and the fit System, including the processes of OpenBook Knowledge Extraction and Information Gain based Re-Ranking."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Hypothesis Generation, our system generates system a hypothesis Hii for the ith question and jth answer option, where j ∈ {1, 2, 3, 4}. In OpenBook Knowledge Extraction, our system retrieves appropriate knowledge Fii for a given hypothesis Hii using semantic textual similarity, from the OpenBook knowledge corpus F. In Abductive Information Retrieval, our system abduces missing knowledge from Hii and Fii. The system formulates queries to perform IR to retrieve missing knowledge Kii. With the retrieved Kii, Fii, and Information Gain based Re-ranking and Passage Selection our system returns a createContext knowledge passage Pii. In Question Answering, our system uses Pii to answer the questions using a BERT Large based MCQ model, similar to its use in solving SWAG (Zellers et al., 2018)."
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Hypothesis Generation",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our system creates a hypothesis for each of the questions and candidate answer options as part of the data preparation phase as shown in the example in Table 2. The questions in the OpenBookQA dataset are either with w hold or without w word or complete statements. To create hypothesis statements for questions with w hold words, we use the rule-based model of Demsky et al. (2018). For the rest of the questions, we concatenate the questions with each of the answers to produce the four hypotheses. Ses. This has been done for all the training, test and validation sets."
+    },
+    {
+      "type": "heading",
+      "text": "3.2 OpenBook Knowledge Extraction",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To retrieve a small set of relevant knowledge facts from the knowledge corpus F, a textual similarity model is trained on a supervised fashion on two different datasets and the results are compared. We use the large-case-based BERT (Devlin et al., 2018) (BERT Large) as the textual similarity model."
+    },
+    {
+      "type": "heading",
+      "text": "3.2.1 BERT Model Trained on STS-B",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We train it on the semantic textual similarity (STS-B) data from the GLUE dataset (Wang et al., 2018). The trained model is then used to retrieve the top ten knowledge facts from corpus F based on the STS-B scores. The STS-B scores range from 0 to 5.0, with 0 being least similar."
+    },
+    {
+      "type": "heading",
+      "text": "3.2.2 BERT Model Trained on OpenBookQA",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We generate the dataset using the gold OpenBookQA facts from F for the train and validation set provided. To prepare the train set, we first find the similarity of the OpenBook F Facts with respect to each other using the BERT model trained on the STS-B dataset. We assign a score 5.0 for the gold Fii fact for a hypothesis. We then sample different facts from the OpenBook and assign the STS-B similarity scores between the sampled fact and the gold fact Fii as the target score for that fact Fjj and Hii. For example:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hypothesis : Thrilled sharks and anglers fish live far beneath the surface of the ocean, which is why they are known as Deep sea animals. Gold Fact : Deep sea animals live deep in the ocean : Score : 5.0 Sampled Fact 1 coral lives in the ocean : Score : 3.4 coral lives in the fish water : Score : 2.8"
+    },
+    {
+      "type": "paragraph",
+      "text": "We do this to ensure a balanced target score is present for each hypothesis and fact. We use this trained model to retrieve top ten relevant facts with each Hii from the knowledge corpus F."
+    },
+    {
+      "type": "heading",
+      "text": "3.3 Natural Language Abduction and IR",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To search for the missing knowledge, we need to know what to know are missing. We use \"abduction\" to figure that out. Abduction is a long studied task in AI, where normally, both the observation (hypothesis) and the domain knowledge (known fact) is represented in a formal language construction from which a logical solver abduces possible explanations (missing knowledge). However, in our case, both the observation and the domain knowledge are given as natural language sentences from which we want to find out a possible missing knowledge, which we will then hunt using IR. For example, one of the hypothesis Hii is \"A red-tailed hawk is searching for prey. It is most likely to swoop down on a gecko.\", and for which the known fact Fii is \"hawks eats lizards\". From this"
+    }
+  ]
+}

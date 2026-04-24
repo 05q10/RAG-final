@@ -1,0 +1,130 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "we expect the output of the natural language abduction system to be Kij or \"gecko is a lizard\". We will refer to this as \"natural language abduction\".",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "For natural language abduction, we propose three models, compare them against a baseline solution answering task. All the models ignore stop words except the Seq2Seq model. We describe the three models and a baseline model in the subsequent sections.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.3.1 Word Symmetric Difference Model",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We design a simple heuristic based model defined as below:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Kij = (Hij U Ffj) \\ (Hij ∩ Ffj) ∀j ∈ {1, 2, 3, 4}",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where i is the k th question, j is the th option, Hij, Fkij represents set of unique words of each one of instance, hypothesis facts, facts retrieved from knowledge corpus F and abducted missing knowledge of validation and test data respectively.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.3.2 Supervised Bag of Words Model",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Supervised Bag of Words model, we select words which satisfy the following condition:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "P(wn ∈ Kij) > θ",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where wn ∈ {Hij U Ffj}. To elaborate, we learn the probability of a given word wn from the set of words in Hij U Ffj belonging to the abducted missing knowledge Kij. We select those words whose above is the threshold θ.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To learn this probability, we create a training and validation dataset where the words similar (cosine similarity using spaCy) (Honnibal and Montani, 2017) to the words in the gold missing knowledge Ki (provided in the dataset) are labelled as positive class and all the other words not present in Ki but in Hij U Ffj are labelled as negative class. Both classes are ensure to be balanced. Finally, we train a binary classifier using BERT Large with an additional feed forward network for classification. We define value for the threshold θ using the accuracy of the classifier on validation set. 0.4 was selected as the threshold.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.3.3 Copynet Seq2Seq Model",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the final approach, we used the copynet sequence to sequence model (Gu et al., 2016) to generate, instead of predict, the missing knowledge given, the hypothesis H and knowledge fact from the corpus F. The intuition behind using copynet model is to make use of the copy mechanism to generate essential yet precise (minimizing distracting terms) information which can help in answering the question. We generate the training and validation dataset using the gold Ki as the target sentence, but we replace out-of-vocabulary words from the target with words similar (cosine similarity using spaCy) (Honnibal and Montani, 2017) to the words present in Hij U Ffj. Here, however, we did not remove the stopwords. We choose one, out of multiple generated knowledge based on our model which provided maximum overlap score, given by",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "overlap_score = Σ₄ i count(H₄ i ∩ F₄ i) / Σ₄ i count(K₄ i)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where i is the i th question, Hi being the set of unique words of correct hypothesis, Fi being the set of unique words from retrieved facts from knowledge corpus F, Ki being the set of unique words of predicted missing knowledge and Ki be the set of unique words of the gold missing knowledge .",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.3.4 Word Union Model",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To see if abduction helps, we compare the above models with a Word Union Model. To extract the candidate words for missing knowledge, we used the set of unique words from both the hypothesis and Openbook knowledge as candidate keywords. The model can be formally represented with the following:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Kij = (Hij U Ffj) ∀j ∈ {1, 2, 3, 4}",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.4 Information Gain based Re-ranking",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In our experiments we observe that. BERT QA model gives a higher score if similar sentences are repeated, leading to wrong classification. Thus., we introduce Information Gain based Re-ranking to remove redundant information.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We use the same BERT Knowledge Extraction Model Trained on OpenbookQA data (section 3.2.2), which is used for extraction of knowledge facts from corpus F, to do an initial ranking of the retrieved missing knowledge model K. The scores of this knowledge extraction model is used as relevancy score, rel. To extract the the top ten missing knowledge K, we define a redundancy score, redij , as the maximum cosine similarity, sim, between the res",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

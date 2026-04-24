@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "sec of case adversarial robustness, such a specification can be formulated as prediction consistency – input any altered – but semantically invariant – input change.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In this paper, we study verified robustness, i.e., providing a certificate that for a given network and test input, no attack or perturbation under the specification can change predictions, using the example of text classification tasks, Stanford Sentiment Treebank (SST) (Socher et al., 2013) and AG News (Zhang et al., 2015). The specification against which we verify is that a text classification model should preserve its prediction under character (or synonym) substitutions in a character (or word) based model. We propose modeling these input perturbations as a simplex and then using Interval Bound Propagation (IBP) (Gowal et al., 2018; Mirman et al., 2018; Divyotham et al., 2018) to compute worst case bounds on specification satisfaction, as illustrated in Figure 1. Since these bounds can be computed efficiently, we can furthermore derive an auxiliary objective for models to become verifiable. The resulting classifiers are efficiently verifiable and improve robustness on adversarial examples, while maintaining comparable performance in terms of nominal test accuracy.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The contributions of this paper are twofold:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "To the best of our knowledge, this paper is the first to introduce verification and verifiable training for neural networks in natural language processing (§3).",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Through a series of experiments (§4), we demonstrate (a) the effectiveness of modeling input perturbations as a simplex and using simple bounds with IBP for training and testing, (b) the weakness of adversarial training under exhaustive verification, (c) the effects of perturbation space on the performance of different methods, and (d) the impact of using GloVe and counter-fitted embeddings on the IBP verification bounds.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "replacements – on text classification tasks. We compare our verifiable approach to other defenses including adversarial training (Goodfellow et al., 2014) and data augmentation (Li et al., 2017; Benkovik and Bis, 2018). Note that some existing adversarial perturbations such as syntactically controlled paraphrasing (Iyyer et al., 2018), exploiting backpropagation systems (Ribeiro et al., 2018), output-lengthening attacks (Wang et al., 2019), or using targeted keyword attack (Cheng et al., 2018) are beyond the specification in this paper.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Formal Verification of Neural Networks.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "For mal verification provides a provable guarantee that models are consistent with a specification for all possible model inputs. Previous work can be categorized into complete methods that use Mixed-Integer Programming (MIP) (Bunel et al., 2017; Cheng et al., 2017) or Satisfiability Modulo Theory (SMT) (Katz et al., 2017; Carlini et al., 2017), and incomplete methods that solve a convex relaxation of the verification problem (Weng et al., 2018; Wong and Kolter, 2018; Wang et al., 2018). Complete methods are often exhaustively slow and hard to find the worst case. Hence, complete methods are expensive and difficult to scale, though they provide exact robustness bounds. Incomplete methods provide loose robustness bounds, but can be more scalable and used inside the training loop to train models to be robust and verifiable (Raghunathan et al., 2018; Wong and Kolter, 2018; Dvijotham et al., 2018; Gowal et al., 2018). Our work is the first to extend incomplete verification to text classification, considering input perturbations on a simplex and minimizing worst case bounds to adversarial attacks in text classification. We highlight that the verification of neural networks is an extremely challenging task, and that scaling complete and incomplete methods to large models remains an open challenge.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Representations of Combinatorial Spaces.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Word lattices and hypergraphs are data structures that have often been used to efficiently represent and process experimentally large numbers of sentences without exhaustively enumerating them. Application include automatic speech recognition (ASR) output rescoring (Liu et al., 2016), machine translation of ASR outputs (Bertoldi et al., 2007), paraphrase variants (Onishi et al., 2010), and word segmentation alternatives (Dyer et al., 2008). The specifications used to characterise the space",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2 Related Work",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "Adversarial Examples in NLP.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Creating adversarial examples for NLP text systems requires identifying semantically invariant text transformations to define an input perturbation space. In this paper, given our specification, we study word- and character-level HotFlip attacks (Ebrahimi et al., 2018) – which consist of character and synonym",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

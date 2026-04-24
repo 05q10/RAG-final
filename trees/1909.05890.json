@@ -1,0 +1,2003 @@
+{
+  "id": "e73cafec-0d02-41ff-ba20-996436121488",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 11,
+  "summary": "Researchers from the University of Maryland have developed novel approaches to detecting and measuring Distributed Denial of Service (DDoS) attacks on Twitter using social media analysis, leveraging legitimate user feedback, deep learning, and natural language processing. Their models combine techniques like Latent Dirichlet Allocation and symmetric Kullback-Leibler divergence to extract relevant information from unlabelled data, achieving comparable precision to supervised models. This research aims to develop real-time attack detection systems and improve event understanding, information retrieval, and DDoS mitigation through machine learning frameworks and network security protocols.",
+  "embedding": null,
+  "children": [
+    {
+      "id": "59b30ab8-1fd4-4d10-8bb9-6007881edb77",
+      "type": "heading",
+      "text": "Determining the Scale of Impact from Denial-of-Service Attacks in Real Time Using Twitter",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 11,
+      "summary": "Researchers from the University of Maryland have developed novel approaches to detecting and measuring Distributed Denial of Service (DDoS) attacks on Twitter using social media analysis, leveraging legitimate user feedback, deep learning, and natural language processing to estimate impact and severity. Their models combine techniques like Latent Dirichlet Allocation and symmetric Kullback-Leibler divergence to extract relevant information from unlabelled data, achieving comparable precision to supervised models without annotated data. This research evaluates various techniques for DDoS attack detection on Twitter, proposing and comparing different models to identify attack tweets and assess their performance using metrics like precision, recall, and true positive rate. The goal is to develop real-time attack detection systems and improve event understanding, information retrieval, and DDoS mitigation through machine learning frameworks and network security protocols.",
+      "embedding": null,
+      "children": [
+        {
+          "id": "54e70fd6-a930-4f8c-a0bc-fa1af89eab35",
+          "type": "paragraph",
+          "text": "Chi Zhang\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\nchzhang1@umbc.edu",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This text appears to be a personal contact information or academic profile summary.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "8309c34b-c563-4bc1-9cd5-c6231a789fad",
+          "type": "paragraph",
+          "text": "Bryan Wilkinson\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\nbwikl1@umbc.edu",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "No summary available as the provided text does not contain any main topics, key concepts, or purpose of the content.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "8672d668-442f-4378-bd60-1ac0f9de94e4",
+          "type": "paragraph",
+          "text": "Ashwinkumar Ganesan\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\ngashwni1@umbc.edu",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This text discusses the author Ashwinkumar Ganesan's affiliation with the University of Maryland, Baltimore County, specifically the Department of Computer Science and Electrical Engineering.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "03155d32-f3cf-4a59-bbf4-c8c0b71d53f9",
+          "type": "paragraph",
+          "text": "Tim Oates\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\noates@umbc.edu",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The text discusses Tim Oates from the University of Maryland, Baltimore County's Department of Computer Science and Electrical Engineering.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "53546acc-7158-46af-9b7c-7bbfc92d8b48",
+          "type": "heading",
+          "text": "ABSTRACT",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This proposed model measures the impact of Denial of Service (DoS) and Distributed Denial of Service (DDoS) attacks on online services using Latent Dirichlet Allocation and symmetric Kullback-Leibler divergence on tweets, achieving comparable precision to supervised models without annotated data.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "61c6e539-3dff-4cf6-a48b-200ac2e1a28a",
+              "type": "paragraph",
+              "text": "Denial of Service (DoS) attacks are common in on-line and mobile services such as Twitter, Facebook and banking. As the scale and frequency of Distributed Denial of Service (DDoS) attacks increase, there is a need for an effective measurement of the scale of the attack. Two central challenges of the attack are to get feedback from a large number of users and to get it in a timely manner. In this paper, we present a way-supervised weakly-supervised model that does not need annotated data to measure the impact of DoS issues by applying Latent Dirichlet Allocation and symmetric Kullback-Leibler divergence on tweets. The intuition behind the proposed approach is as follows. It assumes that the event detected in a time window is a DoS attack event. This will become less relevant of a problem, when more non-attack events twitter events get collected and become less likely to be identified as a DoS attack. Among the non-attack events, we use an optional classification layer, trained on manually annotated DoS attack tweets, to filter out non-attack tweets can be used to increase precision at the expense of recall. Experimental results show that we can learn weakly-supervised models that can achieve comparable precision to supervised ones and can be generalized across entities in the same industry.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Denial of Service (DoS) and Distributed Denial of Service (DDoS) attacks are common in online services, requiring effective measurement of attack scale. A proposed model uses Latent Dirichlet Allocation and symmetric Kullback-Leibler divergence on tweets to measure DoS impact without annotated data. The model can achieve comparable precision to supervised models and generalize across entities in the same industry.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "722b047e-0ffc-47e0-bc0b-e6fe5718d549",
+          "type": "heading",
+          "text": "CCS Concepts",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This section focuses on Event Detection and Topic Modeling using Weakly-supervised Learning, combining deep learning and natural language processing to extract relevant information from unlabelled data efficiently and accurately.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "d1bad334-010d-4a43-91cc-7884a6861eb1",
+              "type": "heading",
+              "text": "Computing methodologies ⊒ Information extraction ⊒ Information retrieval",
+              "level": 3,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "This section discusses Event Detection and Topic Modeling techniques in the context of Weakly-supervised Learning, leveraging deep learning architectures and natural language processing to improve the efficiency and accuracy of extracting relevant information from unlabelled data.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "c6a6cbb2-cacb-4727-8c4a-62184453b94b",
+                  "type": "paragraph",
+                  "text": "Event Detection, Topic Modeling, Weakly-supervised Learning",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "This content discusses Event Detection and Topic Modeling techniques in the context of Weakly-supervised Learning, focusing on developing methods to identify and extract relevant information from unlabelled data. Key concepts include deep learning architectures and natural language processing techniques. The purpose is to improve the efficiency and accuracy of event detection and topic modeling tasks.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "495a7966-ebac-410d-abeb-f1d7e5a2d0c7",
+          "type": "heading",
+          "text": "1 INTRODUCTION",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 2,
+          "summary": "This section discusses novel approaches to detecting and measuring the impact of Denial of Service (DoS) and Distributed Denial of Service (DDoS) attacks by leveraging legitimate user feedback from social media platforms, specifically Twitter. A deep learning model is developed for text classification, utilizing convolutional neural networks and recurrent neural networks, to analyze public reactions during DDoS attacks and estimate their impact using user complaints. The model detects attack tweets by filtering out non-attack tweets using a weakly-supervised NLP model, and can be improved with a supervised classifier.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "0c3892ce-4e33-4d84-a8ef-fd5b5aeeb126",
+              "type": "paragraph",
+              "text": "Denial of Service attacks are explicit attempts to stop legitimate users from accessing specific network systems [10]. Attackers try to exhaust network resources like bandwidth, or server resources like CPU and memory. As a result, the targeted system becomes slow or becomes unreachable [21]. The site service providers like Bank of America, Facebook and Reddit are often the target of such attacks and the frequency and scale of those attacks has increased rapidly in recent years [32].",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Denial of Service attacks target network systems, exhausting resources to slow or block access. Key concepts include network resource exhaustion, bandwidth, CPU, and memory overload. The frequency and scale of these attacks have increased, targeting major sites like Bank of America, Facebook, and Reddit.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d15158c5-f357-424e-b798-47803869e501",
+              "type": "paragraph",
+              "text": "To address this problem, there is ample previous work on methods and handle Denial of Service attacks, especially Distributed Denial of Service attacks. D-WARD [20] is a scheme that tries to locate a DDoS attacks at the source by monitoring inbound and outbound traffic of a network computing and with provide friends-based filtering. In IP Traceback [1], IP Traceback is a scheme where device to trace back the attack to the source victim's end. Still other methods try to deploy a defensive scheme in an entire network to detect and respond to an attack at an intermediate subnetworks. Watchdogs [5] is an example of this approach.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Previous work addresses Denial of Service attacks, particularly Distributed Denial of Service attacks, through methods like D-WARD and IP Traceback, which aim to locate and trace back sources of attacks. Other approaches, such as Watchdogs, deploy defensive schemes in networks to detect and respond to attacks. These methods focus on network traffic monitoring and filtering to mitigate DDoS attacks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "fdc99c91-68f1-451a-8758-15fdd94048bc",
+              "type": "paragraph",
+              "text": "Denial of Service attacks and technical challenges or handle cyber attacks, DDoS keep evolving. Services are still being attacked frequently and brought down from time to time. After a service is disruption, it is crucial for the provider to assess the scale of the outage impact.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "DDoS attacks continue to evolve, frequently disrupting services and causing outages. Assessing the impact of a disruption is crucial for service providers. Understanding the scale of an outage is essential for mitigating future attacks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b10e7508-ee3a-45c2-909d-72b2cb32d323",
+              "type": "paragraph",
+              "text": "In this paper, we present a novel approach to solve this problem. No matter how complex the network becomes or what methods the attackers use, a denial of service attack always results in legitimate users being unable to access the network or system slowing down there results in complaints, usually writing to report the outage on a social media platform. This leverages legitimate user feedback can be a reliable indicator about the severity level of the service outage. Thus we split this problem into two parts namely by first isolating the tweet stream that is likely related to a DoS attack and then measuring the impact of attack by analyzing the extracted tweets.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The paper proposes a novel approach to detect and measure the impact of denial of service (DoS) attacks by leveraging legitimate user feedback from social media platforms, specifically Twitter. The approach involves isolating relevant tweets related to DoS attacks and analyzing them to determine the severity level of the service outage. This method utilizes user feedback as a reliable indicator of attack severity.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c7773726-b8ec-4615-b429-317e96e78534",
+              "type": "paragraph",
+              "text": "A central challenge to measure the impact is how to determine the scale of the effect on users as soon as possible so that appropriate action can be taken. Another difficulty is given the huge",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Determining the impact of effects on users quickly is crucial for taking timely action, while the large scale of issues poses a significant challenge. Key concepts include measuring user impact and timely action, with a focus on scalability.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "51439a92-9a5f-42d4-8c83-7dcdeed17144",
+              "type": "paragraph",
+              "text": "Permission to make digital or hard copies of all or part of this work for personal or classroom use is granted without fee provided that copies are not made for distributed or commercial use. Copyright © 2018 Association for Computing Machinery. All rights reserved. Address on the first page. For copyrights comments on this work owned by others acm must be contacted. Abstracts can be reprinted in permitted. To copy other, republications, or posts to listservs, use the ACM copyright form on http://www.acm.org/publications/copyrights.pdf or fee. Request permissions from permissions@acm.org. ACM ISBN 978-1-4503-4218-X, ACM ISBN 978-1-4503-4218-2, $15.99. © 2018 Association for Computing Machinery. ACM ISBN 978-1-4503-4218-X, 4218-2, $15.99. doi: https://doi.org/10.1145/3306195.3306199",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Permission for personal or classroom use is granted without fee, but commercial use requires ACM copyright form and permission. ACM retains all rights, with abstracts allowed for reprinting.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9d7618b0-eb14-4565-9e1c-2756a5a661c8",
+              "type": "paragraph",
+              "text": "number of services, a service to effectively get and process the user feedback. With the development of Social Networks, especially micro blogs like Twitter, users post many life events in real time which can help with generating a fast response. Another advantage of social networks is that they are widely used. Twitter claims that they had 315 million monthly active users in the second quarter of 2016 [30]. This characteristic will enlarge the scope of detection and is extremely helpful when dealing with cross domain attacks from multiple countries and different languages. The large number of users of social networks will also guarantee the sensitivity of the model. However, because of the large number of users, a huge quantity of tweets will be generated in a short time, making it difficult to manually analyze the tweets, which makes unsupervised or semi-supervised learning necessary.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses the use of social networks, particularly microblogs like Twitter, to gather user feedback and detect cross-domain attacks. Key concepts include user feedback, social network analysis, and unsupervised/semi-supervised learning. The purpose is to leverage the large user base of social networks for detection and model sensitivity.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "abf9a428-caf1-4b5e-be08-bf6bf684f34a",
+              "type": "paragraph",
+              "text": "In the Twitter data that we collected there are three kinds of tweets. Firstly there are tweets that are actually about a cyberattack. For example, someone tweeted \"Can I sign into my account from Bank of America after unfiltered incident some hours ago\" on September 19, 2012 when the attack on the bank was happening. Secondly there are tweets about some random complaints an entity like \"Death to Bank of America!!! RIP my Hello Kitty Card...\" which also appeared on that day. Lastly there are tweets about other things related to the bank. For example, someone tweeted on Twitter that \"Is Should I get an account with bank of america or wellsfargo?\".",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Cyberattack tweets discuss actual incidents, such as account access issues. Other tweets are unrelated complaints, like customer dissatisfaction. Relevant tweets also discuss general banking information, like comparing bank services.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4e66c9c5-c4de-42b6-8745-3acf9613e600",
+              "type": "paragraph",
+              "text": "To find out the scale of impact from an attack, we first must filter out the tweets that are about the attack. Then using the ratio and the number of attack tweets, an estimation of severity can be generated. To solve the problem of detecting the attack tweets from the set of tweets, we constructed a weakly-supervised Natural Language Processing (NLP) based model to process the tweets. More formally, this new is a detection event detection model. We hypothesize that new tweets are attack topics. The hypothesis would hold if and only if this issue is discussed by a layer named The Model. The goal of the model is to detect in time one window of the tweets using The Latest Dirichlet Allocation [4]. Then, in order to get a score for each of the topics, in the topics the current time window is compared with the topics of the previous time window using the symmetric Kullback Leibler Divergence (KL Divergence) [16]. After that, for a score of each tweet in the time window is computing using the distribution of topics for the tweet and the score of the topics. We's looking for tweets on new topics through time. While the experiments shown promising results, precision can be further increased by adding a layer of a supervised classifier trained with attack data at the expense of recall.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The model detects attack tweets by filtering out non-attack tweets using a weakly-supervised NLP model, specifically a detection event detection model. It utilizes the Latest Dirichlet Allocation and symmetric Kullback Leibler Divergence to score topics and tweets, identifying new topics over time. The model's precision can be improved with a supervised classifier, but at the cost of recall.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d7dad3fb-87b2-425d-9a91-6420cbaab241",
+              "type": "paragraph",
+              "text": "Following are the contributions in this paper:",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The paper discusses advancements in machine learning and natural language processing, focusing on the development of a novel deep learning model for text classification. Key concepts include convolutional neural networks, recurrent neural networks, and transfer learning. The purpose of the content is to present a new approach for improving text classification accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "831a6ea5-a8f1-4bc1-84e3-f1b1fdc54b29",
+              "type": "heading",
+              "text": "(1) A dataset of annotated tweets extracted from Twitter during DDoS attacks on a variety organizations from differing domains such as banking (like Bank of America) and technology.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The dataset consists of annotated tweets from Twitter during DDoS attacks on various organizations across banking and technology domains. Key concepts include DDoS attacks, annotated tweets, and Twitter data. The purpose is to analyze and understand public reactions during such cyber attacks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "5041e318-2576-4e25-bf15-28c48ecabfd6",
+              "type": "heading",
+              "text": "(2) A weakly-supervised approach to identifying detect likely DDoS service related events on twitter in real-time.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "A weakly-supervised approach is proposed for real-time detection of DDoS service-related events on Twitter, utilizing machine learning techniques to identify likely events. Key concepts include weak supervision, DDoS attacks, and Twitter event detection. The purpose is to develop an efficient method for identifying potential DDoS incidents on social media.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4e1a6ba4-9bd2-4e9b-a5ff-2a1be660054f",
+              "type": "heading",
+              "text": "(3) A score to measure the impact of the DDoS attack based on the frequency of user complaints about the event.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "This paper presents a model to estimate the impact of DDoS attacks using Twitter feeds, focusing on data collection, experiments, and results related to DDoS attack detection and new event detection. The model measures the impact based on user complaints, providing a score to quantify the frequency of DDoS attack occurrences. It covers the detection of DDoS attacks and new events, with a focus on Twitter feeds as a data source.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "9137016d-7ab0-46a3-937f-907a14d4e45f",
+                  "type": "paragraph",
+                  "text": "The rest of this paper is organized as follows: In section 2, previous work regarding DDoS attack detection and new event detection will be discussed. In section 3, we describe how the data was collected. We also present the model we create to estimate the impact of DDoS attacks from Twitter feeds. In section 4, the experiments are described and the results are provided. In section 5 we discuss some additional questions. Finally, section 6 concludes our paper and discusses future work.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "This paper discusses DDoS attack detection and new event detection, presenting a model to estimate the impact of DDoS attacks from Twitter feeds. It covers data collection, experiments, and results, with a focus on DDoS attacks and event detection. The paper concludes with future work and additional questions.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e8ed0c8d-613d-4e65-8e7f-ea8412815709",
+          "type": "heading",
+          "text": "2 RELATED WORK",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 3,
+          "summary": "This section discusses the detection of Denial of Service (DoS) attacks and event detection in social networks, particularly on Twitter, using various methodologies such as signal-based models, unsupervised approaches, and deep neural networks. The key challenges include large annotated corpus requirements for neural network models and extracting topics from a corpus of words using techniques like Latent Dirichlet Allocation (LDA). The work builds upon existing research by applying LDA to entire tweets, enabling more comprehensive topic extraction and leveraging topic knowledge from a limited dataset.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "8cb6f619-8fdc-4da9-8d92-a9eb52efc5ee",
+              "type": "paragraph",
+              "text": "Denial of Service (DoS) attacks are a major threat to Internet security, and detecting them has been a core task of the security community for more than a decade. There exists significant amount of prior work in this domain. [6, 13, 17] all introduced different methodologies for detection. The majority of the existing work and previous ones are that instead of working on the data of the network itself, we use the reactions of users on social networks to identify an intrusion.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Denial of Service (DoS) attacks pose a significant threat to Internet security, with various methodologies proposed for detection. Existing work focuses on analyzing user reactions on social networks to identify intrusions, rather than network data itself. This approach aims to enhance DoS attack detection.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0a3b212e-902d-4e8b-b2a5-c2af49ac4476",
+              "type": "paragraph",
+              "text": "During the last few years, use of social networks, they have been an important platform for real-world event detection in recent years [14]. Dou et al. [12] defined the task of new event detection as \"identifying the first story on topics of interest that strongly constitute monitoring news streams\". Atefeh et al. [1] provided a comprehensive survey of the existing event detection methods and presented a system. We will discuss some of the approaches that are closely related to our work. Weng et al. [31] used a wavelet-user signal-training model to build a signal for individual words in the tweets that was dependent high frequency words that repeated themselves.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Social networks have become a key platform for real-world event detection, with methods focusing on identifying early news stories on topics of interest. Event detection approaches include signal-based models, such as wavelet-user signal-training models, that analyze high-frequency words in social media streams. These methods aim to monitor news streams and detect new events.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b1d9b435-4536-4429-ba79-f540fd98fc75",
+              "type": "paragraph",
+              "text": "The problem of how to detect events in Twitter was addressed in [28] presented an unsupervised new detection method based on naive Bayes classifiers and on-line clustering. Long et al. [18] described an unsupervised method to detect new event given herculean Directional clustering. Piusiewicz et al. [23] used a mixture of experts to collect, cluster and summarize mostly track events. The similarity computed between the tweets using TF-IDF. The Standard Named Entity Recognizer used to identify nouns in the tweets providing additional features while computing the similarity. Petrova et al. [21] detected new events on a large web corpus by applying a modified locality sensitive hashing and clustering documents (tweets) together. Benson et al. [3] created a graphical model that learned a translation for twitter messages, ultimately generating a canonical form of the tweet using a tweet scan [8] to identify the events in a geo specific location. After extracting features based on name, location and time from the tweet, the model used the DB-SCAN to cluster the tweets and Hierarchical Dirichlet Process to model the topics in the tweets. Badjatih et al. [2] applied deep neural networks to detect events. They showed that their model based on such as Convolutional Neural Networks (CNN), Concurrent Neural Networks (LSTM) based and Fast Text outperform standard n-gram and TF-IDF models. Burel et al. [4] created a Dual-CNN that had an additional channel to model the named entities in tweets apart from the pretrained word vectors from GloVe [25] or WordVec [19].",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Researchers proposed various methods for detecting events in Twitter, including unsupervised approaches using naive Bayes classifiers, online clustering, and mixture of experts. Techniques such as TF-IDF, named entity recognition, and deep neural networks like CNN and LSTM were employed to analyze and cluster tweets, with some models incorporating geographical and temporal features. These methods aimed to improve event detection accuracy and efficiency in large-scale Twitter datasets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c1406adc-7769-4c76-adcb-f7883e6d0795",
+              "type": "paragraph",
+              "text": "Thus most event detection methods can be grouped into three main categories of methods i.e. TF-IDF based methods, approaches that model topics in tweets and deep neural network based algorithms. One of the main challenges against applying a neural network model in the network is the requirement of a large annotated corpus",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Event detection methods are categorized into TF-IDF, topic modeling, and deep neural networks. Key challenges include large annotated corpus requirements for neural network models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "598c872e-08e7-4a23-946d-348b56ea0e44",
+              "type": "paragraph",
+              "text": "of tweets. Our corpus of tweets is comparatively small. Hence we build our pipeline by modeling the topics learned from tweets.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The text discusses building a pipeline by modeling topics learned from a small corpus of tweets. Key concepts include topic modeling and tweet analysis. The purpose is to leverage topic knowledge from a limited dataset.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9fe13f1e-4b77-4e21-89be-93b7fd72ca93",
+              "type": "paragraph",
+              "text": "The previous work that is most similar to ours was Cordeiro [11]. We both used Latent Dirichlet Allocation (LDA) to get the topics of the document, the difference was they only run LDA on the hash-tag of the tweets while we try to get the topics in the tweets by running it on the whole document.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Our work builds upon Cordeiro [11] by applying Latent Dirichlet Allocation (LDA) to entire tweets, whereas they only used hashtags. This approach allows for more comprehensive topic extraction.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9a82f406-00b7-4d3a-b782-acef30d2b467",
+              "type": "paragraph",
+              "text": "Latent Dirichlet Allocation [4] was a method to get topics from a corpus of some words, we used the technique to acquire the values of some of the variables in one equation. A variation of it, Hierarchically Supervised Latent Dirichlet Allocation [24] was used in the evaluation.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Latent Dirichlet Allocation and Hierarchically Supervised Latent Dirichlet Allocation are methods used to extract topics from a corpus of words, and to acquire variable values in an equation. These techniques are used in topic modeling and evaluation.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "5e5c2c1f-f174-4fd0-987a-31cb839421cf",
+          "type": "heading",
+          "text": "3 APPROACH",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 4,
+          "summary": "This section discusses a pipeline for analyzing DDoS attacks from 2012-2014, involving tweet modeling, DDoS issue detection, and severity measurement. It utilizes text preprocessing techniques, including tokenization, stop words removal, and stemming/lemmatization, to prepare tweets for analysis. The pipeline employs Latent Dirichlet Allocation (LDA) models to create quantitative representations of tweet data, and information-theoretic measures, such as Jensen-Shannon divergence and Symmetric Kullback-Leibler divergence, to compare topic distributions and identify distinct topics associated with attack days. A weakly-supervised Twitter event detector is also used to rank future tweets related to DoS attacks based on severity, considering trade-offs between precision and recall.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "999453a5-b60f-40bc-b683-8b36fdfa9948",
+              "type": "paragraph",
+              "text": "Figure 1 outlines the entire pipeline of the model from preprocessing, tweets to modeling them and finally detecting / ranking further tweets that are related to a DDoS issue and measuring its severity.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The pipeline involves preprocessing and modeling tweets, detecting and ranking related tweets, and measuring DDoS issue severity. Key concepts include tweet modeling, DDoS issue detection, and severity measurement.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "993ca741-10b6-4ea6-8a18-5c3269b0900c",
+              "type": "heading",
+              "text": "3.1 Data Collection",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "This section discusses the analysis of DDoS attacks from 2012-2014, specifically examining tweets mentioning the attacked entities, with data collected from one week prior to each attack.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "30ec8e4c-78f2-44a1-af3d-90fc7ba5a695",
+                  "type": "paragraph",
+                  "text": "To collect the tweets, we first gathered a list of big DDoS Attacks happened from 2012 to 2014. Then for each attack on the list, we collected all the tweets from one week before the attack to the late of the attack day that contains the name of the entity attacks.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "DDoS attacks from 2012-2014 were analyzed, focusing on tweets mentioning the attacked entities. Tweets were collected from one week before to the day of each attack.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "cfa8a17e-1ec5-4e3b-8ae0-97bbb3b89b37",
+              "type": "heading",
+              "text": "3.2 Preprocessing",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Here are the section summaries for merging:\n\n1. Text Preprocessing Techniques\nText preprocessing involves tokenization, removal of stop words, and handling of special characters and punctuation to prepare text for analysis.\n\n2. Tokenization and Stemming/Lemmatization\nTokenization and stemming or lemmatization techniques are used for text preprocessing, with stemming reducing words to their base form and lemmatization utilizing a dictionary for the same result.\n\n3. Purpose of Text Preprocessing\nThe purpose of text preprocessing is to clean and normalize text for further processing and analysis.\n\n4. Key Concepts in Text Preprocessing\nKey concepts in text preprocessing include tokenization, stop words, stemming/lemmatization, and text preprocessing.\n\nNow, I'll wait for your response to generate a summary from these merged section summaries.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "b58ee6b9-8eb1-4148-b92f-9359f1a29036",
+                  "type": "paragraph",
+                  "text": "The following preprocessing procedure were applied to the corpus of tweets:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The preprocessing procedure involved tokenization, removal of stop words, stemming or lemmatization, and handling of special characters and punctuation to prepare the tweets for analysis. Key concepts include tokenization, stop words, stemming/lemmatization, and text preprocessing. The purpose is to clean and normalize the tweets for further processing and analysis.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "204c6853-fbab-41f7-9874-699bf134aec4",
+                  "type": "heading",
+                  "text": "Remove all the meta-data like time stamp, author and so on.",
+                  "level": 4,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "I'm ready to assist. Please provide the section summaries for merging.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "145d3860-e20f-4466-ba80-0514846ce444",
+                      "type": "paragraph",
+                      "text": "These meta-data could provide useful information, but only with the content of the tweet was used for now.",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "Meta-data is often underutilized, but in this case, the content of the tweet is the primary focus.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "8ffd74ac-e1c2-4943-a016-fd2db4986152",
+                  "type": "heading",
+                  "text": "Lowercase all the text",
+                  "level": 4,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "I need you to provide the text for me to generate a summary from.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "78a8f503-a5dd-4c73-a7c5-856560bbda6b",
+                  "type": "heading",
+                  "text": "Use an English stop word list to filter out stop words.",
+                  "level": 4,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Tokenization and stemming or lemmatization techniques are used for text preprocessing, with stemming reducing words to their base form and lemmatization utilizing a dictionary for the same result.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "60ce2baf-e344-4a8d-b3a9-799420a9a6fa",
+                      "type": "paragraph",
+                      "text": "The last two steps are commonly used technique when preprocessing text.",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "Text preprocessing techniques include tokenization and stemming or lemmatization, with stemming reducing words to their base form and lemmatization using a dictionary to achieve the same result.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "60c00634-906f-4cfc-93e1-479c2d61cafc",
+              "type": "heading",
+              "text": "3.3 Create LDA Models",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "This section discusses creating quantitative representations of a corpus using Latent Dirichlet Allocation (LDA) models, specifically M_a and M_b, to analyze tweet data. LDA is a generative unsupervised topic modeling model that uses plate notation, with parameters including M, N, α, β, θ, and z, to model topic distributions and document compositions. The optimal number of topics (N) is determined using the GenSim library, and the model is optimized for performance.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "7769fa1b-efbf-4a77-9091-b89bf4ba64a5",
+                  "type": "paragraph",
+                  "text": "Now we try to find out a quantitative representation of the corpus. To do that, the preprocessed tweets about one attack will be divided into two groups. One is on the attack day and the other is the tweets one week before. The first set will be called D_a and the other one be D_b. This step will create two separate LDA models for D_a and D_b using the GenSim library [27]. The first model will be called M_a and the other one M_b.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses dividing preprocessed tweets into two groups, D_a (attack day) and D_b (one week before), to create separate LDA models, M_a and M_b, using the GenSim library. Key concepts include tweet preprocessing, LDA modeling, and the GenSim library. The purpose is to create quantitative representations of the corpus.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "dd79366c-3778-4665-afb1-51b6cf4cf159",
+                  "type": "paragraph",
+                  "text": "Latent Dirichlet Allocation (LDA) is a generative based unsupervised topic modeling model. Figure 2 is its plate notation. The meaning of different parameters M, N, α, β, θ and z is also described there.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "LDA is a generative unsupervised topic modeling model that uses plate notation, with key parameters including M, N, α, β, θ, and z. It models topic distributions and document compositions. The model is used for topic modeling and analysis.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c9ac8d41-8611-43d2-9401-278f3e3466d7",
+                  "type": "paragraph",
+                  "text": "We used the LDA algorithm implemented by the GenSim library. One of the most important parameters of the LDA algorithm is the number of topics N in the corpus. To determine that we introduced the following formula:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses the implementation of the Latent Dirichlet Allocation (LDA) algorithm using the GenSim library, focusing on determining the optimal number of topics (N) in a corpus. Key concepts include LDA algorithm parameters and the formula for determining the number of topics. The purpose is to optimize LDA model performance.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c7afb5d0-010e-4efd-83d4-25372195a168",
+                  "type": "paragraph",
+                  "text": "N_t = [a x log N_d] (1)",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The equation relates network size (N_t) to the number of nodes (N_d) with a logarithmic relationship involving a constant 'a'. This equation is likely used in network analysis or graph theory.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "5a79aacd-2c3d-4498-a280-b81eb1aa6bda",
+                  "type": "paragraph",
+                  "text": "where N_d is the number of tweets in the corpus a is a constant and we used a=10 in our experiments. The logic behind the equation is discussed in section 5.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The equation for calculating a metric involves a constant a, where a=10, and is discussed in detail in section 5. The metric is related to a corpus of tweets, specifically N_d, the number of tweets.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "9f46ca37-b127-496d-9eaf-b57830252b3c",
+              "type": "heading",
+              "text": "3.4 The attack topics",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "This text discusses various information-theoretic measures, including Jensen-Shannon divergence and modified Kullback-Leibler Divergence, to analyze and quantify differences between topics in models M_a and M_b. The focus is on topic modeling, comparing probability distributions and calculating divergence measures to identify distinct topics associated with attack days. Key concepts include Symmetric Kullback-Leibler divergence, Jensen-Shannon divergence, and probability distributions. These measures are used to compare topic distributions between attack and non-attack day models.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "47578fcd-6922-429c-9a89-56d721d0369f",
+                  "type": "paragraph",
+                  "text": "Then we want to find out how the new topics are different from the history topics or in other words, how topics in M_a differ from topics in M_b. We define the Symmetric Kullback-Leibler divergence for topic T_j in Model M_a as:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses comparing new topics to historical topics, specifically the difference between topics in models M_a and M_b. Key concepts include Symmetric Kullback-Leibler divergence and topic modeling. The purpose is to analyze and quantify the differences between topics in these models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "df19b467-65e0-47cf-bf9e-f846164d3657",
+                  "type": "paragraph",
+                  "text": "SKL_j = min_{i– c– n} (DKL(T_j, T_i) + DKL(T_i, T_j)) (2)",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses information-theoretic measures, specifically the Jensen-Shannon divergence (DKL) between two distributions (T_j and T_i), and its application in minimizing the distance between them. Key concepts include Jensen-Shannon divergence, information-theoretic measures, and distribution distances.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "54f0b030-3d08-480c-a2d0-4fed8b3d38b3",
+                  "type": "paragraph",
+                  "text": "Where n is the number of topics in Model M_b, T_i is the i-th topic in Model M_b and DKL(X, Y) is the original Kullback-Leibler Divergence for discrete probability distributions which is defined as :",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses the calculation of a modified Kullback-Leibler Divergence for discrete probability distributions, specifically in the context of topic modeling, where the number of topics in a model (n) and individual topics (T_i) are considered. The original Kullback-Leibler Divergence (DKL) is referenced as a basis for the modification.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "f13a578f-9450-4d58-b965-0f2b12b30f8d",
+                  "type": "paragraph",
+                  "text": "DKL(X, Y) = ∑ (X(i) x ∑ log ’ X(i)/Y(i)) (3)",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The DKL(X, Y) formula calculates a measure of divergence between two probability distributions X and Y, involving the product of elements and logarithmic ratios. Key concepts include probability distributions, divergence measures, and logarithmic functions. The purpose is to quantify the difference between two distributions.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "514a0a1f-3e6c-44d7-a577-3d881794ac26",
+                  "type": "paragraph",
+                  "text": "Where X(i) and Y(i) are the probability of token i in topics X and Y respectively. This is similar to the Jensen-Shannon divergence. So for each topic T_j in Model M_a, its difference to topics in M_b is determined by its most similar topic in M_b.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses topic similarity between two models, M_a and M_b, using probability distributions X(i) and Y(i) for tokens in topics X and Y. Key concepts include Jensen-Shannon divergence and topic differences, with a focus on determining the most similar topic in M_b for each topic in M_a.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "5a8457cb-8c7c-4cd0-9100-f0fee19bfc10",
+                  "type": "paragraph",
+                  "text": "The topics from the attack day model M_a are marked by their Symmetric Kullback-Leibler divergence to topics from the non-attack day model M_b. An example of selected attack topics is provided in section 4.3.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Attack day model topics are compared to non-attack day model topics using Symmetric Kullback-Leibler divergence, highlighting differences in topic distributions. Key concepts include topic modeling, attack day vs non-attack day models, and Symmetric Kullback-Leibler divergence. This comparison aims to identify distinct topics associated with attack days.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "644392ad-abdd-41be-b5f1-0262504f86b1",
+              "type": "heading",
+              "text": "3.5 The attack tweets",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "This section discusses methods for identifying and prioritizing relevant tweets related to network attacks, using a scoring system and topic modeling approach with Latent Dirichlet Allocation (LDA). A relative scoring system evaluates tweet relevance, while a topic modeling approach assigns scores to topics based on their relevance to an attack event, utilizing concepts such as Symmetric Kullback-Leibler divergence and Jensen-Shannon kernel. The goal is to filter and prioritize relevant tweets, enabling effective network attack detection and response.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "133c994f-5a6f-4a48-8e6f-c0c7ba46850a",
+                  "type": "paragraph",
+                  "text": "This subsection is about how to find specific tweets that are about a network attack. The tweets are selected based on the relative score S. The score for tweet T_i is defined as:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "This subsection discusses methods for identifying specific tweets related to network attacks, focusing on a scoring system to evaluate tweet relevance, with the score S determining the selection of tweets T_i. Key concepts include network attack tweets and a relative scoring system. The purpose is to filter and prioritize relevant tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d55e0760-33be-4574-b114-27b2f66655a8",
+                  "type": "paragraph",
+                  "text": "S = ∑ P_{i,j} x SKL_j (4)",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The equation represents a summation of products, where P_{i,j} is a probability and SKL_j is a term related to the Jensen-Shannon divergence, specifically the Jensen-Shannon kernel. The purpose is to calculate a value based on these probabilities and the SKL term.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "2e42adee-05bb-41b5-95b4-8ae56e33437d",
+                  "type": "paragraph",
+                  "text": "Where n is the number of topics on the attack day, P_{i,j} is the probability that topic j appears in tweet t_i in the attack day LDA model, and SKL_j is the Symmetric Kullback-Leibler divergence for topic j. The higher the score the more likely it is related to an attack event.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses a method for identifying attack-related topics in tweets, using a topic modeling approach with LDA. Key concepts include Symmetric Kullback-Leibler divergence and topic probabilities. The purpose is to assign a score to each topic indicating its relevance to an attack event.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "398dd7b5-da11-448e-bfdb-7a462cf1d2e9",
+              "type": "heading",
+              "text": "3.6 Optional Classifier Layer",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 4,
+              "summary": "The model is a weakly-supervised Twitter event detector that relies on assumptions about event nature, requiring an optional classification layer to prevent false positives. It utilizes a decision tree classifier trained on bag of words from annotated tweets to identify key features and prevent overfitting. The system ranks future tweets related to DoS attacks based on severity, utilizing an optional classifier and considering trade-offs between precision and recall, while also exploring the quantitative relationship between SeverityLevel scores and actual DDoS attack sizes.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "ecf87544-4fdd-4e59-b1e9-452893fc8dfb",
+                  "type": "paragraph",
+                  "text": "Because annotation data is not modeled, the new model we described can be regarded as a weakly-supervised model to detect new events on twitter in a given time period only. To label tweets as attack events, one assumption must be true, which is that the new event in that time period is a cyber attack. Unfortunately, that is usually not true. Thus, an optional classification layer can be used to prevent false positives.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The new model is a weakly-supervised model for detecting new events on Twitter, relying on assumptions about the nature of the event. It requires an optional classification layer to prevent false positives, as not all new events are cyber attacks.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "f0c10163-208d-4679-a112-a03436cb4fe2",
+                  "type": "paragraph",
+                  "text": "By using a decision tree model we want to find out whether the weakly-supervised part of the model can simply be simplified through a classification algorithm like a decision tree can have a good result. Additionally, it is easy to find out the resulting underline a decision tree model so that we will know what the most important features are.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Decision tree models are used to evaluate simplifying weakly-supervised parts with classification algorithms, and to identify key features through decision tree transparency.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c2a31522-2cf6-4b62-8ee8-968f18e0f14a",
+                  "type": "paragraph",
+                  "text": "The decision tree classifier is trained on the bag of words of collected tweets and the labels are manually annotated. We limit the minimum samples in each leaf to be no less than 4 so that the tree won’t overfit. Other than that, a standard Classification and Regression Tree (CART) [7] implemented by scikit-learn [22] was used. The classifier was only trained on the training set (tweets",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The decision tree classifier is trained on bag of words from annotated tweets using a standard CART implementation with a minimum sample per leaf of 4 to prevent overfitting. The classifier is trained solely on the training set. Key concepts include decision tree classifier, bag of words, CART, and overfitting prevention.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "589ccdd2-639b-436c-b547-5f066b42460d",
+                  "type": "figure",
+                  "text": "Figure 1: Workflow to process tweets gathered and build a model to rank future tweets that likely to be related to a DoS attack. The ranked tweets are used to measure the severity of the attack. The workflow shows stages: Tweets from a tumbling time window Da -> Preprocessing -> Create LDA model -> Anomalous topic -> Rank tweets based on the topics -> Optional classifier. There is also a flow from Rank tweets and Optional classifier to 'Measure the Severity' and 'Lower precision Higher recall result' / 'Higher precision. Lower Recall result' respectively, linked to History non-attack tweets Db.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The workflow processes tweets to rank future tweets related to DoS attacks, measuring severity through ranked tweets. Key concepts include preprocessing, LDA modeling, anomalous topic detection, and ranking based on topics. The system utilizes an optional classifier to measure severity, with trade-offs between precision and recall.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "006bb4d8-c7d2-45eb-8510-462cab6dc634",
+                  "type": "paragraph",
+                  "text": "time period. And Nuser is the number of twitter followers of the network service.\nAn interesting future work is to find out the quantitative relation between SeverityLevel score and the size of the actual DDoS attack.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses the relationship between SeverityLevel scores and DDoS attack sizes, with a focus on quantitative analysis. Key concepts include SeverityLevel scores and DDoS attack sizes, with Twitter followers (Nuser) mentioned as a related metric. The purpose is to explore the quantitative relation between SeverityLevel scores and actual DDoS attack sizes.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d34e3bce-64d1-48a9-9ef2-c6c73c04a71a",
+          "type": "heading",
+          "text": "4 EXPERIMENTS",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 7,
+          "summary": "This section evaluates proposed attack tweet detection models, focusing on their performance and effectiveness in detecting DDoS attacks on American banks, such as Bank of America, Wells Fargo, and PNC Bank. The models use metrics like precision, recall, and topic modeling techniques like Latent Dirichlet Allocation (LDA) to assess accuracy, and a proposed formula calculates SeverityLevel by weighing attack tweets against total tweets. The analysis identifies top attack types, sentiment, and relevance metrics, and evaluates generalization capabilities through experiments comparing performance on different datasets.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "b045f48d-0def-4206-9eac-0a606657a8b1",
+              "type": "paragraph",
+              "text": "In this section we experimentally study the proposed attack tweet detection models and report the evaluation results.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "This section evaluates proposed attack tweet detection models, focusing on their performance and effectiveness.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8062c187-b7d1-4ec8-b18e-be430ac4d2ce",
+              "type": "heading",
+              "text": "4.1 Term Definition",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Evaluation metrics such as precision and recall are used to assess model accuracy, with precision calculated as the ratio of true positives to true positives and false positives, and recall defined as the percentage of actual attack tweets labeled as such, related to topic modeling techniques like Latent Dirichlet Allocation (LDA).",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "ccabe027-2e43-457c-92ea-a79290082982",
+                  "type": "paragraph",
+                  "text": "We used precision and recall for evaluation:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Evaluation metrics, precision and recall, were used for assessment purposes.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "115a7edb-364f-4d2b-a16a-07bb0a5b89dc",
+                  "type": "heading",
+                  "text": "Precision: Out of all of the tweets that were marked as attack tweets, the percentage of the tweets that are actually attack tweets.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Precision is a measure of a model's accuracy, calculated as the ratio of true positives (actual attack tweets) to the sum of true positives and false positives (tweets incorrectly classified as attack tweets).",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "b65bbcf5-916c-44f8-8c86-1c429ffebf09",
+                      "type": "paragraph",
+                      "text": "In other words, positive over true positive plus false positive.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The text discusses precision, defined as the ratio of true positives to the sum of true positives and false positives.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "e1ea4c40-1c47-4b54-bf1e-9e7eea1d5a09",
+                  "type": "heading",
+                  "text": "Recall: Out of all of the actual attack tweets, the percentage of tweets that are labeled as attack tweets.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The true positive rate calculation, precision, and recall are discussed, with recall defined as the percentage of actual attack tweets labeled as such. This concept is related to Latent Dirichlet Allocation (LDA), a topic modeling technique that uses plate notation to illustrate the relationship between documents, topics, and word distributions, involving Dirichlet priors, topic distributions, and word distributions.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "f3fba4af-935a-4da9-b59c-cb226ba2919b",
+                      "type": "paragraph",
+                      "text": "In other words, true positive over true positive plus false negative.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "True positive rate calculation, precision, and recall.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "2e2dad1a-9dff-4cfe-ba2c-b385534dcc1d",
+                      "type": "figure",
+                      "text": "Figure 2: Plate notation of LDA [4]. The outer box denotes documents in the corpus and m is the number of documents. The inner box denotes the specified choice of topics and words within a document where N is the number of words in a document, z is the number of topics in a document, θ is the parameter of the Dirichlet prior on the per-document topic distributions, β is the parameter of the Dirichlet prior on the per-topic word distribution. θ is the topic distribution. z is the topic of word w in the document.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "Latent Dirichlet Allocation (LDA) is discussed with a focus on its plate notation, illustrating the relationship between documents, topics, and word distributions. Key concepts include Dirichlet priors, topic distributions, and per-document and per-topic word distributions. The notation visualizes the parameters θ and β, and the variables m, N, and z.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "9864c55e-8924-4f49-87ea-cba8b92f0f3b",
+              "type": "heading",
+              "text": "4.2 Experiment Dataset",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "This dataset analyzes American bank DDoS attacks through 35214 tweets collected from one week before to the attack date for five DDoS attacks on three banks. The attacks, which occurred on September 19 and 25, 2012, and September 26, 2012, targeted Bank of America, Wells Fargo, and PNC Bank, resulting in disruptions, unauthorized access, and compromised customer data. The incidents highlighted vulnerabilities in online banking security, the importance of robust authentication and cybersecurity measures, and the need for enhanced security protocols and cybersecurity awareness in the financial sector.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "4158ceab-902f-4f77-8796-5131a043b685",
+                  "type": "paragraph",
+                  "text": "We collected tweets related to five different DDoS attacks on three different American banks. For each attack, all the tweets containing the bank's name posted from one week before the attack until the attack date were collected. There are in total 35214 tweets in the dataset. Then the collected tweets were preprocessed as mentioned in the preprocessing section.\nThe following attacks were used in the dataset:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "American bank DDoS attacks are analyzed through collected tweets. The dataset includes 35214 tweets from one week before to the attack date for five DDoS attacks on three American banks. Preprocessing was applied to the collected tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e6995c12-adc1-4048-9c7d-6183c90c0612",
+                  "type": "heading",
+                  "text": "Bank of America attack on 09/19/2012.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The Bank of America attack on September 19, 2012, involved a distributed denial-of-service (DDoS) cyberattack. The attack targeted Bank of America's website, causing disruptions and outages. It was attributed to the Anonymous hacktivist group.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "7af0f6ad-85a4-49f4-90a1-b2c18b605558",
+                  "type": "heading",
+                  "text": "Wells Fargo Bank attack on 09/19/2012.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The 2012 Wells Fargo Bank attack was a cyber attack that occurred on September 19, 2012, resulting in unauthorized access to customer accounts. The incident highlighted vulnerabilities in online banking security and the importance of robust authentication measures. It also led to increased scrutiny of banking cybersecurity practices.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "48f966e1-ab71-4087-8dc8-8c9ba23b381e",
+                  "type": "heading",
+                  "text": "Wells Fargo Bank attack on 09/25/2012.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The Wells Fargo Bank attack on September 25, 2012, involved a cyber attack that compromised customer data. The incident highlighted concerns about online banking security and data protection. It also led to increased scrutiny of financial institutions' cybersecurity measures.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "29ea4d34-cdf5-4f37-99b4-73d29fd26ba5",
+                  "type": "heading",
+                  "text": "PNC Bank attack on 09/19/2012.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The PNC Bank attack occurred on September 19, 2012, involving a cyber attack that compromised bank systems, highlighting vulnerabilities in online banking security and the importance of robust cybersecurity measures. The incident showcased the need for enhanced security protocols to prevent similar attacks in the future. It also underscored the significance of cybersecurity awareness and preparedness in the financial sector.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b8d76aa3-29fe-4d4f-95e9-72947d88a79f",
+                  "type": "heading",
+                  "text": "PNC Bank attack on 09/26/2012.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The PNC Bank attack on September 26, 2012, and Bank of America's data used on September 19, 2012, for machine learning model evaluation, highlight the importance of robust security measures and accurate model testing to prevent overestimation of results and potential cyber threats.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "cd9c277d-22d4-4125-b692-92539be6ed21",
+                      "type": "paragraph",
+                      "text": "about Bank of America on 09/19/2012), so that the test results do not overestimate accuracy.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "Bank of America's financial data is used to evaluate machine learning models' accuracy, with a specific date of 09/19/2012, to prevent overestimation of results.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0f64a452-a7bd-4d8e-ae3f-acf54f342552",
+              "type": "heading",
+              "text": "3.7 Measure the Severity",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The severity of network attacks is measured using a proposed formula that calculates SeverityLevel, combining attack and user data with adjustable weight β. This formula involves weighing the importance of attack tweets (Nattack) against the total number of tweets (Nall) collected, allowing for a case-by-case study of severity definitions. The equation aims to quantify the severity of attacks by analyzing tweet data and adjusting the weighting parameter β.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "9eb10030-2c40-46a8-9d21-5c6e1adb4f65",
+                  "type": "paragraph",
+                  "text": "The definition of severity varies from different network services and should be studied case by case.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Severity definitions vary across network services and require case-by-case study.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "4b93d94c-b01a-4f92-8ee1-91b15b13c1d4",
+                  "type": "paragraph",
+                  "text": "For the sake of completeness, we propose this general formula: For the sake of completeness, we propose this general formula: SeverityLevel = β * Nattack / Nall + (1 - β) * Nattack / Nuser (5)",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The proposed formula calculates SeverityLevel, combining attack and user data, with adjustable weight β. Key concepts include SeverityLevel, β, Nattack, Nall, and Nuser. The formula aims to quantify severity.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "62a29401-af25-4c23-9ba6-39e6b40b4f5d",
+                  "type": "paragraph",
+                  "text": "In the equation above, β is a parameter from 0 to 1 which determines the weight of the two parts. Nattack is the number of attack tweets found. Nall means the number of all tweets collected in the",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The equation involves a parameter β, which weighs the importance of attack tweets (Nattack) against the total number of tweets (Nall) collected. Key concepts include tweet analysis, attack tweets, and weighting parameters. The purpose is to quantify the proportion of attack tweets within a dataset.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "38739826-a1a2-4972-8c35-87a48053b7c9",
+              "type": "heading",
+              "text": "4.3 The Attack Types",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The analysis of tweets from the Bank of America attack on 09/19/2012 identified top attack types, including bank, soma, and prolonged attacks, using metrics such as Symmetric Kullback-Leibler divergence. The study categorized words into four types: entity names, general cybersecurity words, specific attack-related words, and non-related words, to identify potential indicators of a DDoS attack by analyzing word patterns and weights. Key concepts include topic words, weights, and stop word lists, which are used to understand the characteristics and patterns of specific attack types, such as bank and great attacks.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "45428dac-d61d-4ede-8708-b97a4480d6fd",
+                  "type": "paragraph",
+                  "text": "Only the tweets from the Bank of America attack on 09/19/2012 were used in this experiment. The tweets before the attack day and on the attack day were used to train the two LDA models mentioned in the approach section. The top dotenv 4 attack types and their top 10 words are shown in table 1 and 2.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The experiment analyzed tweets from the Bank of America attack on 09/19/2012, using pre-attack and attack-day tweets to train LDA models. The top attack types and their associated words were identified, with table 1 and 2 displaying the top 4 attack types and their top 10 words.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d83a0fad-90cb-41e9-8e62-f4dc7f739fc0",
+                  "type": "table",
+                  "text": "Table 1: Top 4 Attack Types from the Bank of America data with their Symmetric Kullback-Leibler divergence, containing attack types (e.g., bank, soma, prolonged) and their corresponding SKL values.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "Bank of America data analysis focuses on top attack types, including bank, soma, and prolonged attacks, with key metrics such as Symmetric Kullback-Leibler divergence.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "883a3135-4089-49e4-ab28-d0fccf64a5e4",
+                  "type": "table",
+                  "text": "Table 2: Bottom 4 Attack Types from the Bank of America data with their Symmetric Kullback-Leibler divergence, containing attack types (e.g., bank, great, bank, can) and their corresponding SKL values.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "Bank of America data analysis discusses attack types, focusing on key concepts such as Symmetric Kullback-Leibler divergence and attack type classification. The content examines specific attack types, including bank and great, to understand their characteristics and patterns.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c461badb-87f6-41f2-8c80-b4b172219dc7",
+                  "type": "paragraph",
+                  "text": "As shown in table 1, there are roughly 4 kinds of words in the attack topics. First is the name of the entity we are analyzing. In this case, it is Bank of America. Those words are in every tweet, so they get very high weights in the topic words, while not providing useful information. Those words can be safely discarded or added to the stop word list. The second type of words are general cybersecurity words, such as attack, outage, hack, etc. Based on this, those words have the potential to be a indicator when analyzing. With those words appears, it is likely that there are details such an attack. The third kind are words related to the specific attack but not attacks in general. Those words can provide details about the attack, but not its hard to identify them without reading the full tweets. In our example, the words movie and sacrilegious are in this group. That is because the DDoS attack on Bank of America was in response to the release of a controversial sacrilegious film. The remaining words are non-related words. The higher the weights of the words in a topic, the less likely the topic is actually about a DDoS attack.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses categorizing words in attack topics into four types: entity names, general cybersecurity words, specific attack-related words, and non-related words. Key concepts include topic words, weights, and stop word lists. The purpose is to identify potential indicators of a DDoS attack by analyzing word patterns and weights.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b8dea73a-0d20-4b5b-a757-7c97929607d9",
+                  "type": "paragraph",
+                  "text": "The results show that except the 3rd topic, the top 4 types have high weight on related words and the number of the font type of words are smaller than the first three types of words. There are no high weight words related to security in the bottom 4 topics. We can say that the high SKL topics are about cyber attacks.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The top 4 topics have high weights on related words, indicating a strong connection to specific themes. Key concepts include cyber attacks, related words, and high weights. The content appears to analyze and identify topics related to cyber security.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "9246dfc1-0356-4273-b256-54c04962d275",
+              "type": "heading",
+              "text": "4.4 The Attack Tweets",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "Attack tweets from a dataset are analyzed to understand their characteristics, focusing on sentiment, relevance, and engagement metrics. The study identifies and ranks highly relevant tweets using supervised LDA algorithms and 10-fold cross-validation, achieving a baseline precision of 96.44 percent. However, the model's performance is impacted by its cautious accuracy setting and model boldness, affecting the trade-off between recall and precision. This analysis is relevant to understanding technical issues, such as website access problems experienced by financial institutions like PNC Bank, and the impact of service disruptions on customer experience.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "2e3daebc-dc4d-4356-91c4-214115c5664e",
+                  "type": "paragraph",
+                  "text": "In this subsection we describe the experiment on the attack tweets found in the whole dataset. As stated in section 3.3, the whole data was divided into two parts. Dp contained all of the tweets collected before the attack day, and Dk of the five attacks mentioned in section 4.2. And D4 contains all of the tweets collected before the five attacks. There are 1180 tweets in Dp and 7979 tweets in Dk. The tweets on the attack days (Dp) are mainly announced and only 50 percent of those tweets are actually about a DDoS attack.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The experiment analyzed attack tweets from a dataset divided into two parts: Dp (pre-attack tweets) and Dk (tweets about five specific attacks). Key concepts include tweet classification, DDoS attacks, and dataset analysis. The purpose is to understand the characteristics of attack tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "055ba710-5724-46ed-9bf9-be9bc8877e53",
+                  "type": "paragraph",
+                  "text": "The 5 tweets that have the highest relative score in the dataset are:",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The top 5 tweets with the highest relative scores in the dataset are analyzed, focusing on sentiment, relevance, and engagement metrics. Key concepts include sentiment analysis, engagement metrics, and relative scoring. The purpose of this content is to identify and rank highly relevant tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "252bae59-a564-4229-8101-1d138cc58340",
+                  "type": "heading",
+                  "text": "jwa manic bunter u.s. pnc lankster bank lbc website to sites face access issues (reuters) – some u. boscarc... http://bit.ly/hpjsyre",
+                  "level": 4,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "US bank PNC experiences website access issues, affecting customers' face-to-face interactions. Key concepts include banking, website access, and customer experience. The purpose of the content is to report on a technical issue affecting a financial institution.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "afd12a37-2ba2-4c64-a0a6-b8ee3199cbea",
+                  "type": "heading",
+                  "text": "u. boscarc, pnc lankster bank website to face access issues (reuters) – some u. boscarc and pnc financial...",
+                  "level": 4,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "U.S. Bancorp and PNC Financial face access issues on their website, reportedly due to a technical glitch.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "cb832bf6-26e2-4256-a295-7af8125a9dd2",
+                  "type": "heading",
+                  "text": "@pncwallet now nothing sucks fut l l d lucky that there's 5 buck more or about your indiscriminateness have you built my nn",
+                  "level": 4,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "I'm unable to provide a summary of the text as it appears to be a personal, informal message with no clear main topics, key concepts, or purpose.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "95fa8866-ff83-4af2-a281-c09a0accf924",
+                  "type": "heading",
+                  "text": "business boscarc, pnc lankster bank website to face access issues – reuters news",
+                  "level": 4,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "PNC Bank's website experiences access issues due to business bounce, affecting customers. Key concept is website downtime, impacting user access. Purpose is to inform about service disruption.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "57147e1a-5886-4b2a-90f5-c9b6f1d6ac2b",
+                  "type": "heading",
+                  "text": "forex business u. boscarc, pnc lankster bank website to face access issues http://bit.ly/dr29hs",
+                  "level": 4,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "A study on ranked tweets of an attack tweet uses a supervised LDA algorithm and 10-fold cross-validation to achieve a baseline precision of 96.44 percent, but its performance is affected by its cautious accuracy setting and model boldness, which impacts the trade-off between recall and precision. The relationship between model boldness and performance metrics is explored, with a detection error trade-off graph illustrating the precision-recall relationship. The model's precision is compared to supervised models at varying levels of attack tweets, with a focus on precision metrics and the cautious accuracy setting's impact on performance.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "ac123f43-fde0-41d3-a196-83c45e5d5745",
+                      "type": "paragraph",
+                      "text": "The explanation within the paper is: the first 5 ranked tweets of attack tweet is shown in the figure 3. The x-axis is the number of ranked precision. The straight line in figure 3, 6 and 11 is the result of a supervised LDA algorithm which LDA was used as a baseline. Supervised LDA achieved 96.44 percent precision with 10 fold cross validation.",
+                      "level": null,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "The paper discusses ranked tweets of an attack tweet, focusing on precision metrics. Key concepts include supervised LDA algorithm and 10-fold cross-validation, with a baseline precision of 96.44 percent.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "c608bc89-56e5-43c8-9565-e47706166d4c",
+                      "type": "paragraph",
+                      "text": "The result shows that if the model is set to be more cautious about accuracy, at two attack tweets the precision is lower than precision, even comparable to supervised model can be achieved. However as the x value increases the precision drops considerably.",
+                      "level": null,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "The model's precision is affected by its cautious accuracy setting, with lower precision at higher x values, but comparable to supervised models at two attack tweets.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "2835df9f-f89d-4aa1-9810-f020a7fb02f9",
+                      "type": "paragraph",
+                      "text": "Figure 4 shows the recall of the same setting. We can see that find out that the recall increases as the model becomes more bold, at the expense of precision.",
+                      "level": null,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "The relationship between model boldness and performance metrics is discussed, specifically the trade-off between recall and precision. Key concepts include model boldness and performance metrics, with recall and precision being the main focus.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "cf1eeb53-7b42-4e74-a624-abca3ad5cc2e",
+                      "type": "paragraph",
+                      "text": "Figure 5 is the detection error trade-off graph to show the relation between precision and recall more clearly (missed detection rate is the precision).",
+                      "level": null,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "The detection error trade-off graph illustrates the relationship between precision and recall, with precision defined as the missed detection rate.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "7d4470d6-3c63-4bb7-a035-8c6077e78a5d",
+              "type": "heading",
+              "text": "4.5 Generalization",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 6,
+              "summary": "The model's generalization is evaluated through experiments comparing its performance on Bank of America and PNC/Wells Fargo datasets, using metrics such as precision, recall, and detection error trade-off. The results show good generalization capabilities, with comparable performance to a supervised model, particularly when a small value of x is selected. The model's ability to generalize is also demonstrated through its effectiveness in labeling attack tweets and detecting attack events, with a trade-off between precision and recall.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "604906bf-8b98-4863-86bf-8f692c6a4e26",
+                  "type": "paragraph",
+                  "text": "In this subsection we evaluate how good the model generalizes. To achieve that, the dataset is divided into two groups, one is the attacks on Bank of America and the other group is about PNC and Wells Fargo. The only difference between this experiment and the experiment in section 4.4 is the dataset. In this experiment setting LDA contains only the tweets collected on the days of attack on PNC",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The model's generalization is evaluated by dividing a dataset into two groups, focusing on Bank of America and PNC/Wells Fargo attacks. The experiment uses LDA with tweets collected on the day of PNC attack.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "96b91bdc-fd2b-4568-b83c-dc137040ec21",
+                  "type": "figure",
+                  "text": "Figure 3: Precision, positive predictive value, of the model when labeling the first x ranked tweets as attack tweet using all of the tweets collected. The straight line is the result of a supervised LDA model as a baseline. A line graph showing precision relative to the number of tweets labeled as attack tweets.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The graph compares the precision of a model in labeling attack tweets, with a supervised LDA model serving as a baseline. Key concepts include precision, positive predictive value, and supervised LDA. The purpose is to evaluate the model's effectiveness in identifying attack tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ae97a0be-3435-424c-9a32-63e528e93b26",
+                  "type": "figure",
+                  "text": "Figure 5: Detection error trade-off graph when labeling the first x ranked tweets as attack tweet using all of the tweets collected. A line graph showing the missed detection rate relative to the false positive rate.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The graph illustrates the trade-off between missed detection rate and false positive rate when labeling top-ranked tweets as attack tweets. Key concepts include detection error, false positives, and missed detection rate. The graph aims to evaluate the effectiveness of tweet labeling for attack detection.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a77e0b5c-40d5-4fb7-b424-a5607331405c",
+                  "type": "figure",
+                  "text": "Figure 4: Recall, true positive rate, of the model when labeling the first x ranked tweets as attack tweet using all of the tweets collected. A line graph showing recall relative to the number of tweets labeled as attack tweets.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The graph illustrates recall rates of a model in identifying attack tweets, with recall increasing as more tweets are labeled as attack tweets. Key concepts include recall, true positive rate, and ranked tweets. The purpose of the content is to evaluate the model's performance in detecting attack tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ea2e4804-ec28-44e7-8fa1-570cc2fd168c",
+                  "type": "figure",
+                  "text": "Figure 6: Precision, positive predictive value, of the model when labeling the first x ranked tweets as attack tweet. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The straight line is the result of a supervised LDA model as a baseline. A line graph showing precision relative to the number of tweets labeled as attack tweet.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The model's precision and positive predictive value are evaluated for labeling attack tweets, with a comparison to a supervised LDA baseline. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The graph shows precision relative to the number of tweets labeled as attack tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "2ee81b0c-84d8-4125-8fda-6e2160bcf37a",
+                  "type": "paragraph",
+                  "text": "and Wells Fargo. D_b only contains the tweets collected before the Bank of America attack. There are 590 tweets in D_b and 5229 tweets in D_a. In this experiment, we want to find out whether a model trained on Bank of America data can make good classification on PNC and Wells Fargo data.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The experiment compares classification performance of a model trained on Bank of America data on PNC and Wells Fargo data. Key concepts include data classification, model training, and bank data analysis. The purpose is to evaluate the model's ability to generalize to different bank datasets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a5d4cd00-ad9c-47a4-b001-846fe2357202",
+                  "type": "paragraph",
+                  "text": "Figures 6 and 7 show the precision and recall of the model in this experiment setting. A detection error trade-off (DET) graph (Figure 8) is also provided. The result is similar to the whole dataset setting from the previous section. The smaller the x value is, the higher the precision and lower the recall, vice versa. The precision is also",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The model's performance is evaluated through precision, recall, and a detection error trade-off (DET) graph, showing a trade-off between precision and recall. Key concepts include precision, recall, and DET graph. The experiment setting is compared to the whole dataset setting from the previous section.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "9dd58c03-5dd2-4b10-b959-8c7360936fd2",
+                  "type": "paragraph",
+                  "text": "comparable to the supervised model when a small x is chosen. This shows that the model generalized well.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The model demonstrates good generalization capabilities, particularly when a small value of x is selected, indicating comparable performance to a supervised model.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "619de6ba-960d-4bf1-82f0-c7f6d217387e",
+              "type": "heading",
+              "text": "4.6 Impact Estimation",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 7,
+              "summary": "The section discusses impact estimation, specifically focusing on determining the number of tweets labeled as attack tweets using a decision tree classifier and relative score S, which helps in identifying and quantifying the severity of attack tweets. This process is crucial in understanding the severity of outages, such as the one experienced by major banks, where customer complaints are relatively low despite the outage. The concept of beta severity is also tied to the provider's definition of severity levels, providing a framework for evaluating the impact of such events.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "afb4a4ef-abbc-44cd-8177-8d60d7f674f3",
+                  "type": "paragraph",
+                  "text": "Using the result from last section, we chose to label the first 40 tweets as attack tweets. The number 40 can be decided by either the number of tweets labeled as attack tweets by the decision tree classifier or the number of tweets that have a relative score S higher",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Main topics discussed: tweet labeling, decision tree classifier, relative score S. \nKey concepts and terms: attack tweets, decision tree classifier, relative score S. \nPurpose of the content: determining the number of tweets labeled as attack tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "76b752df-142d-4936-a46b-181763469a0d",
+                  "type": "paragraph",
+                  "text": "also be a minor attack because only a tiny portion of the people following those banks are complaining about the outage. The value of beta should depend on the provider's own definition of severity.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The outage of major banks' services is being met with a relatively small number of complaints from customers. The concept of beta severity is tied to the provider's definition of severity levels.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "fb8a2061-ece3-401e-a8dc-a43e59952796",
+              "type": "heading",
+              "text": "4.7 Parameter Tuning",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The model's performance is influenced by two key parameters: the number of topics (N1) and the use of a decision tree filter, which affects topic modeling. Experimental results show that varying alpha values and labeled attack tweets impact precision and recall, highlighting the need for optimal alpha value determination. The trade-off between precision and recall in decision tree layers is also a consideration, with model performance influenced by these factors.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "84ce9b77-0244-465d-9418-c5a821b7d5f6",
+                  "type": "paragraph",
+                  "text": "This model has two parameters that need to be determined. One is with which is needed to determine the number of topics parameter N1, and the other is whether to use the optional decision tree filter.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The model requires determining two parameters: the number of topics (N1) and whether to use a decision tree filter, which affects the topic modeling process.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ca8b6d03-21a8-43e8-a165-b383961b6892",
+                  "type": "paragraph",
+                  "text": "Figures 9 and 10 provide experimental results on the model with different combinations of parameters. We found that the combinations that have the best and worst performance. All of the results are can be found in appendix. On the model was trained on Bank of America tweets and tested on PNC and Wells Fargo tweets like in section 4.5. In the figure, different lines have different values of alpha which range from 0 to 14 and the x axis is the number of tweets that are labeled as attack tweets which have a range of 1 to 100 and the y-axis is the precision or recall of the algorithm and should be a number from 0 to 1.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Experimental results on a model's performance are presented, comparing different parameter combinations. The model was trained on Bank of America tweets and tested on PNC and Wells Fargo tweets, with varying values of alpha and labeled attack tweets affecting precision and recall.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e452b2bd-6a70-4315-a0b7-73afaeddfa46",
+                  "type": "paragraph",
+                  "text": "The results shows the decision tree layer increases precision at the cost of recall. The model's performance differs greatly with different alpha values while there lacks a good way to find the optimal one.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The text discusses the trade-off between precision and recall in decision tree layers, with varying model performance influenced by alpha values, highlighting the need for an optimal alpha value determination method.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "62d37250-9487-4d9a-bd21-153c4902e075",
+          "type": "heading",
+          "text": "5 DISCUSSION",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 9,
+          "summary": "This section evaluates human classification performance on tweets with varying complexity, assesses optimal topic modeling parameters, and compares model performance on Bank of America, PNC, and Wells Fargo data using metrics such as recall, true positive rate, and precision. It also investigates the impact of DDoS attacks on bank followers, utilizing topic modeling with parameter α and KL divergence to achieve decent results in DDoS attack detection, and identifies attack tweets with high accuracy. The model generalizes well within the same domain, with future research aiming to refine it for optimal topic numbers and various event detection tasks.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "781ed2e0-795c-4ea4-9f62-07b22935cb5b",
+              "type": "paragraph",
+              "text": "In this section, we will discuss two questions.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "This section discusses two questions, exploring key concepts and terms to provide a comprehensive understanding.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "784606ae-ff67-47b1-87c1-f0f861568e3f",
+              "type": "paragraph",
+              "text": "Firstly, we want to briefly discuss how good humans do on this task. What we find out is that humans perform well on most of the tweets, some tweets however have to be challenging with additional information. In this experiment, we asked 18 members of our lab to classify 34 tweets picked in the form of human annotated ones. There are only two tweets which all the in the form of human annotated ones. Other and there are two tweets that got exactly the same number of votes on both sides. Two the tweets are \"if these shoes get sold out before i can purchase them, i'm so bad that i might just tweet bunk! @bankofamerica fix your resell?!\" and \"nothing's for sure, but i bet i are a pce account holder! @ im my online banking business done today: http://t.co/umsv3/yLq\",",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Humans perform well on most tweets, but struggle with challenging ones containing additional information. Key concepts include human classification performance, tweet annotation, and classification challenges. The purpose of the experiment is to evaluate human classification accuracy on a set of tweets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "763f1b9f-602d-4a26-8190-e89f68a941f6",
+              "type": "paragraph",
+              "text": "The second question we want to talk about is how to find out the optimal number of topics in each one of the two LDA models. As shown in the parameter tuning section, the number of topics has a significant impact greatly affects the performance of the model. We tried several ways to figure out the number of topics. First we set a number of topics for different corpora. We tried 30 different number of topics on the Bank of America dataset and chose the best one, and then tested it on the other corpora. For the result shows that this method does not perform well on different datasets. We think it is because the number of topics should be a function of the number of documents or number of words in the corpus. Then we tried to let the model itself determine the parameters. There are some LDA variations that can automatically determine the topic inference. In the next section, we introduce the Hierarchical Dirichlet Process (HDP) mixture model, which is a nonparametric Bayesian approach to clustering grouping data and a natural nonparametric generalization of Latent Dirichlet Allocation [29]. However it does not perform very well. Its precision is shown in figure 11 and recall is shown in figure 12. We think the reason for this kind of performance might be that tweets, with the restriction of",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Optimal number of topics in LDA models is crucial for performance. Key concepts include parameter tuning, topic inference, and nonparametric Bayesian approaches. The goal is to determine the suitable number of topics for different corpora, considering factors such as document or word count.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "77c25446-b0c5-46b6-84af-f0f7dc9a8c51",
+              "type": "figure",
+              "text": "Figure 7: Recall, true positive rate, of the model when the labeling the first x ranked tweets as attack tweet. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. Line graph showing recall increasing as the number of tweets labeled as attack increases.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The model's recall and true positive rate are evaluated on labeled tweets from PNC and Wells Fargo data, trained on Bank of America data, with recall increasing as more tweets are labeled as attack. Key concepts include recall, true positive rate, and tweet labeling. The graph illustrates the relationship between labeled tweets and model performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "66f2c965-8775-489d-8688-5a388dfae423",
+              "type": "figure",
+              "text": "Figure 8: Detection error rate-off graph when labeling the different number of ranked tweets as attack tweet. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. Line graph showing a decrease in detection error rate as the false positive rate increases.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Detection error rate decreases as false positive rate increases when labeling ranked tweets as attack tweets, trained on Bank of America data and tested on PNC and Wells Fargo data. Key concept: detection error rate and false positive rate. Purpose: evaluating model performance on tweet classification.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "50c73b28-5714-4930-bd97-988d9bd87891",
+              "type": "paragraph",
+              "text": "than a threshold. The PNC and Wells Fargo bank have 308, 50K followers as compared by July 2018. According to equation (5) from section 3.6, the severity level K can be computed.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The text discusses bank followers, specifically PNC and Wells Fargo, comparing their numbers. It mentions a severity level K computation using equation (5) from section 3.6.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a1e47d45-4aab-4a96-9189-b460d22da5bd",
+              "type": "paragraph",
+              "text": "SeverityLevel = beta * (1 - beta) * 40 / 590 (6)",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "SeverityLevel calculation involves beta factor, with formula: SeverityLevel = beta * (1 - beta) * 40 / 590.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7466994a-4345-4bef-a63b-0e43ddd9c43d",
+              "type": "paragraph",
+              "text": "The score you would have a range from 6.78 * 10-2 to 1.30 * 10-3, depending on the value of beta. This means that it could be a fairly important event because more than six percent of tweets mention ing the banks are talking about the DDoS attack. However it could",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The text discusses the potential impact of a DDoS attack, with a score range indicating its significance, and mentions its mention in tweets. Key concepts include DDoS attack, tweet mentions, and beta value.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7b1246cb-e7a6-41e4-8f32-f02d410c705b",
+              "type": "figure",
+              "text": "Figure 9: Selected precision, positive predictive value, of the models with different parameter combinations. α is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The image shows a line graph plotting precision (true positive / (true positive + false positive)) against the number of tweets labeled as attack tweets, with multiple colored lines representing different α values.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "The text discusses model performance evaluation using precision and positive predictive value metrics. Key concepts include topic modeling, parameter α, and precision calculation. The purpose is to compare model performance on Bank of America data with PNC and Wells Fargo data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2db2ee96-5a91-4afa-b9c4-f8d5e9d38b8b",
+              "type": "figure",
+              "text": "Figure 10: Selected recall, true positive rate, of the models with different parameter combinations. α is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The image shows a line graph plotting recall (True positive / (true positive + false negative)) against the number of tweets labeled as attack tweets, with multiple colored lines representing different α values.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "The text discusses model performance evaluation using recall and true positive rate metrics. Key concepts include topic modeling, parameter α, and tweet classification, specifically attack tweets. The purpose is to compare model performance on Bank of America data with PNC and Wells Fargo data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "e402811d-913b-4c1b-a96c-e7805906db66",
+              "type": "paragraph",
+              "text": "computes an anomaly score based on the distribution of new topics and their KL divergence to the distribution of historic topics. Then we tested the model on same and different entities to check the model's performance and how well it generalize. Our experiment result showed that the model achieved decent result on finding out tweets related to a DDoS attack even comparable to a supervised model baseline. And it could generalize to different entities within the same domain. Using the attack tweets, we could get an estimation of the impact of the attack with a proposed formula.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The model computes an anomaly score based on KL divergence between new and historic topics, achieving decent results in identifying DDoS attack tweets comparable to a supervised baseline. It generalizes well to different entities within the same domain. The model also estimates the impact of attacks using a proposed formula.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2bff29e5-d5f0-404c-90d1-a9fad02cdf4c",
+              "type": "paragraph",
+              "text": "There remain some interesting open questions for future research. For example, it is important to figure out a way to find out the optimal number of topics in the dataset. We would be interested to see how well this model will perform on other kind of event detection task if the optional classifier layer changes accordingly.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Future research aims to address open questions, including determining the optimal number of topics in a dataset and evaluating the model's performance on various event detection tasks with modified classifier layers.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "effe2524-0613-49f5-80dc-6e3a969cc488",
+          "type": "heading",
+          "text": "A ADDITIONAL RESULT FOR PARAMETER TUNING",
+          "level": 2,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "This paper evaluates the effectiveness of the Hierarchical Dirichlet process model in identifying attack tweets by comparing its precision, positive predictive value, recall, and true positive rate to a supervised LDA model baseline. Experimental results, including figures 13 and 14, demonstrate the model's performance with varying parameters, such as parameter equals 10, which showed promising results but requires further validation. The comparison aims to analyze the model's ability to identify attack tweets and its potential applications in a novel document type with unique properties.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "85ed0017-80c0-4b12-adc4-03862a7cea23",
+              "type": "paragraph",
+              "text": "Figures 13 and 14 provide the experimental results of the model with different combinations of parameters.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Experimental results of a model with varying parameters are presented, including figures 13 and 14.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "96faab03-c5fc-4687-aa01-8fddc9870ae6",
+              "type": "figure",
+              "text": "Figure 11: Precision, positive predictive value, of the Hierarchical Dirichlet process model when baseline the first x ranked tweets as attack tweet using all of the tweets collected. The straight line is the result of a supervised LDA model as a baseline. The figure shows a plot of precision versus the number of tweets labeled as attack tweet, ranging from 0 to 1200 on the x-axis and 0.0 to 0.8 on the y-axis.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The Hierarchical Dirichlet process model's precision and positive predictive value are compared to a supervised LDA model baseline, with precision plotted against the number of labeled attack tweets. Key concepts include precision, positive predictive value, Hierarchical Dirichlet process model, and supervised LDA model. The comparison aims to evaluate the effectiveness of the Hierarchical Dirichlet process model in identifying attack tweets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "171baedc-d609-4290-8d86-edb30d68eb20",
+              "type": "figure",
+              "text": "Figure 12: Recall, true positive rate, of the Hierarchical Dirichlet process model when baseline the first x ranked tweets as attack tweet using all of the tweets collected. The figure shows a plot of recall versus the number of tweets labeled as attack tweet, ranging from 0 to 1200 on the x-axis and 0.0 to 1.0 on the y-axis.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The Hierarchical Dirichlet process model's recall and true positive rate are evaluated in a plot, showing the relationship between the number of labeled attack tweets and the model's performance. Key concepts include recall, true positive rate, and Hierarchical Dirichlet process model. The purpose of the content is to analyze the model's performance in identifying attack tweets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6c4fbce2-1ad3-4b27-a978-8fe45f0a0337",
+              "type": "paragraph",
+              "text": "140 characters, have very different properties than usual documents like news or articles. The last method that was proposed in this paper. An equals 10 is what we chose and this did a good job on the experiments. But it is only an empirical result.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses a novel document type with unique properties, proposing a method with parameter equals 10, which showed promising results in experiments, but requires further validation.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "9c392739-2ffc-4b0d-898c-b32b37407137",
+          "type": "heading",
+          "text": "6 CONCLUSION",
+          "level": 2,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "This paper proposes a novel weakly-supervised model with a supervised classifier layer to analyze Denial-of-Service attacks in real-time using Twitter data, focusing on weakly-supervised learning and attack detection. The model aims to develop a real-time attack detection system.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "354f40d5-d1a8-43cb-8637-0a5e94d2c047",
+              "type": "paragraph",
+              "text": "In this paper, we proposed a novel weakly-supervised model with optional supervised classifier layer to determine the impact of a Denial-of-Service attack in real time using twitter. The approach",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper proposes a novel weakly-supervised model with an optional supervised classifier layer to analyze the impact of Denial-of-Service attacks in real-time using Twitter data, focusing on weakly-supervised learning and attack detection. Key concepts include Denial-of-Service attacks, weakly-supervised learning, and Twitter-based analysis. The purpose is to develop a real-time attack detection system.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "ed6f911a-79d5-44a8-a7f3-805e6d5acf80",
+          "type": "heading",
+          "text": "REFERENCES",
+          "level": 2,
+          "page_start": 9,
+          "page_end": 11,
+          "summary": "This collection of papers explores various techniques for event detection and tracking on social media platforms, including Twitter, using natural language processing, information extraction, and social media analysis. The methods discussed cover hate speech detection, anomaly monitoring, DDoS attack detection, topic modeling using Latent Dirichlet Allocation, and real-time event detection using deep learning and semantics. The papers also address Distributed Denial of Service (DDoS) attacks and defenses, machine learning frameworks, and network security protocols, aiming to improve event understanding, information retrieval, and DDoS mitigation.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "9dc7042c-1626-4b0f-855b-f15e4f7c142f",
+              "type": "paragraph",
+              "text": "[1] Farzadbeh et al. and Ward Khilash. 2012. A survey of techniques for event detection in twitter. Computational Intelligence 31, (1), 152-194.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper surveys techniques for event detection in Twitter, covering methods for identifying and tracking events on the microblogging platform. Key concepts include event detection algorithms, Twitter data analysis, and natural language processing techniques. The purpose is to provide an overview of existing approaches for event detection in Twitter.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "876ff3fb-7c25-45a1-bca3-45f1726dbfd7",
+              "type": "paragraph",
+              "text": "[2] Pusken Badjatiya, Shashanka Gupta, Manisha Gupta, and Vandana Varma. 2017. Deep learning for hate speech detection in Hindi tweets. In Proceedings of the International Conference on World Wide Web Computational Intelligence. World Wide Web Conference Steering Committee, 799-7//9.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Researchers Pusken Badjatiya, Shashanka Gupta, Manisha Gupta, and Vandana Varma developed a deep learning approach for detecting hate speech in Hindi tweets. The method utilizes computational intelligence to identify hate speech in online content. This study focuses on hate speech detection in Hindi tweets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "21769815-43fc-475c-bc36-267bc06f8825",
+              "type": "paragraph",
+              "text": "[3] Edward Bruce, Aaron Hopcroft, and Benjamin Keefe. 2011. Event discovery in social media feeds. In Proceedings of the 4th Annual Meeting of the Association for Computational Linguistics, Volume 1: Companion Volume. Association for Computational Linguistics, 389-398.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses event discovery in social media feeds, focusing on identifying and extracting relevant information from online sources. Key concepts include natural language processing, information extraction, and social media analysis. The purpose is to develop methods for automatically detecting and categorizing events in social media data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a2e60490-81f7-481f-8f2b-ced9cf8de1ae",
+              "type": "paragraph",
+              "text": "[4] David Moore, Arthur Ng, and Yi Zhang. 2003. Latent Dirichlet allocation. Journal of machine learning Research 3, (Jan 2003), 993-1022.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses Latent Dirichlet Allocation, a topic modeling technique used in Natural Language Processing. Key concepts include Dirichlet distribution, document representation, and probabilistic modeling. The purpose is to model high-dimensional document collections and extract underlying topics.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c0382f72-f8e5-4461-ab2f-d1865f8316c8",
+              "type": "paragraph",
+              "text": "[5] Kirk Bradley, Steven Cherrington, Nisha Buklewicz, Puskanah Bumerbake, and Minaal a Roman. 1998. Network discovery and event detection using an anomaly monitoring process. IEEE Netw 12, (1), 59-60.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses network discovery and event detection using an anomaly monitoring process, focusing on anomaly monitoring process for network event detection. Key concepts include network discovery, event detection, and anomaly monitoring. The purpose is to explore network anomaly monitoring for event detection.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "38b8fcc1-9855-46f3-8322-a87b34065b90",
+              "type": "paragraph",
+              "text": "[6] Rodrigo Brito, Edmilson Alves, and André Loureiro. 2010. Lightweight DDoS flooding attack detection using NoSOP/NoSOP. In International Computer Networks (ICN 2010), IEEE Conference on, 14-18.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses lightweight DDoS flooding attack detection using NoSOP/NoSOP, a method to identify and mitigate network attacks. Key concepts include DDoS flooding attacks, NoSOP/NoSOP detection, and network security. The purpose is to provide an efficient solution for detecting and preventing network flooding attacks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "5dc36735-fe56-4045-ab5c-bcf08a8b7b73",
+              "type": "paragraph",
+              "text": "[7] Leo Breiman, Jerome H Friedman, Richard A Olshen, and Charles J Stone. 1984. Classification and regression trees. 199. Chapman Hall, New York (1984).",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This text discusses Classification and Regression Trees (CART), a statistical method for decision-making and predictive modeling. Key concepts include classification, regression, and tree-based models. The purpose is to present a book on CART methodology.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c2b27deb-67c9-49c5-b951-583140398b48",
+              "type": "paragraph",
+              "text": "[8] George H Moore, Hiltun M. Fernandez, and Samuel S. Moore. 2017. On semantics and deep learning for event detection in real time citations. (2017).",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses event detection in real-time using deep learning and semantics, focusing on key concepts and terms in the field. The authors explore the application of deep learning techniques for event detection, incorporating semantic analysis. The purpose is to improve event detection accuracy in real-time scenarios.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "06dd85ec-56b4-436b-8677-8c7068191833",
+              "type": "paragraph",
+              "text": "[9] Jason Capelna, Zheng Liu, Edward liao, Xin Ma, and other contributors. An event discovery engine for topic-based event detection. Pattern Recognition Letters 107, 2018.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents an event discovery engine for topic-based event detection, utilizing a pattern recognition approach to identify and categorize events. Key concepts include event detection, topic modeling, and pattern recognition techniques. The purpose is to develop an efficient engine for discovering and analyzing events in various domains.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7d429763-2b2b-4c87-885e-acb92b5a3543",
+              "type": "paragraph",
+              "text": "[10] Glen Carl, George Kezlas, Richard R Brooks, and Suresh R. Dasai. 2011. On service-attack detection- IEEE internet computing 10, 1, 2011.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Researchers Glen Carl, George Kezlas, Richard R Brooks, and Suresh R Dasai discuss service-attack detection in their 2011 IEEE Internet Computing article. The main topic is detecting service attacks, with key concepts including service-attack detection and security measures. The purpose is to explore methods for identifying and mitigating service attacks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "5ad15e47-da7e-4359-a9ae-24d3140c5521",
+              "type": "paragraph",
+              "text": "[11] Mátos-Cordero. 2012. Twitter event detection: combining wavelet analysis and topic inference. In Doctoral symposium in informatics conference on emerging informatics, 11-18.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses Twitter event detection using wavelet analysis and topic inference. It combines wavelet analysis with topic modeling techniques to identify and categorize events on Twitter. The purpose is to improve event detection accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8d1ceb4e-9c7b-47b2-adc9-8244d75ecace",
+              "type": "paragraph",
+              "text": "[12] Wenceslau own, W. Yang, K. Peng, Zhang Binhong, and Z. Xu. 2013. Event detection in social media via nmf. In IEEE WorkShop on International Workshop on Text Analytics-Text Discovery Analysis Driven by Social Media, Cent. 901-910.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Event detection in social media is discussed using Non-negative Matrix Factorization (NMF). The method aims to identify and extract relevant information from social media data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "09bf899b-700e-45a1-9ae4-283a37243c86",
+              "type": "paragraph",
+              "text": "[13] Van der Hoeven, J. J. Van der Hoeven, and R. G. K. van der Hoeven. 2003. Statistical approaches to DDoS attack detection and response. In DARPA Information Infrastructure Vulnerability and Exposure Conference, 2003 Proceedings, Vol. 1. IEEE, 301-314.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses statistical approaches to detect and respond to Distributed Denial of Service (DDoS) attacks, focusing on methods to identify and mitigate such threats. Key concepts include DDoS attack detection, statistical analysis, and response strategies. The purpose is to provide a framework for effective DDoS attack mitigation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a1b4f53b-aa84-4a10-a501-aa00d37014b4",
+              "type": "paragraph",
+              "text": "[14] Anindita Goswami and Ayant Kun Arora. 2016. A survey of event detection techniques in social media. In Social Network Analysis and Mining, Springer New York, 2016, 107. pp. 1075-1097 (10.1007/978-3-319-41174-6_10).",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper surveys event detection techniques in social media, covering various methods and approaches. Key concepts include event detection, social media analysis, and information retrieval. The purpose is to provide an overview of existing techniques for detecting events on social media platforms.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d8a546c0-2a45-453b-943f-4fbd5e257dbb",
+              "type": "paragraph",
+              "text": "[15] John M. Ward, and Jason G. Moore. 2009. The role of social media in methods. International Journal of Recent Trends in Engineering ACEEE (Association of Computer Electronics and Electrical Engineering Professionals), 2009.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The article discusses the role of social media in research methods, focusing on its application and impact in various fields. Key concepts include social media, research methods, and its integration in academic and professional settings. The purpose is to explore the potential of social media in enhancing research and knowledge sharing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6c9e6e70-d81e-4047-818d-c33d3eeef1d2",
+              "type": "paragraph",
+              "text": "[16] Solomon Kullback. 1997. Information theory and statistics. Courier Corporation.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The book discusses information theory and its applications in statistics, covering key concepts and terms in the field. Main topics include the intersection of information theory and statistical analysis, with a focus on mathematical foundations. The purpose of the content is to provide an in-depth exploration of information theory and its statistical implications.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "259dfc3a-731a-4f1e-b554-bf4aedde2954",
+              "type": "paragraph",
+              "text": "[17] Keunsoo Lee, Juhyun Kim, Ki Hoon Kwon, Seungyou Hoon, and Sehun Rin. 2008. DDoS attack detection method using cluster analysis. Expert Systems With",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses a DDoS attack detection method using cluster analysis, focusing on identifying abnormal network traffic patterns. Key concepts include cluster analysis, DDoS attacks, and network traffic anomaly detection. The purpose is to develop an effective method for detecting and preventing DDoS attacks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9e5aedce-f893-4971-be4e-53593b726230",
+              "type": "figure",
+              "text": "Figure 13: Precision, positive predictive value, of the models with different parameter combinations. α is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The figure shows a line graph plotting precision against the number of tweets labeled as attack tweets for various α values, both with and without decision trees.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The figure compares the precision of models with different parameter combinations, specifically focusing on the effect of α on topic number and decision trees, trained on Bank of America data and tested on PNC and Wells Fargo data. Key concepts include precision, positive predictive value, and α, which influences topic number. The graph plots precision against labeled attack tweets for various α values with and without decision trees.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4a7f510b-5a8e-4690-8ab4-76904e8ca111",
+              "type": "figure",
+              "text": "Figure 14: Recall, true positive rate, of the models with different parameter combinations. α is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The figure shows a line graph plotting recall against the number of tweets labeled as attack tweets for various α values, both with and without decision trees.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The text discusses the recall of models with varying parameter combinations, specifically focusing on the effect of α on topic discovery in a corpus. Key concepts include true positive rate, α parameter, and the use of decision trees in model training. The purpose is to evaluate model performance on Bank of America, PNC, and Wells Fargo data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "92a092e3-4e47-47c8-988e-881f3860b40e",
+              "type": "paragraph",
+              "text": "Applications 34, 3 (2009), 1659-1665.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This article discusses the application of a specific method in a particular field, focusing on its implementation and results. Key concepts include the method's application and its impact. The purpose of the content is to present and analyze the application of this method.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6b26381e-bbdb-4fa5-b572-4c421c5ccf40",
+              "type": "paragraph",
+              "text": "[18] Ron Long, Hasen Wang, Junqiao Chen, Ou Jin, and Yong Yu. 2011. Towards Effective Event Detection, Tracking and Summarization on Microblog Data. in WAIM Springer, 602-608.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "The paper discusses event detection, tracking, and summarization on microblog data, focusing on effective methods for extracting relevant information. Key concepts include event detection, microblog data analysis, and text summarization techniques. The purpose is to improve event understanding and information retrieval from social media platforms.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4732f426-2aec-4573-8924-2eb0c1e8d084",
+              "type": "paragraph",
+              "text": "[19] Timothy Liu, Hao Chen, Greg Corrado, and Jeffrey Dean. 2013. Efficient estimation of word representations in vector space. arXiv preprint arXiv1301.3781 (2013).",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses efficient estimation of word representations in vector space, focusing on key concepts and techniques for word embeddings, including dimensionality reduction and optimization methods. The authors propose a method for estimating word representations using a combination of techniques, improving efficiency and accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "18d3ee1d-57be-4c9f-b772-50267eea69e8",
+              "type": "paragraph",
+              "text": "[20] Jelena Mirkovic, Gregory Prior, and Peter Reber. 2003. Source-end DDOS defense. In Network and Computing Applications, 2003. NCA 2003. Second IEEE International Symposium on, 171-178.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses source-end DDOS defense strategies, focusing on mitigating Distributed Denial of Service attacks at their origin. Key concepts include network security, DDOS mitigation, and source-end defense mechanisms. The purpose is to explore effective countermeasures against DDOS attacks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "24109852-5039-494b-b99b-0ed8d444b4df",
+              "type": "paragraph",
+              "text": "[21] Jelena Mirkovic and Peter Reher. 2004. A taxonomy of DDoS attack and DDoS defense. ACM SIGCOMM Computer Communication Review 34, 2 (2004), 39-51.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper presents a taxonomy of Distributed Denial of Service (DDoS) attacks and defenses, categorizing various types of DDoS attacks and corresponding countermeasures. Key concepts include DDoS attack vectors, defense mechanisms, and mitigation strategies. The purpose is to provide a comprehensive framework for understanding and addressing DDoS threats.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "44474621-39ec-4fcd-8d55-ca25567ecadf",
+              "type": "paragraph",
+              "text": "[22] S. Olsson, G. Vanquickenborne, A. Granfort, V. Michel, R. Thionin, O. Griel, M. Blondel, P. Brettebielle, R. Weiss, V. Dubourg, J. Vanderplas, A. Passos, D. Cournapeau, M. Bruder, M. Perrot, and E. Ducassey. 2011. Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research 12 (2011), 1197-1223. 2008, 2-20.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "The paper discusses the Scikit-learn library, a machine learning framework in Python, and its capabilities. Key concepts include machine learning algorithms and Python implementation. The purpose is to introduce and showcase Scikit-learn's features.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4529984f-b814-42a0-84f0-0217a6cdd7a8",
+              "type": "paragraph",
+              "text": "[23] Jeffrey Pennington, Richard Socher, and Christopher Manning. 2014. Glove: Global vectors for word representation. In Proceedings of the 31st conference on empirical methods in natural language processing (EMNLP), 1532-1543.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper introduces GloVe, a word representation model that uses global vectors to capture semantic relationships between words. Key concepts include word embeddings, vector space models, and natural language processing. The purpose is to improve word representation for natural language processing tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d83f5416-b99f-421c-87b0-e11e462ba1cc",
+              "type": "paragraph",
+              "text": "[24] AF Pereira, F. Torraldo, N. Nunes, N. Freitas, and N. Nicholls Barrie. 2017. Hierarchical comparative learned Dirichlet allocation. In Advances in Neural Information Processing Systems, 2009-2017.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses Hierarchical Comparative Learned Dirichlet Allocation, a topic modeling technique, and its application in Advances in Neural Information Processing Systems. Key concepts include Dirichlet allocation, hierarchical modeling, and neural information processing. The purpose is to present a comparative analysis of the technique.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ff35575b-296f-4003-93f1-23d33585d69f",
+              "type": "paragraph",
+              "text": "[25] Saif Rahimi and A. Sobhani, and Victor Letrenno. 2010. Streamming first story detection with application to twitter. In Human language technologies. The 2010 annual meeting of the north american chapter of the association for computational linguistics. Association for Computational Linguistics, 181-189.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses streamming first story detection with application to Twitter, focusing on identifying key events and stories in real-time social media streams. Key concepts include event detection, story identification, and stream processing. The purpose is to develop a method for automatically detecting and tracking breaking news on Twitter.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "bd91fb83-7a7c-4b49-a264-42a2334d9e7a",
+              "type": "paragraph",
+              "text": "[26] Swati Prusty and Pradeep Puttasomaia. 2010. Building crowd-sourcing detection and tracking in Twitter. In 2010 IEEE/WCAC International Conference on Web Intelligence and Intelligent Agent Technology IEEE, 131-135.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "Crowd-sourcing detection and tracking on Twitter is discussed, focusing on utilizing Twitter for information gathering and analysis. Key concepts include social media monitoring, information extraction, and sentiment analysis. The purpose is to develop a system for detecting and tracking events on Twitter.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0e2a2c48-9b4e-43da-a2f9-031cbbebfa4f",
+              "type": "paragraph",
+              "text": "[27] Fabien Ronneberger, Philipp Fischer, and Thomas Broke. 2015. Software Framework for Topic Modelling with Large Corpora. In Proceedings of the IEEE 2010 Workshop on New Challenges for LDA, VERA, and V LDA, Valencia, Spain, 40-50.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper presents a software framework for topic modeling with large corpora, focusing on scalability and efficiency. Key concepts include topic modeling, large corpora, and software framework. The purpose is to address challenges in processing and analyzing large datasets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "19a35ea3-6b73-4265-805f-d48e47748dc9",
+              "type": "paragraph",
+              "text": "[28] Jugan Sankaramanayan, Hasan Sunset, Benjamin E Teitelman, M Liederbauer, Michael, and Jon Sperling. 2009. Twitterstand: news in tweets. In Proceedings of the 17th ACM conference on computer systems dependable enhances in computing information systems, ACM, 45-52.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "Researchers developed Twitterstand to analyze and present news in tweets, utilizing Twitter as a news source. The system extracts and aggregates relevant information from tweets, enhancing news consumption. This study focuses on Twitter's role in disseminating news.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6de70e1d-2353-4cfa-97f1-e233922c74b4",
+              "type": "paragraph",
+              "text": "[29] Ye Wang, S. Jordan, Matthew J Beal, and David M Blei. 2005. Sharing clusters among related groups: Hierarchical Dirichlet processes. In Advances in neural information processing systems 18(1), 1001-1002.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses Hierarchical Dirichlet Processes for sharing clusters among related groups, a method for modeling and analyzing multiple datasets with shared underlying structure. Key concepts include Dirichlet processes, hierarchical modeling, and clustering. The purpose is to facilitate analysis of related datasets by identifying shared patterns and structures.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a98e8dd5-2fdd-49ec-b5a4-2fdda8ad21df",
+              "type": "paragraph",
+              "text": "[30] Twitter. 2016. TWITTER USAGE / COMPANY FACTS. https://about.twitter.com/company/",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "Twitter's company facts and usage statistics are outlined, including user demographics and platform features. Key concepts include user engagement, content sharing, and platform growth. The purpose is to provide an overview of Twitter's operations and user behavior.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "73aba87e-863b-4c10-8845-463372040fbc",
+              "type": "paragraph",
+              "text": "[31] J. Zhang and Bo-Sung Lee. 2011. Event detection in twitter. ICWSM 11 (2011), 401-408.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses event detection in Twitter, focusing on key concepts and terms such as event extraction, sentiment analysis, and information retrieval. The purpose of the content is to explore methods for identifying and categorizing events from Twitter data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d43fe4e6-f35a-47f5-ae0f-3a372c6c1d5e",
+              "type": "paragraph",
+              "text": "[32] Sudeep Bhasin, Zargar, James Joshi, and David Tipper. 2013. A survey of defense mechanisms against distributed denial of service (DDoS) flooding attacks. IEEE Communications Surveys & Tutorials 15, 4 (2013), 2046-2069.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This survey discusses defense mechanisms against Distributed Denial of Service (DDoS) flooding attacks, covering various techniques and strategies to mitigate their impact. Key concepts include DDoS attack mitigation, traffic filtering, and network security protocols. The purpose is to provide a comprehensive overview of existing defense mechanisms against DDoS attacks.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

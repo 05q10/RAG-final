@@ -1,0 +1,166 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Acknowledgement.",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We thank Gabriel Synnevae, Hervé Gégon, Jason Weston and Léon Botton for their help and comments. We also thank Alexis Conneau, Duyu Tang and Zichao Zhang for providing us with information about their methods.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Agarwal et al.2014] Alekh Agarwal, Olivier Chapelle, Miroslav Dudik, and John Langford. 2014. A reliable effective terascale linear ranking system. JMLR.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Collobortt and Weston2008] Ronan Collobort and Jason Weston. 2008. A unified architecture for natural language processing: Deep neural networks with multi-task learning. In ICML.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Conneau et al.2016] Alexis Conneau, Holger Schwenk, Loic Barrault, and Xuan LeCan. 2016. Very deep convolutional networks for language representation. arXiv preprint arXiv:1606.01781.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[DeWerter et al.1990] Scott DeWerter, Susanan T Dy, Ma-gia, Moore W Furns, Thomas K Lounder, and Richard Harmanse. 1990. Indexing by latent semantic analysis. Journal of the american society for information science.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Fan et al.2008] Rong-En Fan, Kai-Wei Chang, Cho-Ji Hsieh, Xiang-Rui Wang, and Chin-Jen Lin. 2008. Libraryfm: A library for large linear classification. JMLR.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Goodman2001] Joshua Goodman. 2001. Classes for fast maximum entropy training. In ICASSP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Joachims1998] Thorsten Joachims. 1998. Text categorization with support vector machines: Learning with many relevant features. Springer.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Kim2014] Yoon Kim. 2014. Convolutional neural networks for sentence classification. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Levy et al.2015] Omer Levy, Yoav Goldberg, and Ido Dagan. 2015. Improving distributional similarity with lessons learned from word embeddings. TACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[McCallum and Nigam1998] Andrew McCallum and Kamal Nigam. 1998. A comparison of the conventional models for naive bayes text classification. In AAAI workshop on learning for text categorization.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Mikolov et al.2011] Tomáš Mikolov, Anoop Deras, Daniel Povey, Lukas Burget, and Jan Cernocky. 2011. Strategies for training large scale neural network language models. In Workshop on Automatic Speech Recognition and Understanding, IEEE.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Mikolov et al.2013] Tomas Mikolov, Kai Chen, Greg Corradine, and Jeffrey Dean. 2013. Efficient estimation of word representations in vector space. arXiv preprint arXiv:1301.3781.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Pan and Lee2008] Bo Pang and Lillian Lee. 2008. Opinion mining and sentiment analysis. Foundations and trends in information retrieval.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Schutze1992] Hinrich Schutze. 1992. Dimensions of meaning: Word aware-corporating.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Tang et al.2015] Duyu Tang, Bing Jin, and Ting Liu. 2015. Document modeling with gated lconcurrence neural network for sentiment classification. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Thome et al.2016] Bart Thome, David A Shamma, Gerald Friedland, Benjamin Elizalde, Karl Ni, Douglas Plan, Domain Birth, and Li-Jia Li. 2016. Ycic100n: The new name in multimedia discovery. volume one: pages 59 72. ACM.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Wang and Manning2012] Sida Wang and Christopher D Manning. 2012. Baselines and bigrams: Simple, good sentiment and topic classification. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Weinberger et al.2009] Kilian Weinberger, Anirban Dasgupta, John Langford, Alex Smola, and Josh Attenberg. 2009. Feature hashing for large scale multitask learning. In CCMC.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Weston et al.2011] Jason Weston, Samy Bengio, and Nicholas Julianne. 2011. Wsabie: Scaling up to large vocabulary image annotation. In IJCAI.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Weston et al.2014] Jason Weston, Sumit Chopra, and Keith Adams. 2014. #tagspace: Semantic embedding dashes from hashtags. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Xiao and Coope2016] Ziyuan Xu and Kyunghyun Cho. 2016. Efficient character-level document classification by combining convolution and recurrent layers. arXiv preprint arXiv:1603.00392.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Zhang and LeCun2015] Xiang Zhang and Yann LeCun. 2015. Text understanding from scratch. arXiv preprint arXiv:1502.01710.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Zhang et al.2015] Xiang Zhang, Junbo Zhao, and Yann LeCun. 2015. Character-level convolutional networks for text classification. In NIPS.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

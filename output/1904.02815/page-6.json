@@ -1,0 +1,172 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "tions. In Interspeech.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Doris M Dehn and Susanne Van Mulken. 2000. The impact of animated interface agents: a review of empirical research. International journal of human-computer studies, 52(1):1–22.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Chris Dyer, Miguel Ballesteros, Wang Ling, Austin Matthews, and Noah A Smith. 2015. Transition-based dependency parsing with stark long short-term memory. arxiv preprint arXiv:1505.08075.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "John G Godfrey, Edward C Holliman, and Jane Mc Daniel. 1992. Switchboard: Telephone speech corpus for research and development. In ICASSP-92.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Fenfei Guo, Angeliki Tellamoni, Chandra Khatri, Anirudh Raju, Anu Venkatesh, and Ashwin Ram. 2015. Topic-based evaluation for conversational bots. CoRR, abs/1801.03262.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Rakesh Gupta and Lyn Ravinton. 2007. Topic splitting in dialogues in using knowledge transducers. In NIPS Workshop on Learning Problem Design.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Timothy J Hazen. 2011. Topic identification. Spoken Language Understanding: Systems for Extracting Semantic Information from Speech, pages 319–356.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Timothy J Hazen, Fred Richardson, and Anna Margo Lurs. 2007. Topic identification from audio recordings using word and phone recognition lattices. In Automatic Speech Recognition & Understanding, 2007. ASSR. IEEE Workshop on. IEEE.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Sepp Hochreiter and Jurgen Schmidhuber. 1997. Long short-term memory. Neural computation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Rukman M Iyer and Daniel M Ostendorf. 1999. Modeling long distance dependence in language: Topic mixtures duration dynamic cache and the lsa model. IEEE Transactions on speech and audio processing.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Kristiona Jojina, Antti Kerminen, Mauri Kupiainen, Tommi Jauhiainen, Graham Wilcox, Markku Tu nainen, Jaakko Hakulinen, Jukka Kuusisto, and Klaus Grigurs. 2002. Adaptive dialogue systems with intersection with intent. In Proceedings of the 3rd Student Workshop on Discourse and Dialogue, volume 2, 2002.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Kristiona Jojina and Michael McTear. 2009. Spoken dialogue systems. Sentences lectures on human language technologies. Morgan and Claypool.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Nal Kolchinskii, Drew Grunenfelder, and Phil Bun som. 2014. A convolutional neural network for modelling sentences. CoRR, abs/1404.2188.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Yoon Kim. 2014. Convolutional neural networks for sentence classification. In Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing, EMNLP 2014, October 25-29, 2014, Doha, Qatar, A meeting of SIGDAT, a Special Interest Group of the ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Diedrich P Kingma and Jimmy Ba. 2014. Adam: A method for stochastic optimization. arXiv preprint arXiv:1412.6980.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Roland Kuhn, Peter Nowell, and Caroline Drouin. 1997. Approaches to phoneme-based topic spotting: An experimental comparison. In ICASSP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Siwei Lai, Liheng Xu, Kang Liu, and Jun Zhao. 2015. Recurrent convolutional neural networks for text classification. In Proceedings of the Twenty-Ninth AAAI Conference on Artificial Intelligence, AAAI 2015, pages 2267–2273. AAAI Press.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Que Luo and Tomas Mikolov. 2014. Distributed representation of sentences and documents. In International Conference on Machine Learning, pages 1188–1196.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Rui Liu, Shujie Liu, Muyun Yang, Li Min, Ming Zhou, and Sheng Li. 2015. Hierarchical recurrent neural network for document modeling. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Grégoire Mesnil, Tomas Mikolov, Marc Aurélio Ran zato, and Yoshua Bengio. 2014. Ensemble of generative and discriminative techniques for sentiment analysis of movie reviews. arXiv preprint arXiv:1412.5335.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Tomas Mikolov, Ilya Sutskever, Kai Chen, Greg S Cor rado, and Jeff Dean. 2013. Distributed representations of words and phrases and their compositionality. In NIPS.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Kary Myers, Michael Kearns, Satinder Singh, and Nirma Ilya Walker. 2000: A boosting approach to topic spotting and dialogueues. Family Life.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Elmar Nöh, Stefan Habreck, Heinrich Niemann, and Volker Warnke. 1997. A frame and segment based approach for topic spotting. In Fifth European Conference on Speech Communication and Technology.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Jeffrey Pennington, Richard Socher, and Christopher Manning. 2014. Glove: Global vectors for word representation. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Hinrich Schütze, Christopher D Manning, and Prabhakar Raghavan. 2008. Introduction to information retrieval. Cambridge University Press.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Karen Spach Jones. 1972. A statistical interpretation of term by term specificity and its application in retrieval. Journal of documentation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Dyan Tang, Bing Qin, and Ting Liu. 2015. Document modeling with gated recurrent neural network for sentiment classification: pages 1422–1432. The Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Mathinus Wilhelmus Theunissen. 2002. Phoneme-based topic spotting on the switchboard corpus. Ph.D. thesis.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

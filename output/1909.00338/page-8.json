@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 4 Overview of data set (the cells indicate the number of examples per label and data type). The table lists labeling categories (Binary, Irrelevance filter, Polarity, and Polarity + Sentiment) and their corresponding labels (Negative, Other, Irrelevant, Neutral, Not Cher, Positive + Frustration, Positive + Information, Positive + Other) across four training data types: Strict, Strict + Lax, Strict + One, and Strict + Lax + One."
+    },
+    {
+      "type": "paragraph",
+      "text": "positive stance variations with punctuation (e.g., \"#shingles is especially common with the elderly and chronically diseased. #vaccination can prevent such suffering. #prevention\").[8]"
+    },
+    {
+      "type": "paragraph",
+      "text": "In line with Kowár, Rychyné and Lykováček [25], we evaluate system performance only on the reliable part of the annotations - the instances labeled with the same label by the two annotators. As the overall agreement is not sufficient with Krippendorff's Alpha ranging between 0.27 and 0.35, the first set of annotators labeled 300 short samples from the strict data (without knowledge of the annotations) to rule out the possibility that these agreed upon ones are annotations due to chance agreement. Comparing these new annotations to the originals one finds that Negative and the Positive category are agreed upon at mutual F-scores of 0.70 and 0.81. The present agreement is likely a binary classification scheme (e.g. Negative versus Other) is 0.92, with a α = 0.67, whereas decoy convergence to α = 0.55 for the Relevance categorization, α = 0.54 for the Polarity categorization and α = 0.43 for the Polarity + Sentiment categorization. We find that instances of a negative and positive stance can be clearly identified by humans, while the labels Neutral and Not Clear are less clear cut. Since it is our focus to model tweets with a negative stance, the agreement on the binary decision between Negative and Other is the most important one to use for experimentation based on Krippendorff's [26] remark that \"α ≥ .667 is the lowest conceivable limit\" (p.241). In our experimental set-up we will therefore only evaluate our system performance on the distinguishing Negative category from the any other category in the strict data set."
+    },
+    {
+      "type": "heading",
+      "text": "Experimental Set-up",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "For each combination of labeling (four types of labeling) and training data (four combinations of training data) we train a machine learning classifier to best distinguish the given labels. Two different classifiers are compared: Multinomial Naive Bayes and Support Vector Machines (SVM). In total, this makes for 32 variants (4 labelings x 4 combinations of training data x 2 classifiers). All settings are tested through ten-fold cross-validation on the strict data and are compared against two rate-rule based sentiment analysis baselines and two random baseline baselines. All components of the experimental set-up are described in more detail below."
+    },
+    {
+      "type": "heading",
+      "text": "Preprocessing",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "To properly distinguish word tokens and punctuation we tokenized the tweets by means of Ucto, a rule-based tokenizer with good performance on the Dutch language, and with a configuration specific for Twitter. [9] Tokens were lowercase in order to focus on the"
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] The tweet IDs and their labels can be downloaded from http://cls.ru.nl/~fkunneman/data_stance_vaccination.zip\n[9] https://languagemachines.github.io/ucto/"
+    }
+  ]
+}

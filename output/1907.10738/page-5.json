@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "previously selected missing knowledge, in the previous iterations till i, and the candidate missing knowledge Kj. If the last selected missing knowledge is Ki, then\n\nredj(Kj) = max(redi-1,j(Kj), sim(Ki, Kj))\n\nrank_score = (1 - redj(Kj)) * rel(Kj)\n\nFor missing knowledge selection, we first take the missing knowledge with the highest rel score. From the subsequent iteration, we compute the redundancy score with the last selected missing knowledge for each of the candidates and then rank them using the updated rank_score. We select the top n missing knowledge for each KA Hij.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.5 Question Answering",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Once the OpenBook knowledge facts F and missing knowledge K have been extracted, we move onto the task of answering the questions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.5.1 Question-Answering Model",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We use BERT Large model for the question answering task. For each question, we create a passage using the extracted facts and missing knowledge and fine-tune the BERT Large model for the QA task with one additional feed-forward layer for classification. The passages for the train dataset were prepared using the knowledge corpus facts, F. We create a passage using the top N facts, similar to the actual gold fact Fi, for the train set. The simulation were scored using the STS-B trained model (section 3.2.1). The passages for the training dataset do not use the gold missing knowledge and missing dataset Do. For each of our events, we use the same trained model, with passages from different IR models.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The BERT Large model limits passage length to be lesser than equal to 512 tokens. This restricts the size of the passage. To be within the restrictions we create a passage for each of the answer options, and score for all answer options against each passage. We refer to this scoring as sum score, defined as follows:\n\nFor each answer options, Ai, we compute a passage Pi and score against each of the answer options Ai. To compute the final score for the answer, we sum up each individual scores. If Q is the question, the score for the answer is defined as the\n\nPr(Q, Ai) = sum_{j=1 to 4} score(Pj, Q, Ai)\n\nwhere score is the classification score given by the BERT Large model. The final answer is chosen based on,",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "A = arg max Pr(Q, Ai)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.5.2 Passage Selection and Weighted Scoring",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the first round, we score each of the answer options using a passage created from the selected knowledge facts from corpus F. For each question, we ignore the passages of the answer options which are in the bottom two. We refer to this as Passage Selection. In the second round, we score for only those passages which we selected after adding the missing knowledge K.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We assume that the correct answer has the highest score in each round. Therefore we multiply the scores obtained after both rounds. We refer to this as Weighted Scoring. We define the combined passage selected scores and weighted scores as follows :\n\nPr(F, Q, Ai) = sum_{j=1 to 4} score(Pj, Q, Ai)\n\nwhere Pj is the passage created from extracted OpenBook knowledge, F. The top two passages were selected based on the scores of Pr(F, Q, Ai).\n\nPr(F UK, Q, Ai) = sum_{k=1 to 4} delta * score(Pk, Q, Ai)\n\nwhere delta = 1 for the top two scores and delta = 0 for the rest. Pk is the passage created using both the facts and missing knowledge. The final weighted score is :\n\n wPr(Q, Ai) = Pr(F, Q, Ai) * Pr(F UK, Q, Ai)\n\nThe answer is chosen based on the top weighted scores as below:\n\nA = arg max wPr(Q, Ai)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4 Experiments",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "4.1 Dataset and Experimental Setup",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The dataset of OpenBookQA contains 4957 questions in the train set and 500 multiple choice questions in validation and test respectively. We train a BERT Large based QA model using the top ten t",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

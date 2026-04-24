@@ -226,43 +226,48 @@ def is_valid_json_output(raw_output):
         return False
 
 
-# ------------------ CALL WITH RETRY ------------------ #
+def is_524_error(output):
+    return "524" in str(output) and "timeout" in str(output).lower()
+
+
 def call_with_retry(system_prompt, user_prompt, image_path):
-    
+
     # ---- 1st attempt ---- #
     raw_output = call_gemma(system_prompt, user_prompt, image_path)
-    print(raw_output)
 
-    # If success → return
     if is_valid_json_output(raw_output):
         return raw_output
 
-    print("⚠️ JSON error or Timeout detected → retrying...")
-
-    time.sleep(2)
+    print(raw_output)
+    if is_524_error(raw_output):
+        print("⏳ 524 timeout → waiting 15s...")
+        time.sleep(15)
+    else:
+        print("⚠️ JSON error → retrying...")
+        time.sleep(2)
 
     # ---- 2nd attempt ---- #
     raw_output = call_gemma(system_prompt, user_prompt, image_path)
-    print(raw_output)
-
     if is_valid_json_output(raw_output):
         return raw_output
+    print(raw_output)
+    
 
-    print("⚠️ Still failing → compressing image...")
+    if is_524_error(raw_output):
+        print("⏳ 524 timeout → waiting 15s...")
+        time.sleep(15)
+    else:
+        print("⚠️ Still failing → compressing image...")
 
-    # ---- 3rd attempt (compressed image) ---- #
+    # ---- 3rd attempt ---- #
     compressed_path = compress_image(image_path)
 
-    time.sleep(2)
-
     raw_output = call_gemma(system_prompt, user_prompt, compressed_path)
-    print(raw_output)
 
     if is_valid_json_output(raw_output):
         return raw_output
-
-    print("❌ Failed after retries (Invalid JSON or timeout)")
-
+    print(raw_output)
+    print("❌ Failed after retries")
     return None
 
 def process_pages(input_folder, output_folder):

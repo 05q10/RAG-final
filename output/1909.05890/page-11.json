@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Applications 34, 3 (2009), 1659-1665.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[18] Ron Long, Hasen Wang, Junqiao Chen, Ou Jin, and Yong Yu. 2011. Towards Effective Event Detection, Tracking and Summarization on Microblog Data. in WAIM Springer, 602-608.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[19] Timothy Liu, Hao Chen, Greg Corrado, and Jeffrey Dean. 2013. Efficient estimation of word representations in vector space. arXiv preprint arXiv1301.3781 (2013).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[20] Jelena Mirkovic, Gregory Prior, and Peter Reber. 2003. Source-end DDOS defense. In Network and Computing Applications, 2003. NCA 2003. Second IEEE International Symposium on, 171-178.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[21] Jelena Mirkovic and Peter Reher. 2004. A taxonomy of DDoS attack and DDoS defense. ACM SIGCOMM Computer Communication Review 34, 2 (2004), 39-51.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[22] S. Olsson, G. Vanquickenborne, A. Granfort, V. Michel, R. Thionin, O. Griel, M. Blondel, P. Brettebielle, R. Weiss, V. Dubourg, J. Vanderplas, A. Passos, D. Cournapeau, M. Bruder, M. Perrot, and E. Ducassey. 2011. Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research 12 (2011), 1197-1223. 2008, 2-20.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[23] Jeffrey Pennington, Richard Socher, and Christopher Manning. 2014. Glove: Global vectors for word representation. In Proceedings of the 31st conference on empirical methods in natural language processing (EMNLP), 1532-1543.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[24] AF Pereira, F. Torraldo, N. Nunes, N. Freitas, and N. Nicholls Barrie. 2017. Hierarchical comparative learned Dirichlet allocation. In Advances in Neural Information Processing Systems, 2009-2017.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[25] Saif Rahimi and A. Sobhani, and Victor Letrenno. 2010. Streamming first story detection with application to twitter. In Human language technologies. The 2010 annual meeting of the north american chapter of the association for computational linguistics. Association for Computational Linguistics, 181-189.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[26] Swati Prusty and Pradeep Puttasomaia. 2010. Building crowd-sourcing detection and tracking in Twitter. In 2010 IEEE/WCAC International Conference on Web Intelligence and Intelligent Agent Technology IEEE, 131-135.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[27] Fabien Ronneberger, Philipp Fischer, and Thomas Broke. 2015. Software Framework for Topic Modelling with Large Corpora. In Proceedings of the IEEE 2010 Workshop on New Challenges for LDA, VERA, and V LDA, Valencia, Spain, 40-50.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[28] Jugan Sankaramanayan, Hasan Sunset, Benjamin E Teitelman, M Liederbauer, Michael, and Jon Sperling. 2009. Twitterstand: news in tweets. In Proceedings of the 17th ACM conference on computer systems dependable enhances in computing information systems, ACM, 45-52.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[29] Ye Wang, S. Jordan, Matthew J Beal, and David M Blei. 2005. Sharing clusters among related groups: Hierarchical Dirichlet processes. In Advances in neural information processing systems 18(1), 1001-1002.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[30] Twitter. 2016. TWITTER USAGE / COMPANY FACTS. https://about.twitter.com/company/",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[31] J. Zhang and Bo-Sung Lee. 2011. Event detection in twitter. ICWSM 11 (2011), 401-408.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[32] Sudeep Bhasin, Zargar, James Joshi, and David Tipper. 2013. A survey of defense mechanisms against distributed denial of service (DDoS) flooding attacks. IEEE Communications Surveys & Tutorials 15, 4 (2013), 2046-2069.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

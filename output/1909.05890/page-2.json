@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "number of services, a service to effectively get and process the user feedback. With the development of Social Networks, especially micro blogs like Twitter, users post many life events in real time which can help with generating a fast response. Another advantage of social networks is that they are widely used. Twitter claims that they had 315 million monthly active users in the second quarter of 2016 [30]. This characteristic will enlarge the scope of detection and is extremely helpful when dealing with cross domain attacks from multiple countries and different languages. The large number of users of social networks will also guarantee the sensitivity of the model. However, because of the large number of users, a huge quantity of tweets will be generated in a short time, making it difficult to manually analyze the tweets, which makes unsupervised or semi-supervised learning necessary.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Twitter data that we collected there are three kinds of tweets. Firstly there are tweets that are actually about a cyberattack. For example, someone tweeted \"Can I sign into my account from Bank of America after unfiltered incident some hours ago\" on September 19, 2012 when the attack on the bank was happening. Secondly there are tweets about some random complaints an entity like \"Death to Bank of America!!! RIP my Hello Kitty Card...\" which also appeared on that day. Lastly there are tweets about other things related to the bank. For example, someone tweeted on Twitter that \"Is Should I get an account with bank of america or wellsfargo?\".",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To find out the scale of impact from an attack, we first must filter out the tweets that are about the attack. Then using the ratio and the number of attack tweets, an estimation of severity can be generated. To solve the problem of detecting the attack tweets from the set of tweets, we constructed a weakly-supervised Natural Language Processing (NLP) based model to process the tweets. More formally, this new is a detection event detection model. We hypothesize that new tweets are attack topics. The hypothesis would hold if and only if this issue is discussed by a layer named The Model. The goal of the model is to detect in time one window of the tweets using The Latest Dirichlet Allocation [4]. Then, in order to get a score for each of the topics, in the topics the current time window is compared with the topics of the previous time window using the symmetric Kullback Leibler Divergence (KL Divergence) [16]. After that, for a score of each tweet in the time window is computing using the distribution of topics for the tweet and the score of the topics. We's looking for tweets on new topics through time. While the experiments shown promising results, precision can be further increased by adding a layer of a supervised classifier trained with attack data at the expense of recall.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Following are the contributions in this paper:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "(1) A dataset of annotated tweets extracted from Twitter during DDoS attacks on a variety organizations from differing domains such as banking (like Bank of America) and technology.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "(2) A weakly-supervised approach to identifying detect likely DDoS service related events on twitter in real-time.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "(3) A score to measure the impact of the DDoS attack based on the frequency of user complaints about the event.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The rest of this paper is organized as follows: In section 2, previous work regarding DDoS attack detection and new event detection will be discussed. In section 3, we describe how the data was collected. We also present the model we create to estimate the impact of DDoS attacks from Twitter feeds. In section 4, the experiments are described and the results are provided. In section 5 we discuss some additional questions. Finally, section 6 concludes our paper and discusses future work.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2 RELATED WORK",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Denial of Service (DoS) attacks are a major threat to Internet security, and detecting them has been a core task of the security community for more than a decade. There exists significant amount of prior work in this domain. [6, 13, 17] all introduced different methodologies for detection. The majority of the existing work and previous ones are that instead of working on the data of the network itself, we use the reactions of users on social networks to identify an intrusion.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "During the last few years, use of social networks, they have been an important platform for real-world event detection in recent years [14]. Dou et al. [12] defined the task of new event detection as \"identifying the first story on topics of interest that strongly constitute monitoring news streams\". Atefeh et al. [1] provided a comprehensive survey of the existing event detection methods and presented a system. We will discuss some of the approaches that are closely related to our work. Weng et al. [31] used a wavelet-user signal-training model to build a signal for individual words in the tweets that was dependent high frequency words that repeated themselves.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The problem of how to detect events in Twitter was addressed in [28] presented an unsupervised new detection method based on naive Bayes classifiers and on-line clustering. Long et al. [18] described an unsupervised method to detect new event given herculean Directional clustering. Piusiewicz et al. [23] used a mixture of experts to collect, cluster and summarize mostly track events. The similarity computed between the tweets using TF-IDF. The Standard Named Entity Recognizer used to identify nouns in the tweets providing additional features while computing the similarity. Petrova et al. [21] detected new events on a large web corpus by applying a modified locality sensitive hashing and clustering documents (tweets) together. Benson et al. [3] created a graphical model that learned a translation for twitter messages, ultimately generating a canonical form of the tweet using a tweet scan [8] to identify the events in a geo specific location. After extracting features based on name, location and time from the tweet, the model used the DB-SCAN to cluster the tweets and Hierarchical Dirichlet Process to model the topics in the tweets. Badjatih et al. [2] applied deep neural networks to detect events. They showed that their model based on such as Convolutional Neural Networks (CNN), Concurrent Neural Networks (LSTM) based and Fast Text outperform standard n-gram and TF-IDF models. Burel et al. [4] created a Dual-CNN that had an additional channel to model the named entities in tweets apart from the pretrained word vectors from GloVe [25] or WordVec [19].",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Thus most event detection methods can be grouped into three main categories of methods i.e. TF-IDF based methods, approaches that model topics in tweets and deep neural network based algorithms. One of the main challenges against applying a neural network model in the network is the requirement of a large annotated corpus",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

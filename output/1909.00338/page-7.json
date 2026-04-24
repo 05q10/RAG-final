@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 3 showing Agreement scores for four categorizations (Percent agreement, Krippendorff's Alpha, and Mutual F-score) across Relevance, Subject, Stance, and Sentiment dimensions."
+    },
+    {
+      "type": "paragraph",
+      "text": "(0.64). The Negative category yields a mutual F-score of 0.42, which is higher than the more frequently annotated categories Neutral (0.23) and Not clear (0.31). We do think that these categories are often confused. After combining the annotations of the two, the stance agreement would be increased to r = 0.43."
+    },
+    {
+      "type": "paragraph",
+      "text": "The rather low agreement over the vaccination categories indicates the difficulty of interpreting stance and sentiment in tweets that discuss the topic of vaccination. We therefore proceed with caution to categorize the data for training and testing our models. The agreed upon tweets will form the basis of our experimental data, as was proposed by Jakubziek, Kovar and Rychly [?], while the other data is added as additional training material to see if the added quantity is beneficial to performance. We will also annotate a sample of the agreed upon tweets, to make sure that these data are reliable in spite of the low agreement rate."
+    },
+    {
+      "type": "heading",
+      "text": "Data categorization",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The labeled data that we composed based on the annotated tweets are displayed in Table 4. We combined the Relevant and Relevant above categories into one category ('Relevant'), as only a small part of the tweets was annotated as Relevant above. We did not make use of the subject annotations, as a sample of the tweets was annotated as Relevant above. We did not make use of the subject annotations, as a small part of the minority of the tweets were relevant rather than a disease only. For the most important categorization, stance, we included all annotated labels. Finally, we combined part of the stance categories to create a new sentiment categories with Positive. Distinguished three types of labeled tweets: 'strict', 'lax' and 'one'. The strictly labeled tweets were labeled by two annotators with the same category by one of the coders. The lax labels were tweets that were only annotated with a certain category by one of the coders. The correctness of these categories were ordered by importance to decide on the lax labels. For instance, in case of the third categorization, Negative was prioritized over Not clear, which in turn was followed by Neutral, Not clear and Irrelevant. If one of the annotators labeled a tweet as Positive and the other as Neutral, the lax label for this tweet is Positive. In table 4, the categories are ordered by preference as imposed on the lax labeling. The 'one' labeling applies to all tweets that were annotated by only one annotator. Note that the total count can differ between labeling categories because due to the lax labeling, the count of tweets for Positive + sentiment + sentiment labeling (Positive + Positive, Positive + Information and Positive + other) do not add up to the count of the Positive in the Polarity label in Table 4."
+    },
+    {
+      "type": "paragraph",
+      "text": "With the 'strict', 'lax' and 'one' labeling, we end up with four variants of data to experiment with, only strict, only strict + lax, only strict + lax + one. The strict data, which are most reliable, is the smallest. By comparing different combinations of training data, we test whether the addition of less reliably labeled data (lax and/or one) boosts performance."
+    },
+    {
+      "type": "paragraph",
+      "text": "The four labelings have an increasing generalizability, where the numbers of examples for the Negative category are stable across each labeling. In the first labeling, those examples are contrasted with any other tweet. It hence comprises a binary classification task. In the second labeling, irrelevant tweets are not considered in a separate category. The Other class here describes all relevant tweets that do not have a concrete negative stance towards vaccination. In the third labeling, this class is split into the stance categories Positive, Neutral and Not clear. In the fourth labeling, the Positive + sentiment (Positive, which is the most frequent polarity class, is further split into 'Positive + frustration', 'Positive + Information' and 'Positive + Other'). Positivity about vaccination combined with a frustration sentiment reflects tweets that convey frustration about the arguments of the people who are negative about vaccination (e.g., \"I just read that a 17 year old girl died of the measles. Because she did not want an inoculation due to strict religions beliefs. -- #ridiculous!\"). The Positive + Information category reflects tweets that provide information in favor of vaccination, or combined with a"
+    }
+  ]
+}

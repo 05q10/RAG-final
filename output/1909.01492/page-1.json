@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Po-Sen Huang‡ Robert Stanforth‡ Johannes Welbl‡ Chris Dyer‡ Dani Yogatama‡ Sven Gowal‡ Krishnamurthy Dvijotham‡ Pushmeet Kohli‡"
+    },
+    {
+      "type": "paragraph",
+      "text": "‡DeepMind ‡University College London"
+    },
+    {
+      "type": "paragraph",
+      "text": "{posenhuang, stanforth, cdyer, dyogatama, sgowal, dvij, pushmeet}@google.com {j.welbl}@cs.ucl.ac.uk"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Neural networks are part of many contemporary NLP systems, yet their empirical successes come at the price of the vulnerability to adversarial attacks. Previous work has used adversarial training and data augmentation to partially mitigate such brittleness, but these are unlikely to find worst-case adversarial examples due to the complexity of the search space arising from discrete text perturbations. In this work, we approach the problem from the opposite direction: to formally verify a system’s robustness against a predefined class of adversarial attacks. We study text classification systems with synonym replacements or character flip perturbations. We propose modeling these input perturbations as a simplex and then using Interval Bound Propagation – a formal model verification method. We model the confidence of the most likelyhood training objective to determine that bounds can be efficiently verified, which would otherwise come with exponential search complexity. The resulting models show only little difference in terms of normal accuracy, but have much improved verified accuracy under perturbations and come with an efficiently computable formal guarantee on worst case adversarial perturbations."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 1: Illustration of verification with the input simplex and Interval Bound Propagation. From the left, input perturbations define the extreme points of a simplex (in red, projected to 2D here) and the statement \"given event\" that is propagated through a model. At each layer, this shape deforms itself, but can be bounded by axis-parallel bounding boxes, which are propagated similarly. Finally, in logits space, we can compute an upper bound on the worst-case specification violation (e.g., prediction changes)."
+    },
+    {
+      "type": "paragraph",
+      "text": "2018; Ettinger et al., 2017) also exposed the vulnerability of neural NLP models, e.g. with small character perturbations (Ebrahimi et al., 2018) or paraphrases (Ribeiro et al., 2018; Iyer et al., 2018). These adversarial attacks highlight an often unintuitive model failure mode and present a challenge to deploying NLP models."
+    },
+    {
+      "type": "paragraph",
+      "text": "Common attempts to mitigate the issue are adversarial training (Ebrahimi et al., 2018) and data augmentation (Belinkov and Bis, 2018; Li et al., 2017), which lead to improved accuracy on adversarial samples. However, this might cause a false sense of security, as there is generally no guarantee that stronger adversaries could not construct counter-defenses to find other successful attacks (Carlini and Wagner, 2017; Zிகளைvsky et al., 2018; Salman et al., 2018). Rather than continuing the race with adversaries, formal verification (Baier and Katoen, 2008; Barrett and Tinelli, 2018; Katz et al., 2017) offers a different approach: it aims at providing provable guarantees to a given model specification."
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Deep models have been shown to be vulnerable when adversarial against adversarial input perturbations (Szegedy et al., 2013; Kurakin et al., 2016). Small, semantic-ally invariant input alterations can lead to drastic changes in predictions, leading to poor performance on adversarially chosen samples. Recent work (Jia and Liang, 2017; Belinkov and Bis, 2018,"
+    },
+    {
+      "type": "paragraph",
+      "text": "‡Work done during an internship at DeepMind. ‡Equal contribution. The source code is available at https://github.com/deepmind/interval-bound-propagation/tree/master/examples/language/"
+    }
+  ]
+}

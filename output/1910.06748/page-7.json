@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 4. Benchmarking results comparing different models (langid.py, CLD2, CLD3, langid, EquiLid, CNN, and Attention CNN) across small, medium, and large datasets, measuring Accuracy, Precision, Recall, F1 score, and Speed."
+    },
+    {
+      "type": "heading",
+      "text": "5.2. Analysis",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first thing that appears from these results is the speed difference between algorithms. CLD3 and langid.py both can process several thousands of messages per second, and CLD2 is an order of magnitude better, but the two neural network software have considerably worse performance, that is even a dozen messages per second. This is the efficiency trade-off of neural-network systems. We mentioned in Section 1 above; to be fair, we should also point out that those two systems are research prototypes and thus may not have been fully optimized."
+    },
+    {
+      "type": "paragraph",
+      "text": "In terms of accuracy and F1 score, langid.py, Landenne, and EquiLid have very similar performances. All three consistently score above 0.90, and each achieves the best accuracy or the best F1 score at some point, only by 0.02. By contrast, CLD2 and CLD3 wake heavier performance; significantly so in the case of CLD3. In all cases, using our small, medium, or large-scale set does not significantly affect the results."
+    },
+    {
+      "type": "paragraph",
+      "text": "All the benchmark systems were tested using the pre-trained models they come with. For comparison purposes, we examined langid.py from scratch using the training and validation portion of our datasets, and ran the tests again. Surprisingly, we found that the results are worse for all metrics compared to using their pre-trained model, and moreover using the medium- and large-scale datasets give significantly worse results than using the small-scale dataset. This was the result of a fact that the corpus langid.py uses was specifically collected and optimized for originaly drastically different domain from ours - it is a miniature dataset of 18,269 tweets in 9 languages. Our corpus, being more drastically different from the original, give increasingly worse performances. This observation may also explain the 10% variation in performance of langid.py reported in the literature and reproduced in Table 1. The fact that the message handling performance of the library is massively constrained when using a corpus different from its use corpus. Based on this initial result, we decided not to retrain the other benchmark systems."
+    },
+    {
+      "type": "paragraph",
+      "text": "The last two lines of Table 4 report the results of our basic CNN and our Attention CNN and their results. It can be seen that both of them outperform the benchmark systems in accuracy, precision, recall and F1 in all experiments. Moreover, the attentive CNN outperforms the basic CNN in every measure; will explore the benefit of the attention mechanism in the next subsection. In terms of processing speed, only the CLD2 system surpasses our bytes, but it does so at the cost of 10% drop in accuracy and F1 score. Looking at the choices of datasets, it can be seen that training with the large-scale dataset leads to a nearly 1% improvement compared to the medium-sized dataset, which also gives a 1% improvement compared to the small-scale dataset. While it is clear that more training data leads to a better system and better results, the small improvement indicates that even our small-scale dataset has sufficient messages to allow the network to train converge."
+    },
+    {
+      "type": "heading",
+      "text": "5.3. Impact of Attention Mechanism",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We can further illustrate the impact of our attention mechanism by displaying the importance factor αi corresponding to each character chi in selected tweets. Table 5 shows a set of tweets that were correctly identified by the attention CNN but misclassified by the regular CNN in three different languages: English, French, and Vietnamese. The color intensity of a letter is proportional to the attention mechanism's normalized weight αi, or on the focus the network puts on that character. In other words, the attention CNN puts more importance on the letters that have the darkest color."
+    },
+    {
+      "type": "paragraph",
+      "text": "The case of Table 5 shows the noise-tolerance that comes from the attention mechanism. It can be seen that the system puts virtually no weight on URL links (e.g. tuserens), τruserens τwuserens, or usernames (e.g. tuserens), and focuses on the words that probably determine our system does not implement any text preprocessing steps; the input tweets are kept as-is. Despite this, the network learned to distinguish between words and non-words, and to focus mainly on the former. In fact, when the network does put attentions on these elements, it is then apparent that it use real words (e.g. \"star\" and \"seed\") in the username of tuserens, \"mother\" and \"none\" in the hashtag of τuserens). This also illustrates how the attention mechanism can pick out"
+    }
+  ]
+}

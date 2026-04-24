@@ -1,0 +1,182 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kunneman et al. Page 15 of 16"
+    },
+    {
+      "type": "heading",
+      "text": "Abbreviations",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "EMM: Europe Media Monitor MMR: Mumps, Measles, Rubella LDA: Latent Dirichlet Allocation ML: Machine learning SVM: Support Vector Machines AUC: Area under the ROC Curve Clf: Classifier NB: Naive Bayes Pr: Precision Re: Recall"
+    },
+    {
+      "type": "heading",
+      "text": "Declarations",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Ethics approval and consent to participate",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not applicable."
+    },
+    {
+      "type": "heading",
+      "text": "Consent for publication",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not applicable."
+    },
+    {
+      "type": "heading",
+      "text": "Availability of data and materials",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "http://cls.ru/\"/kunneman/data.stance.vaccination.zip"
+    },
+    {
+      "type": "heading",
+      "text": "Competing interests",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The authors declare that they have no competing interests."
+    },
+    {
+      "type": "heading",
+      "text": "Funding",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This study has been funded by the Rijksinstituut voor Volksgezondheid en Milieu."
+    },
+    {
+      "type": "heading",
+      "text": "Author's contributions",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "FK set up the annotations procedure, performed the Machine Learning experiments and analysis, annotated tweets in the analysis and did a major part of the writing. ML has done part of the writing in the Introduction and Conclusion sections. AW has decided on the experimentation and analysis. AB has decided on the experimentation and has edited the complete text. LM has set up the annotations procedure, annotated tweets in the analysis and has done a major part of the writing. All authors read and approved the final manuscript."
+    },
+    {
+      "type": "heading",
+      "text": "Acknowledgements",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We thank Erik Tjong Kim Sang for the development and support of the http://twiqe.nl service. We also thank the one who has contributions to annotated walkthroughs."
+    },
+    {
+      "type": "heading",
+      "text": "Author details",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "1 Radboud University, Erasmusplein 1, 6526 HJ Nijmegen, The Netherlands. 2, Dutch National Institute for Public Health and Environment, Antone van Leeuwenhoeklaan 9, 3721 MA, Bilthoven, The Netherlands. 3, Dutch National Institute for Public Health and Environment, Antone van Leeuwenhoeklaan 9, 3721 MA, Bilthoven, The Netherlands."
+    },
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chen, E., Eygenbach, D. Pangentesque in the de age of twitter content analysis of tweets during the 2009 h1n1 outbreak. PLoS one 5(11), 14118 (2010)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "2. Salathé, M., K anadashvili, S. Assessing vaccination sentiments with online social media: implications for infectious disease dynamics and control. PLoS computational biology 7(10), 1002199 (2011)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "3. Du, J., Yao, S., Hong, L., Xu, Y., C. J. et al.: Comparison on machine learning based approaches for sentiment analysis on hv vaccines related tweets. Journal of biomedical semantics 8(1) (2017)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "4. Masey, P.M., Leader, A., Yon-Tom, E., Budde, A., Fisher, K., Klasen, A., Applying: multiple data collection tools to quantify the public's perception of the HPV vaccination or communication on twitter. Journal of medical Internet research 18(2), 318 (2016)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "5. Lanas, H., Smit, D.M., Platzerup, P., Cumming, M., Eckersberger, E., Freidfeld, C.C., Ghinai, I., Jarretts, C., Paulsohn, L., BrowserRouter, J. et al.: Measuring vaccine confidence: analysis of data from a website by a medicine surveillance system used to analyze public concerns about vaccines. The lancet infectious diseases 13(7), 606-613 (2013)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "6. Linge, J.P., Steinbringer, R., Weber, T.P., Tangbarban, R., van der Geest, E., Ol Koudairy, H. Dhiliani, S. Nilanists, I. InterNET surveys for alerting early health of threats. Eurosurveillance 14(13) (2009)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "7. Rotella, A., Velama, J., Gems, M.,  Bovet, G.,  S.  R.  S.  S.  P.  A.  V.  P.  R.  S.  C.  P.  S.  Medry, An ear-sensing system for the detection of (re-) emerging food-and-feed borne hazards. Food Research International 43(5), 1553-1556 (2010)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "8. Becker, B.F.H., Larson, H.J., Bonhoeffer, J., van Mullem, E.M., Kern, J.S., Kourganjian, B.M.C., J.M.: Evaluation of a monitoring, mobilization and response system for vaccine hesitancy. Vaccine 38(2), 156-161 (2017)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "9. Huang, X. M., Smith, C. M., Paul, M. J., Rybhook, D., Quinn, S. C., Drezne, M.: Examining a pattern of influence and vaccination in social media. In: Proceedings of the AAAI Joint Workshop on Health Informatics (WUI), Page 54 (2014)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "10. Aquino, F., Donetzeli, G. de Franco, E. PrintWriter, G., Logapolu, P.I., Carducci, A. The web and the public confidence in vaccination: an analysis of the european situation. Vaccine 35(4), 448-457 (2017)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "11. Wagner, M., Lamos, V. P., Bes, R. The added value of online user-generated content in traditional methods for influenza surveillance. Scientific reports 8(1), 13963 (2018)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "12. Lamos, V., de Boer, T., Cristianini, N. Flu detector-tracking epidemics on twitter. In: Joint European Conference on Machine Learning and Knowledge Discovery in Databases, pp. 599-602 (2010). Springer",
+      "level": 3,
+      "indexing_type": "numeric"
+    }
+  ]
+}

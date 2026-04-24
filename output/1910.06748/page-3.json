@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "quently in most documents, the authors of (Gamalo et al., 2014) created a dictionary-based algorithm they called Quelingua. This algorithm includes ranked dictionaries of the 1,000 most popular words of each language it is trained to recognize. Given a new message, recognized words are given a weight based on their rank in each language, and the identified language is the one with the highest sum of word weights. Quelingua achieves an F1-score of 0.733 on the TWELid Competition corpus (Zubiga et al., 2014), a narrow improvement over a trigram Naive Bayes classifier which achieves an F1-score of 0.727 on the same corpus, but below the best results achieved in the competition.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.2. Neural Network LID",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Neural network models have been applied on many NLP problems in recent years with great success, achieving excellence on performance challenges ranging from text classification (Vo et al., 2018) to sequence labeling (Yang & Zhang, 2018). In LID, the authors of (Jach et al., 2016) built a hierarchical system of two neural network models. The first level is a Convolutional Neural Network (CNN) that converts whole-sentence definitions into a word vector. The second level is a Long-Short-Term Memory (LSTM) network (a type of recurrent neural network (RNN)) that takes in sequences of word vectors outputted by the first level and maps them to language labels. They trained and tested their network on Twitter's Official Twitter70 dataset, and achieved an F-score of 0.912, compared to language.py's performance of 0.879 on the same dataset. They also trained and tested their system on the TWELid Competition corpus and achieved an F1-score of 0.762, above the system of (Gamalo et al., 2014) presented earlier, and above the top system of the TWELid competition, the SVM LID system of (Hurtado et al., 2014) which achieved an F1-score of 0.752.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The authors of (Kocmi & Bojar, 2017) also used a neural network system, but preferred the Gated Recurrent Unit (GRU) architecture to the LSTM, implementing it performed slightly better in their experiments. Their system breaks the text into non-overlapping 200-character segments, and feeds character n-grams (n = 8) into the GRU network to classify each sentence into a probable language. The segment's language is simply the most probable language over all segments, and it's language is the most probable language over all segments. The authors tested their system on short messages, but not tweets; they ran their own corpus of short messages by dividing their data into 200-character segments. On that conversion, they achieve an accuracy of 0.955, while language.py achieves 0.912.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 2. Twitter corpus distribution by language label. The table lists various languages (e.g., EN, JA, ES, AR, KO, TH, FR, TR, RU, IT, DE, PL, NL) and their corresponding percentages (P(%)) and other language groupings (e.g., LV, BG, UR, TA, MR, BN, ET, SL, GU, ZH, CKB, IS, LT) with associated percentages."
+    },
+    {
+      "type": "paragraph",
+      "text": "The authors of (Jurgens et al., 2017) also created a character-level LID system using a GRU architecture, in the form of a three-layer encoder-decoder CNN. They trained and tested their system using their own Twitter dataset, and achieved an F1-score of 0.982, while language.py achieved 0.966 on the same dataset.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To summarize, we present the key results of the papers reviewed in this section in Table 1, along with the results of language.py obtained on the same datasets as benchmarks.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3. Our Twitter Lids Dataset and Language Labeling",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unlike other authors who build Twitter datasets, we chose not to mine tweets from Twitter directly through their API, but instead use tweets that were already been downloaded and archived on the Internet Archive. This has two important benefits: this site makes their content free and available for research purposes, unlike Twitter which comes with restrictions (especially on distribution), and the tweets are backed-up permanently, as opposed to Twitter where tweets may be deleted at any time and become unavailable for future research or replication of paper results. The Internet Archive has made available a set of 1.7 billion tweets collected over the year of 2017 in a 600GB JSON file which includes all wide metadata attributes. Five of these attributes are of particular importance to us. They are tweet.id, tweet.user.id, tweet.user.text, tweet.text, tweet.lang, and tweet.user.lang, correspondingly respectively to the unique tweet ID, the unique user ID, the user network text, the",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "2https://blog.twitter.com/engineering/en_us/a/2015/evaluating-language-identification-performance.html",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://archive.org/details/twitterstream\nhttp://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json.html",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

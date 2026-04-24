@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Marco Tullo, Ribeiro Sameiro, and Carlos Guestering. 2018. Semantically equivalent adversarial rules for debugging NLP models. In Proceedings of the 50th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 856-865. Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Dinghan Shen, Guoyin Wang, Wenlin Wang, Martin Renyang Min, Qiuhang Su, Yuzhe Zhang, Manyuan Li, Ricardo Hernao, and Lawrence Carin. 2018. Baseline models new lore: On a simple word-embedding-based models and associated pooling mechanisms. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 440-450, Melbourne, Australia. Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Richard Socher, Alex Perelygin, Jean Win, Quoc Vuong, Christopher D. Manning, Andrew Ng, and Christopher Potts. 2013. Recursive deep models for semantic compositionality over a sentiment treebank. In Proceedings of the 2013 Conference on Empirical Methods in Natural Language Processing, pages 1631-1642. Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Christian Szegedy, Wojciech Zaremba, Ilya Sutskever, Joan Bruna, Dumitru Erhan, Ian Goodfellow, and Rob Fergus. 2013. Intriguing properties of neural networks. arXiv preprint arXiv:1312.6199.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Dimitris Tipsara, Shibani Santurkar, Logan Estrong, Alexander Turner, and Aleksander Madry. 2019. Robustness may be at odds with accuracy. In International Conference on Learning Representations.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Jonathan Uesato, Brendan O Donoghue, Pushmeet Kohli, and Aron van den Oord. 2018. Adversarial risk and the dangers of evaluating against weak attacks. In ICML, pages 5032-5041.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Eric Wallace, Sh peng, Nikhil Kandpal, Matt Gardner, and Sameer Singh. 2019. Universal trigger sequences for attacking and analyzing NLP. In Empirical Methods in Natural Language Processing (EMNLP).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Chenglong Wang, Rudy Bunel, Krishnamurthy Divjottham, Po-Sen Huang, Edward Grefenstette, and Pushmeet Kohli. 2019. Knowing when to stop: Evaluation and verification of conformity to output-size specifications. In The IEEE Conference on Computer Vision and Pattern Recognition (CVPR).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Shiqi Wang, Kexin Pei, Justin Whiteson, Junfeng Yang, and Suman Jana. 2018. Formal security analysis of neural networks using symbolic intervals. In 27th USENIX Security Symposium (USENIX Security 18), pages 1599-1614, Baltimore, MD. USENIX Association.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Lily Wong, Huan Zhang, Hongge Chen, Zhao Song, Cho-Jui Hsieh, Luca Daniel, Duane Boning, and Derjit Dhillon. 2018. Towards fast computation of certified robustness for Relu networks. In Proceedings of the 35th International Conference on Machine Learning, volume 80 of Proceedings of Machine Learning Research, pages 5276-5285. PMLR.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Eric Wong and Zico Kolter. 2018. Provable defenses against adversarial examples via the convex outer approximation of ReLU networks. In International Conference on Machine Learning, pages 5283-5292.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Xiang Zhang, Junbo Zhao, and Yan Lecun. 2018. Character-level convolutional networks for text classification. In Advances in Neural Information Processing Systems, pages 649-657.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

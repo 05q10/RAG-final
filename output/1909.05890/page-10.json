@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 13: Precision, positive predictive value, of the models with different parameter combinations. α is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The figure shows a line graph plotting precision against the number of tweets labeled as attack tweets for various α values, both with and without decision trees."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 14: Recall, true positive rate, of the models with different parameter combinations. α is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The figure shows a line graph plotting recall against the number of tweets labeled as attack tweets for various α values, both with and without decision trees."
+    }
+  ]
+}

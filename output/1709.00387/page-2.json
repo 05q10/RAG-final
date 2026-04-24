@@ -1,0 +1,90 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "by using a recursive whitening transformation, a weighted dialect i-vector model, and a Siamese Neural Network.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In contrast to the language recognition scenario, where there are different linguistic units across languages, language dialects typically share a common phonetic inventory and written language. Thus, we can potentially use ASR outputs such as phonemes, characters and lexicons. N-gram histograms of phonemes, characters and lexicons can be used as feature vectors directly and, indeed, a lexicon-based n-gram feature vector was provided for the MGB-3 ADI baseline. The linguistic feature space is naturally, completely different to the audio feature space, so a fusion of the results from both feature representations has been previously shown to be beneficial [19, 20, 21, 22, 23]. Moreover, for the linguistic features an advantage is that in many mismatched situations because the transcription itself does not reflect the recording environment, and only contains linguistic information. 2",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In this paper, we describe our work for the MGB-3 ADI challenge. The MIT-QCRI submitted system is a combination of audio and linguistic feature-based systems, and includes multiple approaches to address the challenging mismatched conditions. From the official results, this system achieved the best performance among all participants. The following sections describe our research in greater detail.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2. MGB-3 ARABIC DIALECT IDENTIFICATION",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "For the MGB-3 ADI task, the challenge organizers provided 13,825 utterances (53.6 hours) for the training (TRN) set, 1,524 utterances (10 hours) for a development (DEV) set, and 1,492 utterances (10.1 hours) for a test (TST) set. Each dataset consisted of five Arabic dialects: Egyptian (EGY), Levantine (LEV), Gulf (GLF), North African (NOR), and Modern Standard Arabic (MSA). Detailed statistics of the ADI dataset can be found in [24]. Table 1 shows some facts about the evaluation conditions and data proportions. Note that the development set is relatively small compared to the",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "2 Cor, the word error rate might be higher due to the acoustic mismatch, which could indirectly affect the performance for the linguistic features.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 1. MGB-3 ADI Properties. The table lists the size of the training (TRN), development (DEV), and test (TST) sets in hours, and describes the nature of the data (News Broadcasts) and the recording conditions (carried out at 16kHz and downloaded from a high-quality video server), as well as availability for system development."
+    },
+    {
+      "type": "paragraph",
+      "text": "training set. However, this is matched with the test channel domain. Thus, the development set provides valuable information to adapt or compensate the channel (channel) domain mismatch between the train and test sets.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3. DIALECT IDENTIFICATION TASK & SYSTEM",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The MGB-3 ADI task asks participants to classify speech as one of five dialects, by providing one dialect for each audio file for their submission. Performance is evaluated via three indices: overall accuracy, average precision, and average recall for the five dialects.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.1. Baseline ADI System",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The challenge organizers provided predicted codes and for a baseline ADI system. The features consisted of 400 dimensional i-vector features for each audio file (based on bottle-neck features) as well as hierarchical audio utterances generated from transcription [24]. For baseline dialect identification, a multi-class Support Vector Machine (SVM) was used. The baseline i-vector performance was 57.3%, 60.8%, and 58.0% for accuracy, precision and recall respectively. Lexical features achieved 48.4%, 51.0%, and 49.3%, respectively. While the audio-based features achieved better performance than the lexical features, both systems only obtained approximately 50 accuracy, indicating that this ADI task is difficult, considering that there are only five classes to choose from.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2. Siamese Neural Network-based ADI",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To further distinguish speech from different Arabic dialects, while making speech from the same dialect more similar, we adopted a Siamese neural network architecture [25] based on an i-vector feature space. The Siamese Neural Network has two parallel convolutional networks, G1, that share the same set of weights, W, as shown in Figure 1(a). Let w1 and w2 be a",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Fig. 1. (a) Siamese network for i-vector (b) Architecture of convolutional neural network G1. The figure shows a diagram of the Siamese network with two parallel convolutional networks (G1) processing distance metrics, and a detailed architecture of the convolutional neural network including fully connected layers, max pooling, and a softmax output."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "of adversarial attacks are likewise a compact representation, and the algorithms discussed below operate on them without exhaustive enumeration.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3 Methodology",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We assume a fixed initial vector representation z0 of a given input sentence z (e.g. the concatenation of pretrained word embeddings) and use a neural network model, i.e. a series of differentiable transformations hk:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "zk = hk(zk-1) k = 1, ..., K (1)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where zk is the vector of activations in the k-th layer and the final output zk consists of the logits for each class. Typically each hk will be an affine transformation followed by an activation function (e.g. ReLU or sigmoid). The affine transformation can be a convolution (with the inputs and outputs having an implied 2D structure) of a vector of activations at each point in a sequence; in what follows these activations will be concatenated along the sequence to form a vector zk.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Verification",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verification is the process of examining whether the output of a model satisfies a given specification. Formally, this means establishing whether the following holds true for a given normal model input xo: ∀x ∈ Xin(xo) : zk ∈ ZK ∈ Xin, where Xin contains the constraint on the outputs, and Xino (xo) defines a neighbourhood of xo throughout which the constraint should be satisfied.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In our concrete use case, we consider a specification of robustness against adversarial attacks which are defined by bounded input perturbations (synonym flips up to δ words, or character flips up to δ characters) of the original sentence x. The attack space Xin(xo) is the set of vector representations (embeddings) of all such perturbed sentences. Denoting by ZK the logits of label y, we formulate the output constraint that for all classes y' : yK ≤ yK ≥ y'K. This specification establishes that the prediction of all perturbed sentences z0 ∈ Xin(xo) should correspond to the correct label ytrue. This specification may equivalently be formulated as a set of half-space constraints on the logits: for each class y",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "(ey - eyt)T zK ≤ 0 ∀z0 ∈ Xin(xo) (2)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "For brevity, we will refer both to the original symbol sequence and its corresponding vector representation with the same variable name, distinguishing them by styling.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where ei is a one-hot vector with 1 in the i-th position. In other words, the true class logit should be greater or equal than those for all other classes y, which means the prediction remains constant.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2 Verification as Optimisation",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verifying the specification in Eq. (2) can be done by solving the following constrained optimisation problem to find the input that would most strongly violate it:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "maximize eT zk\n x0 ∈ Xin(xo), X0\n subject to zK = hk(zk-1) k = 1, ..., K (3)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where e is a vector with entries ey = 1, eyt = -1 and 0 everywhere else. If the optimal value of the above optimisation problem is smaller than 0, then the specification in Eq. (2) is satisfied, otherwise a counter-example has been found. In our case, this corresponds to a successful adversarial attack.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.3 Modeling Input Perturbations using Simplices",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the interests of computational feasibility, we will actually attempt to verify the specification on a larger, but more tractable input perturbation space Xin ≳ Xin0. Any data point that is verifiable on this larger input perturbation space is necessarily verifiable with respect to the original specification.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In the domain of image classification, Xin is often modeled as an L–ball, corresponding to input perturbations in which each pixel may be independently varied within a small interval. However, using such bounds is unsuitable for our situation of perturbations consisting of a small number of symbol substitutions. Although we could construct an axis-aligned bounding box Xin, in embedding space that encompasses all of Xin0, it would over-approximate the perturbation space to such an extent that it would contain perturbations where all symbols in the sentence have been substituted simultaneously.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To remedy this, we propose a tighter over-approximation in the form of a 'simplex' in embedding space. We define this for the first case of δ = 1, which approximates X0 ∈ {x0} ∪ {p(m)} : 1 ≤ m ≤ M consists of the representations of all M sentences p(m) derived from x by performing a single synonym (or character) substitution, together with the perturbed sentence x itself. In this case we define Xin to be the convex hull S1 of Xin. Note we",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

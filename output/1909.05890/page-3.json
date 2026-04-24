@@ -1,0 +1,214 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "of tweets. Our corpus of tweets is comparatively small. Hence we build our pipeline by modeling the topics learned from tweets.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The previous work that is most similar to ours was Cordeiro [11]. We both used Latent Dirichlet Allocation (LDA) to get the topics of the document, the difference was they only run LDA on the hash-tag of the tweets while we try to get the topics in the tweets by running it on the whole document.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Latent Dirichlet Allocation [4] was a method to get topics from a corpus of some words, we used the technique to acquire the values of some of the variables in one equation. A variation of it, Hierarchically Supervised Latent Dirichlet Allocation [24] was used in the evaluation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3 APPROACH",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 1 outlines the entire pipeline of the model from preprocessing, tweets to modeling them and finally detecting / ranking further tweets that are related to a DDoS issue and measuring its severity.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Data Collection",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To collect the tweets, we first gathered a list of big DDoS Attacks happened from 2012 to 2014. Then for each attack on the list, we collected all the tweets from one week before the attack to the late of the attack day that contains the name of the entity attacks.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2 Preprocessing",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The following preprocessing procedure were applied to the corpus of tweets:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Remove all the meta-data like time stamp, author and so on.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "These meta-data could provide useful information, but only with the content of the tweet was used for now.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Lowercase all the text",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Use an English stop word list to filter out stop words.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The last two steps are commonly used technique when preprocessing text.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.3 Create LDA Models",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Now we try to find out a quantitative representation of the corpus. To do that, the preprocessed tweets about one attack will be divided into two groups. One is on the attack day and the other is the tweets one week before. The first set will be called D_a and the other one be D_b. This step will create two separate LDA models for D_a and D_b using the GenSim library [27]. The first model will be called M_a and the other one M_b.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Latent Dirichlet Allocation (LDA) is a generative based unsupervised topic modeling model. Figure 2 is its plate notation. The meaning of different parameters M, N, α, β, θ and z is also described there.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We used the LDA algorithm implemented by the GenSim library. One of the most important parameters of the LDA algorithm is the number of topics N in the corpus. To determine that we introduced the following formula:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "N_t = [a x log N_d] (1)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where N_d is the number of tweets in the corpus a is a constant and we used a=10 in our experiments. The logic behind the equation is discussed in section 5.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.4 The attack topics",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Then we want to find out how the new topics are different from the history topics or in other words, how topics in M_a differ from topics in M_b. We define the Symmetric Kullback-Leibler divergence for topic T_j in Model M_a as:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "SKL_j = min_{i– c– n} (DKL(T_j, T_i) + DKL(T_i, T_j)) (2)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Where n is the number of topics in Model M_b, T_i is the i-th topic in Model M_b and DKL(X, Y) is the original Kullback-Leibler Divergence for discrete probability distributions which is defined as :",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "DKL(X, Y) = ∑ (X(i) x ∑ log ’ X(i)/Y(i)) (3)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Where X(i) and Y(i) are the probability of token i in topics X and Y respectively. This is similar to the Jensen-Shannon divergence. So for each topic T_j in Model M_a, its difference to topics in M_b is determined by its most similar topic in M_b.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The topics from the attack day model M_a are marked by their Symmetric Kullback-Leibler divergence to topics from the non-attack day model M_b. An example of selected attack topics is provided in section 4.3.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.5 The attack tweets",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This subsection is about how to find specific tweets that are about a network attack. The tweets are selected based on the relative score S. The score for tweet T_i is defined as:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "S = ∑ P_{i,j} x SKL_j (4)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Where n is the number of topics on the attack day, P_{i,j} is the probability that topic j appears in tweet t_i in the attack day LDA model, and SKL_j is the Symmetric Kullback-Leibler divergence for topic j. The higher the score the more likely it is related to an attack event.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.6 Optional Classifier Layer",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Because annotation data is not modeled, the new model we described can be regarded as a weakly-supervised model to detect new events on twitter in a given time period only. To label tweets as attack events, one assumption must be true, which is that the new event in that time period is a cyber attack. Unfortunately, that is usually not true. Thus, an optional classification layer can be used to prevent false positives.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "By using a decision tree model we want to find out whether the weakly-supervised part of the model can simply be simplified through a classification algorithm like a decision tree can have a good result. Additionally, it is easy to find out the resulting underline a decision tree model so that we will know what the most important features are.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The decision tree classifier is trained on the bag of words of collected tweets and the labels are manually annotated. We limit the minimum samples in each leaf to be no less than 4 so that the tree won’t overfit. Other than that, a standard Classification and Regression Tree (CART) [7] implemented by scikit-learn [22] was used. The classifier was only trained on the training set (tweets",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

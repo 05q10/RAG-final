@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 3: Maximum perturbation space size in the SST and AG News test set using word / character substitution, which is the maximum number of forward passes per sentence to evaluate in the exhaustive verification routine. The table lists perturbation radius delta=1, delta=2, and delta=3 for SST-word, SST-character, and AG-character."
+    },
+    {
+      "type": "paragraph",
+      "text": "observe that even for large perturbation budgets, verifiably trained models are still able to verify a sizable number of samples. Again, although adversarial accuracy flattens for larger perturbation budgets in the word level experiments, oracle verification can further find counterexamples to change the prediction. Note that exhaustive verification becomes intractable with large perturbation sizes."
+    },
+    {
+      "type": "heading",
+      "text": "Computational Cost of Exhaustive Verification.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The perturbation space in NLP problems is discrete and finite, and a valid option to verify the specification is to exhaustively generate predictions for all Z_0 in X_0(X_0), then check if at least one does not match the correct label. Conversely, such an exhaustive (oracle) approach can also identify the strongest possible attack. But the size of X_0 grows exponentially with delta, and exhaustive verification quickly becomes prohibitively expensive."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Table 3, we show the maximum perturbation space size in the SST and AG News test set for different perturbation radii delta. The number grows exponentially as delta increases, to further illustrate this, Figure 4 shows the number of forward passes required to verify a given proportion of the SST test set for an IBP-trained model using exhaustive verification and IBP verification. IBP reaches verification-level proportions comparable to an exhaustive oracle, but requires only two forward passes to verify any sample — one pass for computing the lower bound, and one for the lower bound. Exhaustive verification, on the other hand, requires several orders of magnitude more forward passes, and there is a tail of samples with extremely large exhaustive attack space."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 4: Verified accuracy vs. computation (forward budget) for exhaustive verification oracles on the SST character-level test set, for an IBP-trained model trained with delta=3. Solid lines represent the number of forward passes required to verify a given proportion of the test set using oracle verification. Dashed lines indicate verification levels achievable using IBP verification, which computes at small and constant cost, and thus is orders of magnitude more efficient."
+    },
+    {
+      "type": "paragraph",
+      "text": "words/characters are not necessarily close to those of synonyms/typos in embedding space, the vertices of the simplex could be far apart, and thus cover a large area in representation space. Therefore, when propagating the intervals through the network, the interval bounds become too loose to fail and verify most of the examples if the models are not specifically trained. To test this hypothesis, we took GloVe embeddings trained to respect linguistic constraints; these representations (called counter-fitted embeddings) force synonyms to be close and antonyms to be farther apart using word pairs from the PPDB database (currentState et al., 2013) and WordNet (Miller, 1995). We repeat the word level experiments with these counter-fitted embeddings, Figures 3c and 3d show the experimental results. We observe that IBP verified accuracy is now substantially higher across models, especially for delta = 1, 2, 3. The examples which IBP can verify increase by up to 33.2% when using the counter-fitted embeddings (normal training on delta = 1 stake). Moreover, adversarially and exhaustively verified accuracy are also improved, at the cost of a mild deterioration in nominal test accuracy. The IBP-trained model also further improves both its oracle accuracy and IBP verified accuracy. These results validate our hypothesis that reducing the simplex volume via soft linguistic constraints can provide even tighter bounds for IBP, resulting in larger proportions of verified samples."
+    },
+    {
+      "type": "heading",
+      "text": "4.6 Counter-Fitted Embeddings",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "As shown in Figures 2 and 3a, although IBP can verify arbitrarily networks in theory, the verification bound is very loose except for models trained to be IBP-verifiable. One possible reason is that the potentially large volume of the perturbation simplex. Since representations of substitution"
+    }
+  ]
+}

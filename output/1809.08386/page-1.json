@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "A Byte-sized Approach to Name Entity Recognition",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Emily Sheng\nUSC Information Sciences Institute\nMarina del Rey, CA\newsheng@isi.edu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prem Natarajan\nUSC Information Sciences Institute\nMarina del Rey, CA\npnataraj@isi.edu"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In biomedical literature, it is common for entity boundaries to not align with word boundaries. Therefore, effective identification of entity spans requires approaches capable of considering tokens that are smaller than words. We introduce a novel, subword approach for named entity recognition (NER) that uses byte-pairs encoding (BPE) in combination with convolutional and recurrent neural networks to produce byte-level tags of entities. We present experimental results on several standard biomedical datasets: BioNLP, JNLPBA, and GENE-TAG datasets. We demonstrate competitive performance while bypassing the specialized domain expertise needed to create biomedical tokenization rules."
+    },
+    {
+      "type": "paragraph",
+      "text": "sion to work with input features and output tags at the byte level instead of the character level is because biomedical datasets typically provide byte offsets annotations; however, our methods may also be applied to character-level models. In this paper, we refer to \"subword models\" as models that take as input a sequence of subwords (e.g., bytes) and output a corresponding sequence of subword tags (e.g., one tag per byte). Our focus is the effects of different subword features on identifying named entities in various biomedical NER datasets, which is especially useful for entities that are arguably more naturally annotated at the subword level."
+    },
+    {
+      "type": "heading",
+      "text": "2 Related Work",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "State-of-the-art neural NER techniques are developed in recent years use a combination of neural networks (NN) and Conditional Random Fields (CRFs) to achieve high precision and recall of named entities. These techniques pass word and character embeddings to a bi-directional long short memory (BLSTM) layer, which may be followed by a CRF layer (Ma and Hoyv, 2016; Lample et al., 2016; Chiu and Nichols, 2015). These state-of-the-art techniques have also been successfully applied to biomedical datasets ( Lyu et al., 2017; Gridach, 2017). Although these techniques use \"subword\" features such as character embeddings, these models take as input a sequence of words and output a sequence of word tags, and are thus different from what we refer to as a subword model in this paper. We build upon state-of-the-art neural techniques to enable models that take subword input features and produce corresponding subword output tags."
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "While NER tasks across domains share similar blueprints of ambiguous abbreviations, homonyms, and other entity variations, the domain of biomedical text poses some unique challenges. While, in principle, there is a known set of biomedical entities (e.g., all known proteins), there is a surprising amount of variation for any given entity. For example, PPCA, P4 CEPCase, C4 PEPCase, and Photynthetic PEPcase ALL refer to the same entity. Additionally, certain entities such as proteins and genes can naturally span less than a \"word\" (e.g., pA-HPG, APO12 is separate proteins in pHA-APG12). Most state-of-the-art NER methods tag entities at the \"word\" level, and rely on pre- or post-processing rules to extract subword entities. Our goal is to develop a subword approach that does not rely on ad hoc processing steps."
+    },
+    {
+      "type": "paragraph",
+      "text": "To that end, we introduce a novel subword approach to identifying named entities. Our DER-"
+    },
+    {
+      "type": "paragraph",
+      "text": "1https://github.com/ewsheng/byteNER"
+    },
+    {
+      "type": "paragraph",
+      "text": "Subword models have mostly been developed in the context of multilingual datasets (Gillick et al., 2015), machine translation (Sutskever et al.,"
+    }
+  ]
+}

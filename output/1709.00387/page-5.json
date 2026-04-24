@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 5. i-vector evaluation on DEV set: both TRN and DEV sets were used for training. The table compares Accuracy, Precision, and Recall for i-vector (SVM) and i-vector (CDS) models across Averaged and Interpolated settings for both DEV and TST sets."
+    },
+    {
+      "type": "table",
+      "text": "Table 6. Detailed performance of evaluation submission system: only TRN dataset was used for training. The table compares Accuracy, Precision, and Recall for i-vector (SVM) and i-vector (CDS) systems, including variations with calibration and fusion on DEV and TST sets."
+    },
+    {
+      "type": "table",
+      "text": "Table 7. Performance of MGB-3 ADI systems: TRN and DEV sets used for training. All calibrated with DEV set. The table provides Accuracy, Precision, and Recall for various i-vector configurations (SVM, CDS, calibrated, interpolated, fused) on DEV and TST sets."
+    },
+    {
+      "type": "paragraph",
+      "text": "trained using both the training and development sets as shown in Table 7. We found the best linear fusion weight based on System 1 to prevent over-fitting was 0.7, 0.2 and 0.1 for i-vector, character, and phonetic based scores respectively. We applied the same weights to Systems 2 and 3 for fusion."
+    },
+    {
+      "type": "paragraph",
+      "text": "From Table 6, we see that the Siamese network domain-strata effectiveness on both the development and test sets without using any information of the test domain. The interpolated i-vector dialect model also demonstrates that it reflects test domain information well as shown by Systems 2 and 3 in Table 7. Although we expected that the linguistic features would not affected by the domain mismatch, character and phoneme features show useful contributions for all systems. We believe the reason for the performance degradation of Systems 2 and 3 after fusion on the development data is that the development data as part of their training. Systems 2 and 3 are super-effectively overfit on the development data, which is why we used the fusion rule of System 1. From the excellent fusion performance on the test data for Systems 2 and 3, we believe that the fusion rule from System 1 prevented an over-fitted result."
+    }
+  ]
+}

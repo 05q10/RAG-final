@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 5: SST word-level models with different training objectives (trained at δ=3) using GloVe embeddings against different perturbation budgets in nominal accuracy, adversarial accuracy, exhaustively verified accuracy (Oracle), and IBP verified accuracy. Note that exhaustive verification is not scalable to perturbation budget 6 and beyond. The figure contains four line charts (a, b, c, d) showing Accuracy (%) vs Perturbation Budget for Normal Training, Adversarial Training, Data Augmentation Training, and Verifiable Training (IBP)."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 6: SST word-level models (trained at δ=3) using counter-fitted embeddings against different perturbation budgets in nominal accuracy, adversarial accuracy, exhaustively verified accuracy (Oracle), and IBP verified accuracy. Note that exhaustive verification is not scalable to perturbation budget 6 and beyond. The figure contains four line charts (a, b, c, d) showing Accuracy (%) vs Perturbation Budget for Normal Training, Adversarial Training, Data Augmentation Training, and Verifiable Training (IBP)."
+    }
+  ]
+}

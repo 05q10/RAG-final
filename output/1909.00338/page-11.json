@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 8: Confusion table of the labeled Twitter messages predicted as 'Negative' or another category between the Pattern and the best ML system. It compares the counts of Other and Negative labels predicted by Pattern versus the best ML system."
+    },
+    {
+      "type": "table",
+      "text": "Table 9: Confusion table of the unlabeled Twitter messages predicted as 'Negative' or another category between the Pattern and the best ML system. It compares the counts of Other and Negative labels predicted by Pattern versus the best ML system."
+    },
+    {
+      "type": "paragraph",
+      "text": "To gain insight into the potential of increasing the amount of training data, we apply the best ML system (SYM trained on strict and lax data on the polarity labels) on 10% of the strictly labeled data, starting with a small sample of the data and increasing it to all available data (excluding the test data). The learning curve is presented in Figure 1. It shows an improved performance until the last training data is added, indicating that more training data would likely yield better performance."
+    },
+    {
+      "type": "heading",
+      "text": "Comparison machine learning and rule-based sentiment analysis",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "A confusion table of the predictions of the best of the two rule-based baselines, Pattern, and the best ML system is displayed in Table 8. Only 192 tweets are labeled by both systems as Negative, while the best ML system accounts for almost double this amount and Pattern for three times as much. Comparing the predictions to the gold standard labeling, 99 of the tweets predicted only by the best ML system as Negative are correct (27%), opposed to 51 that are excluded to Pattern (8%). Of the tweets that were classified by both as negative, 83 are correct (39%). Only 13 of the tweets that the approaches have a rather complementary view on tweets with a negative stance."
+    },
+    {
+      "type": "paragraph",
+      "text": "To gain more insight into the behavior of both approaches, we apply them to 15,277 unlabeled tweets. Table 9 presents a confusion table with the number of tweets that were classified as Negative or another category by both approaches. Again, pattern accounts for the majority of negatively labeled tweets, probably due to the overlap is small. Two of the authors validated for a sample of 600 messages whether they actually manifested a negative attitude towards vaccination: 200 messages that were uniquely classified by the best ML system as Negative, 200 messages that were solely labeled as Negative by Pattern and 200 messages that were classified by both systems as Negative. The evaluation showed the same tendency as for the labeled data, but with a higher precision of the best ML system in comparison to Pattern (33.5% versus 21% of the messages correctly predicted) and the highest precision between both systems predicted the negative class (30%)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The complementary view on tweets with a negative stance between the best ML system and rule-based sentiment analysis is interesting, especially from their differing predictions. To make this concrete difference, we present a selection of the messages predicted as Negative by both systems in Table 10. The first three are only predicted by the best ML system as Negative, and not by Pattern, while the fourth until the sixth are examples only seen by Negative by Pattern. The former give reflections (\"um can't be patterned...\", \"kids are dying from it\") or take stance (\"this is a disaster\"), the latter examples display more intensified words and exclamations (\"that's the message!!\", \"this is outrageous!\"), or a dress- gown tensions a professor on the organization. The last three tweets are seen by both systems as Negative. They are characterized by intensified words that linked strongly to a negative stance towards vaccination (\"dangerous\", \"suffering\", \"get lost with your compulsory vaccination\")."
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 10 also features tweets that were predicted as Negative by neither the best ML system nor Pattern, representing the most difficult instances of the task. The first two tweets include markers that explicitly point to a negative stance, such as \"not been proven\" and \"vaccinating is nonsense\". The third tweet manifests a negative stance by means of the sarcastic phrase \"way to go\" (English translation). The use of sarcasm, where typically positive words are used to convey a negative valence, complicates this task of stance"
+    }
+  ]
+}

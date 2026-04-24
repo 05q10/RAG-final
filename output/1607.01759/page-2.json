@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1: Model architecture of FastText for a sentence with N ngram features x1, ..., xN. The features are embedded and averaged to form the hidden variable. The figure shows the flow from input features (x1, x2, ..., xN-1, xN) to a hidden layer, and then to the output."
+    },
+    {
+      "type": "paragraph",
+      "text": "tion is an hidden variable which can be potentially be reused. This architecture is similar to the chow model of Mikolov et al. (2013), where the middle word is replaced by a label. We use the softmax function f to compute the probability distribution over the predefined classes. For a set of N documents, this leads to minimizing the negative log-likelihood over the classes:"
+    },
+    {
+      "type": "paragraph",
+      "text": "$$ \\sum_{n=1}^{N} y_n \\log(f(B A x_n)), $$"
+    },
+    {
+      "type": "paragraph",
+      "text": "where x_n is the normalized bag of features of the n-th document, y_n the label, and A and B the weight matrices. This model is trained asynchronously on multiple CPUs using stochastic gradient descent and on a linearly decaying learning rate."
+    },
+    {
+      "type": "heading",
+      "text": "2.1 Hierarchical softmax",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "When the number of classes is large, computing the linear classifier is computationally expensive. More precisely, the computational complexity is O(kh) where k is the number of classes and h the dimension of the text representation. In order to improve running time, we use a hierarchical softmax (Goodman, 2001) based on the Huffman coding tree (Mikolov et al., 2013). During training, the computational complexity drops to O(h log(k))."
+    },
+    {
+      "type": "paragraph",
+      "text": "The hierarchical softmax is also advantageous at test time when searching for the most likely class. Each node is associated with a probability that is the sum of the probability of the path from the root to that node. If the node is at depth l + 1 with parents n1, ..., nl, its probability is"
+    },
+    {
+      "type": "paragraph",
+      "text": "$$ P(n_{l+1}) = \\prod_{i=1}^{l} P(n_i), $$"
+    },
+    {
+      "type": "paragraph",
+      "text": "This means that the probability of a node is always lower than the one of its parent. Exploring the tree with a depth first search and tracking the maximum probability among the leaves allows us to discard any branch associated with a small probability. In practice, we observe a reduction of the complexity to O(h log(k)) at test time. This approach is further extended to compute the T-top targets at the cost of O(log(T)), using a binary heap."
+    },
+    {
+      "type": "heading",
+      "text": "2.2 N-gram features",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bag of words is invariant to word order but taking explicitly this order into account is often computationally very expensive. Instead, we use a bag of n-grams as additional features to capture some partial information about the local word order. This is very efficient in practice while achieving comparable results to methods that explicitly use the order (Wang and Manning, 2012)."
+    },
+    {
+      "type": "paragraph",
+      "text": "We maintain a fast and memory efficient mapping of the n-grams by using the hashing trick (Weinberger et al., 2009) with the same hashing function as in Mikolov et al. (2011) and 10M bins if we only used bigrams, and 100M otherwise."
+    },
+    {
+      "type": "heading",
+      "text": "3 Experiments",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We evaluate FastText on two different tasks. First, we compare it to existing text classifiers on the problem of sentiment analysis. Then, we evaluate its capacity to scale to large output space on a text prediction dataset. Note that our model could be implemented with the Vowpal Wabbit library,2 but we observe in practice, that our tailored implementation is at least 2.5x faster."
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Sentiment analysis",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Datasets and baselines. We employ the example of 8 datasets and evaluate its advantageous output of Zhang et al. (2015). We report the n-grams and TFIDF baselines from Zhang et al. (2015), as well as the character level convolutional model (char-CNN) of Zhang and LeCun (2015), the character based convolutional recurrent network (char-CRNN) of (Xiao and Cho, 2016) and the very deep convolutional network (VDCNN) of Conneau et al. (2016). We also compare"
+    },
+    {
+      "type": "paragraph",
+      "text": "2Using the options --nn, --nngrams and --log_multi"
+    }
+  ]
+}

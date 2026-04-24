@@ -1,0 +1,92 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "5. CONCLUSION",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this paper, we describe the MIT-QCRI ADI system using both audio and linguistic features for the MGB-3 challenge. We studied several approaches to address dialect variability and domain mismatches between the training and test sets. Without knowledge of the test domain where the system would be applied, i-vector dimensionality reduction using a Siamese network was found to be useful, while an inter-posted i-vector dialect model showed effectiveness with relatively small amounts of test domain information from the development data. On both conditions, fusion of audio and linguistic feature guarantees substantial improvements on dialect identification. As these approaches are not limited to dialect identification, we plan to explore them further on other speaker and language recognition problems in the future."
+    },
+    {
+      "type": "heading",
+      "text": "6. REFERENCES",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "[1] Najim Dehak, Patrick J Kenny, Reda Dehak, Pierre Dumouchel, and Pierre Ouettet, \"End-Front End Factor Analysis for Speaker Verification,\" IEEE Trans. on Audio, Speech, and Lang. Process., vol. 19, no. 4, pp. 788-798, 2011."
+    },
+    {
+      "type": "paragraph",
+      "text": "[2] Fred Richardson, Douglas Reynolds, and Najin Dehak, \"A Unified Deep Neural Network for Speaker and Language Recognition,\" in Interspeech, 2015, pp. 1146-1150."
+    },
+    {
+      "type": "paragraph",
+      "text": "[3] Yun Nei, Nicolas Scheffer, Lucia Ferroni, and Mitchell McLaren, \"A Novel Scheme for Speaker Recognition using a Phonetically-aware Deep Neural Network,\" in IEEE ICASSP, 2014, pp. 1714-1718."
+    },
+    {
+      "type": "paragraph",
+      "text": "[4] David Snyder, Daniel Garcia-Romero, and Daniel Povey, \"Time delay deep neural network web-based universal background models for speaker recognition,\" in IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU), 2016, pp. 92-97."
+    },
+    {
+      "type": "paragraph",
+      "text": "[5] Sumner Khare and Ahmed Ali, \"QCRI-advanced transcription system (QATS) for the Arabic Multi-Dialect Broadcast media recognition: MGB-2 challenge,\" in IEEE Workshop on Spoken Language Technology(SLT), 2016, pp. 292-298."
+    },
+    {
+      "type": "paragraph",
+      "text": "[6] Stephen Dunn, Douglas a. Reynolds, Daniel Garcia-Romero, and Alan Mac करता, \"Unsupervised Clustering Approaches for Domain Adaptation in Speaker Recognition Systems,\" in Proceedings of Odyssey - The Speaker and Language Recognition Workshop, 2014, pp. 265-272."
+    },
+    {
+      "type": "paragraph",
+      "text": "[7] Md Hafizur Rahman, Ahilan Kanagasundaram, David Dean, and Sridha Sridharan, \"Dataset-invariant covariation ance normalization for out-domain PLDA speaker verification,\" in Interspeech, 2015, pp. 1017-1021."
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] Elliot Singer and Douglas A. Reynolds, \"Dominas Mismatch Compensation for Speaker Recognition Using a Library of Whiteners,\" IEEE Signal Processing Letters, vol. 22, no. 11, pp. 2000-2003, 2015."
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] Daniel Garcia-Romero, Xiaohui Zhang, Alan Mcaree, and Daniel Povey, \"Improving Speaker Recognition Performance in the Domain Adaptation Challenge Using Deep Neural Networks,\" in IEEE Spoken Language Technology Workshop (SLT), 2014, pp. 378-383."
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] Daniel Garcia-Romero and Alan Mcaree, \"Supervised domain adaptation for i-Vector based speaker recognition,\" in IEEE ICASSP, 2014, pp. 4047-4051."
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Daniel Garcia-Romero, Alan Mcaree, Stephen Shum, Niko Brunner, and Carlos Vaquero, \"Unsupervised Domain Adaptation for i-Vector Speaker Recognition,\" in Proceedings of Odyssey - The Speaker and Language Recognition Workshop, 2014, pp. 260-264."
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Ondrej Glebmek, Jeff Ma, Pavel Mutejka, Bing Zhang, Oldrich Plchot, Lukas Buyret, and Prysos Matouska, \"Domain adaptation via within-class covariance correction in i-vector based speaker recognition systems,\" in IEEE ICASSP, 2014, pp. 4060-4064."
+    },
+    {
+      "type": "paragraph",
+      "text": "[13] Hagai Aronowitz, \"Inter dataset variability compensation for speaker recognition,\" in IEEE ICASSP, 2014, pp. 4002-4006."
+    },
+    {
+      "type": "paragraph",
+      "text": "[14] Suwon Shon, Seongkyu Mun, وبool Kim, and Hansoke Ko, \"Autocencoder based Domain Adaptation for Speaker Recognition under Insufficient Channel Information,\" in Interspeech, 2017, pp. 1014-1018."
+    },
+    {
+      "type": "paragraph",
+      "text": "[15] Suwon Shon, Seongkyu Mun, and Hansoke Ko, \"Recursive Whitening Transformation for Speaker Recognition on Language Mismatched Condition,\" in Interspeech, 2017, pp. 2690-2693."
+    },
+    {
+      "type": "paragraph",
+      "text": "[16] Suwon Shon and Hansoke Ko, \"KI-ISPL Speaker Recognition Systems for Under Language mismatch conditions for NIST 2016 Speaker Recognition Evaluation,\" ArXiv e-prints arXiv:1702.00956, 2017."
+    },
+    {
+      "type": "paragraph",
+      "text": "[17] Ahilan Kanagasundaram, David Dean, and Sridha Sridharan, \"Improving outro-domain PLDA speaker verification using unsupervised inter-dataset variability compensation approach,\" in IEEE ICASSP, 2015, pp. 4654-4658."
+    },
+    {
+      "type": "paragraph",
+      "text": "[18] Hagai Aronowitz, \"Compensation Inter-Dataset Variability in PLDA Hyper-Parameters for Robust Speaker Recognition,\" in Proceedings of Odyssey - The Speaker Recognition"
+    }
+  ]
+}

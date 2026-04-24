@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kunneman et al.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Page 4 of 16",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Implementation",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We set out to curate a corpus of tweets annotated for their stance towards vaccination, and to employ this corpus to train a machine learning classifier to distinguish tweets with a negative stance towards vaccination from other tweets. In the following, we will describe the stages of data acquisition, from collection to labeling.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Data collection",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We queried Twitter messages that refer to a vaccination-related key term from TwINL [2], a database with Ids of Dutch Twitter messages from January 2012 onwards [23]. In contrast to the open Twitter Search API[3], which only allows one to query tweets posted within the last seven days, TwINL makes it possible to collect a much larger sample of Twitter posts, ranging several years.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We queried TwINL for different key terms that relate to the topic of vaccination in a five-year period, ranging from January 1, 2012 until February 8, 2017. Query terms that we used were the word 'vaccinatie' (Dutch for 'vaccination') and six other terms closely related to vaccination, with and without a hashtag ('#'). Among the six words is 'rijksvaccinatieprogramma', which refers to the vaccination programme in The Netherlands. An overview of all query terms along with the number of tweets that could be collected based on them is displayed in Table 1.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We collected a total of 96,566 tweets from TwINL, which we filtered in a number of ways. First, retweets were removed, as we wanted to focus on unique messages. This led to a removal of 31% of the messages. Second, we filtered out messages that contain a URL. Such messages often share a news headline and include a URL to refer to the complete news message. As a news headline does not reflect the stance of the person who posted the tweet, we decided to apply this filtering step. It is likely that part of the messages with a URL do include a message composed by the sender itself, but this step helps to clean many unwanted messages. Third, we removed messages that include a word related to animals and training ('dier', 'animal', 'bondroom', 'agriculture', and 'teks', 'tick'), as we strictly focus on messages that refer to vaccination that is part of the governmental vaccination program. 27,534 messages were left after this filtering. This is the data set that is used for experimentalization.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Data annotation",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The stance towards vaccination was categorized into 'Negative', 'Neutral', 'Positive' and 'Not clear'. The latter category was essential, as some posts do not convey enough information about the stance of the writer. In addition to the four-valued stance stances we included separate classes grouped under relevance, subject and sentiment as annotation categories. With these additional categorization we aimed to obtain a precise grasp of all possibly relevant tweet characteristics in relation to vaccination, which could help in a machine learning setting. [5]",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[2]https://twinl.surfnl.surf.nl/",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[3]https://developer.twitter.com/en/docs/tweets/search/api-reference",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[4]Although original content of the sender could be added to retweets, this was only manifested in a small part of the retweets in our dataset. It was therefore most effective to remove them.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[5]We give a full overview of the annotated categories, to be exact about the decisions made by the annotators. However, we did not include all annotation categories in our classification experiment. A motivation will be given in the 'Data categorization' section.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 3: Compares the number of correct facts and accuracy for four passages (B) and the number of correct facts for the correct hypothesis (C) using TF-IDF, BERT model trained on STS-B, and BERT model trained on OpenBook data."
+    },
+    {
+      "type": "paragraph",
+      "text": "knowledge facts from the corpus F, as a passage for both training and validation set. We select the model which gives the best score for the validation set. The same model is used to score the validation set and test set with different passages derived from different methods of Abductive IR. The best Abductive IR model, the number of facts from F and K are selected from the best validation scores for the QA task."
+    },
+    {
+      "type": "heading",
+      "text": "4.2 OpenBook Knowledge Extraction",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Question: , they decide the best way to save money is ? (A) to quit eating lunch out (B) to make more phone calls (C) to buy less with monosophy money (D) to have lunch with friends Knowledge extraction trained with STS-B: using less resources usually causes money to be saved a disperser disperses each season occurs once per year Knowledge extraction trained with OpenBookQA: using less resources usually causes money to be saved decreasing something negative has a positive impact on a thing conserving resources has a positive impact on the environment"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 3 shows a comparative study of our three approaches for OpenBook knowledge extraction. We show, the number of correct OpenBook knowledge-extracted for all of the four answer options using the three approaches TF-IDF, BERT model trained on STS-B data and BERT model Trained on OpenBook data. Apart from that, we also show the count of the number of facts present precisely across the correct answer options. It can be seen that the Precision@N for the BERT model trained on OpenBook data is better than the other models as N increases."
+    },
+    {
+      "type": "paragraph",
+      "text": "The above example presents the facts retrieved from BERT model trained on OpenBook which are more relevant than the facts retrieved from BERT model trained on STS-B. Both the models were able to find the most relevant fact, but the other facts for STS-B model introduce more distractors and have lesser relevance. The impact of this is visible from the accuracy scores for the QA task in Table 3 . The best performance of the BERT QA model can be seen to be 66.2% using only OpenBook facts."
+    },
+    {
+      "type": "heading",
+      "text": "4.3 Abductive Information Retrieval",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We evaluate the abductive IR techniques at different levels for number of facts from F and number of missing knowledge K extracted using IR. Figure 2 shows the accuracy against different combinations of F and K , for all four techniques of IR prior to Information gain based Re-ranking. In general, we noticed that the trained models performed poorly compared to the baselines. The Word Symmetric Difference model performs better, indicating abductive IR helps. The poor performance of the trained models can be attributed to the challenge of learning abductive inference."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the above example it can be seen, the pre-ranking factors are relevant to the question but contribute very less considering the knowledge facts retrieved from the corpus F and the correct answer. Figure 3 shows the impact of Information gain based Re-ranking. Removal of redundant data allows the ranking of more relevant information being present in the Top N retrieved missing knowledge K."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "4.1 A Motivating Example",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We provide an example from Table 2 to highlight different evaluation metrics and training methods. Given a sentence, \"you 've seen them a million times .,\" that is predicted correctly (called Nominal Accuracy)3) by a classification model, we want to further examine whether the model is robust against character typos (e.g., up to Ϟlta = 3 typos) in this example. One way is to use some heuristic to search for a valid example with up to 3 typos that can change the prediction the most (called adversarial example). We evaluate the model using this adversarial example and report the performances (called Adversarial Accuracy). However, even if the adversarial example is predicted correctly, one can still ask: is the model truly robust against any typos (up to Ϟlta = 3) to this example? In other words, how to certify that the prediction will not change under any Ϟlta = 3 character typos (called verifiably robust), we could in theory exhaustively search over all possible cases and check whether any of the predictions is changed (called Oracle Accuracy). If we only allow a character to be replaced by another character nearby on the keyboard, already for this short sentence we need to exhaustively search over 2,951 possible perturbations. To avoid this combinatorial search, we can instead model all possible perturbations using the proposed simplex bounds and propagate the bounds through the network in the cost of two forward passes. Following Eq. (3), we can check whether this example can be verified to be robust against all perturbations (called IBP-Verified Accuracy)."
+    },
+    {
+      "type": "paragraph",
+      "text": "There are also a number of ways in which the training procedure can be enhanced to improve the verified robustness of a model against typos to the sentence. The baseline is to train the model with the original/nominal sentence directly (called Normal Training). Another way is to randomly sample typo sentences among the 2,951 possible perturbations and add these sentences to the training data (called Data Augmentation Training). Yet another way is to synthesize, at each training iteration, the adversarial example among the subset of 2,951 possible perturbations that can change the prediction the most; we then use the adversarial example alongside the training example (called Adversarial Training). Finally, as simplex bounds with IBP is efficient to run, we can train a model to be verifiable by minimising"
+    },
+    {
+      "type": "paragraph",
+      "text": "3We use the term \"nominal accuracy\" to indicate the accuracy under various adversarial perturbations is much lower."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eq. (7) (called Verifiable Training)."
+    },
+    {
+      "type": "heading",
+      "text": "4.2 Baselines",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this section we detail our baseline models."
+    },
+    {
+      "type": "heading",
+      "text": "Adversarial Training.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In adversarial training (Madry et al., 2018; Goodfellow et al., 2014), the goal is to optimise the saddle point problem:"
+    },
+    {
+      "type": "paragraph",
+      "text": "min E (x0,y) [ max ε∈Xin(x0) lθ(z0, y) ] (8)"
+    },
+    {
+      "type": "paragraph",
+      "text": "where the inner maximisation problem is to find an adversarial perturbation z0 ∈ Xin(x0) that can maximise the loss. In the inner maximisation problem, we use Hotflip (Ebrahimi et al., 2018) with perturbation budget Ϟlta to find the adversarial example. The outer minimisation problem aims to update model parameters such that the adversarial risk of (8) is minimised. To balance between the adversarial robustness and nominal accuracy, we use an interpolation weight of 0.5 between the original cross-entropy loss and the adversarial risk."
+    },
+    {
+      "type": "heading",
+      "text": "Data Augmentation Training.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the data augmentation setup, we randomly sample a valid perturbation z with perturbation budget Ϟlta from a normal map x, and minimise the cross-entropy loss given the perturbed sample z (denoted as data augmentation loss). We also set the interpolation weight between the data augmentation loss and the original normal cross-entropy loss to 0.5."
+    },
+    {
+      "type": "heading",
+      "text": "Normal Training.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In normal training, we use the likelihood-based training using the normal training input x."
+    },
+    {
+      "type": "heading",
+      "text": "4.3 Setup",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We use a shallow convolutional network with a small number of fully-connected layers for SST and AG News experiments. The detailed model architectures and hyperparameter details are introduced in the supplementary material. Although we use shallow models for ease of verifiable training, our nominal accuracy is on par with previous work such as Socher et al. (2013) (85.4%) and Socher et al. (2013) (84.5%) in SST, and Zizek et al. (2015) (87.18%) in AG News. During training, we set the maximum number of perturbations to Ϟlta = 3, and evaluate performance with the maximum number of perturbations from Ϟlta = 1 to 6 at test time."
+    }
+  ]
+}

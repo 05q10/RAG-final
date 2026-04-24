@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1. Neural network classifier architectures. The figure shows two architectures for Language Identification (LID): (a) a Neural network LID baseline featuring an Embedding Layer, Neural Network, and Softmax layer; (b) an Attentional-based CNN model featuring an Embedding Layer, CNN, Attentional Layer, and Softmax layer."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unlike statistical methods, a typical neural network LID system, as illustrated in Figure 1a, first pass this input through an embedding layer to map each character chi_i in tw to a low-dense vector x_i in R^d, where d denotes the dimension of character embedding. Given an input tweet tw, after passing through the embedding layer, we obtain an embedding matrix: X = [x_1 x_2 ... x_n] in R^{d x n}, (3)"
+    },
+    {
+      "type": "paragraph",
+      "text": "The embedded matrix X is then fed through a neural network architecture, which transforms it into an output vector h = f(X) of length L that represents the likelihood of each language, and which is passed through a Softmax function. This updates equation 1 as: i = argmax_{i=1..L} Softmax(h), (4)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tweets in particular are noisy messages which can contain a mix of multiple languages. To deal with the challenge, this most previous neural network LID systems use deep sequence neural layers, such as an encoder-decoder (Jurgens et al., 2017) or a GRU (Kockni & Bojar, 2017), to extract global representations at a high computational cost. By contrast, we propose to employ a shallow (single-layer) convolutional neural network (CNN) to locally learn region-based features. In addition, we propose to use an attention mechanism to proportionally merge together these local features for an entire tweet tw. We hypothesize that the attention mechanism will effectively weight the most local features of a particular language are the dominant features of the tweet. There are two major advantages of our proposed architecture: first, the use of the CNN, which has the least number of parameters among other neural networks,"
+    },
+    {
+      "type": "paragraph",
+      "text": "simplifies the neural network model and decreases the inference latency; and second, the use of the attention mechanism makes it possible to model the mix of languages while maintaining a competitive performance."
+    },
+    {
+      "type": "heading",
+      "text": "4.1. gnn-regional CNN Model",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To begin, we present a baseline Traditional CNN with an ngram regional constraint as our baseline. CNNs have been widely used in NLP processing (Le Cun et al., 1998) and NLP (Collobert et al., 2011). The convolution operation of a filter with a region size m is parameterized by a weight vector W_enn in R^{n-m x d} and a bias vector b_dnn in R^{n-m}, where d_enn is the dimension of the CNN. The inputs are a sequence of m consecutive input columns in X, represented by a concatenated vector X(i : i + m - 1) in R^{md}. The region-based feature vector c_i is computed as follows: X(i : i + m - 1) = x_i ⊕ ... ⊕ x_{i+m-1}, c_i = g(W_enn ⋅ X(i + m - 1) + b_dnn), (5)"
+    },
+    {
+      "type": "paragraph",
+      "text": "where ⊕ denotes a concatenation operation and g is a nonlinear function. The region filter is slid from the beginning to the end of X to obtain a convolution matrix C: C = [c_1 ..., c_{n-m+1}] in R^{d_dnn x (n-m+1)}, (6)"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first novelty of our CNN is that we add a zero-padding constraint on both sides of X to ensure that the number of columns in C is equal to the number of columns in X. Consequently, each c_i feature vector corresponds to an x_i input vector at the same index position i, and is learned from concatenating the surrounding m-gram embeddings."
+    }
+  ]
+}

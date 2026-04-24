@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "also be a minor attack because only a tiny portion of the people following those banks are complaining about the outage. The value of beta should depend on the provider's own definition of severity.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4.7 Parameter Tuning",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This model has two parameters that need to be determined. One is with which is needed to determine the number of topics parameter N1, and the other is whether to use the optional decision tree filter.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Figures 9 and 10 provide experimental results on the model with different combinations of parameters. We found that the combinations that have the best and worst performance. All of the results are can be found in appendix. On the model was trained on Bank of America tweets and tested on PNC and Wells Fargo tweets like in section 4.5. In the figure, different lines have different values of alpha which range from 0 to 14 and the x axis is the number of tweets that are labeled as attack tweets which have a range of 1 to 100 and the y-axis is the precision or recall of the algorithm and should be a number from 0 to 1.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The results shows the decision tree layer increases precision at the cost of recall. The model's performance differs greatly with different alpha values while there lacks a good way to find the optimal one.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "5 DISCUSSION",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this section, we will discuss two questions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Firstly, we want to briefly discuss how good humans do on this task. What we find out is that humans perform well on most of the tweets, some tweets however have to be challenging with additional information. In this experiment, we asked 18 members of our lab to classify 34 tweets picked in the form of human annotated ones. There are only two tweets which all the in the form of human annotated ones. Other and there are two tweets that got exactly the same number of votes on both sides. Two the tweets are \"if these shoes get sold out before i can purchase them, i'm so bad that i might just tweet bunk! @bankofamerica fix your resell?!\" and \"nothing's for sure, but i bet i are a pce account holder! @ im my online banking business done today: http://t.co/umsv3/yLq\",",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The second question we want to talk about is how to find out the optimal number of topics in each one of the two LDA models. As shown in the parameter tuning section, the number of topics has a significant impact greatly affects the performance of the model. We tried several ways to figure out the number of topics. First we set a number of topics for different corpora. We tried 30 different number of topics on the Bank of America dataset and chose the best one, and then tested it on the other corpora. For the result shows that this method does not perform well on different datasets. We think it is because the number of topics should be a function of the number of documents or number of words in the corpus. Then we tried to let the model itself determine the parameters. There are some LDA variations that can automatically determine the topic inference. In the next section, we introduce the Hierarchical Dirichlet Process (HDP) mixture model, which is a nonparametric Bayesian approach to clustering grouping data and a natural nonparametric generalization of Latent Dirichlet Allocation [29]. However it does not perform very well. Its precision is shown in figure 11 and recall is shown in figure 12. We think the reason for this kind of performance might be that tweets, with the restriction of",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 7: Recall, true positive rate, of the model when the labeling the first x ranked tweets as attack tweet. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. Line graph showing recall increasing as the number of tweets labeled as attack increases."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 8: Detection error rate-off graph when labeling the different number of ranked tweets as attack tweet. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. Line graph showing a decrease in detection error rate as the false positive rate increases."
+    },
+    {
+      "type": "paragraph",
+      "text": "than a threshold. The PNC and Wells Fargo bank have 308, 50K followers as compared by July 2018. According to equation (5) from section 3.6, the severity level K can be computed.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "SeverityLevel = beta * (1 - beta) * 40 / 590 (6)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The score you would have a range from 6.78 * 10-2 to 1.30 * 10-3, depending on the value of beta. This means that it could be a fairly important event because more than six percent of tweets mention ing the banks are talking about the DDoS attack. However it could",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

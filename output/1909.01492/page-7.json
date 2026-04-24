@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 2: SST character-level models with different training objectives (trained at δ=3) against different perturbation budgets in nominal accuracy, adversarial accuracy, exhaustively verified accuracy (Oracle), and IBP verified accuracy. Note that exhaustive verification is not scalable to perturbation budget 4 and beyond. The figure contains four plots: (a) Normal Training, (b) Adversarial Training, (c) Data Augmentation Training, and (d) Verifiable Training (IBP)."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 3: SST word-level models with normal and verifiable training objectives (trained at δ=3) using GloVe and counter-fitted (CF) embeddings against different perturbation budgets in nominal accuracy, adversarial accuracy, exhaustively verified accuracy (Oracle), and IBP verified accuracy. Note that exhaustive verification is not scalable to perturbation budget 6 and beyond. The figure contains four plots: (a) Normal Training (GloVe), (b) Verifiable Training (IBP) (GloVe), (c) Normal Training (CF), and (d) Verifiable Training (IBP) (CF)."
+    },
+    {
+      "type": "heading",
+      "text": "Effectiveness of Simple Bounds with IBP.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rather than sampling individual points from the perturbation space, IBP training covers the full space at once. The resulting models achieve the highest exhaustively verified accuracy at the cost of only moderate deterioration in nominal accuracy in normal training (Table 1). At test time, IBP allows for constant-time verification with arbitrary δ, whereas exhaustive verification requires evaluation over an exponential number of points."
+    },
+    {
+      "type": "paragraph",
+      "text": "SST word-level, (a) across models, there is a larger gap in adversarial accuracy and true robustness (oracle): (b) the difference in oracle robustness between IBP and adversarial training is even larger (73.1% vs. 25.8% and 76.5% vs. 74.6%)."
+    },
+    {
+      "type": "heading",
+      "text": "Perturbation Budget.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Figures 2 and 3, we compare nominal training, adversarial training, data augmentation, and verifiable training models with four metrics under various perturbation budgets on the SST dataset. Overall, as the perturbation budget increases, the adversarial accuracy, oracle accuracy, and IBP-verified accuracy decrease. We can"
+    },
+    {
+      "type": "heading",
+      "text": "Perturbation Space Size.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Table 1, when the perturbation space is larger (SST character-level vs."
+    }
+  ]
+}

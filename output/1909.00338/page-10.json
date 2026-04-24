@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Kunneman et al.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Page 10 of 16",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 5 Machine Learning performance of correctly predicting the label of tweets with a negative stance (Clf = Classifier, NB = Naive Bayes, SVM = Support Vector Machines, AUC = Area under the curve). The table compares Binary Irrelevance filter and Polarity Sentiment for Stric t, Strict + Lax, Strict + One and Strict + Lax + One across different classifiers (NB, SVM) and metrics (F1, AUC)."
+    },
+    {
+      "type": "table",
+      "text": "Table 6 Baseline performance of correctly predicting the label of tweets with a negative stance (for comparison, the best ML system is included); Pr = Precision, Re = Recall, AUC = Area under the curve). The table shows performance metrics for Random (50%), Random (15%), Pattern, Coreset and Best ML system."
+    },
+    {
+      "type": "table",
+      "text": "Table 7 Confusion table of the classification of tweets in the best ML setting (SVM trained on Polarity labeling with strict data appended by lax data). The table provides counts for Irrelevant, Negative, Neutral, Positive, and Not clear across categories: Irrelevant, Negative, Neutral, Positive, and Not clear."
+    },
+    {
+      "type": "paragraph",
+      "text": "learningcurvegeneratingofcombined.png",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 1 Learning curve of the best ML system. The figure is a placeholder for a learning curve plot."
+    },
+    {
+      "type": "paragraph",
+      "text": "The results show a tendency for each of the three manipulations. Regarding the ML algorithm, SVM consistently outperforms Naive Bayes for this task. Furthermore, adding additional training data, albeit late, relieves generally improves performance. Training a model on an available data set (strict + lax + one) leads to an improvement over using only the strict data, while adding only the lax labeled data generally is better than using all data. Adding only the data labeled by one annotator did not lead to a worse performance. With respect to the labeling, the strict-only baseline is generally losing to the best outcomes, although the overall best outcome is yielded by training an SVM on Polarity labeling with strict data appended by lax data, at an area under the curve score of 0.66 [10]. The best reported performance is an F1-score of 0.36 and an AUC of 0.66. In comparison to the baselines (Table 6), these scores are considerably higher. Nevertheless, there is room for improvement. The performance of the best ML system, with F1-scores of 0.18 (50%) and 0.13 (15%), indicates that the minimal performance on this task is rather low. The rule-based sentiment analysis yields better performances, at an F1-score of 0.20 for Pattern and 0.25 for Coreset. To analyse the behavior of the best ML system, we present a confusion table of its classifications in Table 7. The Irrelevant category is most often classified with one of the other categories, while the Positive and Negative categories are the biggest confusions. The classifier is possibly identifying features that denote a stance, but struggles to distinguish positive from negative.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[10]We chose to value the AUC over the F1-score, as the former is more robust in cases of imbalance between test sets",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

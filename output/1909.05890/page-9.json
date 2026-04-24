@@ -1,0 +1,162 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "computes an anomaly score based on the distribution of new topics and their KL divergence to the distribution of historic topics. Then we tested the model on same and different entities to check the model's performance and how well it generalize. Our experiment result showed that the model achieved decent result on finding out tweets related to a DDoS attack even comparable to a supervised model baseline. And it could generalize to different entities within the same domain. Using the attack tweets, we could get an estimation of the impact of the attack with a proposed formula.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "There remain some interesting open questions for future research. For example, it is important to figure out a way to find out the optimal number of topics in the dataset. We would be interested to see how well this model will perform on other kind of event detection task if the optional classifier layer changes accordingly.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "A ADDITIONAL RESULT FOR PARAMETER TUNING",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "Figures 13 and 14 provide the experimental results of the model with different combinations of parameters.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 11: Precision, positive predictive value, of the Hierarchical Dirichlet process model when baseline the first x ranked tweets as attack tweet using all of the tweets collected. The straight line is the result of a supervised LDA model as a baseline. The figure shows a plot of precision versus the number of tweets labeled as attack tweet, ranging from 0 to 1200 on the x-axis and 0.0 to 0.8 on the y-axis."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 12: Recall, true positive rate, of the Hierarchical Dirichlet process model when baseline the first x ranked tweets as attack tweet using all of the tweets collected. The figure shows a plot of recall versus the number of tweets labeled as attack tweet, ranging from 0 to 1200 on the x-axis and 0.0 to 1.0 on the y-axis."
+    },
+    {
+      "type": "paragraph",
+      "text": "140 characters, have very different properties than usual documents like news or articles. The last method that was proposed in this paper. An equals 10 is what we chose and this did a good job on the experiments. But it is only an empirical result.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "6 CONCLUSION",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this paper, we proposed a novel weakly-supervised model with optional supervised classifier layer to determine the impact of a Denial-of-Service attack in real time using twitter. The approach",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "REFERENCES",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "[1] Farzadbeh et al. and Ward Khilash. 2012. A survey of techniques for event detection in twitter. Computational Intelligence 31, (1), 152-194.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[2] Pusken Badjatiya, Shashanka Gupta, Manisha Gupta, and Vandana Varma. 2017. Deep learning for hate speech detection in Hindi tweets. In Proceedings of the International Conference on World Wide Web Computational Intelligence. World Wide Web Conference Steering Committee, 799-7//9.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[3] Edward Bruce, Aaron Hopcroft, and Benjamin Keefe. 2011. Event discovery in social media feeds. In Proceedings of the 4th Annual Meeting of the Association for Computational Linguistics, Volume 1: Companion Volume. Association for Computational Linguistics, 389-398.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[4] David Moore, Arthur Ng, and Yi Zhang. 2003. Latent Dirichlet allocation. Journal of machine learning Research 3, (Jan 2003), 993-1022.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[5] Kirk Bradley, Steven Cherrington, Nisha Buklewicz, Puskanah Bumerbake, and Minaal a Roman. 1998. Network discovery and event detection using an anomaly monitoring process. IEEE Netw 12, (1), 59-60.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[6] Rodrigo Brito, Edmilson Alves, and André Loureiro. 2010. Lightweight DDoS flooding attack detection using NoSOP/NoSOP. In International Computer Networks (ICN 2010), IEEE Conference on, 14-18.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[7] Leo Breiman, Jerome H Friedman, Richard A Olshen, and Charles J Stone. 1984. Classification and regression trees. 199. Chapman Hall, New York (1984).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] George H Moore, Hiltun M. Fernandez, and Samuel S. Moore. 2017. On semantics and deep learning for event detection in real time citations. (2017).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] Jason Capelna, Zheng Liu, Edward liao, Xin Ma, and other contributors. An event discovery engine for topic-based event detection. Pattern Recognition Letters 107, 2018.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] Glen Carl, George Kezlas, Richard R Brooks, and Suresh R. Dasai. 2011. On service-attack detection- IEEE internet computing 10, 1, 2011.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Mátos-Cordero. 2012. Twitter event detection: combining wavelet analysis and topic inference. In Doctoral symposium in informatics conference on emerging informatics, 11-18.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Wenceslau own, W. Yang, K. Peng, Zhang Binhong, and Z. Xu. 2013. Event detection in social media via nmf. In IEEE WorkShop on International Workshop on Text Analytics-Text Discovery Analysis Driven by Social Media, Cent. 901-910.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[13] Van der Hoeven, J. J. Van der Hoeven, and R. G. K. van der Hoeven. 2003. Statistical approaches to DDoS attack detection and response. In DARPA Information Infrastructure Vulnerability and Exposure Conference, 2003 Proceedings, Vol. 1. IEEE, 301-314.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[14] Anindita Goswami and Ayant Kun Arora. 2016. A survey of event detection techniques in social media. In Social Network Analysis and Mining, Springer New York, 2016, 107. pp. 1075-1097 (10.1007/978-3-319-41174-6_10).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[15] John M. Ward, and Jason G. Moore. 2009. The role of social media in methods. International Journal of Recent Trends in Engineering ACEEE (Association of Computer Electronics and Electrical Engineering Professionals), 2009.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[16] Solomon Kullback. 1997. Information theory and statistics. Courier Corporation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[17] Keunsoo Lee, Juhyun Kim, Ki Hoon Kwon, Seungyou Hoon, and Sehun Rin. 2008. DDoS attack detection method using cluster analysis. Expert Systems With",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

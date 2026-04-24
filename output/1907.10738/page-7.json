@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 4: Test Set Comparison of Different Components. The table compares accuracy percentages across various solvers including Guess All, Plausible Answer Detector, Odd-one-out Solver, Question Match, Reading Strategies, Model-BERT-Large (SOTA), Only Question (No Kb), Model-BERT-Large (Our) with variations like TF-IDF, Trained KE, Weighted Scoring, Passage Selection, and both, as well as Oracle and gold benchmarks."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 2: Accuracy vs Number of Facts from F - number of facts from K, without Information Gain based Re-ranking for 3 abductive IR models and Worden Union model. The plot shows Accuracy on the y-axis and number of facts on the x-axis for Seq2Seq, BOW, Symmetric, and Union models."
+    },
+    {
+      "type": "paragraph",
+      "text": "each stage."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 3: Accuracy vs Number of Facts from F - number of facts from K, with Information Gain based Re-ranking for 3 abductive IR models and Worden Union model. The plot shows Accuracy on the y-axis and number of facts on the x-axis for Seq2Seq, BOW, Symmetric, and Union models."
+    },
+    {
+      "type": "paragraph",
+      "text": "Question: What eat plants? (A) leopards (B) eagles (C) owls (D) robin\nAppropriate extracted Fact from F :\nsome birds eat plants\nWrong Extracted Fact from F :\na salamander eats insects\nWrong Retrieved Missing Knowledge:\nLeopard geckos eat mostly insects"
+    },
+    {
+      "type": "paragraph",
+      "text": "For the example shown above, the wrong answer leopards had very low score with only the facts extracted from knowledge corpus F. But introduction of missing knowledge from the wrong fact from F boosts its scores, leading to wrong prediction. Passage selection helps in removal of such questions and Weighted Scoring gives preference to those answer options whose scores are relatively high before and after inclusion of missing knowledge."
+    },
+    {
+      "type": "heading",
+      "text": "4.4 Question Answering",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 4 shows the incremental improvement on the baselines after inclusion of carefully selected knowledge."
+    },
+    {
+      "type": "paragraph",
+      "text": "Passage Selection and Weighted Scoring are used to overcome the challenge of boosted prediction scores due to cascading effects of errors in"
+    },
+    {
+      "type": "paragraph",
+      "text": "1 No Passage Selection and Weighted Scoring."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Particularly:\n2p + (n - m + 1) = n\np = (m - 1) / 2 (7)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where p is the number of zero-padding columns. Finally, in a normal CNN, a row-wise max-pooling function is applied on C to extract the d_cnn most salient features, as shown in Equation 8. However, one weakness of this approach is that it extracts the most salient features out of sequence.\nh = f_CNN(X) (8)\n= h_cnn\n= pooling_max(C) ∈ R^{d_cnn}",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4.2. Attention Mechanism",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Instead of the pooling function of Equation 8, a second important innovation of our CNN model is to use an attention mechanism to model the interaction between region-based features from the beginning to the end of an input. Figure 1h illustrates how the proposed model given a sequence of contextual features C = {c_1, c_2, ..., c_n} as computed in Equation 6, we pass it through a fully-connected hidden layer to learn a sequence of regional hidden vectors H = {h_1, h_2, ..., h_n} ∈ R^{d_hid} using Equation:\nh_i = g_2(W_{hid} c_i + b_{hid}) ∈ R^{d_{hid}}, (9)\nwhere g_2 is a non-linear activation function, W_{hid} and b_{hid} denote model parameters, and d_{hid} is the dimension of the hidden layer. We followed Yang et al. (Yang et al., 2016) in employing a regional context vector u ∈ R^{d_{hid}} to measure the importance of each window-based hidden vector. The regional importance factors are computed by:\nt = H x u ∈ R^n. (10)\nThe importance factors are then fed to a Softmax layer to obtain the normalized weight:\nα_i = t_i / ∑ t_i, (11)\nThe final representation of a given input is computed by a weighted sum of its regional feature vectors:\nh = ∑ α_i c_i, (12)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "pare sns the literature in the system. Since our work is in a neural-network LID, we selected two neural network systems from the literature, specifically the encoder-decoder EquidL^7 system of (Jurgens et al., 2017) and the GRU neural network LandneiL^8 (Kocmi & Landnei, 2017). Finally, we introduce a baseline based on the LID literature by implementing one of the Naïve Bayes LID software used by Google in their Chrome web browser (Lui & Baldwin, 2014; Jauhiainen et al., 2018; Bergstra et al., 2012) and some systems used as a comparison system in the LID literature (Baldwin et al., 2012; Kocmi & Bojar, 2017). We obtain publicly available implementations of each of these systems, and test them against our three baselines. In Table 4, we report each algorithm's accuracy and F1 score, the two metrics usually reported in the LID literature. We also included precision and recall values, which are typically not used for computing F1 score. And finally we included the spend in number of messages handled per second. Per metric this is not often discussed in the LID literature, but is of particular importance when dealing with a massive dataset such as ours or a massive streaming source such as Twitter.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We compare these benchmarks to our two systems: the improved CNN as described in Section 4.1 and our proposed CNN model with an attention mechanism of Section 4.2. These are labelled CNN and Attention CNN in Table 4. In both models, we filter out characters that appear less than 5 times and apply a dropout approach with a dropout rate of 0.05. ADAM optimization algorithm and early stopping techniques are employed during training. The full list of parameters and settings is given in Table 3. It is worth noting that we randomly select this configuration without analyzing too much.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 3. Parameter settings containing parameters like g, g2, d_cnn, m, p, d_hid, lr, decay_rate, max_epochs, patience, and clip_rate for 'our CNN' and 'our att CNN'."
+    },
+    {
+      "type": "heading",
+      "text": "5. Experimental Results",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "5.1. Benchmarks",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "For the benchmarks, we selected five systems. We picked first the langid.py^6 library which is frequently used to com-",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "6https://github.com/saffsd/langid.py\n7https://github.com/davidjurgens/equidl\n8https://github.com/tomkocmi/LandneiNN\n9https://github.com/CLD2Owners/cld2\n10https://github.com/google/cld3",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

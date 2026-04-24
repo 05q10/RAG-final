@@ -1,0 +1,54 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Careful Selection of Knowledge to solve Open Book Question Answering",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pratay Banerjee* and Kuntal Kumar Pal* and Arindam Mitra* and Chitta Baral\nDepartment of Computer Science, Arizona State University\nbanerj6, kkpal, amitra7, chitta@asu.edu"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Open book question answering is a type of natural language based QA (NLQA) where questions are expected to be answered with respect to a given set of open book facts, and common knowledge about a topic. Recently a challenge involving such QA, OpenBookQA, has been proposed. Unlike most other NLQA tasks that focus on linguistic deeper reasoning involving linguistic understanding as well as reasoning with common knowledge. In this paper we address QA with respect to the OpenBookQA dataset and combine state of the art pre-trained language models with adaptive information retrieval (IR), information gain based re-ranking, passage selection and weighted scoring to achieve 72.0% accuracy, an 11.6% improvement over the current state of the art."
+    },
+    {
+      "type": "paragraph",
+      "text": "understanding of the materials and its application to new situations (Jenkins, 1995; Landsberger, 1996).” In Mihaylov et al. (2018), they propose the OpenBookQA dataset mimicking this setting."
+    },
+    {
+      "type": "paragraph",
+      "text": "Question: A tool used to identify the percent chance of a trait being passed down has how many squares ? (A) Two squares (B) Four squares (C) Six squares (D) Eight squares\nExtracted from OpenBook:\na punnett square is used to identify the percent chance of a trait being passed down from a parent to its offspring.\nRetrieved Missing Knowledge:\nTwo squares is four.\nThe Punnett square is made up of 4 squares and 2 of them are blue and 2 of them are brown, this means you have a 50% chance of having blue or brown eyes."
+    },
+    {
+      "type": "figure",
+      "text": "Table 1: An example of distracting retrieved knowledge."
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Natural language based question answering (NLQA) not only involves linguistic understanding, but often involves reasoning with various types of kinds of knowledge. In recent years, many NLQA datasets and challenges have been proposed, for example, SQuAD (Rajpurkar et al., 2016), TriviaQA ( Joshi et al., 2017) and MultiRC (Khashabi et al., 2018), and each of them have their own focus, sometimes by design and other times by virtue of the development methodology. Many of these datasets and challenges try to mimic human question answering settings. One such setting is open book question answering where humans are asked to answer questions in a set up, where they can refer to books or other materials related to their questions. In such a setting, the focus is not on memorization but, as mentioned in Mihaylov et al. (2018), on “deeper"
+    },
+    {
+      "type": "paragraph",
+      "text": "The OpenBookQA dataset has a collection of questions and four answer choices for each question. The comet dates with 1326 facts representing an open book. It is expected that answering each question requires at least one of these facts. In addition it requires common knowledge. To obtain relevant common knowledge we use an IR system (Clark et al., 2016) front end to set of a knowledge rich sentences. Compared to reading comprehension based QA (RCQA) setup where the answers to a question is usually found in the given first paragraph, in the OpenBookQA setup the open book is much larger (than the usual paragraph) and is not complete as additional common knowledge may be required. This leads to multiple challenges. First, finding the relevant facts in an open book (which is much bigger than"
+    },
+    {
+      "type": "paragraph",
+      "text": "* These authors contributed equally to this work. Github."
+    }
+  ]
+}

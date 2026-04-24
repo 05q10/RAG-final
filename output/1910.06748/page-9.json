@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bergsma, S., McNamee, P., Bagdouri, M., Fink, C., and Wilson, T. Language identification for creating language-specific twitter collections. In Proceedings of the second workshop on language in social media, pp. 65-74, Association for Computational Linguistics, 2012."
+    },
+    {
+      "type": "paragraph",
+      "text": "Blodgett, S. L., Wei, J., and O'Connor, B. A dataset and classifier for recognizing so social media english. In Proceedings of the 3rd Workshop on noisy User-generated Text, pp. 56-61, 2017."
+    },
+    {
+      "type": "paragraph",
+      "text": "Carter, S., Weekwong, W., and Tsagkas, M. Cribology language identification: Overcoming the limitations of short, unedited and idiomatic text. Language Resources and Evaluation, 47(1):195-215, 2013."
+    },
+    {
+      "type": "paragraph",
+      "text": "Collobrot, R., Weston, J., Bottou, L., Karlen, M., Kavukoglu, K., and Kuska, P. Natural language processing (almost) from scratch. JMLR, 2017."
+    },
+    {
+      "type": "paragraph",
+      "text": "Gamello, P., Garcia, M., Gimenez, M., and Santos, S. J. A corpus Comparing ranking-based and naive bayes approaches to language detection on tweets. In TweetLID@ SEPLN, pp. 12-16, 2014."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hurtado, L. F., Pla, F., Gimenez, M., and Arnal, S. E. Elirf-up en tweetid: identificación del idioma en the twitter. In TweetLID@ SEPLN, pp. 35-38, 2014."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jaech, A., Mulcare, G., Hathi, S., Ostendorf, M., and Smith, N. A. Hierarchical character-word model-s els for language identification. arXiv preprint arXiv:1608.0030, 2016."
+    },
+    {
+      "type": "paragraph",
+      "text": "Juahainen, T., Lui, M., Zampieri, M., Baldwin, T., and Lindén, K. Automatic language identification in the text: A survey. arXiv preprint arXiv:1804.08186, 2018."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jurgens, D., Tsvetkov, Y., and Jurafsky, D. Incorporating dialectal variability for socially equitable language identification. In Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), volume 2, pp. 51-57, 2017."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kocmi, T. and Bojar, O. Landinenh: Multilingual language identification on character word, arXiv preprint arXiv:1701.03338, 2017."
+    },
+    {
+      "type": "paragraph",
+      "text": "LeCun, Y., Bottou, L., Bengio, Y., and Haffner, P. Gradient-based learning applied to document recognition. Proceedings of the IEEE, pp. 2278-2324, 1998."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lui, M. and Baldwin, T. langid. py: An off-the-shelf language identification tool. In Proceedings of the ACL 2012 system demonstrations, pp. 25-30. Association for Computational Linguistics, 2012."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lui, M. and Baldwin, T. Accurate language identification of twitter messages. In Proceedings of the 5th workshop on language analysis for social media (LASM), pp. 17-25, 2014."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tromp, E. and Pechenizky, M. Graph-based n-gram language identification on short texts. In Proc. 20th Machine Learning Conference of Belgium and The Netherlands, pp. 27-34, 2011."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vo, D-T., Zhang, Y., and Zhu, X. Shallow network with rich features for text classification. In Proceedings of CICLing, 2008."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yang, J. and Zhang, Y. Ncrfft+: An open-source neural sequence labeling toolkit. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, 2018. URL https://arxiv.org/pdf/1806.05626.pdf."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yang, Z., Yang, D., Dyer, C., He, X., Smola, A., and Hovy, E. Hierarchical attention networks for document classification. In Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pp. 1480-1489. Association for Computational Linguistics, 2016. doi: 10.18863/v1/N16-1174. URL http://acclw.org/anthology/N16-1174."
+    },
+    {
+      "type": "paragraph",
+      "text": "Zubiga, A., San Vicente, I., Gamello, P., Campos, J. R. P., Loinaz, I. A., Aranberri, N., Ezeiza, A., and Fresno-Fernández, V. Overview of tweetlid: Tweet language identification at sepln 2014. In TweetLID@ SEPLN, pp. 1-11, 2014."
+    }
+  ]
+}

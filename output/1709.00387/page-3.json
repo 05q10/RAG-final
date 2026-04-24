@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Fig. 2. Flowchart of recursive whitening transformation. The image contains two graphs showing Performance on DEV dataset and Performance on TST dataset, depicting Overall Accuracy (%) versus gamma."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 2. Overall accuracy on DEV and TST sets by gamma: We found that the DEV set shows the best performance at gamma = 0.91, while the TST set shows the best result at gamma=0.83. For our experiments, we used gamma=0.91."
+    },
+    {
+      "type": "paragraph",
+      "text": "pair of i-vectors for which we wish to compute a distance. Let Y be the label for the pair, where Y = 1 if the i-vectors w1 and w2 belong to same dialect, and Y = -1 otherwise. To optimize the network, we use a Euclidean distance loss function between the label and the cosine distance, Du, where"
+    },
+    {
+      "type": "paragraph",
+      "text": "L(w1, w2, Y) = ||Y - Du(w1, w2)||^2"
+    },
+    {
+      "type": "paragraph",
+      "text": "For training, i-vector pairs and their corresponding labels can be processed by combinations of i-vectors from the training dataset. The trained convolutional network Gth transforms an i-vector u to a low-dimensional subspace that is more robust for distinguishing dialects. A detailed illustration of the convolutional network Gth is shown in Figure 1(b). The final transformed i-vector, Gth(u), is a 200-dimensional vector. No nonlinear activation function was used on the fully connected layer. A cosine distance is used for scoring."
+    },
+    {
+      "type": "heading",
+      "text": "3.3. i-vector Post-Processing",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this section we describe the domain adaptation techniques we investigate using the development set to help us adapt our models to the test set."
+    },
+    {
+      "type": "heading",
+      "text": "3.3.1. Interpolated i-vector Dialect Model",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Although the baseline system used an SVM classifier, Cosine Distance Scoring (CDS) is a fast, simple and effective method to measure the similarity between an enrolled i-vector dialect model, and a test utterance i-vector. Under CDS, ZT-norm or S-Norm can be also applied for score normalization [26]. Dialect enrollment can be obtained by means of i-vectors for each dialect, and is called the i-vector dialect model: w = (1/na) sum_{i=1 to na} w_i, where na is the number of"
+    },
+    {
+      "type": "paragraph",
+      "text": "utterances for each dialect d. Since we have two datasets for dialect enrollment, w_TRN for the training, and w_DEV for the development set, we use an interpolation approach with parameter gamma: gamma, where"
+    },
+    {
+      "type": "paragraph",
+      "text": "w_int = (1 - gamma)w_TRN + gamma*w_DEV"
+    },
+    {
+      "type": "paragraph",
+      "text": "We observed that the mismatched training set is useful when combined with matched development set. Figure 2 shows the performance evaluation by parameter gamma on the same experimental conditions of Section 2 and 4. This approach can be thought of as exactly the same as score fusion for different system. However, score fusion is usually performed at the system score level, while this approach uses a combination of knowledge of in-domain and of out-of-domain i-vectors with a gamma weight on a single system."
+    },
+    {
+      "type": "heading",
+      "text": "3.3.2. Recursive Whitening Transformation",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "For i-vector-based speaker and language recognition approaches, a whitening transformation and length normalization is considered essential [27]. Since length normalization is inherently a nonlinear, non-whitening operation, recently, a recursive whitening transformation has been proposed to reduce residuals whitening components in the i-vector space, as illustrated in Figure 3 [15]. In this approach, the subset that best describes the test data is used at each iteration to calculate the whitening transformation. In our ADI experiments, we applied 1 to 3 levels of recursive whitening transformation using the training and the development data."
+    },
+    {
+      "type": "heading",
+      "text": "3.4. Phoneme Features",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phoneme feature extraction consists of extracting the phone sequence, and phone duration statistics using four different speech recognizers: Czech, Hungarian, and Russian using narrowband model, and English using a broadband model [28]. We evaluated the four systems using a Support Vector Machine (SVM). The hyper-parameters for the SVM are distance from the hyperplane (C is 0.01), and penalty L2. We used the training data for training the SVM and the development data for testing. Table 2 shows the results for the four phoneme recognizers. The Hungarian phoneme recognition obtained the best results, so we used it for the final system combination."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "utterance in the dialogue and outputs the corresponding utterance representation. A dialog encoder processes the utterances representation to give a compact vector representation for the dialog which is used to predict the topic of the dialog. Utterance Encoder: Each utterance in the dialog is processed sequentially using single layer Bilinear Direct Long Short Term Memory (BILSTM) (Dyer et al., 2015), network and self-attention mechanism (Waswani et al., 2017) to get the utterance vector. In particular, given an utterance where each token is represented by a vector (v1, v2, ... vK), the final state is computed to be a vector vk = EwK, j i = 1, 2, ... L using time-distributed embeddings (matrix E).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Utterance representation (sg = a(H1)1) is the weighted sum of the forward and backward direction concatenated hidden states at each step of the BILSTM (H(1) = (h1, ..., hL)F, H(1) = (h1, ..., hL)B), where the weights of the combination (a = softmax(h2)) are determined using self-attention mechanism proposed by Waswani et al. (2017) by measuring similarity between the concatenated hidden state done (h2) = W(h2) + b2 and h1(2) = tanh(W(h1) + b1) at each step in the utterance sequence. Self-attentions computes the similarity of a token in the context of an utterance and thus, boosts the contribution of some keywords to the classifier. It also mitigates the need for a sequence length reduction of the number of parameters, reducing the confusion of the classifier by not trying to assign equal strength individual utterances and reducing the dependence on having all utterances (full text context) for an accurate prediction. A simple LSTM based model (HN) and HN-ATT pattern were more than the usual model using self attention (§5), indicating the crucial role played by self-attention mechanism.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Dialog Encoder: Utterance embeddings (representations) are sequentially encoded by a second single layer BILSTM to get the dialog representation (h2) = Bk : h1(2) = BILSTM(sg) : k = 1, 2, ..., N). Bidirectional concatenated hidden state corresponding to the last utterance (i.e. last step of BiLSTM) is used for making a prediction via a linear layer followed by softmax activation (p(T|D) = softmax(hD) where hD = Wfh2).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 1: Corpus statistics for both versions of SWBD showing counts of dialogues, botnets, and average utterances for Train and Test sets."
+    },
+    {
+      "type": "heading",
+      "text": "4 Experimental Setup",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "As in previous work (§2), we use Switchboard (SWBD) (Godfrey et al., 1992) corpus for training our model. SWBD is a corpus of human-human conversations, created by recording (and later transcribing) telephone conversations between two participants who were primed with a topic. Table 1 gives the corpus statistics. Topics in SWBD range over a variety of domains, for example, politics, health, sports, entertainment, hobbies, etc., making the task of topic spotting challenging.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Dialogues in the test set are a limited number of conversations (100 v. 126). The test set is not ideal for evaluating topic spotting system. We address this shortcoming by creating a new, a split test set in order to verify the corpus SWBD. The new split provides opportunity to more rigorous evaluation of a topic spotting system. SWBD was created by removing in frequent topics (<= 10 dialogues) from the corpus and then randomly moving dialogues between the train/development set and the test set, in order to have instances of each topic in the test set. The majority class baseline in SWBD2 is around 5%.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In transcribed SWBD corpus some punctuation symbols such as #, ?, have special meanings and non-verbal sounds, like [hum] beamed in mapped to special symbols (e.g., Laughter). To process the meanings of special symbols we performed nominal preprocessing. Dialog Corpora is different from text classification corpora (e.g. product reviews). If we roughly equate a dialogue to a document and an utterance to a sentence, dialogues are very long documents with short sentences. Moreover, the vocabulary distribution in a dialog corpus is funda-mentally different, e.g. presence of back-channel words like 'um' and 'uh'.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Model Hyper-parameters: We use GloVe embeddings ( Pennington et al., 2014) with dimension 300. The embeddings are updated during training. Each of the LSTM cell in the utterance and dialog encoder uses hidden state of dimension 256. The weight matrices in the attention network have dimension of 128. The hyperparameters were found by experimenting with the",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

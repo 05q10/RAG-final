@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1. Model Architecture. A diagram showing the architecture of a Hierarchical Network with Self-Attention, featuring components like BLSTM layers, Embedding layers, attention weights, and softmax functions, organized by Dialog Encoder and Utterance Encoder."
+    },
+    {
+      "type": "paragraph",
+      "text": "put to a classifier (typically Naive Bayes or SVM). Extracted features include: Bag of Words (BoW), TF-IDF (Spark Jones, 1972; Schütze et al., 2008), n-grams, and word co-occurrences (Hanson, 2011; Myers et al., 2000). Some approaches (in addition to word co-occurrences features) incorporate background world knowledge using Wikipedia (Gupa and Ratinon, 2007). In our work, we do not explicitly extract the features but learn them during training. Moreover, unlike previous approaches, we explicitly model the dependencies between utterances via self attention mechanism and hierarchical structure."
+    },
+    {
+      "type": "paragraph",
+      "text": "Topic spotting has been explored in depth in the speech processing community (see for example, Wright et al. (1996); Kuhn et al. (1997); North et al. (1997); Theuneissen (2002)). Researchers in this community have attempted to predict the topic directly from the audio signals using phone based baselines. However, the performance of word based model surpasses those of audio models (Hazen et al., 2007)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Recently, there has been lot of work in deep learning community for text classification (Kalchbrenner et al., 2014; Zhang et al., 2015; Lai et al., 2015; Lin et al., 2015; Tang et al., 2015). These deep learning models use either RNN-LSTM based neural networks (Hochreiter and Schmidhuber, 1997) or CNN based neural networks (Kim, 2014) for learning representation of words/sentences. We follow similar approach for topic spotting. Our model is related to the Hierarchical Attention Network (HN-ATT) model proposed by Yang et al. (2016) for document classification. HN-ATT models the document hierarchically by composing words (with weights determined by first level of attention mechanism) to sentence representations and then combines the sentence representations with help of second level attention to get document representation which is then used for classification."
+    },
+    {
+      "type": "paragraph",
+      "text": "The aim of this paper is not to improve text classification but to improve topic spotting. Topic spotting and text classification differ in various aspects. We are among the first to show the use of hierarchical self attention (HN-SA) model for topic spotting. It is natural to consider applying text classification techniques for topic spotting. However, as we empirically show in this paper, text classification techniques do not perform well in this setting. Moreover, for the dialog corpus studied, BoW approaches perform better than most recently proposed HN-ATT model (Yang et al., 2016)."
+    },
+    {
+      "type": "heading",
+      "text": "3 Hierarchical Model with Self Attention",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We propose a hierarchical model with self attention (HN-SA) for topic spotting. We given a topic label for each dialog and we want to learn a model mapping from space of dialogues to the space of topic labels. We learn a prediction model by minimizing Negative Log Likelihood (NLL) of the data."
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Model Architecture",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We propose a hierarchical architecture as shown in Figure 1. An utterance encoder takes each"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 2. Evaluation four phoneme recognition systems. The table compares Accuracy, Precision, and Recall for Czech, Hungarian, Russian, and English languages."
+    },
+    {
+      "type": "table",
+      "text": "Table 3. Lecture evaluation on DEV set: TRN and DEV sets were used for training. The table compares Accuracy, Precision, and Recall for different scoring methods including Baseline word(SVM), Character, Phoneme, i-vector (SVM), i-vector (CDS), LDA i-vector (SVM), LDA i-vector (CDS), Siam i-vector (SVM), and Siam i-vector (CDS)."
+    },
+    {
+      "type": "heading",
+      "text": "4.1. Using Training Data for Training",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first experiment conducted used only the training data for developing the ADI system. Thus, the interpolated i-vector dialect model cannot be used for this experimental condition. Table 3 shows the performance on dimension reduction. Table 3 shows the performance on dimension reduction. The LDA reduction the 400 to 200. Since the Siam network used a cosine distance for the loss function, the Siam i-vector showed better performance with the CDS scoring method, while others achieved better performance with an SVM. The system using Siam i-vector showed overall 10% better performance accuracy, as compared to the baseline."
+    },
+    {
+      "type": "heading",
+      "text": "4.2. Using Training and Development Data for Training",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "For our second experiment, both the training and development data were used for training. For phoneme and character features, we show development set experimental results in Table 3. In the i-vector experiments, we show results in Table 4. In the table, we see that the interpolated dialect model gave significant improvements in all three metrics. The recursive whitening transformation gave slight improvements on the original i-vector, but not after LDA and the Siamense network. The work system is the original i-vector with recursive whitening, and an interpolated i-vector dialect model, which achieves over 20% accuracy improvement over the baseline."
+    },
+    {
+      "type": "paragraph",
+      "text": "While the Siamense i-vector network is used in the training set only the experiments, it does not show any advantage over the baseline i-vector for this condition. We suspect this result is due to the composition of the data used for training the Siamense network. To turn the network, i-vector pairs are chosen from training data dataset. The selected pairs using both the training and development datasets. However, if we could put more emphasis on the development data, we suspect the Siamense i-vector network would be more robust on the test data. We plan to further examine the performances due to different compositions of data in the future."
+    },
+    {
+      "type": "heading",
+      "text": "3.5. Character Features",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Word sequences are extracted using a state-of-the-art Arabic speech-to-text transcription system built as part of the MGB-2 [29]. The system is a combination of a Time Delay Neural Network (TDNN), a Long Short-Term Memory Recurrent Neural Network (LSTM) and Bidirectional LSTM acoustic models, followed by 4-gram and Recurrent Neural Network (RNN) language model scoring. Our system uses a lexicon grammar describing both tonic and diathetic. The acoustic models are trained on 1,200 hours of Arabic broadcast speech. We also perform data augmentation (speed and volume perturbation) which gives us three times the original training set. For more details, see the original transcription paper [5]. We kept the <UNK> from the ASK system, which indicates out-of-vocabulary (OOV) words, we replaced it with special symbol. Space was inserted between all characters including the word boundaries. An SVM classifier was trained similarly to the one used for the phoneme ASK systems, and we achieved 52% accuracy, 51.2% precision and 51.8% recall. The confusion matrix is different between the phoneme classifier and the character classifier systems, which motivates us to use both of them in the final system combination."
+    },
+    {
+      "type": "heading",
+      "text": "3.6. Score Calibration",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "All scores are calibrated to be between 0 and 1. A linear calibration is done by the Bosaris toolkit [30]. Fusion is also done in a linear manner."
+    },
+    {
+      "type": "heading",
+      "text": "4. ADI EXPERIMENTS",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "For experiments and evaluation, we use i-vectors and transcriptions that are provided by the challenge organizers. Please refer to [24] for descriptions of i-vector extraction and Arabic speech-to-text configuration."
+    },
+    {
+      "type": "heading",
+      "text": "4.3. Performance Evaluation of Submission",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tables 6 and 7 show detailed performance evaluations of our three submitted systems. System 1 was trained using only the training data as shown in Table 6. Systems 2 and 3 were"
+    }
+  ]
+}
