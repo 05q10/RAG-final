@@ -1,0 +1,56 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 2: UAS and LAS on 14 treebanks from CoNLL shared tasks, comparing the proposed model (Ours) against Bi-Att, NeuroMST, STACKPTR, and the Best Published results across various languages including Arabic, Bengali, Chinese, Danish, English, Finnish, French, German, Italian, Norwegian, Romanian, Russian, Spanish, and Swedish."
+    },
+    {
+      "type": "paragraph",
+      "text": "Treebank, (Marcus, Marcinkiewicz, and Santorini, 1993), and follow the standard splitting convention for PTB, using sections 2-21 for training, section 22 as a test set and section 23 as a test set. We use the Stanford POS tagger (Tatonen and Toutatos 2004) to generate predefined POS tags."
+    },
+    {
+      "type": "paragraph",
+      "text": "For UD treebanks, we adopt the same dependencies convention for CTB (Xue et al. 2005) described in (Dye et al. 2015). The dependencies are converted with the Penn2ML converter. Gold segmentation and POS tags are used as proxies in a few word (Dye et al. 2015)."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the Three Treebanks, we use the English treebank from the CoNLL-2008 shared task (Srudane et al. 2008) and all 13 treebanks from the CoNLL-X shared tasks (Buchholz and BoComputation 2005). The experimental settings are the same as (Ma and Hoyy 2012)."
+    },
+    {
+      "type": "paragraph",
+      "text": "For UD Treebanks, following the selection of (Ma et al. 2018), we use 12 treebanks from UD version 2.1 (Nivre et al. 2017): Bulgarian (bg), Catalan (ca), Czech (cs), Dutch (nl), English (en), French (fr), German (de), Italian (it), Norwegian (no), Romanian (ro), Russian (ru) and Spanish (es). We adopt the standard training/dev/split sentences and use the universal POS tags provided in each treebank for all the languages."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hyperparameters The character embeddings are 8-dimensional and randomly initialized. In the character CNN, the convolutions have a window size of 3 and consist of 30 filters. We use stacked bidirectional LSTMs with 512-dimensional hidden states each. The output of the BiLSTM merge is a five-dimensional vector. For each score, we use a 128-dimensional MLP layer for the relation score, and a 128-dimensional MLP layer for the parsing order score, using all ReLU as the activation function. Additionally, for parsing the order score, since considering it as a classification problem over plot tree sizes, we let its range be [0, 100]."
+    },
+    {
+      "type": "paragraph",
+      "text": "Training Parameter optimization is performed with the Adam optimizer with beta2 = 0.9. We choose an initial learning rate of n0 = 0.0001. The learning rate is adjusted by multiplying by a decay rate rho = 0.75 when parsing performance stops increasing on validation sets. To reduce the effects of an exploding gradient, we use a gradient clipping of 5.0. For the BiLSTM, we use recurrent dropout with a drop rate of 0.33 between hidden states and 0.33 between layers (Gal and Ghahramani 2016, Jozefowicz and Dozat 2015), and we also use embedding dropout with a rate of 0.33 on all word, character, and POS tag embeddings."
+    },
+    {
+      "type": "heading",
+      "text": "4.2 Implementation Details",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pre-trained Embeddings. We use the GloVe (Pennington, Socher, and Manning 2014) trained on Wikipedia and Gigaword as external embeddings for English parsing. For other languages, we use the word vectors from 157 languages trained on Wikipedia and Crawl using fastText (Grave et al. 2018). We use the extracted BERT layer features to enhance the performance on CoNLL-X and UD treebanks."
+    },
+    {
+      "type": "heading",
+      "text": "4.3 Main Results",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We now compare our model with several other recently proposed parsers in shown in Table 1. Our global greedy parser significantly outperforms the easy-first parser in (Kiperwasser and Goldberg 2016a) (HT-LSTM) on both PTB and CTB. Compared with other graph- and transition-based parsers, our model is also competitive with the"
+    },
+    {
+      "type": "paragraph",
+      "text": "3Scores above 32 will be truncated to 32."
+    }
+  ]
+}

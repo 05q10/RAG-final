@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "ing process by using a novel variational decoder layer. Unlike previous approaches (Zhao et al., 2017; Goyal et al., 2017; Du et al., 2018), SVT uses Non-causal Multi-head Attention, which attempt to find tokens for computing posterior latent variables instead of using an additional encoder.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The proposed VT architectures integrate stochastic latent variables into Transformers. The experimental results on a three conversation dataset demonstrate that our models can generate more informative and coherent responses.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2 Related work",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "2.1 Neural Conversational Models",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Conversational systems has been widely studied (Weizenbaum et al., 1966; Wallace, 2009; Vinyals and Le, 2015; Serban et al., 2016). Compare to rule-based systems (Weizenbaum et al., 1966; Wallace, 2009), sequence-to-sequence conversational models achieve superior performance in terms of scale and training generalization ability (Vinyals and Le, 2015). However, it has been pointed out that encoder-decoder models tend to generate generic and repetitive responses like \"I am sorry\" (Li et al., 2016a). To address this issue, there have been three main lines of work. The first is adding additional information (e.g., persona), as input to guide model generate more informative responses (Li et al., 2016b; Zhang et al., 2018). The second modifies the learning objective to promote more diverse generation (Li et al., 2016a), and the third integrates stochastic latent variables into Seq2Seq models by using the Variational Autoencoder framework (Serban et al., 2017; Zhao et al., 2017). Our work comes within this third line and introduces a novel model, the Variational Transformer, to improve dialogue response generation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.2 Conditional Variational Autoencoders",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many works have attempted to combine CVAEs with encoder-decoder architectures for sequence generation tasks. Zhang et al. (2016) propose a variational encoder-decoder model for neural machine translation, while Li et al. (2017) apply variational recurrent neural networks (VRNNs) ( keynote Chung et al., 2015) for text summarization. Zhao et al. (2017) and Zhou and Wang (2018) explore incorporating meta features into CVAE framework in dialogue response generation tasks. (Goyal et al., 2017) and (Du et al., 2018) propose variational autoregressive decoders which enhanced by highly multi-modal latent variables to capture the high variability in dialogue responses. Le et al. (2018) further augmentation autoregressive decoders with dynamic memory networks for improving generation quality. We unify the previous successful ideas of CVAE, and explore the combinations of CVAE and Transformers.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.3 Fully Attentional Networks",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Taking advantage of the parallel-in-time structure and global receptive field, Transformers (Waswani et al., 2017) have recently been shown to achieve impressive results on various sequence modeling tasks. Based on this, several follow-up models have been presented. The Image Transformer (Parmar et al., 2018), has been proposed for image generation, while the MultiModal Transformer (Kaiser et al., 2017) integrates convolutions, attention and sparsely-gated mixture-of-expert blocks into a single deep-learning model for simultaneously learn ing multiple tasks from various domains. Lin et al. (2019) proposed a fully attentional mixture-of-expert model (MoE) for empathetic dialogue modeling. The Universal Transformer (Dehghani et al., 2018) incorporates the recurrent inductive bias of RNNs into the standard Transformer, and achieves better results on a wide range of algorithmic and music language understanding tasks. Kaiser et al. (2018) introduced the Latent Transformer (LT) for non-autoregressive machine translation. During training, the LT first associates an autoencoder target sequence into a shorter sequence discrete latent variables. Then a parallel decoder decodes the target using discrete latent variables and an input sequence. Different from the LT (Kaiser et al., 2018), the VT generates continuous latent variables during the decoding process.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3 Preliminaries",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Conditional Variational Autoencoder for Dialogue Generation",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The CVAE framework (Sohn et al., 2015) represents a dynamic conversation via three random variables: the input condition x, including conversation context and meta features (meta features can be inferred when not available), a latent variable z, and the target response x. A CVAE can be efficiently trained with Stochastic Gradient Variational Bayes (SGVB) (Kingma and Welling, 2013) by maximizing the variational lower bound of x given",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

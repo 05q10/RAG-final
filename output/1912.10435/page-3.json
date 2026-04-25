@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "3.1 BERTQA - Directed Coattention",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The base BERT network, the baseline for this project, is built with 12 Transformer encoder blocks. These encoder blocks contain multi-head attention and a feed forward network. Each head of the multi-head attention attends to the concatenation of the context and query input and thus forms a global attention output. The output of each Transformer encoder is fed in to the next in the layer, creating an attention hierarchy. The benefit of this construction is that the model has access to the entire query and context at each level allowing both embeddings to learn from each other and removing the long term memory bottleneck faced by RNN based Models. BERTQA uses directed coattention between the query and context, as opposed to attending to their concatenation (Figure 1). Our architecture consists of a set of 7 Directed coattention blocks that are inserted between the BERT embeddings and the final Linear layer before loss calculation."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 1: Proposed C2Q and Q2C directed coattention architecture. The diagram illustrates the flow of data from Cross Entropy Loss through Linear Layers, LSTM Compressor, and the directed coattention mechanism involving C2Q Multi-Head Attention and Q2C Multi-Head Attention, processing the context and query embeddings."
+    },
+    {
+      "type": "paragraph",
+      "text": "The BERT embeddings are masked to produce separate query and context embedding vectors (Equations 1, 2)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eq = E * mq (1)\nEc = E * mc (2)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Where E is the contextualized embeddings derived from BERT, m is the mask, and c and q are the context and query respectively."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eq and Ec are then projected through linear layers to obtain key, value, and query vectors (Equation 3)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ps = WP E_p + bp T P ∈ Q, K, V, x ∈ q, c (3)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Where Q, K, and V are the query, key and value vectors."
+    }
+  ]
+}

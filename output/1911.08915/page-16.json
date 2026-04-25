@@ -1,0 +1,110 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "[1] George Zipt. Human behavior and the principle of least effort: an introduction to human ecology. Addison-Wesley Press, Cambridge, MA, 1st edition, 1949."
+    },
+    {
+      "type": "paragraph",
+      "text": "[2] Murray Gell Mann and Merritt Ruhlen. The origin and evolution of word order. Proceedings of the National Academy of Sciences of the United States of America, 108:17290-5, 10 2011."
+    },
+    {
+      "type": "paragraph",
+      "text": "[3] I. Kontoyiannis, P. H. Aloget, Y. M. Subov, and A. J. Wyner. Nonparametric entropy estimation for stationarity and resources random field, with applications to english text. IEEE Transactions on Information Theory, 44(3):1319-1327, May 1998."
+    },
+    {
+      "type": "paragraph",
+      "text": "[4] Reinhard Köbler. Syntactic structures: Properties and interrelations. Journal of Quantitative Linguistics, 6(1):46-57, 1999."
+    },
+    {
+      "type": "paragraph",
+      "text": "[5] D. H. Zamette. Statistical patterns in written language. arXiv:1412.3336, 2014."
+    },
+    {
+      "type": "paragraph",
+      "text": "[6] Eduardo Altmann and Martin Gerlach. Statistical laws in linguistics. arXiv: 1502.03296, 2015."
+    },
+    {
+      "type": "paragraph",
+      "text": "[7] Kevin Strygan Lawrena Reddy. What we know about the voicing of nouns in pymetric music. Proceedings of the 5th ACL-HLT Workshop on Language Technology for Cultural Heritage, Social Sciences, and Humanities, page 78-86, 2011."
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] Diego R. ownesco, Eduardo G. Altmann, Diego Rybski, Osvaldo N. Oliveira, Jr, and Luciano da P. Costa. Probing the statistical properties of unknown lexicons: Application to the voicing myn phonetic laws. PLOS ONE, 8(1):1-10, 07 2013."
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] Marcelo A. Montenegro and Damian H. Zante. Keywords and co-occurrence patterns in the voicing myn manuscript: An information-theoretic analysis. PLOS ONE, 8(6):1-9, 06 2013."
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] Kevin Knight, Beata Megyesi, and Christiansen Schaefer. The secrets of the copiala cipher. Journal for Research into Freemasonry and Fraternalsim, 05 2012."
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Kevin Knight, Beata Megyesi, and Christiansen Schaefer. The copiale cipher. In Proceedings of the 4th Workshop on Building and Using Comparable Corpora: Comparable Corpora and the Web, pages 2-9, Portland, Oregon, June 2011. Association for Computational Linguistics."
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Steven T. Pianistici. Zipf's word frequency law in natural language: A critical review and future directions. Psychonomic Bulletin & Review, 21(5):1112-1130, Oct 2014."
+    },
+    {
+      "type": "paragraph",
+      "text": "[13] Jake Ryan Williams, Paul R. Lessard, Suma Des, Eric M. Clark, James P. Bagrow, Christopher M. Danforth, and Peter Sheridan Dodds. Zipf's law for phrases, not words. Scientific Reports, 5:12209 EP - Aug 2015. arXiv: 1505.01133."
+    },
+    {
+      "type": "paragraph",
+      "text": "[14] Isabel Moreno-Sánchez, Frances Conti-Flos, and Álvaro Corral. Large-scale analysis of zipf's law in english texts. PLOS ONE, 11(1):1-19, 01 2016."
+    },
+    {
+      "type": "paragraph",
+      "text": "[15] Mark Newman. The power of design. Nature, 405(6785):412-413, 2000."
+    },
+    {
+      "type": "paragraph",
+      "text": "[16] R. Ferreri I Cancho. The variation of zipf's law in human language. The European Physical Journal B - Condensed Matter and Complex Systems, 4(2):249-257, Mar 2005."
+    },
+    {
+      "type": "paragraph",
+      "text": "[17] Peter Zörig. Zipf's law for randomly generated frequencies: explicit tests for the goodness-of-fit. Journal of Statistical Computation and Simulation, 85(11):2002-2213, 2015."
+    },
+    {
+      "type": "paragraph",
+      "text": "[18] W. Li. Random texts exhibit zipf's law-like word frequency distribution. IEEE Transactions on Information Theory, 38(6):1842-1845, Nov 1992."
+    },
+    {
+      "type": "paragraph",
+      "text": "[19] Gustav Herdan. Type-token mathematics. The Hague: Mouton, 1960."
+    },
+    {
+      "type": "paragraph",
+      "text": "[20] Harold Stanley Heaps. Information Retrieval: Computational and Theoretical Aspects. Academic Press, 1977."
+    },
+    {
+      "type": "paragraph",
+      "text": "[21] Ricardo Bueno-Yates and Gonzalo Navarro. Block addressing indexes for approximate text retrieval. Proceedings of the sixth international conference on Information and knowledge management - CIKM 97, pages 69-82, 2000."
+    },
+    {
+      "type": "paragraph",
+      "text": "[22] Leo Egge. Untangling herding laws and heaps law: Mathematical and informetric arguments. Journal of the American Society for Information Science and Technology, 58(5):702-709, 2007."
+    },
+    {
+      "type": "paragraph",
+      "text": "[23] Ramon Ferrer I Cancho, Ricard V. Sole, and Reinhard Kohler. Patterns in syntactic dependency networks. Phys. Rev. E, 69:051915, May 2004."
+    },
+    {
+      "type": "paragraph",
+      "text": "[24] Camilo Akimushkin, Diego Raphael Amanda, and Osvaldo Novaes Oliveira, Jr. Text authorship identifying using the dynamics of word with co-occurrence networks. PLOS ONE, 12(1):1-15, 01 2017."
+    },
+    {
+      "type": "paragraph",
+      "text": "[25] HaiTao Liu and Jin Cong. Language clustering with word co-occurrence networks based on parallel texts. Chi-nese Science Bulletin, 58(10):1139-1144, Apr 2013."
+    }
+  ]
+}

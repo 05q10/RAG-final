@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Wu and Dredce (2019) trained good multilingual models for POS tagging, NER, and XNLI, but struggled to achieve good results in the zero-shot setup.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Pires et al. (2019) assessed mBERT on cross-lingual sentence retrieval between three language pairs. They observed that if they subtract the average difference between the embeddings from the target language representation, the retrieval accuracy significantly increases. We systematically study this idea in the later section.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Many experiments show (Wu and Dredze, 2019; Kudugunta et al., 2019; Kondratyuk and Straka, 2019) that downstream task models can extract relevant features from the multilingual representation. But these results do not directly show language-neutrality, i.e., to what extent are similar phenomena are represented similarly across languages. The models can obtain the task-specific information based on the knowledge of the language, which (as we show later) can be easily identified. Our choice of evaluation examines this nitrates by directly comparing the representations. Limited success in zero-shot setups and the need for explicit bilingual projection in order to work (Pires et al., 2019; Wu and Dredze, 2019; Ronneymt et al., 2020) also shows limited language neutrality of mBERT.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3 Centering mBERT Representations",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Following Pires et al. (2019), we hypothesize that a sentence representation in mBERT is composed of a language-specific component, which identifies the language of the sentence, and a language-neutral component, which captures the meaning of the sentence in a language-independent way. We assume that the language-specific component is similar across all sentences in the language.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We thus try to remove the language-specific information from the representations by centering the representations of sentences in each language so that their average lies at the origin of the vector space. We do this by estimating the language centroid as the mean of the mBERT representations for a set of sentences in that language and subtracting this language centroid from the contextual embeddings.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We then analyze the semantic properties of both the original and the centered representations using a range of probing tasks. For all tasks, we test all layers of the model. For tasks utilizing a single-vector sentence representation, we test both the vector corresponding to the [cls] token and their mean-pooled states.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4 Probing Tasks",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We employ five probing tasks to evaluate the language neutrality of the representations.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Language Identification.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "With a representation that captures all phenomena in a language-neutral way, it should be difficult to determine what language the sentence is written in. Unlike other tasks, language identification does require fitting a classifier. We train a linear classifier on top of a sentence representation to try to classify the language of the sentence.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Language Similarity.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Experiments with POS tagging (Pires et al., 2019) suggest that similar languages tend to get similar representations on average. We quantify that observation by measuring how languages tend to cluster by the language families using V-measure over hierarchical clustering of the language centroid (Rosenberg and Hirschberg, 2007).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Parallel Sentence Retrieval.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "For each sentence in a multi-parallel corpus, we compute the cosine distance of its representation with representations of all sentences on the parallel side of the corpus and select the sentence with the smallest distance.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Besides the plain and centered [cls] and mean-pooled representations, we evaluate explicit projection to the \"English space\". For each language, we fit a linear regression projecting the representations into English representation space using a small set of parallel sentences.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Word Alignment.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "While sentence retrieval could be done with keyword spotting, computing bilingual alignment requires resolving detailed correspondence on the word level.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We find the word alignment as a minimum weighted edge over a bipartite graph. The graph connects the tokens of the sentences in the two languages and edges between them are weighted with the cosine distance of the token representation. Tokens that get split into multiple subwords are represented using the average of the embeddings of the subwords. Note that this algorithm is invariant to representation centering which would only change the edge weights by a constant offset.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,1172 @@
+{
+  "id": "2aba1d8f-d9a6-467c-a06e-48fa0ac2cde3",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 7,
+  "summary": "COSTRA 1.0 is a Czech dataset of 4,262 complex sentence transformations, evaluating sentence embeddings' semantic and structural properties across 15 modification types, including paraphrasing and aspect changes. It focuses on techniques for sentence embeddings and transformations, with applications in NMT and distant SotNet-val tasks, and integrates with SenTeval API for effortless evaluation. The dataset aims to provide an automatically generated dataset for sentence annotation and modification, capturing semantic relations between sentences, particularly in the Czech language.",
+  "embedding": null,
+  "children": [
+    {
+      "id": "20d86cf4-f5d3-4f4e-884b-60cf8a72754f",
+      "type": "heading",
+      "text": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 7,
+      "summary": "COSTRA 1.0 is a Czech dataset of 4,262 complex sentence transformations, designed to evaluate sentence embeddings' semantic and structural properties, covering 15 types of modifications, including paraphrasing, semantic shifts, and aspect changes. The dataset focuses on techniques for sentence embeddings and transformations, with applications in Neural Machine Translation (NMT) and distant SotNet-val tasks, and is available for download to facilitate research and development. It integrates with SenTeval API for effortless sentence embedding evaluation, and aims to provide an automatically generated dataset for sentence annotation and modification, capturing semantic relations between sentences. The study explores the effectiveness of sentence embeddings in capturing meaning under various constraints, and evaluates the reliability of the vector space model, particularly in the Czech language.",
+      "embedding": null,
+      "children": [
+        {
+          "id": "23d773e3-44e7-4f47-a32a-79484e824457",
+          "type": "paragraph",
+          "text": "Petra Barančiková, Ondrej Bojar\nCharles University\nFaculty of Mathematics and Physics\nInstitute of Applied Linguistics\n{baranckova,bojar}@ufal.mff.cuni.cz",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This text appears to be an author information section, likely from a research paper or academic publication.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "a121d386-1ccb-47e4-825f-002228357bd2",
+          "type": "heading",
+          "text": "Abstract",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "COSTRA 1.0 is a Czech dataset of 4,262 complex sentence transformations, designed to test sentence embeddings' semantic and structural properties, covering 15 types of modifications. It focuses on techniques for sentence embeddings and transformations, including paraphrasing and capturing semantic relations, to develop and evaluate models for sentence-level understanding and manipulation.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "b1c0b0a1-050f-466c-8a96-13c5ba1abf27",
+              "type": "paragraph",
+              "text": "We present COSTRA 1.0, a dataset of complex sentence transformations. The dataset is intended for the study of sentence-level embeddings beyond simple word alternations or standard paraphrasing. This first version of the dataset is limited to sentences in Czech but the construction method is universal and we plan to use it also for other languages, wherever available.\nThe dataset consists of 4,262 unique sentences with an average length of 10 words, illustrating 15 types of modifications, such as simplification, generalization, or formal and informal language variation. The hope is that with this dataset, we should be able to test semantic properties of sentence embeddings and perhaps even to some extent topologically \"skeleton\" in the sentence embeddings. A preliminary analysis using LASER, multi-purpose multi-lingual sentence embeddings suggests that the LASER space does not exhibit the desired structural properties.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "COSTRA 1.0 is a dataset of complex sentence transformations in Czech, designed for studying sentence-level embeddings beyond simple word alternations or paraphrasing. The dataset includes 4,262 unique sentences illustrating 15 types of modifications, such as simplification and language variation. It aims to test semantic properties of sentence embeddings and their structural properties.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "da9a3543-72d9-4c34-8f09-bc4a7cf345a5",
+              "type": "paragraph",
+              "text": "Keywords: sentence embeddings, sentence transformations, paraphrasing, semantic relations",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "This content discusses techniques for sentence embeddings and transformations, focusing on paraphrasing and capturing semantic relations between sentences. Key concepts include methods for generating sentence embeddings and applying transformations to preserve or alter semantic meaning. The purpose is to develop and evaluate models for sentence-level understanding and manipulation.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "c4cdcf2c-9a05-4bc9-85d9-e709148102cd",
+          "type": "heading",
+          "text": "1. Introduction",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 2,
+          "summary": "Word embeddings, such as word2vec and GloVe, are extensively analyzed for their properties, including word similarity, semantic hierarchies, and multiple senses. This analysis is complemented by the exploration of sentence embeddings, which compute vector representations and establish geometric relations between semantic differences. The section also discusses sentence transformations, including aspect changes and semantic shifts, and evaluates their modifications through methods like triplet comparison and sentence embeddings, with applications in Neural Machine Translation (NMT) and distant SotNet-val tasks.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "4acad23d-174d-440c-a97e-8463a788705b",
+              "type": "paragraph",
+              "text": "Vector representations are essential in the majority of natural language processing tasks. The popularity of word embeddings started with the introduction of word2vec (Mikolov et al., 2013a) and GloVe (Pennington et al., 2014), and their properties have been analyzed at length from various aspects.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Word embeddings play a crucial role in natural language processing tasks, with word2vec and GloVe being pioneering models that have been extensively analyzed for their properties.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "57312827-8d8e-4034-b8c2-848a38f10151",
+              "type": "paragraph",
+              "text": "Studies of word embeddings range from word similarity (Hill et al., 2014), Faruqui and Dyer (2014), over the ability to capture derivational relations (Musil et al., 2019), linear superposition of multiple senses ( Arora et al., 2016), the ability to predict semantic hierarchies (Fu et al., 2014) or POS tags (Musil et al., 2019) up to data efficiency (Zastrowski et al., 2017).",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Studies of word embeddings examine word similarity, derivational relations, semantic hierarchies, and data efficiency, with applications in capturing multiple senses and predicting POS tags. Key concepts include word similarity, derivational relations, and semantic hierarchies. The purpose is to evaluate the capabilities of word embeddings.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "92a4e3ce-039a-4317-b7f7-fa3b65e52c99",
+              "type": "paragraph",
+              "text": "Several studies (Mikolov et al., 2013c; Mikolov et al., 2013b; Levy and Goldberg, 2014; Vglomenova et al., 2015), show that vector representations have a capacity of capturing meaning in a relative and semantic similar fashion. These include, for example, mutation of gender representation by the pairs \"man:woman\", \"king:queen\" and the country/capital relation (\"Russia:Moscow\", \"Japan:Tokyo\"). These representations could to some arithmetic operations in the vector space.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Studies demonstrate that vector representations can capture meaning in a relative and semantic similar fashion, enabling arithmetic operations in the vector space, such as capturing relationships like \"man:woman\" and \"Russia:Moscow\". This is achieved through semantic similarity, allowing for the representation of meaning in a vector space. Vector representations have been shown to model various semantic relationships.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "84a5a868-02b7-4deb-aaee-9faa0374af81",
+              "type": "paragraph",
+              "text": "Sentence embeddings are becoming equally ubiquitous in NLP, with novel representations appearing almost every other week. With an overwhelming number of methods to compute sentence vector representations, the study of their general properties becomes difficult. Furthermore, it is not entirely clear which way in the embeddings we should be evaluating.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Sentence embeddings are becoming ubiquitous in NLP, with numerous methods computing vector representations. Evaluating these embeddings is challenging due to their general properties and unclear evaluation directions.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "35c161c6-0a71-4c84-ae50-976d279fd45c",
+              "type": "paragraph",
+              "text": "In an attempt to bring more together traditional representations of sentence meanings and the emerging vector representations, Bojar et al. (2019) introduce several objective as dersitable properties of sentence embeddings. One of them, \"relativity\", highlights the correspondence of semantic-oriented differences between sentences on the one hand and geometric-relational relations between their respective embeddings in the highly dimensional continuous vector space on the other hand, if we could found corresponding transformations in geometrical operations in the space to induce meaningful changes in sentences.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Bojar et al. (2019) introduce properties of sentence embeddings, including \"relativity\", which establishes a correspondence between semantic differences in sentences and geometric relations between their vector embeddings in a high-dimensional space. This concept explores the potential for geometric operations to induce meaningful changes in sentences. The study aims to bridge traditional and vector representations of sentence meanings.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "08a4305d-7154-42bd-858b-ecbb5d54d2ed",
+              "type": "paragraph",
+              "text": "In this work, we present COSTRA, a new dataset of Complex Sentence Transformations. In its first version, the dataset is limited to sample sentences in Czech. The goal is to support studies of semantic and syntactic relations between sentences in the continuous space. Our dataset is the prerequisite for one of the possible ways of exploring sentence meaning reliability1. We envision that the correspondence between linguistic induced by semantic transformations method would exhibit topological similarity to the graph of sentence variations. For instance, one could argue that a subset of sentences could be generalized along a linear scale reflecting the refinement of the language used. Another set of sentences could form a partially ordered set of gradualy intensifying core statements. And yet other bet, intersecting sets of the previous ones in multiple sentences could be partially or linearly ordered according to the strength of the speaker's confidence in the claim.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "COSTRA is a new dataset of Complex Sentence Transformations in Czech, supporting studies of semantic and syntactic relations between sentences. The dataset enables exploration of sentence meaning reliability through semantic transformations, exhibiting topological similarity to sentence variations. This allows for the identification of linear or partially ordered sets of sentences based on language refinement, core statement intensity, or speaker confidence.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "274ce255-0900-4315-a518-b390d9e38b64",
+              "type": "paragraph",
+              "text": "Our long term goal is to search for a sentence embedding method that is sensitive to behaviour, i.e., that the topological map of the sentence embedding space corresponds to meaningful operations or changes in the set of sentences of a language (or more languages at once). We prefer this behaviour to emergence, as it happened for word vector operations, but reigning in the semantic space is emerging behavior. We introduced a dataset of sentences illustrating these patterns. A language dataset could serve for training; small one would provide a test set. In their cases, these sentences could provide a \"skeleton\" to the continuous space of sentence embeddings2.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The goal is to develop a sentence embedding method that captures meaningful language patterns and operations, rather than relying on emergent behavior. A dataset of sentences illustrating these patterns is introduced for training and testing purposes. This dataset serves as a \"skeleton\" to guide the continuous space of sentence embeddings.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2d8bb186-7745-4a48-bf42-a6dd2d5f924d",
+              "type": "paragraph",
+              "text": "1The term, \"reliability\" is used in that we indicate that we search for specific types of relations among sentences. The common term \"relativeness\", in our opinion, suggests somewhat vagueness on the relation type. We do not build a dataset of sentences relations in just one way, some we seek for a set of a clear-cut, \"orthogonal\" relations.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The text discusses the concept of \"reliability\" in sentence relation searches, emphasizing the need for clear and specific relation types over vague \"relativeness\". It highlights the importance of identifying a set of \"orthogonal\" relations in sentence datasets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8ae7910b-1481-4899-8b2e-92a361139000",
+              "type": "paragraph",
+              "text": "2The Czech word for \"skeleton\" is \"kostra\".",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The main topic discussed is the Czech language, specifically the word for \"skeleton\". Key concepts include the Czech word \"kostra\" and its translation to English as \"skeleton\".",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "e1bb9aaf-ddc0-46d0-9d09-5e635b3bffd3",
+              "type": "table",
+              "text": "Table 1: Examples of transformations given to annotators for the source sentence 'Several hunters sleep on a clearing.' The table lists transformation types (e.g., change of aspect, opposite/shifted meaning, etc.) and the number of examples for each, totaling 65.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses transformations of source sentences, specifically examples of changes in aspect, opposite/shifted meaning, and other types, with a total of 65 examples. Key concepts include sentence transformations, aspect changes, and semantic shifts. The purpose is to analyze and categorize sentence modifications.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "763225d2-1df1-4d3a-8a3e-b1b1669318b6",
+              "type": "paragraph",
+              "text": "The examples were translated to English for presentation to online persons who.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses translation of examples into English for online presentation, targeting a specific audience. Key concepts include translation, English language, and online presentation. The purpose is to make content accessible to a global audience.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c57546c4-5856-41e2-9ba2-5eeb659acf04",
+              "type": "paragraph",
+              "text": "The paper is structured as follows: Section 2. summarizes existing methods of sentence embeddings evaluation and related work. Section 3. describes our methodology for constructing our dataset. Section 4. details the obtained dataset and some first observations. We conclude and pro- vide the link to the dataset in Section 5.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The paper discusses existing methods for evaluating sentence embeddings and related work in Section 2, then outlines its methodology for constructing a dataset in Section 3. It details the constructed dataset and initial findings in Section 4, concluding with a link to the dataset in Section 5.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "bedfae5e-79ec-4fb9-90e6-24611447314f",
+              "type": "paragraph",
+              "text": "Shi et al. (2016) show that NMT Encoder is able to capture syntactic information about the source sentence. Belinkov et al. (2017) examine the ability of NMT to learn morpho- logicalogy through POS and morphological parsing.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "This text discusses the capabilities of Neural Machine Translation (NMT) in capturing syntactic and morphological information, specifically through POS and morphological parsing. Key concepts include NMT Encoder, syntactic information, and morphological parsing. The purpose is to examine the ability of NMT to learn and process linguistic information.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a0501305-3743-45f5-8b8c-e680380d166e",
+              "type": "paragraph",
+              "text": "Still, very little is known about the semantic properties of sentence embeddings. Interestingly, Cifka and Bojar (2018) observe that the better self-attention embeddings serve in NMT, the worse they perform in a distant SotNet- val task.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The semantic properties of sentence embeddings are not well understood, particularly in relation to their performance in NMT and distant SotNet-val tasks. Key concepts include self-attention embeddings and their varying effectiveness in different tasks. This highlights the need for further research on sentence embeddings.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "fbcfbdb0-31bb-4e24-88ea-6f00b9f4968d",
+              "type": "paragraph",
+              "text": "Zhu et al. (2018) generative automatically sentence variations thus on as:",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Researchers Zhu et al. (2018) developed a generative model to automatically create sentence variations, focusing on natural language processing and text generation. Key concepts include generative models, sentence variation, and natural language processing. The purpose is to enhance text diversity and creativity.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "1608b3c7-4b6e-459c-9e56-035a668caf56",
+              "type": "heading",
+              "text": "(1) Generative sentence: A rooster pecked grain.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The main topic discussed is a rooster's behavior, key concepts include animal behavior and farm life, and the purpose of the content is to describe a simple action.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9c2f4373-71a3-4dda-b679-c079b5200943",
+              "type": "heading",
+              "text": "(2) Synonym Substitution: A cock pecked grain.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The main topic discussed is synonym substitution, and the key concept is replacing words with their equivalents, as demonstrated by the cock pecking grain.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "54ce998a-af9b-49c5-994f-b57ff9fbc027",
+              "type": "heading",
+              "text": "(3) Not-Negation: A rooster doesnt peck grain.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Not-Negation, negation in logic, rooster behavior.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ce878123-5d3a-467d-bb61-6de128203b8c",
+              "type": "heading",
+              "text": "(4) Quantifier-Negation: There was no rooster pecking grain.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "This section discusses the evaluation of semantic relationships between entities and sentences through triplet comparison and sentence embeddings, focusing on the effects of small alterations on SotNet using datasets like SNLI and MultiNLI. Key concepts include entity embeddings, distance metrics, sentence modification, and linguistic variation, which are analyzed to understand the nuances of sentence transformation and its impact on meaning.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "2da761e6-6cb1-4236-b81b-257b248fadb6",
+                  "type": "paragraph",
+                  "text": "and compare their triplets with embedding distances between their embeddings, i.e. distance between (1) and (2) should be smaller than distances between (1) and (3), (2) and (3), similarly, (3) and (4) should be closer together than (1)-(3) or (1)-(4).",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The comparison of triplets involves measuring distances between entity embeddings, with closer distances indicating semantic similarity. Key concepts include triplet comparison, entity embeddings, and distance metrics. The purpose is to evaluate the semantic relationships between entities.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "63a39b35-4338-44f1-a43e-18459f1fe3e7",
+                  "type": "paragraph",
+                  "text": "In our previous study (Baranðikowaj and Bojan, 2019), we examined the effect of small sentence alterations in sentences used for SotNet. We used sentence pairs that authenticity extracted from datasets for natural language inference SNLI (Bowman et al., 2015) and MultiNLI (Williams et al., 2018). We observed that the vector difference, familiar from word embeddings, serves reasonably well also in sentence embeddings. The examined relations, e.g. the addition of an adjective, etc., the structure of the sentence, the wording remained almost identical.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The study examines the effect of small sentence alterations on SotNet, using sentence pairs from SNLI and MultiNLI datasets. Vector differences, similar to word embeddings, are found to be effective in sentence embeddings. Sentence structure and wording changes are analyzed.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ed8f93c5-8b27-4b4f-9544-59402f41f2f1",
+                  "type": "paragraph",
+                  "text": "We would like to move to more interesting non-trivial sentence comparison, beyond those in Baranðikowaj and Bojan (2019), such as change of style, a sentence, the introduction of a small modification that drastically changes the meaning of a sentence or reshuffling of words in a sentence so that it is the meaning is altered.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "Sentence comparison involves exploring non-trivial changes such as style shifts, introducing modifications that alter meaning, and word reshuffling. Key concepts include sentence modification, meaning alteration, and linguistic variation. This comparison aims to analyze and understand the nuances of sentence transformation.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1213fec2-4235-4484-b7e0-daca14c83eea",
+          "type": "heading",
+          "text": "2. Background",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 3,
+          "summary": "This section discusses various methods for converting sentences into high-dimensional vectors, including BiLSTM, Transformer, and neural machine translation, to capture sentence semantics. It evaluates these embeddings through transformation tasks like paraphrasing, entailment, and sentiment analysis, and introduces probing tasks to assess linguistic properties such as sentence structure and meaning. The SotNet framework integrates transformer and probing tasks for sentence vector representations, but has limitations, while COSTRA 1.0 aims to provide an automatically generated dataset for sentence annotation and modification.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "a5c0b097-77b8-4ca8-9b6f-f772ea6fdef3",
+              "type": "paragraph",
+              "text": "As hinted above, there are many methods of converting a sentence into a vector in a high dimensionality space. Some to name: BiLSTM with the max-pooling trained for natural language inference (Conneau et al., 2017), masked language modelling and next sentence prediction using bidirectional Transformer (Devlin et al., 2018), max- pooling lasts of neural networks trained for natural language many languages (Artetxe and Schwenk, 2018) and the encoder final state in attentionless neural machine translation (Cifka and Bojan, 2018).",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Methods for converting sentences into high-dimensional vectors include BiLSTM with max-pooling for natural language inference, masked language modelling and next sentence prediction using bidirectional Transformer, and encoder final state in attentionless neural machine translation. Key concepts involve neural networks, natural language processing, and vector representation. These methods aim to capture sentence semantics in a high-dimensional space.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "dbe11541-06c9-4549-80ab-3002746b4428",
+              "type": "paragraph",
+              "text": "The most common way of evaluating embeddings of sentence embeddings is semantic, using so-called 'transformation tasks', i.e., comparing embeddings via the performance in down- stream tasks such as paraphrasing, entailment, sentence sentiment analysis, natural language inference and other assessments. However, even simple bag-of-words (BOW) approaches give competitive results on such tasks (Wieting et al., 2015).",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Evaluating sentence embeddings is typically done semantically through transformation tasks, including paraphrasing, entailment, and sentiment analysis. These tasks assess embeddings' performance in downstream applications. Simple bag-of-words approaches can also yield competitive results on these tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a8c35113-a30b-4ce5-9dc4-1093f4895b82",
+              "type": "paragraph",
+              "text": "Adi et al. (2016) introduce intrinsic evaluation by measuring the ability of models to encode basic linguistic properties of a sentence such as its length, word order, and word occurrences. They so-called 'probing tasks' are further extended by Vaswani et al. (2017), tree, top constituent or tense by Verbe tenais et Conneau et al. (2018).",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The study discusses intrinsic evaluation methods for measuring model performance, specifically probing tasks that assess linguistic properties such as sentence length, word order, and word occurrences. Key concepts include probing tasks and linguistic properties, with extensions to tree, top constituent, and tense analysis. The purpose is to evaluate model ability to encode sentence structure and meaning.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7364e614-af78-4278-bce2-634ee2734916",
+              "type": "paragraph",
+              "text": "Both transformer and probing tasks are integrated into SotNet- val (Conneau and Kiela, 2018) framework for sentence vector representations. Perone et al. (2018) applied SotNetEval to different encoding methods revealing that there is, to some extent, a well performance pattern across all contenders. SotNetEval was further critiqued for pitfalls such as using different embedding sizes or correlation between tasks (Eger et al., 2019; Wieting and Kiela, 2019).",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The SotNet-val framework integrates transformer and probing tasks for sentence vector representations, while SotNetEval evaluates different encoding methods, revealing a consistent performance pattern. However, SotNetEval has been criticized for its limitations, including embedding size and task correlation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8298dbc7-877c-473d-a086-a3108835e35e",
+              "type": "table",
+              "text": "A table comparing 'Change' and 'Instructions' for various paraphrasing types including paraphrase 1, paraphrase 2, different meaning, opposite meaning, nonsense, minimal change, generalization, gossip, formal sentence, non-standard sentence, simple sentence, possibility, ban, future, and past.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The table compares paraphrasing types focusing on 'Change' and 'Instructions', highlighting various paraphrasing techniques such as paraphrase 1, paraphrase 2, and more, including different meaning, opposite meaning, and others. Key concepts include paraphrasing techniques, instruction types, and linguistic variations. The purpose of the content is to provide a comparison of paraphrasing types for instructional purposes.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "116c1ca7-4de6-4d28-8cf2-e5b4824c5b8e",
+              "type": "figure",
+              "text": "Table 2: Sentences transformations requested in the second round of annotation with its instructions to the annotators. The annotators were given no examples (with the exception of nonsense) not to be influenced as much as in the first round.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Sentences transformations and annotation instructions are discussed, focusing on key concepts of sentence modification and annotator guidelines. The content emphasizes the importance of unbiased annotation and lack of prior examples.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "28d19e06-d397-4be8-a327-40d96684f09e",
+              "type": "paragraph",
+              "text": "Unfortunately, such a dataset cannot be generated automatically and it is not available to our best knowledge. We attempt to start filling this gap with COSTRA 1.0.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "We lack an automatically generated dataset, so we're developing COSTRA 1.0 to fill this gap.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6273089b-0876-4681-a9fe-c67f8ceb712a",
+              "type": "paragraph",
+              "text": "In total, we collected 984 sentences with 269 described unique changes. We use them as inspiration for the second round of annotation.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The text discusses the collection of sentences and their use as inspiration for a second round of annotation, highlighting 269 unique changes. Key concepts include sentence collection and annotation rounds. The purpose is to utilize the collected data for further annotation.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "b28c5b01-7e95-45f5-b315-4e6942edb3eb",
+          "type": "heading",
+          "text": "3. Annotation",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 4,
+          "summary": "This study on COSTRA 1.0 modifications evaluates the effectiveness of sentence embeddings in capturing meaning under various constraints through 15 types of transformations, including paraphrasing and nonsense modifications. Annotators' decisions were influenced by example sentences, with common transformations including word order, tense, and sentence type changes, highlighting issues with annotators' non-compliance. The study utilizes Czech data from Global Voices and OpenSubtitles to create seed datasets with journalistic and spoken language styles, ensuring data quality through statistical spellchecking, grammar checking, and manual inspection.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "7068f611-f402-4cf1-b6dc-209b566499bc",
+              "type": "paragraph",
+              "text": "We acquired the data in two rounds of annotation. In the first one, we were looking for original and uncommon sentence change suggestions. In the second one, we collected sentence alterations using ideas from the first round. The first two rounds of annotation for COSTRA could be broadly called as collecting ideas and collecting data, respectively.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The text discusses two rounds of annotation for COSTRA, focusing on collecting original sentence change suggestions and then collecting data based on those ideas. Key concepts include COSTRA, sentence change suggestions, and data collection.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2c7f5173-2a49-41d3-ac79-bcb6b0450402",
+              "type": "heading",
+              "text": "3.1. First Round: Collecting Ideas",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "This study examined headline modification techniques, focusing on altering sentences with a daring change of role, resulting in grammatically correct but nonsensical sentences. Annotators' decisions were significantly influenced by example sentences, with common transformations including word order, tense, and sentence type changes. The exploration highlights issues with annotators' non-compliance, particularly creating overly complex descriptions, emphasizing the importance of annotators, descriptions, and compliance with requirements.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "ebc70b68-b56f-4637-b80c-e6427b44bce8",
+                  "type": "paragraph",
+                  "text": "We manually selected 15 newspaper headlines. Eleven annotations were asked to modify each headline up to 20 times and describe the modification with a short name 3. They were given an example sentence and several of its possible alterations, see Table 1 on the preceding page.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Newspaper headlines were manually selected and annotated, with multiple modifications made to each headline, along with descriptive names for the changes. The process involved altering example sentences and their possible variations. This study examined headline modification techniques.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "902b33a1-4f0e-4c75-b19c-9b8123624544",
+                  "type": "paragraph",
+                  "text": "Unfortunately, these examples turned out to be highly influential on the annotators' decisions and they consequently altered almost two-thirds of all of the modifications gathered in the first round. Only very common transformations include change of word order or tense or the addition of an interrogative/imperative sentence alteration.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The examples significantly influenced annotators' decisions, altering nearly two-thirds of modifications. Common transformations include word order, tense, and sentence type changes.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "22e42ec8-9dc4-4e9b-9fe7-a4d26fda609f",
+                  "type": "paragraph",
+                  "text": "Other suggested interesting alterations include change into a fairy-tale style, extensive use of diminutives/augmentatives or daring change of role in the sentence so that the resulting sentence is grammatically correct but nonsensical in our world. Of these suggestions, we selected only the daisies of dank words for the current exploration (see non-sense in Table 2).",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The exploration focuses on altering sentences with a daring change of role, resulting in grammatically correct but nonsensical sentences in our world, while selecting only the most suitable suggestions.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c93cb1e2-0257-4e38-a779-8e3ccb28621f",
+                  "type": "paragraph",
+                  "text": "3This requirement was not always respected. The annotators sometimes created very complex descriptions such as the specification of information about the society affected by the presence of an alien.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses annotators' non-compliance with a requirement, specifically creating overly complex descriptions. Key concepts include annotators, descriptions, and compliance with requirements.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "b87a8d30-7621-4a66-861e-5e533bbd5df8",
+              "type": "heading",
+              "text": "3.2. Second Round: Collecting Data",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 4,
+              "summary": "The COSTRA 1.0 modifications evaluate sentence embeddings' effectiveness in capturing meaning under various constraints through 15 types of transformations, including paraphrasing and nonsense modifications. The study utilizes Czech data from Global Voices and OpenSubtitles to create seed datasets with journalistic and spoken language styles, exploring topics like photon torpedoes, Czech phrase translations, and legal cases. To ensure data quality, a statistical spellchecker and grammar checker were applied, followed by manual inspection and correction to minimize human error.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "38c9f4f2-01fe-4fc9-984a-fe67eb5a98bc",
+                  "type": "heading",
+                  "text": "Sentence Transformations",
+                  "level": 4,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The COSTRA 1.0 modifications involve 15 types, including paraphrasing, minimal change, and nonsense transformations, to evaluate the effectiveness of sentence embeddings in capturing meaning under different constraints. This is achieved through distinct paraphrases and embedding constraints, enhancing robustness against lexical variations. The goal is to assess the ability of embeddings to capture sentence meaning despite various modification techniques.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "0ae6fc6e-e793-4e28-b566-fb1ea6d5fce9",
+                      "type": "paragraph",
+                      "text": "We selected 15 modifications types to collect COSTRA 1.0. They are presented in Table 2.",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "The COSTRA 1.0 modifications are presented in Table 2, featuring 15 modification types.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "5aa7c1fc-1f78-4c0e-9250-2ae60cbfbbda",
+                      "type": "paragraph",
+                      "text": "We asked for two distinct paraphrases of each sentence because we believe that a proper sentence embedding should be robust plus captures together two lexicon in spite tha.",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "Distinct paraphrases of sentence embeddings aim to capture multiple lexicons, enhancing robustness despite lexical variations.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "1c002d58-cfc6-4afb-86c3-be7ea3836842",
+                      "type": "paragraph",
+                      "text": "Several modification types were explicitly selected to constrain the annotators' embeddings. In a different meaning, the annotators should create a sentence with some other meaning using the same words as the original sentence. Other transformations that should be challenging for embedding include minimal change, in which the sentence meaning should be slightly modified, nominally changing a minimal alteration, or nonsense, in which words of the source sentence should be rearranged into a grammatically correct sentence without any sense.",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "The text discusses various modification types to constrain annotators' embeddings, including paraphrasing, minimal change, and nonsense transformations. Key concepts include embedding constraints, annotator tasks, and sentence modification techniques. The purpose is to evaluate the effectiveness of embeddings in capturing sentence meaning under different transformation types.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "f88b331b-5707-4424-accf-530750676535",
+                  "type": "heading",
+                  "text": "Seed Data",
+                  "level": 4,
+                  "page_start": 3,
+                  "page_end": 4,
+                  "summary": "The study utilized Czech data from Global Voices and OpenSubtitles to create seed datasets with journalistic and spoken language styles, focusing on sentence complexity and annotation. The content explores various topics, including photon torpedoes, Czech phrase translations, and legal case summaries, often with a humorous or satirical tone. Key concepts and terms discussed include photon, torpedo, space dust particle, Ecuadorian law, Correa vs. Crudo, and sentence transformation impossibility. The study also addresses challenges in sentence transformation tasks and the limitations of transformation possibilities in sentence paraphrasing.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "ebdfe9c0-13f9-41c6-b48c-054809ef2836",
+                      "type": "paragraph",
+                      "text": "The source sentences for annotations were selected from the Czech data of Global Voices (Tiodemnan, 2012) and (OpenSubtitles v1.0 (Lison and Tiodemnan, 2016). Two seed datasets in order to have different styles of seed sentences, both journalistic and common spoken language. We considerably only sentences with more than 5 and less than 15 words and we manually selected 150 of them for further annotation. This step was necessary to remove sentences that are too brevity.",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "The study utilized Czech data from Global Voices and OpenSubtitles to create seed datasets with journalistic and spoken language styles. Sentences with 5-15 words were selected, and 150 were manually chosen for further annotation to ensure sufficient sentence complexity.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "b489b3fb-d17c-4ebb-b272-5deca0352ef1",
+                      "type": "paragraph",
+                      "text": "• too unreal, out of this world, such as: Jedno fotonový torpédo a je z tebe vesmřník topnka. \"One photon torpedo and you're a space dust particle.\"",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "The concept of a photon torpedo is discussed, referring to a hypothetical device that can destroy matter at a molecular level. Key terms include photon, torpedo, and space dust particle. The content appears to be a humorous or satirical exploration of advanced technology and its potential consequences.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "35e58fd3-f8aa-4a2d-9193-132e734334e9",
+                      "type": "paragraph",
+                      "text": "4http://www.opensubtitles.org/",
+                      "level": null,
+                      "page_start": 3,
+                      "page_end": 3,
+                      "summary": "OpenSubtitles is a free online platform providing subtitles for movies and TV series in various languages. The website allows users to download or stream subtitles, contributing to accessibility and understanding of content worldwide. It also offers features for subtitle translation and community-driven moderation.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "d20a168e-cb85-46f8-9962-7cf96aeceaae",
+                      "type": "table",
+                      "text": "Table 3: Statistics for individual annotators (anonymized as armadillo, ..., capybara), showing the number of annotations, sentences, impossible cases, types, average sentence length, and average time spent.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "Statistics for annotators, including number of annotations, average sentence length, and time spent, are presented in a table format.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "37c8cd3c-c6f0-41b9-994a-fce8b2e9b2fd",
+                      "type": "paragraph",
+                      "text": "• photo captions (i.e. incomplete sentenses), e.g.:\nZdlávati exdivárový p řidpad Correa vs. Crudo\n\"Specific Ecuadorian case Correa vs. Crudo\"",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "Photo captions, incomplete sentences, and legal case summaries are discussed, focusing on key concepts and terms such as Ecuadorian law, Correa vs. Crudo, and exdivárový p řidpad. The content likely provides summaries of specific legal cases, highlighting relevant details and outcomes.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "89e2807d-6f0a-4744-9628-b4772c909eec",
+                      "type": "paragraph",
+                      "text": "• too vague, overly dependent on the context:\nBěž tam nápis na ni.\n\"Go there and speak to her\":\n\"Go there and speak to her.\"",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The text discusses a Czech phrase translation and its literal meaning. Key concepts include translation, Czech language, and phrase interpretation.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "dba9ca26-8759-4a95-989a-e9b78fa82e1e",
+                      "type": "paragraph",
+                      "text": "Of the mentioned type sentences transformations would be impossible to apply to such sentences and annotators' time would be wasted. Even after such filtering, it was still quite possible that the desired sentence transformation could not be achieved for a sentence. For such a case, we gave the annotators the option to enter the keyword IMPOSSIBLE within the annotation (this option is reflected in Table 3).",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The main topics discussed are sentence transformations and annotation filtering. Key concepts include sentence transformation impossibility and annotator efficiency. The purpose of the content is to address challenges in sentence transformation tasks.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "931c16f1-21a9-4315-ae19-47f95d4e9972",
+                      "type": "paragraph",
+                      "text": "This option allowed to state that no such transformation is possible explicitly. At the same time, some of the transformations are only possible for a limited number of possible outcomes. As documented in Bojar et al. (2013), a Czech sentence might have hundreds of thousands of paraphrases. To support some minimal exploration of this possible diversity, most of the sentences were assigned to several annotators.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The text discusses the limitations of transformation possibilities in sentence paraphrasing, citing a study by Bojar et al. (2013) on the vast number of paraphrases for a single sentence. Multiple annotators were assigned to explore the diversity of paraphrases.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "63131cc3-7701-43cc-8ba0-46bb699af410",
+                  "type": "heading",
+                  "text": "Spell-Checking",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "To minimize the impact of human error on annotation tasks, a statistical spellchecker and grammar checker was applied to correct typos and grammar errors, which was further improved through manual inspection and correction.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "364d1a91-605f-44ed-a536-a400c03a25f0",
+                      "type": "paragraph",
+                      "text": "The annotation is a challenging task and the annotators naturally make mistakes. Numerically, a single typo can significantly influence the resulting embedding (Malykh et al., 2018). After collecting all the sentence variations, we applied the statistical spellchecker and grammar checker Korektor (Richter et al., 2012) in order to minimize influence of typos to performance of embeddings methods. We manually inspected 519 errors identified by Korektor and fixed 129 true errors.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The annotation task is challenging due to human error, with a single typo significantly impacting embeddings. To minimize this influence, a statistical spellchecker and grammar checker was applied to correct typos and grammar errors. Manual inspection and correction of identified errors improved the accuracy of the embeddings.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "64548be2-1870-45a7-827f-46bd1416109a",
+          "type": "heading",
+          "text": "4. Dataset Description",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 6,
+          "summary": "The COSTRA 1.0 dataset consists of 426 unique sentences, collected from 12 annotators who provided 293 transformations, with an average time investment of nearly 20 minutes per seed sentence. The dataset analysis reveals low similarity in sentence outputs, with a raw error rate of 4.3% and undesirable transformations including different meaning, past tense, and simple sentence. The study also explores the application of sentence embedding methods, such as LASER, for specific tasks, highlighting challenges in capturing semantic relations, particularly in the Czech language, and evaluating the reliability of the vector space model.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "e5be8dfb-8cda-4ceb-bd7f-42a62ed3621d",
+              "type": "paragraph",
+              "text": "In the second round, we collected 293 transformations from 12 annotators. After Korectore, there are 426 unique sentences (including 150 seed sentences) that form the COSTRA 1.0 dataset. Statistics of individual annotators are available in Table 3.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The COSTRA 1.0 dataset is formed by 426 unique sentences, including 150 seed sentences, after Korectore processing. The dataset was collected from 12 annotators who provided 293 transformations. Statistics for individual annotators are available in Table 3.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8d22fa8f-6a03-4eb3-a80f-11e46d8135e5",
+              "type": "paragraph",
+              "text": "The time needed to carry out one piece of annotation (i.e., to provide one seed sentence with all 15 transformations) was on average almost 20 minutes but some annotators easily",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Annotation task requires significant time investment, with an average of nearly 20 minutes per seed sentence. Annotators' efficiency varies, with some completing tasks more quickly. Time-consuming process involves generating 15 transformations per sentence.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b9dc1a7d-1373-40fb-a731-dfb75c053377",
+              "type": "table",
+              "text": "Table 4: The number of people annotating the same sentence. This table shows the distribution of how many annotators worked on the same sentence, with the total being 126.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The table presents the distribution of annotators working on the same sentence, highlighting the number of annotators per sentence. Key concepts include annotation distribution and sentence-level collaboration. The purpose is to illustrate the annotation process.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ad8015d9-00fd-4858-9b46-321ae6533937",
+              "type": "paragraph",
+              "text": "needed even half an hour. Out of the 4262 distinct sentence sentences, only 188 were recorded more than once. In other words, the chance of two annotators proposing the same sentence output string is quite low. The most repeated transformation is \"by far, faster, further and lot\". The least repeated is \"paraphrased\" only one, though some sentence repeats occur. Table 4 documents this in another way. The 293 annotations are split into groups depending on how many annotators saw the same input sentence: 30 annotations were annotated by one person only, 30 annotations by two annotators and so on. In common terms this shows the number of unique outputs obtained in that group. A raw error rate of 4.3% of produced strings were unique.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The text discusses the analysis of 4262 distinct sentences, with only 188 repeated across annotators, indicating low similarity in sentence outputs. Key concepts include sentence transformation rates and error rates, with the most repeated transformation being \"by far, faster, further and lot\" and the least repeated being \"paraphrased\". The study examines the consistency of annotators' outputs, with a raw error rate of 4.3% of unique produced strings.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9db1e523-9da7-43d4-9633-918d2c823b2a",
+              "type": "paragraph",
+              "text": "In line with instructions, the annotators were using the Pho-POSSIBLE option sparingly (95 times, i.e., only 25%). It was also a case of 7 annotators, only one: the remaining 5 annotators totally ignored the option of requesting all reasonable transformations. The top three transformations considered undesirable were different meaning (using the same set of words), past (esp. for sentences already in the past tense) and simple sentence.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The study examined annotators' use of the Pho-POSSIBLE option, finding it was used sparingly and mostly ignored by 5 out of 7 annotators. Key transformations considered undesirable included different meaning, past tense, and simple sentence.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0252f9b4-deb7-49a6-8e8c-24fb48261521",
+              "type": "heading",
+              "text": "First Observations",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 6,
+              "summary": "This section explores the application of sentence embedding methods, such as LASER, for specific tasks, and their limitations in capturing semantic relations, particularly in the Czech language. It compares vector and string similarity between original and transformed sentences, highlighting challenges in identifying patterns and correlations, and evaluating the reliability of the vector space model, which shows strong correlation with sentence meaning but lacks deeper understanding.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "63de831d-1f40-4822-be70-00b90d89e072",
+                  "type": "paragraph",
+                  "text": "We embedded COSTRA sentences using LASER (Artwave and Schwenk, 2018), the only currently available off-the-shelf sentence embedding method and",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Sentence embeddings were generated using LASER, an off-the-shelf method, to create COSTRA sentences. Key concepts include sentence embeddings and LASER technology. The purpose is to utilize existing sentence embedding methods for specific applications.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a4510d9e-4369-43bf-8e11-4e2d132441cb",
+                  "type": "paragraph",
+                  "text": "The number of unique outputs from single-person annotations is not 100% because one of the annotators wrongly produced the same sentence for both possibility and future transformation.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Unique outputs from single-person annotations vary due to annotator error, specifically a duplicate sentence for possibility and future transformation.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "8a2985a4-5235-463b-b66d-125f36f1b964",
+                  "type": "paragraph",
+                  "text": "The annotators clearly did not consider the option to express a more distant past lexically.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The use of lexical expressions for past tense is discussed, specifically considering the option for more distant past. Key concepts include lexical expressions and past tense.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "72a6a32e-2604-46fa-99d7-674620f1a7f5",
+                  "type": "figure",
+                  "text": "Figure 1: 2D visualization using PCA of a single annotation. Scatter plot showing various data points colored by category (source, minimal change, simple sentence, generalization, ban, gossip, possibility, nonsense, formal sentence, future, paraphrase, nonstandard sentence, past, different meaning, opposite meaning) with numbered labels from 1 to 15.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The visualization uses PCA to display a single annotation in a 2D scatter plot, categorizing data points by various linguistic categories, including sentence types and semantic relationships. Key concepts include Principal Component Analysis (PCA), data visualization, and linguistic annotation. The purpose is to illustrate the distribution of data points across different categories.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "7c5b9c86-744b-466a-bbb5-61906b34a101",
+                  "type": "table",
+                  "text": "A table containing a mapping of IDs (0-15) to categories (source, different meaning, formal sentence, future, generalization, gossip, minimal change, nonsense, nonstandard sentence, opposite meaning, paraphrase, paraphrase, past, simple sentence, ban) and their corresponding translations/examples in Czech.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "Semantic summary: \n- Sentence categorization and translation\n- ID mapping to categories and Czech translations\n- Linguistic analysis and language processing.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "67656a90-0b38-4dda-b95f-826af2d7d6f5",
+                  "type": "paragraph",
+                  "text": "Figure 1: 2D visualization using PCA of a single annotation. Sentences corresponding to the numbers in the plot are listed under the visualization. Best viewed in colors.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses dimensionality reduction using PCA for visualizing a single annotation in 2D, highlighting key sentence correlations. Key concepts include PCA (Principal Component Analysis) and dimensionality reduction.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e27106f1-2b11-4496-90bc-9b5ed349420e",
+                  "type": "paragraph",
+                  "text": "the Czech language. Having browse a number of 2D visualizations (PCA and t-SNE) of the space, we have to confess that we could not find any patterns. For the sake of completeness, we provide the results of these visualizations in the Appendix.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The Czech language is analyzed using 2D visualizations (PCA and t-SNE) to identify patterns, but none are found.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "da3d636e-fc60-4dbc-850d-754d63444170",
+                  "type": "paragraph",
+                  "text": "see Figure 1 for one example.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The figure illustrates a data visualization example, highlighting key performance indicators and metrics for a specific project.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "284d30ac-9d04-4209-aceb-3b67d5a669f3",
+                  "type": "paragraph",
+                  "text": "Table 5 summarizes vector and string similarities between seed sentences and their transformations. It reflects the lack of semantic relations in the LASER space - the embed-",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "LASER embeddings lack semantic relations, resulting in low vector and string similarities between seed sentences and their transformations. Key concepts include semantic relations, LASER embeddings, and vector/string similarities. The table highlights the limitations of LASER in capturing meaningful connections between sentences.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "2c274fac-ca79-4b31-82d6-a158e791181b",
+                  "type": "table",
+                  "text": "Table 5: Vector and string similarity between seed sentences and their transformations per category measured as average cosine similarity and average Levenshtein similarity, respectively. The table contains columns for Transformation, Vector Similarity, and String Similarity, with rows for various transformation types like minimal change, past, future, opposite meaning, possibility, ban, nonsense, nonstandard sentence, formal sentence, simple sentence, gossip, and generalization.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The table compares vector and string similarity between seed sentences and their transformations across various categories, including transformation types and similarity metrics. Key concepts include cosine similarity, Levenshtein similarity, and sentence transformations. The purpose is to measure the similarity between original and transformed sentences.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "eab5fee6-2013-42f0-b082-60a5a8ecfdd3",
+                  "type": "paragraph",
+                  "text": "dig of min change the transformation similarities lies very close to the original sentence (average similarity of 0.945) even though the transformation substantially changed the meaning of the sentence. Tense changes and some form of negation or forming ban are similar for both vectors and strings.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The transformation of sentences shows high similarity despite meaning changes, with average similarity of 0.945. Key concepts include tense changes and negation, which are similar for both vector and string transformations.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "06df61c2-3923-4bb7-8eb7-158fc22ef65b",
+                  "type": "paragraph",
+                  "text": "The lowest average similarity was observed for generalization (0.739 for gossip and 0.809), which is not any bad sign. However the fact that paraphrases have much smaller sim ularity (0.827) than opposite meaning (0.902) demonstrates that the vector space lacks in terms of \"reliability\".",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses vector space reliability, highlighting low similarity scores for generalization and paraphrases, indicating potential issues with the model's ability to capture nuanced meanings and relationships between concepts. Key concepts include similarity scores, generalization, paraphrases, and opposite meaning. The purpose is to evaluate the reliability of the vector space model.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "36601f3d-9fad-4e24-97ca-9b2a817b2238",
+                  "type": "paragraph",
+                  "text": "The similarity between vectors v and w is defined as v * w = v2, was computed as ||x+y||2 - d(x+y,z)2, where d represents Levenshtein distance. Pearson correlation gave the overview of cosine similarity between seed sentences embeddings and their transformation and average string similarity is 0.934, i.e., very strong correlation. This result suggests that LASER embeddings be supercritical and a lack deeper grasp into the meaning of the sentences.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Vector similarity between v and w is computed using Levenshtein distance and cosine similarity, with Pearson correlation showing strong correlation between LASER embeddings and sentence meaning. Key concepts include Levenshtein distance, cosine similarity, and Pearson correlation. The result indicates LASER embeddings may lack deeper understanding of sentence meaning.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "30ef2ba3-9ed8-4dbf-a0fb-8fd7a67aa0f0",
+          "type": "heading",
+          "text": "5. Conclusion and Future Work",
+          "level": 2,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "COSTRA 1.0 is a small corpus of complex texts in Common Czech, focusing on transformations, and is available for download to facilitate research and development. The corpus aims to evaluate the ability of sentence embeddings models to reflect semantic relations between sentences, with plans for further study of more \"semantic\" methods. Its integration with SenTeval API enables effortless sentence embedding evaluation, particularly for Czech corpus extension and language variant addition.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "578cb021-ff37-42be-af92-a109205b811d",
+              "type": "paragraph",
+              "text": "We present COSTRA 1.0, a small corpus of complex texts of Common Czech transformations of Cloze sentences.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "COSTRA 1.0 is a small corpus of complex texts, specifically Cloze sentences in Common Czech, focusing on transformations.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b4a75a18-f878-4848-8e7e-4f6cf4b8aaa1",
+              "type": "paragraph",
+              "text": "We plan to use this corpus to analyze a broad spectrum sen tence embeddings models to see to what extent the con tinuous space they induce reflects semantic relations be tween sentences in our corpus. The very first analysis using LASER embeddings indicates a lack of \"meaning retaining ability\", i.e., the ability to move along the trajectory in the space in order to embed related sentences with a similar distance. Eventu ally, not even paraphrases appear in close neighbourhoods of embedded sentences. More \"semantic\" sentence emb eddings methods are thus the goal to be further studied.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The analysis of sentence embeddings models in a corpus aims to evaluate their ability to reflect semantic relations between sentences. LASER embeddings showed a lack of \"meaning retaining ability\", failing to embed related sentences with similar distances. Further study of more \"semantic\" sentence embeddings methods is planned.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "92ff53c4-415f-46a5-a322-5e4c424d2e28",
+              "type": "paragraph",
+              "text": "The corpus is freely available at the following link:",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The corpus is available for download at a specified link, containing a collection of text data for analysis and research purposes. Key concepts include text data and corpus analysis. The purpose is to provide access to the corpus for research and development.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c4513497-136a-4736-8c1f-a988d0ef915c",
+              "type": "paragraph",
+              "text": "http://hdl.handle.net/11234/1-3123",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "I'm unable to access the provided link as it seems to be a handle for a specific document or repository. However, I can suggest a general approach to creating a summary based on the information you might find in such a document.\n\nIf you provide me with the actual text or a brief description of the document, I can assist you in creating a summary that meets the specified requirements.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "864243c9-ab50-4fd0-871f-1127f7a4f37d",
+              "type": "paragraph",
+              "text": "Aside from extending the corpus in Czech and adding other language variants, we are also planning to wrap COSTRA 1.0 into an API such as SenTeval making the evaluation of sentence embeddings in terms of \"reliability\" effortless.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "COSTRA 1.0 integration with SenTeval API for effortless sentence embedding evaluation, focusing on Czech corpus extension and language variant addition.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "616abb34-2a78-44e9-a114-929312074098",
+          "type": "heading",
+          "text": "6. Acknowledgment",
+          "level": 2,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "This paper is supported by grants from the Czech Science Foundation and the European Union's Horizon 2020 programme, and utilizes language resources from LINDAT CLARIN, a project funded by the Czech Republic's Ministry of Education, Youth and Sports.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "79337a0c-1762-447e-80db-5a0636537642",
+              "type": "paragraph",
+              "text": "The research reported in this paper has been supported by the grant no. 19-26934X (NEUREM3) of the Czech Sci ence Foundation and by the grant no. 852303 (Bergaman) of European Union's Horizon 2020 research and innovation programme.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The paper is supported by grants from the Czech Science Foundation and the European Union's Horizon 2020 programme.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ded9e1a5-9592-4d78-ba8c-670f2f6b1f5d",
+              "type": "paragraph",
+              "text": "This work has been using language resources stored and distributed by the project No. LM2015071, LINDAT CLARIN, of the Ministry of Education, Youth and Sports of the Czech Republic.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This work utilizes language resources from LINDAT CLARIN, a project funded by the Czech Republic's Ministry of Education, Youth and Sports.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "f6a7d7ea-a6e1-4897-9b50-53262ac4d841",
+          "type": "heading",
+          "text": "7. Bibliographical References",
+          "level": 2,
+          "page_start": 6,
+          "page_end": 7,
+          "summary": "This collection of papers explores various aspects of natural language processing, including sentence embeddings, polysemy handling, multi-lingual transfer, neural machine translation, and natural language inference. Researchers evaluate and develop universal sentence representations for tasks like sentiment analysis, sentence similarity, and inference, while also investigating the trade-off between model capacity and interpretability in neural machine translation. Key concepts and techniques discussed include linear algebra, auxiliary prediction tasks, zero-shot cross-lingual transfer, BLEU scores, supervised learning, vector representations, and pre-training of deep bidirectional transformers, with applications in downstream and linguistic tasks.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "8a17c47d-be82-4fb8-a0ee-87953fbd37ab",
+              "type": "paragraph",
+              "text": "Adi, Y., Kermany, E., Belinkov, Y., Lavi, O., and Goldberg, Y. (2016). Fine-grained similarity analysis of sentence embeddings using auxiliary prediction tasks. CoRR, abs/1608.05457.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This paper proposes fine-grained similarity analysis of sentence embeddings using auxiliary prediction tasks, evaluating sentence similarity and relatedness. Key concepts include sentence embeddings, similarity analysis, and auxiliary prediction tasks. The purpose is to assess the quality of sentence embeddings.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8f71eeda-1aa9-4fb2-addb-764e186afc11",
+              "type": "paragraph",
+              "text": "Avora, S. O., Liu, Y., Jiang, Y. Ma, T., and Risteski, A. (2016). Linear algebra scrubbing of word senses, true variations to polysemy. CoRR, abs/1601.03764x.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This paper discusses linear algebra scrubbing for word sense disambiguation, addressing polysemy in natural language processing. Key concepts include linear algebra techniques and their application to true variations in word senses. The purpose is to improve polysemy handling in NLP.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7312046a-8e50-407c-b41a-79e9248dca65",
+              "type": "paragraph",
+              "text": "Artex, M. and Schwenk, H. (2018). Massively multi lingual sentence embeddings for zero-shot cross-lingual transfer. CoRR, abs/1810.04648.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This paper discusses massively multi-lingual sentence embeddings for zero-shot cross-lingual transfer, enabling models to generalize across languages without explicit training data. Key concepts include multi-lingual sentence embeddings, zero-shot cross-lingual transfer, and language model transferability. The purpose is to improve language model performance across languages with minimal training data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9997ca37-6d11-4f81-8ba5-670cc949e423",
+              "type": "paragraph",
+              "text": "Baranொொ, P. and Bojar, O. (2019). In search for linear relations in sentence embeddings space. In Proceedings of the 19th Conference ITAT 2019: SLOVENEǎsKOǎsKY NLP Workshop (SLONTP 2019), pages 125-132, Koǎsice, Slo vaka. doi: 10.5290/Slovo.19.1.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The paper explores linear relations in sentence embeddings space, focusing on sentence embeddings and their applications. Key concepts include sentence embeddings, linear relations, and their analysis in a specific space. The purpose is to investigate and understand the properties of sentence embeddings.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "32eaa58c-d059-4131-8337-46a37e1c5724",
+              "type": "paragraph",
+              "text": "Bureǎn, Y., Dǎnǉ, N. Dalby, P., and ǎnǉ, G. and Glass, J. R. (2017). What do neural machine translation models learn about lymph morphology? CoRR, abs/1704.03471.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This study examines neural machine translation models' understanding of lymph morphology, exploring what they learn from training data. Key concepts include neural machine translation, lymph morphology, and model learning. The purpose is to investigate the models' ability to capture morphological information.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "1d52a2c5-35e9-4a98-b286-3e02ddfd9efb",
+              "type": "paragraph",
+              "text": "Bojar, O., Machǎnǉ, M., Tmachyna, A., and Zeman, D. (2013). Scratching the surface of possible translations. In Text, Speech and Dialogue - 16th International Conference, TSD 2013, Proceedings, pages 465-474, Berlin and / Heidelberg, Springer Verlag.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This paper discusses possible translations, exploring the surface level of translation options. Key concepts include translation analysis and evaluation. The purpose is to investigate and understand translation possibilities.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9e5ce94b-6647-4569-9e8b-4650d58f17bc",
+              "type": "paragraph",
+              "text": "Bojar, O., Bernardi, R., and Webber, W. (2019). Represen tation of sentence meaning (a jpl special issue). Natural Language Processing 25(4).",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This content discusses representation of sentence meaning, focusing on key concepts and terms in natural language processing, specifically in a special issue on sentence meaning.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "68f213b0-5566-4201-ac3d-2eddc7409212",
+              "type": "paragraph",
+              "text": "Brown, R. A. Arnold, G. Potts, C., and Manning, C. D. (2015). A large annotated corpus for learning natural language inference. In Proceedings of the 2015 Confer ence on Empirical Methods in Natural Language Pro cessing (EMNLP), Association for Computational Lin guistics.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This paper presents a large annotated corpus for learning natural language inference, focusing on key concepts and terms in natural language processing and inference. The corpus is designed for training and evaluating models in natural language inference, a crucial task in AI and NLP. The work aims to advance the field of natural language inference and related NLP applications.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "52f80baf-2a0c-4e43-9a78-5a81ce3aebb9",
+              "type": "paragraph",
+              "text": "CǏika, O., and Bojar, O. (2018). Are BLEU and Mean ing Representation in Opposition? In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1362-1371, Association for Computational Linguistics, Florence, Italy.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This paper discusses the opposition between BLEU and Mean ing Representation in evaluating machine translation quality. Key concepts include BLEU scores, Mean ing Representation, and machine translation evaluation. The purpose is to investigate the relationship between these metrics.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "1fbbb36a-0488-4668-81ca-ba4d5eb3d4a7",
+              "type": "paragraph",
+              "text": "Conneau, A. and Kiela, D. (2018). SentEval: An evalua tion toolkit for universal sentence representations. arXiv preprint arXiv:1803.05549.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "SentEval is an evaluation toolkit for universal sentence representations, providing a framework for assessing the performance of sentence embeddings in various tasks. The toolkit includes a range of evaluation metrics and tasks, such as sentiment analysis and sentence similarity. It enables researchers to evaluate and compare the effectiveness of different sentence representation models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b1598624-b59b-4d43-b503-a4c00928dfa5",
+              "type": "paragraph",
+              "text": "Conneau, A., Kiela, D., Schwenk, H., Barrault, L., and Bordes, A. (2017). Supervised learning of universal sentence representations from natural language inference data. CoRR, abs/1705.02364.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This paper discusses supervised learning of universal sentence representations from natural language inference data, focusing on key concepts and terms such as natural language inference, sentence representations, and supervised learning. The main topics include developing a model to learn sentence embeddings that can be used across various NLP tasks, and evaluating its performance on natural language inference datasets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "cc1e2b8a-8c8c-402e-891e-c4c61eba15a9",
+              "type": "paragraph",
+              "text": "Conneau, A., Kruszewski, G., Gample, L., Barrault, L., and Baroni, M. (2018). What can you cram into a single vec-",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "Researchers Conneau et al. discuss the limitations of single vector representations in neural machine translation, exploring the trade-off between model capacity and interpretability. Key concepts include vector representations, neural machine translation, and model capacity. The study aims to investigate the feasibility of using a single vector to capture complex linguistic information.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "51295301-15ce-4cd7-a71c-0fefebc5ecd5",
+              "type": "paragraph",
+              "text": "tor: probing sentences embeddings for linguistic properties. CoRR, abs/1805.01070.\nDevlin, J. Chang, M. Lee, K., and Toutanova, K. (2018). BERT: pre-training of deep bidirectional transformers for language understanding. CoRR, abs/1810.04805.\nEger, S., Rickle, A., and Gureyev, I. (2019). Pitfalls in the evaluation of sentence embeddings. CoRR, abs/1901.02795.\nFarace, M. and Dyer, C. (2014). Community evaluation and exchange of word vectors at wordvectors.org. In Proceedings of 52nd Annual Meeting of the Association for Computational Linguistics: System Demonstrations, pages 19-24, Baltimore, Maryland, June. Association for Computational Linguistics.\nFu, R., Guo, B., Chen, B., the Wang, W. H., and Liu, T. (2014). Semantic learning hierarchies via word embeddings. In the Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1199-1209, Baltimore, Maryland, June. Association for Computational Linguistics.\nHill, F., Retelz, R., and Knight, K. (2014). SemEval-2014: 999- Evaluating semantic relations with (genome) similarity. CoRR, abs/1408.3456.\nJastrzebski, S., Lesniak, D., and Czarnecki, W. M. (2017). How to evaluate word embeddings? on importance of direction and simple supervised tasks. CoRR, abs/1702.02170.\nLevy, O. and Goldberg, Y. (2014). Linguistic regularities in sparse and explicit word representations. In Proceedings of the Eighteenth Conference on Computational Natural Language Learning, pages 171-180, Ann Arbor, Michigan, June. Association for Computational Linguistics.\nLison, P. and Tiedemann, J. (2016). OpenSubtitles2016: Extracting large parallel corpora from movie and TV subtitles. In the Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16), pages 923-929, Portorož, Slovenia, May. European Language Resources Association (ELRA).\nMalyk, V., Logacheva, V., and Vkhalkulin, T. (2018). Robust word vectors: Context-informed embeddings for noisy texts. In Proceedings of the 2018 EMNLP Workshop W-NUT: The 4th Workshop on Noisy User-generated Text, pages 24-34, Brussels, Belgium, November. Association for Computational Linguistics.\nMikolov, T., Chen, K., Corrado, G. S., and Dean, J. (2013a). Efficient estimation of word representations in vector space.\nMikolov, T., Sutskever, I. Chen, K., Corrado, G. S., and Dean, J. (2013b). Distributed representations of words and phrases and their compositionality. CoRR, abs/1310.4546.\nMikolov, T., Yeh, W. T., and Zweig, G. (2013c). Linguistic regularities in continuous space word representations. In Proceedings of the 2013 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 746-751, Atlanta, Georgia, June. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Word embeddings and sentence embeddings are discussed for linguistic properties, with papers evaluating their effectiveness and pitfalls in evaluation. Key concepts include pre-training of deep bidirectional transformers, semantic learning hierarchies, and robust word vectors for noisy texts.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b34118a3-1027-40b7-855b-40169e3aa2bd",
+              "type": "paragraph",
+              "text": "Musil, T., Vidra, J., and Marecek, D. (2019). Derivational morphological relations in word embeddings. CoRR, abs/1906.02510.\nMusil, T. (2019). Examining structure of word embeddings with PCA. CoRR, abs/1906.00114.\nPennington, J. Socher, R., and Manning, C. (2014). GloVe: Global vectors for word representation. In Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 1532-1543, Doha, Qatar, October. Association for Computational Linguistics.\nPerone, C. S., Silveira, R., and Paula, T. S. (2018). Evaluation of sentence embeddings in downstream and linguistic tasks. CoRR, abs/1806.06259.\nRichter, M., Stratfeldt, P., and Rosen, A. (2012). Koreletor-a system for contextual spell-checking and dictionaries compilation. In Martin Kay et al., editors, Proceedings of the 24th International Conference on Computational Linguistics, pages 1-12, Av productId 2012, India. IIIT Bombay, Coling 2012 Organizing Committee.\nShi, X., Padih, I., and Knight, K. (2016). Does string-based neural MT learn source syntax? In Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing, pages 1526-1534, Vienna, Austria. Association for Computational Linguistics.\nTiedemann, J. (2012). Parallel data, tools and interfaces in OPUS. In the Proceedings of the Eighth International Conference on Language Resources and Evaluation (LREC'12), pages 2214-2218, Istanbul, Turkey, May. European Language Resources Association (ELRA).\nVyolomea, V., Rimel, L., Cohn, T., and Baldwin, T. (2015). Take and toggle, gauge and goose, book and read: Evaluating the utility of vector differences for lexical relation. CoRR, abs/1509.01692.\nWelling, R., and Meila, D. (2019). No training required: Exploring random tensors for sentence classification. CoRR, abs/1901.10441.\nWeiting, J., Bansal, M., Gimpel, K., and Livescu, K. (2015). Towards universal paraphrase sentence embeddings. CoRR, abs/1511.00198.\nWilliamson, N., and Bowman, S. R. (2018). A broad-coverage challenge corpus for sentence understanding in translation. In NAACL-HLT.\nXu, H., Li, Z., and de Melo, G. (2018). Exploring semantic properties of sentence embeddings. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 632-637, Melbourne, Australia, July. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Word embeddings, sentence embeddings, and morphological relations are discussed in various papers on natural language processing, including GloVe, PCA, and contextual spell-checking. Evaluation of sentence embeddings in downstream and linguistic tasks is also explored, along with their utility for lexical relations and paraphrase detection.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

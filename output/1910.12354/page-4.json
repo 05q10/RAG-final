@@ -1,0 +1,112 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "to be advantageous for the language input in Viz- DOOM environment (Kempka et al., 2016; Chaplot et al., 2018). But, the language input in Chaplot et al. (2018) primarily concentrated on different object attributes, we are interested in whether this mechanism will have a positive impact on instructions with multiple sub-goals as well.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The network architecture is in Chaplot et al. (2018), but instead of recurrence pattern, we utilize stacking of 4 previous observations as in Misra et al. (2017).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The training loop is organized such that the number of the target network updates is kept constant for all instructions. Meaning, that instead of random instruction sampling, we iterate over all training instructions in a similar way to Misra et al. (2017) and only then update our target network.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2 Reward Shaping",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The problem is tackled under the most informative reward shaping scheme. It incorporates the information on how many steps are left to the successful execution of the current sub-goal.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to preserve the optimal policy for the original Markov Decision Process, we apply a potential-based reward transformation (Ng et al., 1999).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4 Results and Discussion",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The training and testing performance of the Duel-ing DQN algorithm with different extensions can be found in the Tables 3 and 4.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The training at language subsets Comma-ButFirst and Comma-ButBefore substantially improves the training and generalization performance at Comma subset when compared to training only on Comma subset. This is quite an unexpected outcome that suggests that the exposition to the non-linear order connections may improve the performance for linear connections however.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We notice that the concatenation considerably outperforms the gated-attention mechanism for both training and testing instructions. We suspect that the gated-attention is useful in the scenarios where objects are described in terms of multiple attributes, but it has no to training effect when it comes to the order connections.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The frame stacking was enough to achieve the success at training and at some part of the testing instructions. The reason is not clear, but we hypothesize that it can be explained by the lack of the layouts variability and by the offloading mechanism (Carvalho and Nolfi, 2016). This requires further investigation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The usage of prioritized experience replay outperforms the simple replay buffer by a big margin - from 10% to 20% successive replay time. This is a well-established fact for the Atari domain (Schaul et al., 2016), but not quite explored in the areas of multi-task reinforcement learning or task-oriented language grounding.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "5 Conclusion",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this work, we apply baseline methods of general deep reinforcement learning to the problem of task-oriented language grounding, where a language input contains linear and non-linear order connections.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We found that even baseline models can capture the semantics of linear and non-linear order connections at the training instructions, but it is not enough to achieve high generalization performance even up to this sub-goals. The best results are achieved with the prioritized experience replay mechanism. This suggests in principle that the exposition to general multi-task reinforcement learning and task-oriented language grounding. And the most importantly, we found that training both at linear and non-linear order connections helps to capture the semantics of the order connections better than comparing it to just training on linear connections - the generalization performance increases in 2-3 times.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "These findings suggest that we should look for a model that would generalize better even in a similar setting; for instance, by introducing recurrence (Chaplot et al., 2018; Mei et al., 2016; Herman et al., 2017) or hindsight experience replay (Andrychowicz et al., 2017). But as the training performance is shown to be near perfect, we would be interesting to investigate whether the order connections in visually rich environments or/and in the presence of other natural language instruction's semantics: outperforms, multiple tasks, multiple referent attributes, and etc.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Marcin Andrychowicz, Filip Wolski, Alex Ray, Jonas Schneider, Rachel Fong, Peter Welding, Bob McDrew, Josh Tobin, Pieter Abbeel, and Wojciech Zaremba. 2017. Hindsight experience replay. In MIPS.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

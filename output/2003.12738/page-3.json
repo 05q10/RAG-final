@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "c, according to:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "p(x|c) = ∫ p(x|z, c)p(z|c)dz. (1)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The typical CVAE consists of a prior network pu(z|c), which is used to approximate p(z|c), a recognition network pθ(z|c, x), which is used to approximate posterior distribution q(z|c, x), and, a decoder pψ(x|z, c), which is used to approximate p(x|z, c). By assuming z follows multivariate Gaussian distribution with a diagonal co-variance matrix, the evidence lower bound (ELBO) can be written as",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "LELBO = LREC − LKL\n= Eθ(z|c,x) [ log pψ(x|z, c) + \nKL (qθ(z|c, x) || pu(z|c)) ]\n≥ log p(x|c), (2)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where LREC denotes the reconstruction loss and LKL denotes the Kullback-Leibler (KL) divergence between the posterior and prior variable.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In dialogue generation, previous tasks (Zhao et al., 2017; Zhou and Wang, 2018) apply RNN encoders (with GRU or LSTM cell) to encode dialogue contexts and responses separately. The condition c is represented by the concatenation of the last hidden state of the context encoder and the meta features (e.g., topic, emotion), thus the response z is represented by the last hidden state of the response encoder. Then the prior network pu(z|c) and the recognition network pθ(z|c, x) parameterized by multi-layer perceptrons (MLPs) are applied to approximate the means and the log-variances of the prior and posterior distributions r(z|c) and θ(z|c, x) respectively. With the reparameterization trick (Kingma and Welling, 2013), we can obtain samples of the prior latent variable (for testing) from N(z; μ, σ²I) and samples of the posterior latent variable (for training) from N(z; μθ, σθ²I). Finally, an RNN decoder use z and c as the initial states to predict the response x.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 1: The Global Variational Transformer. During training, the posterior latent variable z by the posterior network is passed to the decoder, while during testing, the target response is absent, and z is replaced by the prior latent variable. The word embeddings, positional encoding, softmax layer and meta vectors are ignored for simplicity. The figure shows the architecture including Train & Test and Train only paths, featuring a TRS Decoder, Recognition Net, Response TRS Encoder, and Context TRS Encoder, with CLS tokens used in the encoders."
+    },
+    {
+      "type": "paragraph",
+      "text": "bag-of-word loss (Zhao et al., 2017) have been proposed, and have shown effectiveness in various dialogue tasks (Zhao et al., 2017; Zhou and Wang, 2018).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2 CVAE with Transformer",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The aforementioned RNN-based CVAE framework integrate the latent variable into the initial state of RNN decoder, while in transformer, it is more flexible to incorporate the latent variable embedding into the first input token of the decoder to generate the initial state.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The overall architecture of GVT is depicted in Figure 1. Different from RNNs, the Transformer encoder maps an input sequence of symbol representations to a sequence of contextualized representations (Vaswani et al., 2017). In order to get fixed dimension representations of the response and context, we add a special token CLS at the beginning of the input sequence as in BERT (Devlin et al., 2018), to compute the weighted sum of the output representations via self-attention. Thus the output representation of the token CLS is considered as the representation of the whole sequence. Then, we introduce a recognition network and a prior network to compute the posterior latent variable and prior latent variable as in (Zhao et al., 2017; Zhou and Wang, 2018). We add the latent variable sample z and meta features m (can be ignored",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

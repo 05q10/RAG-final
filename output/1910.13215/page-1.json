@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Transformer-based Cascaded Multimodal Speech Translation",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Zixiu Wu1, Ozan Caglayan1, Julia Ive2, Josiah Wang1, Lucia Specia1"
+    },
+    {
+      "type": "paragraph",
+      "text": "1Department of Computing, Imperial College London, UK\n2Department of Computer Science, University of Sheffield, UK\n{zixiu.wul8, o.caglayan, josiah.wang, 1.specia}@imperial.ac.uk\nj.ive@sheffield.ac.uk"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper describes the cascaded multimodal speech translation systems developed by Imperial College London for the IWSLT 2019 evaluation campaign. The architecture consists of an automatic speech recognition (ASR) system followed by a Transformer-based multimodal machine translation (MMT) system. While the ASR component is identical across the systems, the MMT model varies in terms of the way of integrating the visual context (simple concatenation vs. attention), the type of visual features exploited (pooled contextual vs. frame-level) and the visual architecture. For the latter, we explore both the canonical transformer [1] and its deliberation version [2] with additive and cascade variants which differ in how they integrate the textual attention. Upon considering extending experiments, we observe that the [2] extended to the observed visual context of often ten the transformer preamble for the transformer and the additive deliberation, but considerably improve the cascade deliberation (ii) the transformer and the cascade deliberation integrating the visual modality better than the additive deliberation. In conclusion, as shown by the incongruence analysis."
+    },
+    {
+      "type": "paragraph",
+      "text": "(i) an English ASR system trained on the How2 dataset and (ii) a transformer-based [1] visually grounded MMT system."
+    },
+    {
+      "type": "paragraph",
+      "text": "MMT is a relatively new research topic which is interested in leveraging auxiliary modalities such as audio or vision in order to improve translation performance [7]. MMT has proven promising in scenarios such as for discussion [8] or when the source sentences are corrupted [9]. So far, MMT has mostly focused on integrating visual features into neural MT (NMT) systems using visual attention through convolutional feature maps [10, 11] or visual conditioning of encoder/decoder blocks through fully-connected features [12, 13, 14, 15]."
+    },
+    {
+      "type": "paragraph",
+      "text": "Inspired by previous research in MMT, we explore several multimodal integration schemes using attention-video feature maps. Specifically, we experiment with visually conditioning the encoder output and adding visual attention to the decoder. We further extend the proposed schemes to the deliberation variant [2] of the canonical transformer in two ways: additive deliberation, where the additional deliberation is integrated in their textual attention regions. Overall, the results demonstrate that multimodality in general leads to performance degradation for the canonical transformer and the additive deliberation variant, but can result in substantial improvements for the cascade deliberation. Our investigation also reveals that the transformer and cascade deliberation are more sensitive to and therefore more reliant on visual features for translation, whereas the additive deliberation is much less impacted. We also observe that incongruence sensitivity and translation performance are not necessarily correlated."
+    },
+    {
+      "type": "heading",
+      "text": "1. Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The recently introduced How2 dataset [3] has stimulated research around multimodal language understanding through the availability of 300k instructional videos, English subtitles and their Portuguese translations. For example, [4] successfully demonstrates that semantically rich action-based visual features are helpful in the context of machine translation (MT), especially in the presence of input noise that manifests as missing source words. Therefore, we hypothesize that a speech-to-text translation (STT) system may also benefit from the visual context, especially in translation to the directional cascaded framework [5, 6] where noisy automatic transcription (ASR) and further translation errors can engage using a machine translation (MT) component. The dataset enables the design of such multimodal STT systems, since we have access to a bilingual corpus as well as the corresponding audio-visual stream. Hence, in this paper, we propose a cascaded multimodal STT with two components:"
+    },
+    {
+      "type": "heading",
+      "text": "2. Methods",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this section, we briefly describe the proposed multimodal speech translation system and its components."
+    },
+    {
+      "type": "heading",
+      "text": "2.1. Automatic Speech Recognition",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The baseline ASR system that we use to obtain English transcriptions is a attention sequence-to-sequence architecture with a stacked encoder of 6 bidirectional LSTM layers [17]. Each LSTM layer is followed by a tanh projection layer. The mid-"
+    }
+  ]
+}

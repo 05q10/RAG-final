@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 1: Examples instructions of the target language subsets. The table lists Language Subset (Comma, Comma-ButFirst, Comma-ButBefore) and their corresponding Example Instruction and Example Order."
+    },
+    {
+      "type": "table",
+      "text": "Table 2: Description of the target language subsets. The table lists Language Subset (Comma, Comma-ButFirst, Comma-ButBefore) and the count of Order Connectors and Testing instances."
+    },
+    {
+      "type": "heading",
+      "text": "2.3 Evaluation",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The evaluation is built around instructions' allocation in order to assess the effect of different order connectors. We extract three subsets of the language: Comma, Comma-ButFirst, Comma-ButBefore. The first subset is designated to assess the performance on the language up with linear order connectors only. The goal of the two last subsets is to measure the performance in the presence of one-linear connectors of different type: absolute position change (Comma-ButFirst) and the relative position change (Comma-ButBefore)."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 3: The split of instructions within the generated language subsets. In the end, we obtain two splits: training and testing. The N% of the instructions with 1-3 sub-goals are sampled for training."
+    },
+    {
+      "type": "paragraph",
+      "text": "For every subset, we make two splits, one - for the evaluation of training performance, the other - for the evaluation of generalization to a higher number of sub-goals. The splits are obtained as depicted in Figure 3. We limit every subset to include instructions with six sub-goals at max. Then we split it into the training and testing parts. The training part contains all the instructions bounded by 3 sub-goals, and the testing part contains the rest."
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 2 describes what order connectors are present in every subset, and how many instructions are in the training and testing splits. The Comma is a subset of both Comma-ButFirst and Comma-ButBefore."
+    },
+    {
+      "type": "paragraph",
+      "text": "To measure the training performance, we vary the proportion of training instructions from 0.1 to 0.9 with a step of 0.1. The performance on the training instructions is quantified as the success rate on these instructions. To measure the testing performance, we train the models on the biggest proportion of the training instructions."
+    },
+    {
+      "type": "paragraph",
+      "text": "As for the environment's layout, we randomly sampled only one instance, and utilize it in both"
+    },
+    {
+      "type": "heading",
+      "text": "3 Methods",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Algorithms",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We focus on one of the offline reinforcement learning baseline algorithms - single-actor Dual- DQN (DDQN) (Wang et al., 2016). In particular, we vary two components: the networks's architecture and the term for the experience replay."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the latter, we examine the Prioritized Experience Replay (Schaul et al., 2016), which is hypothesized to provide a form of implicit curriculum."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the former, we experiment with Gated-Attention (GA) and Concatenation (Cat) architectures (Chaplot et al., 2018). As the GA was shown"
+    }
+  ]
+}

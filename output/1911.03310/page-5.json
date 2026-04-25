@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 5: Correlation of estimated MT quality with HTER for English-to-German translation on WMT19 data. The table lists correlation values for different methods: cased, uncased, UDify, and lng-free across red, proj., src, and MT columns."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 3: Language ID accuracy for different layers of mBERT. The plot shows accuracy percentage on the y-axis and layer number (1 to 12) on the x-axis, with four lines representing cased, UDify, lng-free, and English."
+    },
+    {
+      "type": "paragraph",
+      "text": "languages. During the parsing phase, mBERT is fine-tuned, which improves the parser accuracy. Results on zero-shot parsing suggest that the fine-tuning leads to more cross-lingual representations with respect to morphology and syntax."
+    },
+    {
+      "type": "paragraph",
+      "text": "However, our analyses show that fine-tuning mBERT for multilingual dependency parsing does not remove the language identity information from the representations and actually makes the representations less semantically cross-lingual."
+    },
+    {
+      "type": "heading",
+      "text": "7.2 ing-free",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this experiment, we try to wake the representations more language-neutral-by removing the language identity from the model using an adversarial approach. We continue training mBERT in a multi-mask learning setup with the masked LM objective with the same sampling procedure (Devlin et al., 2019) jointly with adversarial language ID classifiers (Elazar and Goldberg, 2018). For each layer, we train one classifier for the [CLS] token and one for the mean-pooled hidden states with the gradient reversal layer (Ganin and Lempitsky, 2015) between mBERT and the classifier."
+    },
+    {
+      "type": "paragraph",
+      "text": "The results reveal that the adversarial removal of language information succeeds in dramatically decreasing the accuracy of the language identification classifier; the effect is strongest in deeper layers for which the standard mBERT tend to perform better (see Figure 3). However, other taskwares set affected by the adversarial fine-tuning."
+    },
+    {
+      "type": "heading",
+      "text": "8 Conclusions",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Using a set of semantically oriented tasks we demonstrate that mBERT captures semantic cross-lingual representations, which we showed that mBERT contextual embeddings do not represent similar semantic phenomenon similarly and therefore they are not directly usable for zero-shot cross-lingual tasks."
+    },
+    {
+      "type": "paragraph",
+      "text": "Contextual embeddings of mBERT capture similarities between languages and clusters the languages by their families. Neither cross-lingual fine-tuning nor adversarial language identity removal breaks this property. A part of language information is encoded by the position in the embedding space, thus a certain degree of cross-linguality can be achieved by centering the representations for each language. Exploiting this property allows a good cross-lingual sentence retrieval performance and bilingual word alignment (which is invariant to the shift). A good cross-lingual representation can be achieved by fitting a supervised regression on a small parallel corpus."
+    },
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ondrej Bojan, Christian Buck, Christian Federmann, Barry Haddow, Philipp Koehn, Johannes Loehweg, Christie Monz, Pavel Pecina, Mari Marti, Howe, Sali Sanadi, Aula Rohde, Soricut Lucia, Specia, and Aleš Tamčyna. 2014. Findings of the 2014 workshop on statistical machine translation. In Proceedings of the Ninth Workshop on Statistical Machine Translation, pages 152–158, Baltimore, Maryland, USA, Association for Computational Linguistics."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jacov Devin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2019. BERT: Pre-training of deep bidirectional transformers for language understanding. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pages 4171–4186, Minneapolis, Minnesota, Association for Computational Linguistics."
+    },
+    {
+      "type": "paragraph",
+      "text": "Chris Dyer, Victor Chuh pacemaker, Noah A. Smith. 2013. The parsed lstm, fast, and effective representatization of IBM model 2. In Proceedings of the 2013 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 644–644, Atlanta, Georgia, Association for Computational Linguistics."
+    }
+  ]
+}

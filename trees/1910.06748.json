@@ -1,0 +1,1330 @@
+{
+  "id": "eec6f858-b8f5-4c0e-a334-f1730bcd9c52",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 9,
+  "summary": "This collection of papers proposes novel language identification techniques for short social media texts, particularly on Twitter, using shallow neural networks with attention mechanisms and character n-grams to improve accuracy and F1 score. The research addresses challenges in multilingual texts and proposes scalable techniques such as multilingual language models and Hierarchical Attention Networks for language detection and classification. A new Twitter LID dataset is also introduced to balance language diversity and tweet quantity, serving as a benchmark for evaluating language identification performance.",
+  "embedding": null,
+  "children": [
+    {
+      "id": "9355ffd4-b627-4fbb-8547-8438ddda679f",
+      "type": "heading",
+      "text": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 9,
+      "summary": "This collection of papers proposes novel language identification techniques for short social media texts, particularly on Twitter, leveraging shallow neural networks with attention mechanisms and character n-grams to improve accuracy and F1 score. The research focuses on creating a scalable benchmark for language identification, addressing challenges in multilingual texts, and proposing techniques such as multilingual language models, shallow networks, and Hierarchical Attention Networks to improve language detection and classification accuracy. A new Twitter LID dataset is also proposed, designed to balance language diversity and tweet quantity, offering a benchmark for evaluating language identification performance.",
+      "embedding": null,
+      "children": [
+        {
+          "id": "c0a94b19-626a-4e6d-bd27-d983de7f3d89",
+          "type": "paragraph",
+          "text": "Duy Tin Vo * 1 Richard Khoury * 2",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This name appears to be a list of authors or individuals, but without more context, it's difficult to provide a meaningful summary.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "b7d69385-4feb-4c92-ae34-059abd92c138",
+          "type": "heading",
+          "text": "Abstract",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This paper addresses the challenging task of Language Identification (LID) in short and noisy social media texts, proposing a new dataset and a shallow neural network architecture that surpasses state-of-the-art systems with a 5% improvement. The proposed system utilizes a regularized convolution network with an attention mechanism to tackle the limitations of traditional documents in LID, particularly in short social media texts. The research focuses on Twitter's multilingual nature, where a new approach is proposed to build and automatically label a Twitter LID dataset, aiming to create a scalable benchmark for the LID literature.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "c27bfc7a-ce53-4dad-abcb-5d8686c90bc3",
+              "type": "paragraph",
+              "text": "Language Identification (LID) is a challenging task, especially when the input texts are short and noisy such as posts and statuses or social on media or chat logs on gaming forums. The task has been tackled using designing a feature set for a traditional classifier (e.g. Naive Bayes or deploying a deep neural network classifier (e.g. Bi-directional Gated Recurrent Unit, Encoder-Decoder). These methods are usually trained and tested on a huge amount of private data, then used as evaluated and off-the-shelf packages by other researchers using their own datasets, and consequently they produce results published in the literature directly comparable. In this paper, we first create a new massive labeled dataset based on one year of Twitter data. We use this dataset to test various existing language identification systems, in order to obtain a set of coherent benchmarks, and we make our dataset publicly available so that others can add to this set of benchmarks. Finally, we propose a shallow but efficient network LID system, which is a gern-regularized convolution network enhanced with an attention mechanism. Experimental results show that our architecture is best predicted to tens thousands of samples per second and surpasses all state-of-the-art systems with an improvement of 5%.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Language Identification (LID) is a challenging task, particularly with short and noisy social media texts. This paper proposes a new dataset and a shallow, efficient neural network architecture for LID, which surpasses state-of-the-art systems with a 5% improvement. The proposed system uses a regularized convolution network with an attention mechanism.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f6e2d5d5-83f4-4b73-93a0-aebbc0f945a3",
+              "type": "paragraph",
+              "text": "spelling mistakes, non-word tokens like URLs, emoticons, or hashtags, as well as foreign-language words in messages of another language), whereas LID was solved using long and clean documents. Indeed, several studies have shown that LID systems trained to a high accuracy on traditional documents suffer significant drops in accuracy when applied to short social-media texts (Liu & Baldwin, 2012; Carter et al., 2013).",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Language Identification (LID) systems struggle with short social-media texts, whereas traditional documents are more effective for LID, with accuracy dropping significantly when applied to short texts. Language Identification accuracy is affected by text length and type. Traditional documents are better suited for LID systems.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8645611f-fc61-49c3-a766-e73e377a349f",
+              "type": "paragraph",
+              "text": "Given its massive scale, multilingual nature, and popularity, Twitter has naturally attracted the attention of the LID research community. Several attempts have been made to construct LID datasets from that resource. However, a major challenge is to assign each tweet in the dataset to the correct language among the more than 70 languages used on the platform. Based on three commonly-used approaches (one to rely on human labeling (Liu & Baldwin, 2014; Tromp & Peczenyski, 2011), machine detection (Tromp & Peczenyski, 2011; Jungens et al., 2017), or user geolocation (Carter et al., 2013; Blodgett et al., 2017; Bergsma et al., 2012), Human labeling is an expensive process in terms of work, and it is thus infeasible to apply it to create a massive dataset, while getting the full benefit of the LID paradigm, but is detected to see a compromise and noisy and imperfect dataset, which is to be used better and new LID algorithms. Our user geolocation is based on the assumption that users in a geographic region use the language of that region; an assumption that is not always correct, which is why this technique is usually paired with one of the other two. Our first contribution in this paper is to propose a new approach to build and automatically label a Twitter LID dataset, and to show that it scales up beautifully with a budget of over 18 million labeled tweets. Our hope is that our new Twitter dataset will become a benchmarking standard in the LID literature.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Twitter's massive multilingual nature has attracted LID research, with challenges in assigning tweets to correct languages among over 70 languages. Researchers have employed human labeling, machine detection, and user geolocation approaches, but each has limitations. A new approach is proposed to build and automatically label a Twitter LID dataset, aiming to create a scalable benchmark for the LID literature.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b76b756c-3b9d-4bfd-bb99-e49fbfcc731e",
+              "type": "paragraph",
+              "text": "Traditional LID models (Liu & Baldwin, 2012; Carter et al., 2013; Ganuello et al., 2014) proposed different ideas to design a set of useful features. This set of features is then passed to traditional machine learning algorithms such as Naive Bayes (NB). The resulting systems are capable of labeling thousands of inputs per second with moderate accuracy. Meanwhile, neural network models (Kocmi & Bojar,",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Traditional LID models proposed various feature design ideas, utilizing machine learning algorithms like Naive Bayes for moderate accuracy. Key concepts include feature design, machine learning algorithms, and LID (Language Identification) systems. These systems enable rapid labeling of inputs with moderate accuracy.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "30567c83-0f6f-4190-a9aa-994725a02819",
+          "type": "heading",
+          "text": "1. Introduction",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 2,
+          "summary": "This paper proposes a novel shallow neural Language Identification (LID) algorithm for recognizing languages in short messages, particularly on Twitter datasets. The approach leverages character n-grams as inputs and a shallow convolutional neural network with attention to improve accuracy and F1 score. By alleviating drawbacks of deep architectures, the proposed model achieves state-of-the-art results, and its effectiveness is demonstrated through experimental results and benchmarking tests.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "dc54da2a-4325-4a39-a59a-a07699e2fe48",
+              "type": "paragraph",
+              "text": "Language Identification (LID) is the Natural Language Processing (NLP) task of automatically recognizing the language that a document is written in. While this task was called \"solved\" by some authors over a decade ago, it has seen a resurgence in recent years thanks to the rise in popularity of social media (Jauhianainen et al., 2018; Jach et al., 2016), and the corresponding creation of millions of new messages in dozens of different languages, including rare ones that are not often included in language identification systems. Moreover, these messages are typically very short (Twitter messages were usually recently limited to 140 characters) and very noisy (including an abundance of",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Language Identification is a Natural Language Processing task that automatically recognizes a document's language. Key concepts include language recognition, Natural Language Processing, and social media impact. The task has seen a resurgence due to social media's rise and creation of diverse, short, and noisy messages.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "17a56ebb-e4c1-4662-a1d7-c44fefa64b57",
+              "type": "paragraph",
+              "text": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses a deep learning approach for language identification on large datasets of short messages. Key concepts include attention mechanism, convolutional neural networks (CNN), and massive datasets. The purpose is to develop an efficient model for language identification tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ea20b0fe-f2ab-49b3-bdd9-41f10aaac509",
+              "type": "table",
+              "text": "Table 1. Summary of literature results. This table compares different language identification approaches by Paper (Tromp & Pechenizki 2011, Carter et al. 2013, Gamallo et al. 2014, Jaech et al. 2016, Kocmi & Bojar 2017, Jurgens et al. 2017), their Input (Character n-grams, Social network information, Words), the Algorithm used (Graph, Prior probabilities, Dictionary, LSTM, GRU, Encoder-decoder), the Metric (Accuracy, F1-score), and the resulting langid.py scores.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Language identification approaches are compared in various studies, including Tromp & Pechenizki 2011, Carter et al. 2013, and others. Key concepts include input methods (Character n-grams, Social network information, Words), algorithms (Graph, LSTM, GRU, Encoder-decoder), and evaluation metrics (Accuracy, F1-score).",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2318bbd7-13a4-4d3e-8485-d4981e6909fb",
+              "type": "paragraph",
+              "text": "2017; Jurgens et al., 2017) approach the problem by designing a deep and complex architecture like gated recurrent unit (GRU) or encoder-decoder net. These models use the message text itself as input using a sequence of character embeddings, and automatically learn its hidden structure via a deep neural network. Consequently, they obtain better results in the task but with an efficiency trade-off. To alleviate these drawbacks, our second contribution in this paper is to propose a shallow but efficient neural LID algorithm. We followed previous neural LID (Kocmi & Bojar, 2017; Jurgens et al. 2017) in using character n-grams as inputs. However, instead of using a deep neural net, we propose to use a shallow non-grammatical convolution neural network (CNN) with an attention mechanism to learn input representation. We experimentally prove that the non-grammatical CNN is the best choice to tackle the bottleneck problem in neural LID. We also illustrate the behaviour of the proposed architecture in learning the most important features in the text. In comparison with other benchmarks on our Twitter datasets, our proposed model consistently achieves new state-of-the-art results with an improvement of 5% in accuracy and on F1 score and a competitive performance time.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The paper proposes a shallow neural LID algorithm to alleviate drawbacks of deep architectures like GRU and encoder-decoder nets. It uses character n-grams as inputs and a shallow non-grammatical convolutional neural network (CNN) with attention to learn input representation. The proposed model achieves state-of-the-art results with improved accuracy and F1 score on Twitter datasets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "54ddc59a-754f-47b5-b6ce-55b3cc02c60d",
+              "type": "paragraph",
+              "text": "The rest of this paper is structured as follows. After a background review in the next section, we will present our Twitter dataset in Section 3. Our novel LID algorithm will be described in Section 4. We will then present and analyze some experiments conducted with our algorithm in Section 5, along with benchmarking tests of our proposed LID system, before drawing some concluding remarks in Section 6. Our Twitter dataset and our LID learning system's source code are publicly available1.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The paper discusses a novel LID algorithm for Twitter data, presenting a dataset and experimental results in Sections 3-5, and concludes with benchmarking tests and remarks in Section 6. Key concepts include LID learning system and Twitter dataset.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "2dd0a4b3-aa58-4f22-81ad-aeffedfe88d8",
+          "type": "heading",
+          "text": "2. Related Work",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 3,
+          "summary": "Recent advances in language identification for short text messages are discussed, focusing on specific challenges in the field. Various methods, including graph-based models, social media-based approaches, and deep learning-based approaches, have been explored for identifying languages from short text messages, leveraging techniques such as character n-grams, prior probabilities, neural networks, and natural language processing. Neural network models, particularly hierarchical systems combining CNN and LSTM networks, have been successfully applied to Language Identification (LID) tasks, achieving high accuracy rates on Twitter datasets, with GRU-based systems also showing promise on custom corpora.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "4882974d-8bb2-4db1-b1ca-373cc3be0931",
+              "type": "paragraph",
+              "text": "In this section, we will consider recent advances on the specific challenge of language identification in short text messages. Readers interested in a general overview of the area of LID, including older work and other challenges in the area, are encouraged to read the thorough survey of (Jauhiainen et al., 2018).",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Recent advances in language identification for short text messages are discussed, focusing on specific challenges in the field. Key concepts include language identification (LID) and short text messages. This section provides an update on the topic, building on prior work.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c65274a8-396c-44dd-bc5f-b75821692382",
+              "type": "heading",
+              "text": "2.1. Probabilistic LID",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 3,
+              "summary": "This section discusses various Language Identification (LID) methods, including graph-based models, social media-based approaches, and deep learning-based approaches, for identifying languages from short text messages. Key concepts include character n-grams, prior probabilities, neural networks, and natural language processing. The effectiveness of these methods is compared, with some achieving high accuracy rates, such as Quelinguna's 0.733 F1-score, while others, like the langid.py library, generalize across domains but struggle with short messages.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "021046cd-2a4c-42a7-8f36-d01585555f3f",
+                  "type": "paragraph",
+                  "text": "One of the first, if not the stems, LID systems for idealized short text messages is the graph-based method of (Tromp & Pechenizki, 2011). Their graph is composed of vertices, or character n-grams (n = 3) embedded in messages in all languages, and of edges, or connections between successions of n-grams weighted by the observed frequency of that connection in each language. Identifying the language of a new message is then done by identifying the most probable path in the graph that generates that message. Their method achieves an accuracy of 0.975 on their own Twitter corpus. Carter, Weemprakash, and Tsagkias proposed an approach for LID that exploits the very nature of social media text (Carter et al., 2013). Their approach uses prior probabilities of the probability of the message being in a given language, independently of the content of the message itself, in five different ways: identifying the language of external content linked to by the message, the language of previous messages by the same user, the language used by other users explicitly mentioned in the message, the language of the previous messages on the on-going conversation, and the language of other messages that share the same hashtags. They achieve a top accuracy of 0.972 when combining these five priors with a linear operation.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text discusses Language Identification (LID) systems for short text messages, specifically graph-based methods and social media-based approaches. Key concepts include graph-based models, character n-grams, and prior probabilities of language identification. The purpose of the content is to present and compare the effectiveness of different LID methods, including their accuracy rates.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "005ac6da-0f29-4a7a-a742-863268176b66",
+                  "type": "paragraph",
+                  "text": "One of the most popular language identification packages is the langid.py library proposed in (Lui & Baldwin, 2012), thanks to the fact that it is an open-source library written in Python, a broadly popular programming language. It is a modified Naive Bayes classifier trained on character n-grams (1 ≤ n ≤ 4) with 97 different languages. The training data comes from longer document sources, both formal ones (government publications, software documentation, and newswire), and informal ones (online encyclopedias, data and websites). While their system is not specialized for short messages, the authors claim an algorithm that generalizes across domains off-the-shelf, and reported experiments using the Twitter datasets of (Tromp & Pechenizki, 2011) and (Carter et al., 2013) that achieved accuracies of 0.941 and 0.886 respectively, which is weaker than the specialized short-message LID systems of (Tromp & Pechenizki, 2011) and (Carter et al., 2013).",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The langid.py library is an open-source Python package for language identification, utilizing a modified Naive Bayes classifier trained on character n-grams. It supports 97 languages and generalizes across domains, but its performance on short messages is weaker than specialized systems.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "8b075724-f8bc-4f72-87bb-98b5d65b7fba",
+                  "type": "paragraph",
+                  "text": "Starting from the basic observation of Zipf's Law, that each language has a small number of words that occur very fre-",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "Zipf's Law is observed in languages, where a small number of words occur frequently, while most words are used infrequently. This phenomenon is related to power-law distributions and linguistic entropy, influencing language structure and communication efficiency. The study of Zipf's Law has implications for natural language processing and linguistic analysis.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b9ebbc03-6640-462e-bdd3-c5ca806c67b0",
+                  "type": "paragraph",
+                  "text": "1https://github.com/duytinvo/LID_NN",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The repository contains a deep learning-based approach for Language Identification (LID) tasks, utilizing a neural network architecture. Key concepts include language modeling, neural networks, and natural language processing. The purpose is to develop a robust model for identifying languages from text inputs.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c8c2cbd1-7c57-4799-8950-c447e80fc219",
+                  "type": "paragraph",
+                  "text": "quently in most documents, the authors of (Gamalo et al., 2014) created a dictionary-based algorithm they called Quelinguna. This algorithm includes ranked dictionaries of the 1,000 most popular words of each language it is trained to recognize. Given a new message, recognized words are given a weight based on their rank in each language, and the identified language is the one with the highest sum of word weights. Quelinguna achieves an F1-score of 0.733 on the TweetLID competition corpus (Zubigana et al., 2014), a narrow improvement over a trigram Naive Bayes classifier which achieves an F1-score of 0.727 on the same corpus, but below the best results achieved in the competition.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The authors of Gamalo et al. (2014) developed Quelinguna, a dictionary-based algorithm for language identification, utilizing ranked dictionaries of popular words to determine the language of a given message. Quelinguna achieves an F1-score of 0.733 on the TweetLID competition corpus, outperforming a trigram Naive Bayes classifier. The algorithm's performance is compared to other results in the competition.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "4b1d6580-2adb-4efc-b5f0-a9b307ca6fc1",
+              "type": "heading",
+              "text": "2.2. Neural Network LID",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Neural network models, particularly hierarchical systems combining Convolutional Neural Networks (CNN) and Long Short-Term Memory (LSTM) networks, have been successfully applied to Language Identification (LID) tasks, outperforming existing systems on Twitter datasets. The use of Gated Recurrent Unit (GRU) and LSTM networks has been explored in LID, with GRU-based systems achieving high accuracy on custom corpora. The Twitter corpus is predominantly composed of English and Spanish languages, with a significant concentration of English content.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "e0370c49-de1c-4a15-abe7-001bfbcb1284",
+                  "type": "paragraph",
+                  "text": "Neural network models have been applied on many NLP problems in recent years with great success, achieving excellence on performance challenges ranging from text classification (Vo et al., 2018) to sequence labeling (Yang & Zhang, 2018). In LID, the authors of (Jach et al., 2016) built a hierarchical system of two neural networks. The first level is a Convolutional Neural Network (CNN) that converts whole-sentence-delimited inputs into a word vector. The second level is a Long Short-Term Memory (LSTM) network (a type of recurrent neural network (RNN) that takes in sequences of word vectors outputted by the first level and maps them to language labels. They trained and tested their network on a Twitter official 70Twitter dataset^2, and achieved an F-score of 0.912, compared to langid.py's performance of 0.879 on the same dataset. They also trained and tested their system on the TweetLID competition corpus and achieved an F1-score of 0.762, above the system of (Gamalo et al., 2014) presented earlier, and above the top system of the TWELiD competition, the SVM LID system of (Hurtado et al., 2014) which achieved an F1-score of 0.752.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Neural network models have achieved success in NLP problems, including text classification and sequence labeling. A hierarchical system of Convolutional Neural Network (CNN) and Long Short-Term Memory (LSTM) networks was applied to Language Identification (LID), outperforming existing systems on Twitter datasets and the TweetLID competition corpus. The system's performance was evaluated using F-score metrics.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "7214e447-eef1-441b-b420-5624dfcf89d5",
+                  "type": "paragraph",
+                  "text": "The authors of (Kocmi & Bojar, 2017) also used a neural network system, but the preferred Gated Recurrent Unit (GRU) architecture to the LSTM, implementing it performed slightly better in their experiments. Their system breaks the text into non-overlapping 200-character segments, and feeds each segmentation (n = 8) into the GRU network to classify each segment into a probable language. The segment's language is simply the most probable language over all segments, and the language is the most probable overall language over all segments. The authors tested their system on short messages, but not on tweets; however, they put their own corpus of short messages by dividing their data into 200-character segments. On that corpus, they achieve an accuracy of 0.955, while langid.py achieves 0.912.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The paper by Kocmi & Bojar (2017) compares neural network architectures for language identification, specifically using Gated Recurrent Unit (GRU) and Long Short-Term Memory (LSTM) networks. The GRU-based system achieves higher accuracy (0.955) than langid.py (0.912) on a custom corpus of short messages. The system classifies text segments into probable languages using a GRU network.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "af35c24d-c646-4bbb-888c-929480dbd27f",
+                  "type": "table",
+                  "text": "Table 2. Twitter corpus distribution by language label. The table lists languages (Lang) and their corresponding percentages (P(%)) of the total corpus, showing a high concentration in English (EN) at 34.58% and Spanish (ES) at 9.64%, with others like Portuguese (PT) and French (FR) following.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The Twitter corpus is predominantly composed of English and Spanish languages, with English making up 34.58% and Spanish 9.64% of the total corpus. Key languages include English, Spanish, Portuguese, and French. The distribution highlights a significant concentration of English and Spanish content.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "00a1e9fc-0e73-4ad7-8004-b6dc83be300f",
+                  "type": "paragraph",
+                  "text": "The authors of (Jurgens et al., 2017) also created a character-level LID system using a GRU architecture, in the form of a three-layer encoder-decoder CNN. They trained and tested their system using their own Twitter dataset, and achieved an F1-score of 0.982, while langid.py achieved 0.966 on the same dataset.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The authors developed a character-level Language Identification (LID) system using a GRU architecture and a three-layer encoder-decoder CNN, achieving high F1-scores on their Twitter dataset. Key concepts include character-level LID, GRU architecture, and encoder-decoder CNN. The system was compared to langid.py, a language identification tool.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b1f77bdf-e3c4-486b-a35e-4e2e6d2e0c3e",
+                  "type": "paragraph",
+                  "text": "To summarize, we present in the next sections the key results of the papers reviewed in this section in Table 1, along with the results of langid.py on the same datasets as benchmark.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "This summary discusses the key results of reviewed papers and their comparison with langid.py benchmark results on various datasets.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bf9b6a6d-75d4-4350-9c42-5e5ececc8612",
+          "type": "heading",
+          "text": "3. Our Twitter LID Datasets and Language Labeling",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 4,
+          "summary": "Researchers collected 1.7 billion tweets from 2017, leveraging a 60GB JSON file with metadata attributes, to create a Twitter LID dataset for language identification. The dataset is designed to balance language diversity and tweet quantity, offering three options with varying language and tweet counts, and is subdivided into training, validation, and testing sets to support LID deep neural system training. The dataset is used to evaluate language identification performance using metrics such as accuracy, precision, and recall, and is particularly useful for studying online discourse, sentiment analysis, and information diffusion in lesser-used languages.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "11a638fa-f790-4dfd-8301-3ec6c451c533",
+              "type": "paragraph",
+              "text": "Unlike other authors who build Twitter datasets, we chose not to mine tweets from Twitter directly through their API, but instead use tweets that were already been downloaded and archived on the Internet Archive^3. This has two important benefits: this site makes their content free and available for purpose researchers, unlike Twitter which comes with restrictions (especially on distribution), and the tweets are backed-up permanently, as opposed to Twitter where tweets may be deleted at any time and become unavailable for future research or replication of past work. The Internet Archive has made available a set of 1.7 billion tweets collected over the year of 2017 in a 60GB JSON file, which includes all four metadata tweeted attributes^4. Five of these attributes are of particular importance to us. They are tweet.id, tweet.user_id, tweet.text, tweet.text_lang, and tweet.user_lang, corresponding respectively to the unique tweet ID, the unique number, the user ID number, the text content,",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Researchers used the Internet Archive to collect 1.7 billion tweets from 2017, leveraging a 60GB JSON file with four metadata attributes. The attributes of interest include tweet ID, user ID, text content, and language information. This approach offers benefits such as unrestricted access and permanent backup, facilitating future research and replication.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "621b6b12-a70c-4e86-8cbf-b0ed9d88e4b0",
+              "type": "paragraph",
+              "text": "2https://blog.twitter.com/en/us/a/2015/evaluating-language-identification-performance.html",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Twitter evaluates language identification performance using metrics such as accuracy, precision, and recall. Key concepts include language identification, machine learning, and evaluation metrics. The purpose is to assess the effectiveness of language identification models in accurately identifying languages in text data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b5af0798-d88f-4f79-9a59-843e7a73a9a3",
+              "type": "paragraph",
+              "text": "3https://archive.org/details/twitterstream",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The Twitter Stream archive is a collection of publicly available tweets, offering insights into global conversations, trending topics, and user behavior. Key concepts include social media analytics, data mining, and natural language processing. This resource enables researchers to study online discourse, sentiment analysis, and information diffusion.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ad4effcb-3f1a-4119-b1e5-c562ce2c48a9",
+              "type": "paragraph",
+              "text": "4https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json.html",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Twitter provides a data dictionary for tweets in JSON format, outlining key elements and attributes such as user information, tweet content, and metadata. The dictionary covers concepts like tweet IDs, user IDs, created timestamps, and tweet text, facilitating data analysis and processing. This resource serves as a reference for developers working with Twitter data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "1f067bf3-9202-43f3-ab72-bbbf4b665a19",
+              "type": "paragraph",
+              "text": "tent of the tweet in UTF-8 characters, the tweet's language as determined by Twitter's automated LID software, and the user's self-declared language.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The tweet's text is analyzed for language identification, the tweet's language is identified as English, and the user's self-declared language is also English.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "20fba2e1-9802-44e8-8d3c-f5b1bad8af9f",
+              "type": "paragraph",
+              "text": "We begin by filtering the corpus to keep only those tweets where the user's self-declared language and the tweet's detected language correspond; that language becomes the tweet's correct language label. This operation cuts out roughly half the tweets, and leaves us with a corpus of about 900 million tweets in 54 different languages. Table 2 shows the distribution of languages in that corpus. Surprisingly, it is a very imbalanced distribution of languages, with the top 3 languages together representing 60% of all tweets. This is consistent with other studies and statistics of language use on Twitter, going as far back as 2013. It does however make it very difficult to use this corpus to train a LID system for other languages, especially for one of the dozens of seldom-used languages. This was our motivation for creating a balanced Twitter dataset.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The text discusses filtering a large corpus of tweets to match user-declared and detected languages, resulting in a 900 million tweet dataset in 54 languages. The language distribution is imbalanced, with the top 3 languages representing 60% of all tweets, posing a challenge for training Language Identification (LID) systems for lesser-used languages.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b17fb446-4bc0-4f20-a666-a52afc201929",
+              "type": "heading",
+              "text": "3.2. Our Balanced Datasets",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The Twitter LID dataset is designed to balance language diversity and tweet quantity, offering three dataset options with varying language and tweet counts. The datasets, comprising 28, 22, and 10 languages, are subdivided into training, validation, and testing sets to support LID deep neural system training, with a minimum threshold of 0.002% Twitter corpus presence. The expanded dataset includes 18.2 million tweets across 10 languages, while smaller datasets have 364,000 and 2,860,000 tweets, respectively.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "503577b9-85bf-464d-b738-fee0247fb64d",
+                  "type": "paragraph",
+                  "text": "When creating a balanced Twitter LID dataset, we face a design question: should our dataset seek to maximize the number of languages present, so that we make it more interesting and challenging for the task of LID, but at the cost of having fewer tweets per language to include seldom-used languages. Or should we maximize the number of tweets per language to make the dataset more useful for training deep neural networks, but at the cost of having fewer language types present and eliminating the seldom-used languages. To circumvent this trade-off, we propose a three-pronged approach: a small-scale one with more languages but fewer tweets, a large-scale one with more tweets but fewer languages, and a medium-scale one that is a compromise between the two extremes. Moreover, since we plan on our datasets to be come standard benchmarking tools, we have subdivided the tweets of each language in each dataset into training, validation, and testing sets.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The Twitter LID dataset design question revolves around balancing language diversity and tweet quantity, with options to prioritize either aspect. A proposed three-pronged approach includes small-scale, large-scale, and medium-scale datasets with varying language and tweet counts. The datasets are subdivided into training, validation, and testing sets for benchmarking purposes.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b7cdc442-508d-4df2-9c26-2f21c52575e9",
+                  "type": "heading",
+                  "text": "Small-scale dataset:",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "This dataset consists of 28 languages with 13,000 tweets each, totaling 364,000 tweets, and represents languages with a minimum 0.002% Twitter corpus presence. It is divided into training, validation, and testing sets, with 7,000, 3,000, and 3,000 tweets per language, respectively, to support LID deep neural system training. This dataset serves as the minimum threshold for effective LID deep neural system training.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "8b152fc4-6685-40f0-b390-af2718ccc246",
+                      "type": "paragraph",
+                      "text": "This dataset is composed of 28 languages with 13,000 tweets per language, subdivided into 7,000 training set tweets, 3,000 validation set tweets, and 3,000 testing set tweets. This here is a total of 364,000 tweets in this dataset. Referring to Table 2, this dataset includes every language that represents 0.002% or more of the Twitter corpus. To be sure, it is possible to create a smaller dataset with all 54 languages, but much fewer tweets per language, but we feel that this is the lowest limit to be useful for training LID deep neural systems.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The dataset comprises 28 languages with 13,000 tweets each, totaling 364,000 tweets, representing languages with a minimum 0.002% Twitter corpus presence. It is designed for training LID deep neural systems, with a balance of 7,000 training, 3,000 validation, and 3,000 testing set tweets per language. This dataset is considered the minimum threshold for usefulness in LID deep neural system training.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a6c8a264-a4c0-4432-91d4-08579d4c678b",
+                  "type": "heading",
+                  "text": "Medium scale dataset:",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The dataset comprises 22 languages with a large collection of tweets, totaling 2,860,000 tweets across 70,000-tweet training, 30,000-tweet validation, and 30,000-tweet testing sets.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "f60b9eb0-e32e-458b-846b-4f034a8a099e",
+                      "type": "paragraph",
+                      "text": "This dataset keeps 22 of the 28 languages of the small-scale dataset, but has 10 times as many tweets per language. In other words, each language has a 70,000-tweet training set, a 30,000-tweet validation set, and a 30,000-tweet testing set, for a total of 2,860,000 tweets.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The dataset contains 22 languages with large-scale tweet collections, featuring 70,000-tweet training sets, 30,000-tweet validation sets, and 30,000-tweet testing sets. This results in a total of 2,860,000 tweets. The dataset is an expansion of the small-scale dataset.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "34ea1d97-2d07-43be-b011-43e62c1e80e1",
+                  "type": "heading",
+                  "text": "Large-scale dataset:",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The expanded dataset comprises 18.2 million tweets across 10 languages, with 700,000 training and 300,000 testing tweets per language, representing languages that account for at least 0.1% of the Twitter corpus.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "c621b99c-f24d-469a-ae0d-1bf927077e09",
+                      "type": "paragraph",
+                      "text": "Once again, we increased ten-fold the number of tweets per language, and kept ten of the 14 languages that had sufficient tweets in our initial 900 million tweet corpus. This gives us a dataset where each language has 700,000 tweets in its training set, 300,000 tweets in its testing set, and 300,000 tweets in its testing set, for a total 18,200,000 tweets. Referring to Table 2, this dataset includes every language that represents 0.1% or more of the Twitter corpus.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The dataset was expanded to include 10 languages with sufficient tweets, resulting in 18.2 million tweets. Each language has 700,000 training tweets and 300,000 testing tweets. The dataset represents languages that make up 0.1% or more of the Twitter corpus.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bfe9d062-1622-4718-8b13-7dbc08abd003",
+          "type": "heading",
+          "text": "4. Proposed Model",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 6,
+          "summary": "Language identification systems use character n-grams and scoring functions to predict the language of a given tweet, employing techniques like feature extraction, vector transformation, and classification, as well as neural network-based architectures such as CNNs and GRUs. These architectures, which incorporate attention mechanisms and regional constraints, are applied in LID systems to extract features from sequential data and assess language usage probability. The most used languages on Twitter include English, Spanish, Arabic, Portuguese, and French, with language identification scoring functions quantifying the likelihood of language usage given a message. Statistical LID systems utilize one-hot encoding and various optimization techniques, including ADAM, to achieve competitive performance.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "1147b718-d795-4433-941c-ba869af7a6c4",
+              "type": "paragraph",
+              "text": "Since many languages have unclear word boundaries, character n-grams, rather than words, have become widely used as input in LID systems (Lui & Baldwin, 2012; Kocmi & Bojan, 2017; Tromp & Pechenkina, 2011; Jugens et al., 2017). With this in mind, the LID problem can be defined as such: given a tweet tw consisting of n ordered characters (tw = {ch1, ch2, ..., chn}) selected within the vocabulary set char V of unique characters (char = {ch1, ch2, ..., chv}) and a set L of languages (L = {l1, l2, ..., ll}), the aim is to predict the language l in present in tw using a classifier:",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Language Identification (LID) systems use character n-grams as input due to unclear word boundaries in many languages. The LID problem involves predicting the language of a given tweet using a classifier, given a set of unique characters and a vocabulary. This is achieved by defining a classifier that maps a sequence of characters to a specific language.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f094887b-9e46-41fd-9174-384dd250dff3",
+              "type": "paragraph",
+              "text": "l = argmaxli L Score(l|tw), (1)",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The text discusses a ranking function, specifically the argmax operation, which selects the label with the highest score. The score is calculated as L Score(l|tw), indicating a dependency on the label and the input text.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "077a5c25-6aeb-42f0-8cc7-03f9778ad611",
+              "type": "paragraph",
+              "text": "where Score(l|tw) is a scoring function quantifying how likely language l was, used given the observed message tw.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Language identification scoring function quantifies the likelihood of language l being used given message tw. Key concepts include scoring functions and language identification. Purpose is to assess language usage probability.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ebffd70b-65a8-405f-afb6-ddb696e3afee",
+              "type": "paragraph",
+              "text": "Most statistical LID systems follow the model of (Lui & Baldwin, 2012). They start by using what is called a one-hot encoding technique, which represents each character ch, as a one-hot vector xch in Z2 according to the index of this character in char. This transforms tw into a matrix Xorth:",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Statistical LID systems follow the model of (Lui & Baldwin, 2012), using one-hot encoding to represent characters as one-hot vectors, transforming text into a matrix. This technique involves encoding characters as binary vectors according to their index in the character set. The resulting matrix is used for further processing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b2073fe6-aaef-46a3-a69d-47e6c494afb1",
+              "type": "paragraph",
+              "text": "Xorth = {xch1, xch2, ..., xchn} in Z V x n (2)\nwhere xch[j] = { 1, if chj = charj, 0, otherwise",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Main topics discussed: Set operations, binary sequences, and character matching. \nKey concepts and terms: Xorth set, Z, V, x, n, xch[j], chj, charj. \nPurpose of the content: Definition of a set Xorth and its elements based on character matching.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "1d1a5eb0-3229-4d25-abfb-de7c47e682a8",
+              "type": "paragraph",
+              "text": "The vector Xorth is passed to a feature extraction function, for example row-wise sum or tf-idf weighting, to obtain a feature vector h. If h is finally fed into a classifier for other discriminative scoring (e.g. Support Vector Machine) or generative scoring (e.g. Naive Bayes).",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The text discusses feature extraction and classification, where a vector Xorth is transformed into a feature vector h through methods like row-wise sum or tf-idf weighting, and then used in discriminative or generative scoring models. Key concepts include feature extraction, vector transformation, and classification techniques such as Support Vector Machine and Naive Bayes.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "cc61e30d-af53-45c0-91cb-35cff97f198b",
+              "type": "paragraph",
+              "text": "5https://www.statista.com/statistics/267129/most-used-languages-on-twitter/",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The most used languages on Twitter include English, Spanish, Arabic, Portuguese, and French. Key concepts include language usage, social media, and Twitter analytics. The purpose of the content is to provide statistics on language usage on the Twitter platform.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "dff5a8c8-7941-4462-8de2-bd3e55458f43",
+              "type": "figure",
+              "text": "Figure 1. Neural network classifier architectures. The figure compares two architectures: (a) Neural network LID baseline and (b) The attentional-based CNN model. It shows the layers for both, including Embedding Layer, Neural Network/CNN, Attentional Layer, and Softmax.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The comparison of two neural network classifier architectures is discussed, focusing on their layer compositions. Key concepts include Embedding Layer, Neural Network/CNN, Attentional Layer, and Softmax. The architectures compared are the Neural network LID baseline and the attentional-based CNN model.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6bf8fd6f-ca85-49b7-80f7-2565ba87efdb",
+              "type": "paragraph",
+              "text": "Unlike statistical methods, a typical neural network LID system, as illustrated in Figure 1a, first pass this input through an embedding layer to map each character ch i ∈ Tw to a low-dimension vector xi ∈ R d, where d denotes the dimension of character embedding. Given an input tweet text w, after passing through the embedding layer, we obtain an embedding matrix:",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "Neural network-based LID systems map character inputs to low-dimensional vectors using an embedding layer, resulting in an embedding matrix for tweet text. This process involves character embedding and dimensionality reduction. The goal is to transform input characters into a more compact and meaningful representation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4b395710-931d-4637-9f2b-c6ca51b8a6e6",
+              "type": "paragraph",
+              "text": "X = [ x1 x2 ... xn ] ∈ R d x n, (3)",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The text discusses a matrix X with dimensions d x n, representing a set of vectors in R^d. Key concepts include matrix dimensions and vector representation. The purpose is to describe a mathematical structure.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d5fc07f2-e40a-49b7-9df3-3e73b83787ca",
+              "type": "paragraph",
+              "text": "The embedded matrix X is then fed through a neural network architecture, which transforms it into an output vector h = f(X) of length L that represents the likelihood of each language, and which is passed through a Softmax function. This updates equation 1 as:",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The text discusses neural network architecture and its application in language likelihood representation, specifically using a Softmax function to transform output vector h. Key concepts include neural networks, Softmax function, and language likelihood representation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2ee9a06b-87e8-46a9-a7ca-c4cb8845d082",
+              "type": "paragraph",
+              "text": "ι = argmax i e^ (Softmax h), (4)",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "Softmax function is used to compute probabilities, argmax operation selects the index of the maximum probability, resulting in the predicted class or output.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ab4f2cd1-bcbd-4b19-ab83-66417e046010",
+              "type": "paragraph",
+              "text": "Tweets in particular are noisy messages with can short of a mix multiple languages. To deal with this challenge, most previous neural network LID systems use deep sequence neural layers, such as an encoder-decoder (Jurgens et al., 2017) or a GRU (Kockni & Bojar, 2017), to extract global representations at a high computational cost. By contrast, we propose to employ a shallow (single-layer) convolution neural network (CNN) to locally learn region-based features. In addition, we propose to use an attention mechanism to proportionally merge these together this local features for an entire tweet w. We hypothesize that the attention mechanism will effectively weight the most local features of a particular language are the dominant features of the tweet. There are two main advantages of our proposed architecture: first, the use of the CNN, which has the least number of parameters among other neural networks,",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "Previous neural network LID systems use deep sequence neural layers to extract global representations from noisy tweets, but at a high computational cost. We propose a shallow CNN to locally learn region-based features and an attention mechanism to merge these features for an entire tweet. This architecture effectively weights local features and has two main advantages, including reduced parameters and computational cost.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f42b4c5b-66a2-4533-8c49-4f0ab616117c",
+              "type": "paragraph",
+              "text": "simplifies the neural network model and decreases the inference latency; and second, the use of the attention mechanism makes it possible to model the mix of languages while maintaining a competitive performance.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The text discusses simplifying neural network models and decreasing inference latency, while also utilizing attention mechanisms for multilingual modeling with competitive performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "36e2ecd6-eb61-4319-8319-083c679c5f78",
+              "type": "heading",
+              "text": "4.1. gnn-regional CNN Model",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 6,
+              "summary": "A novel CNN approach is presented, combining traditional CNNs with regional constraints and gated recurrent units (GRUs) to extract features from sequential data. The architecture involves convolution operations, nonlinear functions, and concatenation operations to generate a convolution matrix, and utilizes zero-padding to ensure column equality between feature matrices and input vectors. This approach aims to improve feature extraction from sequences, addressing the weakness of traditional CNNs in this regard.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "b64fe37c-e0b2-429e-b353-09b7866dc566",
+                  "type": "paragraph",
+                  "text": "To begin, we present a baseline traditional CNN with an ngram regional constraint as our baseline. CNNs have been widely used in text processing (LeCun et al., 1998) and NLP (Collobert et al., 2011). The convolution operation of a filter with a region size m is parameterized by a weight matrix W enn ∈ R d x m and a bias vector bon enn ∈ R n, where d is the dimension of the CNN. The inputs are a sequence of m consecutive input columns in X, represented by a concatenated vector X(i : i + m - 1) ∈ R md. The region-based feature vector ci is computed as follows:",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "A traditional CNN with an n-gram regional constraint is presented as a baseline, utilizing convolutional neural networks in text processing and NLP. The convolution operation involves a weight matrix and bias vector, parameterizing a filter with a region size, to compute a region-based feature vector. This operation is applied to a sequence of consecutive input columns.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "1a2982da-4bc9-46e0-b3a7-de034d8a9778",
+                  "type": "paragraph",
+                  "text": "X(i : i + m - 1) = X i ⊕ ... ⊕ X i+m-1, (5)\nci = g(W enn ⊤ X(i : i + m - 1) + bon enn),",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses a neural network architecture involving a gated recurrent unit (GRU) or similar mechanism, where a sequence of inputs X(i : i + m - 1) is combined using a bitwise XOR operation. The output is then passed through a function g to produce a value ci, which likely represents a context or hidden state.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "320b1e3e-7149-4126-9a9c-4fcfe21455af",
+                  "type": "paragraph",
+                  "text": "where g denotes a concatenation operation and g is a nonlinear function. The region filter is slid from the beginning to the end of X to obtain a convolution matrix C:",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses convolution operations, specifically the creation of a convolution matrix C, using a nonlinear function g and concatenation operation g, applied to a region filter slid across input X. Key concepts include convolution, nonlinear function, and concatenation operation. The purpose is to describe a process for generating a convolution matrix.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "661b5751-0906-4d81-9817-816323c2000e",
+                  "type": "paragraph",
+                  "text": "C = [ c1 ... cn-m+1 ] ∈ R d x (n-m+1), (6)",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses a matrix C with dimensions d x (n-m+1), representing a sequence of data points. Key concepts include matrix dimensions and sequence representation. The purpose is to describe a mathematical structure.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "176059c8-a732-43e1-b053-cb17a6583350",
+                  "type": "paragraph",
+                  "text": "The first novelty of our CNN is that we add a zero-padding constraint on both sides of X to ensure that the number of columns in C is equal to the number of columns in X. Consequently, each ci feature vector corresponds to an xi input vector at the same index position i, and is learned from concatenating the surrounding m-gram embeddings.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses a novel CNN approach that adds zero-padding to input vectors X, ensuring column equality between feature matrix C and input X, allowing for learned feature vectors from surrounding m-gram embeddings. Key concepts include CNN, zero-padding, and m-gram embeddings. The purpose is to develop a novel CNN architecture.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "1c7c6a44-574a-44fe-a4b1-da5745c9fd73",
+                  "type": "paragraph",
+                  "text": "Particularly:\n2p + (n - m + 1) = n\np = (m - 1) / 2 (7)",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The equations relate to solving for variables p and n, involving a quadratic relationship between m and n. Key concepts include variable substitution and algebraic manipulation. The purpose is to derive a solution for n in terms of m.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "0c18f128-a3a0-46cd-a151-b82e1d1a5623",
+                  "type": "paragraph",
+                  "text": "where p is the number of zero-padding columns. Finally, in a normal CNN, a row-wise max-pooling function is applied on C to extract the dcnn most salient features, as shown in Equation 8. However, one weakness of this approach is that it extracts the most salient features out of sequence.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses CNN architecture, specifically a normal CNN, and its weakness in extracting features out of sequence. Key concepts include zero-padding columns, row-wise max-pooling function, and dcnn most salient features.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "45ab32cf-10e0-469d-ae6f-f086766b44aa",
+                  "type": "paragraph",
+                  "text": "h = FCNN(X)\n= hcnn\n= poolingmax(C) ∈ Rdcnn (8)",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses a neural network architecture involving a Fully Connected Convolutional Neural Network (FCNN) applied to input X, resulting in output hcnn. It also mentions a pooling operation using the max function on a convolutional neural network (CNN) layer, producing output in Rdcnn.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "caab8e78-06e9-429f-8554-079c7d5b1cb3",
+              "type": "heading",
+              "text": "4.2. Attention Mechanism",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The CNN model incorporates an attention mechanism to capture contextual information, using a sequence of contextual features and regional hidden vectors, and applies non-linear activation functions to regional feature vectors. This model is used in Language Identification (LID) systems, such as EquidL, LanidenN, CLD2, CLD3, and Naïve Bayes LID, which are compared based on their accuracy, F1 score, precision, recall, and speed. Techniques like character filtering, dropout, ADAM optimization, and early stopping are employed in these systems, which also utilize tools like Equilid, LanideNN, and CLD2 for language detection, translation, and processing.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "9a36f310-cd0e-4d95-aa28-0c332d753a66",
+                  "type": "paragraph",
+                  "text": "Instead of the traditional pooling function of Equation 8, a second important innovation of our CNN model is to use an attention mechanism to model the interaction between region-based features from the beginning to the end of an input. Figure 1h illustrates how the proposed model gives a sequence of contextual features X = [c1, c2, ..., cn] as computed in Equation 6, we pass it through a fully-connected hidden layer to learn a sequence of regional hidden vectors H = [h1, h2, ..., hn] ∈ Rdhid x R^n using Equation 9.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The CNN model incorporates an attention mechanism to model interactions between region-based features, using a sequence of contextual features and regional hidden vectors to learn complex representations. Key concepts include attention mechanisms, region-based features, and fully-connected hidden layers. The purpose is to improve the model's ability to capture contextual information.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "0df7fd30-212a-4c81-bfa0-5ed199995ae5",
+                  "type": "paragraph",
+                  "text": "hi = g2(Whd ⋁ ci + bhd) ∈ Rdhid, (9)",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses a mathematical equation involving a function g2, where it equals the sum of Whd and ci, plus bhd, resulting in a value in Rdhid. Key concepts include functions, equations, and mathematical operations. The purpose is to describe a mathematical relationship.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "948ca0ca-d12e-48e0-ae93-0cdeda8243ab",
+                  "type": "paragraph",
+                  "text": "where g2 is a non-linear activation function, Whd and bhd denote model parameters, and dhid is the dimension of the hidden layer. We followed Yang et al. (Yang et al., 2016) in employing a regional context vector u ∈ Rdhid to measure the importance of each window-based hidden vector. The regional importance factors are computed by:",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses a non-linear activation function, specifically G2, and its application in a model with parameters Whd and bhd, and a hidden layer dimension dhid. It also mentions the use of a regional context vector u to measure the importance of hidden vectors, following the approach of Yang et al. (2016).",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "bafacbf5-4cf2-4b74-9191-ad481dc5056d",
+                  "type": "paragraph",
+                  "text": "t = H x u ∈ R^n. (10)",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The equation involves a vector t, which is a product of H and u, both in the set of real numbers R^n.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c0c72696-11cf-4248-8955-1f7876b4a588",
+                  "type": "paragraph",
+                  "text": "The importance factors are then fed to a Softmax layer to obtain the normalized weight:",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses the use of a Softmax layer to normalize importance factors, resulting in a set of weighted outputs. Key concepts include Softmax layer and normalized weights. The purpose is to transform importance factors into a probability distribution.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e4ce327f-c8f2-4430-aba9-ee925990b263",
+                  "type": "paragraph",
+                  "text": "αi = ti / ∑ tj, (11)",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses probability calculations, specifically the formula for calculating αi, which is the ratio of ti to the sum of all tj.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "db32e75b-041c-44a5-bed6-62bb7ef49914",
+                  "type": "paragraph",
+                  "text": "The final representation of a given input is computed by a weighted sum of its regional feature vectors:",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses the computation of a final representation through a weighted sum of regional feature vectors, involving key concepts such as weighted sum and regional feature vectors.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "267b6aa9-f2e1-44e5-8ec1-e72f3d556da7",
+                  "type": "paragraph",
+                  "text": "h = ∑ αi ci, (12)",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Main topics discussed: summation notation, mathematical equations. \nKey concepts and terms: summation, alpha, ci, summation notation. \nPurpose of the content: mathematical expression or formula.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "93d47321-b7a0-4bf3-af0c-4aff1ba0ad2f",
+                  "type": "table",
+                  "text": "Table 3. Parameter settings: a table comparing parameter values (such as g, g2, dcnn, m, p, dhd, lr, decay_rate, max_epochs, patience, clip_rate) between 'our CNN' and 'our att CNN'.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The table compares parameter settings between 'our CNN' and 'our att CNN', focusing on values for g, g2, dcnn, m, p, dhd, lr, decay_rate, max_epochs, patience, and clip_rate. Key parameters are highlighted, including learning rate (lr), decay rate, and maximum epochs.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "77278b3c-f135-4b1f-b6cb-ffcd8be2c1e9",
+                  "type": "paragraph",
+                  "text": "pare s in the literature. Since our work is in a neural-network LID, we selected two neural network systems from the literature, specifically the encoder-decoder EquidL? system of Jurgens et al. (Jurgens et al., 2017) and the GRU neural network LanidenN? of Kocmi et al. (Kocmi et al., 2017). Finally, we also compared our CLD2 and CLD3? and LID, we include implementations of the Naïve Bayes LID software used by Google in their Chrome web browser (Liu & Baldwin, 2014; Jauhiainen et al., 2018; Bergstra et al., 2012), and some systems used as a comparison system in the LID literature (Baldwin et al., 2012; Kocmi & Bojar, 2017). We obtained publicly available implementations of each of these systems. In Table 4, we report each algorithm's accuracy and F1 score, the two metrics usually reported in the LID literature. We also included precision and recall, which are values typically used for computing F1 score. And finally we included the speed in number of messages handled per second. Per metric this is not often discussed in the LID literature, but is of particular importance when dealing with a massive number of messages such as our massive streaming source such as Twitter.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "This text discusses a comparison of neural-network based Language Identification (LID) systems, specifically EquidL and LanidenN, with other LID systems including CLD2, CLD3, and Naïve Bayes LID. The comparison focuses on accuracy, F1 score, precision, recall, and speed in handling messages per second, highlighting the importance of speed for large-scale applications like Twitter.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "6b6aca9d-8458-4e58-ad36-80cf4e4ac7da",
+                  "type": "paragraph",
+                  "text": "We compare these benchmarks to our two models: the improved CNN as described in Section 4.1 and our proposed CNN model with an attention mechanism of Section 4.2. These are labeled CNN and Attention CNN in Table 4. In both models, we filter out characters that appear less than 5 times and apply a dropout rate of 0.5. ADAM optimization algorithm and early stopping techniques are employed during training. The full list of parameters and settings is given in Table 3. It is worth noting that we randomly selected this configuration without tuning these parameters.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The comparison involves two CNN models: an improved CNN and a proposed CNN with an attention mechanism. Key techniques include character filtering, dropout, ADAM optimization, and early stopping, with parameters listed in Table 3.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "91592436-3705-4141-ae3e-ef70b896ea30",
+                  "type": "paragraph",
+                  "text": "7https://github.com/davidjurgens/equilid\n8https://github.com/tomkocmi/LanideNN\n9https://github.com/CLD2Owners/cld2\n10https://github.com/google/cld3",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The summary of the text is:\n\nThe text discusses various GitHub repositories related to language translation and processing, including Equilid, LanideNN, and CLD2, which are tools for language detection and translation. Key concepts include language detection, translation, and processing. The purpose of the content is to provide information on available tools and resources for language-related tasks.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "86fd2404-cc97-407d-a383-d7985c1ef131",
+          "type": "heading",
+          "text": "5. Experimental Results",
+          "level": 2,
+          "page_start": 6,
+          "page_end": 8,
+          "summary": "This analysis compares the performance of various language identification algorithms, including langid.py, CLD2, CLD3, and neural networks, across different dataset sizes and metrics such as accuracy, precision, and F1 score. Key findings show that langid.py and neural networks achieve high accuracy, while CLD2 and CLD3 exhibit lower performance due to optimization limitations, with CLD2 offering the best processing speed but at the cost of accuracy. The attention mechanism in neural networks demonstrates its effectiveness in tweet classification, selectively focusing on real words, handling multilingual tweets, and adapting to different languages, enabling improved text analysis and processing capabilities.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "708e597e-1527-454c-b946-08c93d5b64d3",
+              "type": "heading",
+              "text": "5.1. Benchmarks",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 7,
+              "summary": "Language identification benchmarks were conducted on five selected systems, including langid.py, a widely used Python library for language detection, to compare and assess their performance. The langid.py library uses machine learning algorithms to classify text into its probable language of origin, supporting multiple languages for text analysis and processing applications. Benchmarking results across different dataset sizes (Small-scale, Medium-scale, Large-scale) were compared based on Accuracy, Precision, Recall, and F1 score metrics for various language identification models.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "a6ed3f34-eda6-4f5a-b0d9-3018a8cb7b8f",
+                  "type": "paragraph",
+                  "text": "For the benchmarks, we selected five systems. We picked first the langid.py6 library which is frequently used to com-",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Language identification benchmarks were conducted on five selected systems, including langid.py, a widely used library for language detection. Key concepts involved language detection, system evaluation, and benchmarking. The purpose of the content is to compare and assess the performance of different language identification systems.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c806efec-0949-4d06-a4a2-0e19bdcba482",
+                  "type": "paragraph",
+                  "text": "6https://github.com/saffsd/langid.py",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The langid.py library is a Python tool for language identification. It uses machine learning algorithms to classify text into its probable language of origin. The library supports multiple languages and can be used for text analysis and processing applications.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "5051fcf0-97be-41f8-b6bf-ebb98bdc640c",
+                  "type": "table",
+                  "text": "Table 4. Benchmarking results comparing different models (langid.py, CLD2, CLD3, langid, EquiLid, CNN, Attention CNN) across three dataset sizes (Small-scale, Medium-scale, and Large-scale) based on Accuracy, Precision, Recall, and F1 score.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Benchmarking results for language identification models (langid.py, CLD2, CLD3, langid, EquiLid, CNN, Attention CNN) are compared across different dataset sizes (Small-scale, Medium-scale, Large-scale) based on Accuracy, Precision, Recall, and F1 score metrics.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "2ca555dd-9f3c-49ff-b3ec-85efce0ce939",
+              "type": "heading",
+              "text": "5.2. Analysis",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "This analysis compares the efficiency and performance of various language identification algorithms, including CLD2, CLD3, langid.py, and neural networks, highlighting trade-offs between speed and optimization. Key findings show that langid.py and neural networks, such as CNN and Attention LID systems, achieve high accuracy and F1 scores, while CLD2 and CLD3 exhibit lower performance due to optimization limitations. The results also indicate that dataset size and corpus variation significantly impact system performance, with CLD2 offering the best processing speed but at the cost of accuracy.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "5099cecb-0978-4140-8a31-20b184672816",
+                  "type": "paragraph",
+                  "text": "The first thing that appears from these results is the speed difference between algorithms. CLD3 and langid.py both can process several thousands of messages per second, and CLD2 is an order of magnitude better, but the two neural network software have considerably worse performance, than a dozen messages per second. This is the efficiency trade-off of neural-network systems. It was mentioned in Section 1; although, to be fair, we should also point out that those two systems are research prototypes and thus may not have been fully optimized.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The comparison of language identification algorithms highlights efficiency trade-offs between CLD2, CLD3, langid.py, and neural network software, with CLD2 offering the best performance, followed by CLD3 and langid.py, and neural networks lagging behind due to optimization limitations. Key concepts include language identification, algorithm efficiency, and neural network performance. This analysis aims to evaluate the trade-offs between speed and optimization in language identification software.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c2138ee5-6af0-457e-8c2d-2e9da6a0a71e",
+                  "type": "paragraph",
+                  "text": "In terms of accuracy and F1 score, langid.py, LandeneNN, and EquiLid have very similar performances. All three consistently score above 0.90, and each achieves the best accuracy or the best F1 score at some point, if only by 0.02. By contrast, CLD2 and CLD3 wake heavier performance; significantly so in the case of CLD3. In all cases, using our small-, medium-, or large-scale set does not significantly affect the results.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The performance of langid.py, LandeneNN, and EquiLid is comparable in terms of accuracy and F1 score, consistently scoring above 0.90. CLD2 and CLD3 exhibit significantly lower performance, with CLD3 performing particularly poorly. The results are unaffected by the dataset scale.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "185d0fd8-679b-4f4c-a7ba-138000bc6faf",
+                  "type": "paragraph",
+                  "text": "All the benchmark systems were tested using the pre-trained models they come with. For comparison purposes, we examined langid.py from scratch using the training and validation portion of our datasets, and ran the tests again. Surprisingly, we found that the results are worse for all metrics compared to using their pre-trained model, and moreover that using the medium- and large-scale datasets give significantly worse results than using the small-scale dataset. This was the result of a fact that the corpus the langid.py was trained on was constructed and optimized for originally, drastically different from our one: it is a mixed-language dataset of 18,269 tweets in 9 languages. Our corpus, being more drastically different from the original, give increasingly worse performances. This observation may also explain the 10% variation in performance of langid.py reported in the literature and reproduced in Table 1. The fact that the message handling performance of the library is so massively constrained compared to its pre-trained results further indicates how the software was optimized to use its corpus. Based on this initial result, we decided not to retrain the other benchmark systems.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The study compared langid.py's performance using its pre-trained model and a custom-trained model on various datasets. Key findings include worse results when using medium- and large-scale datasets compared to a small-scale dataset, and a significant performance difference due to corpus variation. This led to the decision not to retrain other benchmark systems.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ce5debaa-0419-4ef2-b459-10468390e842",
+                  "type": "paragraph",
+                  "text": "The last two lines of Table 4 report the results of our basic CNN and our Attention LID systems. It can be seen that both of them outperform the benchmark systems in accuracy, precision, recall and F1 in all experiments. Moreover, the attentive CNN outperforms the basic CNN in every metric (will explore the benefit of the attention mechanism in the next subsection). In terms of processing speed, only the CLD2 system surpasses our ones, but it does so at the cost of 10% drop in accuracy and F1 score. Looking at the choice of datasets, it can be seen that training with the large-scale dataset leads to a nearly 1% improvement compared to the medium-sized dataset, which also gives a 1% improvement compared to the small-scale dataset. While it is expected that more training data leads to a better system and better results, the small improvement indicates that even our small-scale dataset has sufficient messages to allow the network to training converge.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The text discusses the performance of CNN and Attention LID systems in various experiments, outperforming benchmark systems in accuracy, precision, recall, and F1 score. The attentive CNN outperforms the basic CNN, while the CLD2 system surpasses others in processing speed but at the cost of accuracy. The results also show the impact of dataset size on system performance.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "ae467ba7-177b-4757-bce2-c847926c19fe",
+              "type": "heading",
+              "text": "5.3. Impact of Attention Mechanism",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 8,
+              "summary": "The attention mechanism in the system demonstrates its effectiveness in tweet classification by selectively focusing on real words, distinguishing between words and non-words without preprocessing, and prioritizing meaningful content. It showcases its capacity to handle multilingual tweets by identifying features such as common words, connectors, adverbs, and verbs, and decomposing tweets into individual languages. The attention CNN's ability to learn and adapt to different languages, including English, French, Vietnamese, and Korean, highlights its noise-tolerance and predictive capabilities. This enables improved text analysis and processing capabilities, particularly in natural language processing tasks.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "00638943-f1eb-42d6-b2fc-a9dd383c5c6c",
+                  "type": "paragraph",
+                  "text": "We can further illustrate the impact of our attention mechanism by displaying the importance factor alpha_i corresponding to each character ch_i selected in tweets. Table 5 shows a set of tweets that were correctly identified by the attention CNN but misclassified by the regular CNN in three different languages: English, French, and Vietnamese. The color intensity of a letter's cell is proportional to the attention mechanism's normalized weight alpha_i on or on the focus the network puts on that character. In other words, the attention CNN puts more importance on the letters that have the darkest color.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The attention mechanism's impact is illustrated through importance factors alpha_i, displayed in Table 5, which highlights correct classifications by the attention CNN over regular CNN in English, French, and Vietnamese tweets. Key concepts include attention mechanism, importance factors, and normalized weights. The purpose is to demonstrate the attention CNN's focus on specific characters in tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ae447167-2f1b-47d9-97d5-8e609ff8539f",
+                  "type": "paragraph",
+                  "text": "The data of Table 5 show the noise-tolerance that comes from the attention mechanism. It can be seen that the system puts virtually no weight on URL links (e.g. t_uwen_s, t_ruws_t_w_h), on hashtags (e.g. t_uwen_s, t_ruws_t_w_h), or on usernames (e.g. t_uwen_s). We should also mention that our system does not implement any text preprocessing steps; the input tweets are kept as-is. Despite that, the network learned to distinguish between words and non-words, and to focus mainly on the former. In fact, when the network does put attentions on these elements, it is when they appear to use real words (e.g. \"star\" and \"seed\" in the username of t_uwen_s, \"mother\" and \"none\" in the hashtag of t_ruws_t_w_h). This also illustrates how the attention mechanism can pick out",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The attention mechanism in the system demonstrates noise-tolerance by focusing on real words in tweets, rather than URL links, hashtags, or usernames. The network learns to distinguish between words and non-words without text preprocessing, highlighting its ability to prioritize meaningful content. This showcases the attention mechanism's capacity to selectively focus on relevant information.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b8330138-b6f3-4b6a-b956-43ec54527104",
+                  "type": "table",
+                  "text": "Table 5. Tweets misclassified by the CNN but recognized by the Attention CNN. The table shows tweets with attention values and the predictions for att. CNN and CNN columns.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "This content discusses the comparison of two CNN models, focusing on their performance in tweet classification, specifically highlighting misclassifications by one model that the other correctly identifies. Key concepts include attention values and CNN models in the context of natural language processing. The purpose is to evaluate and compare the predictive capabilities of these models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "83a5fd5b-0e16-469e-9e08-7359eb978ab3",
+                  "type": "paragraph",
+                  "text": "fine-grained features within noisy text: in those examples, it was able to focus on real-word components of longer non-word strings.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The text discusses extracting fine-grained features from noisy text, specifically focusing on real-word components within longer non-word strings. Key concepts include text feature extraction and noise reduction. The purpose is to improve text analysis and processing capabilities.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "600beec5-7b70-4880-8bab-e4320a93f60a",
+                  "type": "paragraph",
+                  "text": "The examples of Table 5 also show that the attention CNN learns to focus on common words to recognize language. Some of the highest-weighted characters in the example tweets are common in determine connectors, adverbs, verbs, and others of each language. These include \"in\" (tw1en1), \"des\" (tw1fr1), \"le\" (tw2fr1), \"est\" (tw3fr1), \"que\" (tw4fr1), and \"nhát\" (tw5vi). These letters and words seriously contribute in identifying the language of a given tweet.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The attention CNN focuses on common words to recognize language, highlighting characters in connectors, adverbs, and verbs. Key terms include \"in\", \"des\", \"le\", \"est\", \"que\", and \"nhát\", which contribute to language identification. These words play a significant role in determining the language of a given tweet.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "8af63bc2-976d-47c1-8b10-3682349f59a2",
+                  "type": "paragraph",
+                  "text": "Finally, when multiple languages are found within a tweet, the network successfully captures all of them. For example, tw1fr1 switches from French to Spanish and tw1vi mixes both English and Vietnamese. In both cases, the network identifies features of both languages: it focuses heavily on \"est\" and \"le\" in tw1fr1, and \"in\" and \"nhát\" in tw1vi. The message of tw1vi mixes three languages, Vietnamese, English, and Korean, and the network focuses on all three parts, by picking out \"nhát\" and \"멍청\" in Vietnamese, \" la\" and \"성질나겠는데\" in Korean, and \"horse\" in English. Since our system is set to classify each tweet into a single language, the strongest feature of each tweet wins out and the message is classified in the corresponding language. Nonetheless, it is significant to see that features of all languages present in the tweet are picked out, and a",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The network successfully captures multiple languages within a tweet, identifying features such as \"est\" and \"le\" in French, \"in\" and \"nhát\" in Vietnamese, and \"la\" and \"성질나겠는데\" in Korean. The system classifies each tweet into a single language based on the strongest feature, but still picks out features of all languages present. This demonstrates the network's ability to handle multilingual tweets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "29df53bd-3e77-4478-b05b-3a676a40e733",
+                  "type": "paragraph",
+                  "text": "future version of our system could successfully decompose the tweets into portions of each language.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "Language decomposition of tweets into individual languages is a key concept. This involves identifying and separating multilingual content into distinct language portions. The goal is to improve language understanding and processing capabilities.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b13b004d-01b8-4136-bd9d-f7e1fdc9c89e",
+          "type": "heading",
+          "text": "6. Conclusion",
+          "level": 2,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "This paper presents a novel neural Language Identification system that outperforms existing benchmarks by 5-10% using a CNN-based network with an attention mechanism, and makes the underlying dataset and source code publicly available.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "5628e5ee-962c-4bb0-8896-60ef5bc66054",
+              "type": "paragraph",
+              "text": "In this paper, we first demonstrated how to build balanced, automatically-labelled, and massive LID datasets. These datasets are taken from Twitter, and are thus composed of real-world and noisy messages. We applied our technique to build these datasets ranging from hundreds of thousands to tens of millions of short texts. Next, we proposed our new neural LID system, a CNN-based network with an attention mechanism to mitigate the performance bottleneck issue while maintaining a state-of-the-art performance. The results obtained by our system surpassed five benchmark LID systems by 5% to 10%. Moreover, our analysis revealed that the attention mechanism shed light on inner workings of the typically-black-box neural network, and demonstrated how it helps pick out the most important linguistic features while ignoring noise. All of our datasets and source code are publicly available at https://github.com/duytinvo/LID_NN.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "The paper discusses building massive, automatically-labelled Language Identification (LID) datasets from Twitter and proposes a new neural LID system using a CNN-based network with an attention mechanism. The system achieves state-of-the-art performance, surpassing benchmark systems by 5-10%, and sheds light on the inner workings of neural networks. The datasets and source code are publicly available.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "72e2fa3e-a20d-4451-89cc-f9c691732c5b",
+          "type": "heading",
+          "text": "References",
+          "level": 2,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "This collection of papers explores language identification techniques for social media, particularly Twitter, using machine learning and computational linguistics methods, focusing on improving accuracy and fairness in language identification models. It covers various challenges, including short, unsettled, and idiomatic text, and proposes techniques such as multilingual language models, machine learning-based tools, graph-based methods, shallow networks, Hierarchical Attention Networks, and neural sequence labeling to address these challenges and improve language detection and classification accuracy in multilingual text, social media, and online content.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "6a68fda2-482e-4207-8fd1-331cc4c2221d",
+              "type": "paragraph",
+              "text": "Bergsma, S., McNamee, P., Bagdouri, M., Fink, C., and Wilson, T. Language identification for creating language-specific twitter collections. In Proceedings of the second workshop on language in social media, pp. 65-74, Association for Computational Linguistics, 2012.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Language identification for Twitter collections involves identifying languages to create language-specific datasets, utilizing machine learning and computational linguistics techniques. Key concepts include language detection, text classification, and social media analysis. The purpose is to facilitate language-specific research and analysis on Twitter data.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "1778024e-5b95-4faa-b4ea-eaca35cc1567",
+              "type": "paragraph",
+              "text": "Bodtlott, S., L. Wei, and J. O'Connor, B. A dataset and classifier for recognizing social media english. In Proceedings of the 3rd Workshop on Nisy User-generated Text, pp. 56-61, 2017.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents a dataset and classifier for recognizing social media English, focusing on key concepts and terms in user-generated text. The dataset and classifier aim to improve the accuracy of social media English recognition, addressing challenges in NLP. The work contributes to the development of more effective language processing models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d96f23df-e258-48c1-b7ec-c719d2dc1a67",
+              "type": "paragraph",
+              "text": "Carter, S., Weekamp, W., and Tsagkας, M. Cribology language identification: Overcoming the limitations of short, unsetted and idiomatic text. Language Resources and Evaluation, 47(1):195-215, 2013.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This study focuses on cribology language identification, addressing limitations in short, unsettled, and idiomatic text. Key concepts include language identification, cribology, and text analysis. The purpose is to improve language identification techniques for challenging text types.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4f4b8c42-c7d3-40b7-b4c4-6c81187e1233",
+              "type": "paragraph",
+              "text": "Colbertro, R., Weston, J., Bottou, L., Karlen, M., Kavukoglu, K., and Kuksa, P. Natural language processing (almost) from scratch. JMLR, 2017.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses natural language processing techniques from a basic, scratch-level approach, focusing on key concepts and terms such as word embeddings, recurrent neural networks, and language modeling. The content aims to provide a foundational understanding of NLP fundamentals.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "66bafdac-f311-46c7-ada4-aeadfa46f203",
+              "type": "paragraph",
+              "text": "Gamello, P., Garcia, M., Sotelo, S., and Campos, J. R. P. Comparing ranking-based and naive bayes approaches to language detection on tweets. In TweetLID@ SEPLN, pp. 12-16, 2014.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper compares ranking-based and Naive Bayes approaches for language detection on tweets, evaluating their effectiveness in identifying language on social media. Key concepts include ranking-based and Naive Bayes methods, language detection, and tweet analysis. The purpose is to assess and compare these approaches for language identification on Twitter.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a2595340-b079-4379-ba2c-ca84f5ffd546",
+              "type": "paragraph",
+              "text": "Hurtado, L. P., Fla, F., Gimenez, M., and Arnal, S. E. Elifrv-up en tweetid: la identificación del idioma en the twitter. In TweetLID@ SEPLN, pp. 35-38, 2014.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Language identification on Twitter, Twitter language detection, and TweetLID.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d8ecfdf3-8377-4505-94b4-a178a3a020d4",
+              "type": "paragraph",
+              "text": "Jaech, A., Mulcare, G., Hathi, S., Ostendorf, M., and Smith, N. A. Hierarchical character-word model-s for language identification. arXiv preprint arXiv:1608.0030, 2016.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper proposes a hierarchical character-word model for language identification, combining character and word-level features to improve accuracy. Key concepts include character-word models, language identification, and hierarchical modeling. The purpose is to develop a more effective approach for language identification tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "209c2582-5cf6-4279-b235-1f3b01be6e49",
+              "type": "paragraph",
+              "text": "Juahinen, T., Lui, M., Zampieri, M., Baldwin, T., and Lindén, K. Automatic language identification in the atlas: A survey. arXiv preprint arXiv:1804.08186, 2018.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This survey discusses automatic language identification in the context of the Atlas, focusing on key concepts and techniques for language detection, classification, and analysis. The content explores various methods and approaches for identifying languages, including machine learning and deep learning models. The purpose is to provide an overview of the current state of research in automatic language identification.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "027c1c18-5590-4e92-ae2d-6ab0b6732bcb",
+              "type": "paragraph",
+              "text": "Jurgens, D., Tsvetkov, Y., and Jurafsky, D. Incorporating dialectal variability for socially equitable language identification. In Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), volume 2, pp. 51-57, 2017.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses incorporating dialectal variability for socially equitable language identification, focusing on key concepts and terms such as dialectal variation, language identification, and social equity. The main topic is developing a more inclusive approach to language processing, addressing dialectal differences and their impact on language identification systems. The purpose is to improve the accuracy and fairness of language identification models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7c737fe5-b97d-415c-b4ff-71d2a41eeb05",
+              "type": "paragraph",
+              "text": "Kocmi, T. and Bojar, O. Landeninn: Multilingual language identification on character window. arXiv preprint arXiv:1701.03338, 2017.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents Landeninn, a multilingual language identification model that operates on character windows, allowing for accurate language detection across various languages. The model's key concept is based on character-level features and a window-based approach, enabling effective language identification. The purpose of Landeninn is to improve language detection in multilingual text.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d74fcb6b-7b3e-42d0-a9d1-5d78a0807776",
+              "type": "paragraph",
+              "text": "LeCun, Y., Bottou, L., Bengio, Y., and Haffner, P. Gradient-based learning applied to document recognition. Proceedings of the IEEE, pp. 2278-2324, 1998.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses document recognition using gradient-based learning, a key concept in machine learning. The authors, LeCun et al., explore the application of this technique in a 1998 IEEE publication.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "409c50b9-4eb2-4570-8f49-41cbf927f77b",
+              "type": "paragraph",
+              "text": "Lui, M. and Baldwin, T. langid. py: An off-the-shelf language identification tool. In Proceedings of the ACL 2012 system demonstrations, pp. 25-30. Association for Computational Linguistics, 2012.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents langid.py, an off-the-shelf language identification tool, developed by Lui and Baldwin. The tool uses machine learning to identify languages from text data. It is demonstrated at the ACL 2012 system demonstrations.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "fd33d399-212a-4ade-8003-9f0be9688975",
+              "type": "paragraph",
+              "text": "Lui, M. and Baldwin, T. Accurate language identification of twitter messages. In Proceedings of the 5th workshop on language analysis for social media (LASM), pp. 17-25, 2014.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses language identification of Twitter messages, focusing on accurate methods for determining language in social media text. Key concepts include language identification, Twitter messages, and social media analysis. The purpose is to improve language identification accuracy in online text.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "822abe8a-c746-4173-97bc-e13fa2529406",
+              "type": "paragraph",
+              "text": "Tromp, E. and Pechenizky, M. Graph-based n-gram language identification on short texts. In Proc. 20th Machine Learning Conference of Belgium and The Netherlands, pp. 27-34, 2011.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Graph-based n-gram language identification for short texts is discussed, focusing on machine learning techniques. Key concepts include n-grams, graph-based methods, and language identification. The paper presents a method for identifying languages in short texts using graph-based n-gram analysis.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "797f95eb-3af7-4efe-ab37-14d12c5e3048",
+              "type": "paragraph",
+              "text": "Vo, D-T., Zhang, Y., and Zhu, X. Shallow network with rich features for text classification. In Proceedings of CICLing, 2008.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper proposes a shallow network with rich features for text classification, utilizing a combination of features to improve classification accuracy. Key concepts include text classification, shallow networks, and feature extraction. The purpose is to enhance text classification performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a2309501-e682-49b9-b250-61b2d9fbd170",
+              "type": "paragraph",
+              "text": "Yang, J. and Zhang, Y. Ncrf++: An open-source neural sequence labeling toolkit. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, 2018. URL https://arxiv.org/pdf/1806.05626.pdf.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper discusses Ncrf++, an open-source neural sequence labeling toolkit, and its application in natural language processing tasks. Key concepts include neural sequence labeling, deep learning, and computational linguistics. The purpose is to introduce and showcase the capabilities of Ncrf++.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "12bc9f55-d266-47fb-b941-3e39456fe4d8",
+              "type": "paragraph",
+              "text": "Yang, Z., Yang, D., Dyer, C., He, X. Smola, A., and Hovy, E. Hierarchical attention networks for document classification. In Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pp. 1480-1489. Association for Computational Linguistics, 2016. doi: 10.18653/v1/N16-1174. URL http://aclweb.org/anthology/N16-1174.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Document classification is discussed using Hierarchical Attention Networks. Key concepts include attention mechanisms and hierarchical models for text classification. The paper presents a method for improving document classification performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "41915ce1-093d-4391-876c-97987ba68fbc",
+              "type": "paragraph",
+              "text": "Zubiga, A., San Vicente, I., Gamello, P., Campos, J. R. P., Loinaz, I. A., Aranberri, N., Ezeiza, A., and Fresno-Fernandez, V. Overview of tweetlid: Tweet language identification at sepln 2014. In TweetLID@ SEPLN, pp. 1-11, 2014.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper provides an overview of TweetLID, a system for tweet language identification, presented at SEPLN 2014. Key concepts include tweet language identification, natural language processing, and machine learning. The purpose is to describe the TweetLID system and its application in language identification tasks.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

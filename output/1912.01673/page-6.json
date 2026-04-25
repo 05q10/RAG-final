@@ -1,0 +1,114 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 5: Vector and string similarity between seed sentences and their transformations per category measured as average cosine similarity and average Levenshtein similarity, respectively. The table contains columns for Transformation, Vector Similarity, and String Similarity, with rows for various transformation types like minimal change, past, future, opposite meaning, possibility, ban, nonsense, nonstandard sentence, formal sentence, simple sentence, gossip, and generalization."
+    },
+    {
+      "type": "paragraph",
+      "text": "dig of min change the transformation similarities lies very close to the original sentence (average similarity of 0.945) even though the transformation substantially changed the meaning of the sentence. Tense changes and some form of negation or forming ban are similar for both vectors and strings."
+    },
+    {
+      "type": "paragraph",
+      "text": "The lowest average similarity was observed for generalization (0.739 for gossip and 0.809), which is not any bad sign. However the fact that paraphrases have much smaller sim ularity (0.827) than opposite meaning (0.902) demonstrates that the vector space lacks in terms of \"reliability\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "The similarity between vectors v and w is defined as v * w = v2, was computed as ||x+y||2 - d(x+y,z)2, where d represents Levenshtein distance. Pearson correlation gave the overview of cosine similarity between seed sentences embeddings and their transformation and average string similarity is 0.934, i.e., very strong correlation. This result suggests that LASER embeddings be supercritical and a lack deeper grasp into the meaning of the sentences."
+    },
+    {
+      "type": "heading",
+      "text": "5. Conclusion and Future Work",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We present COSTRA 1.0, a small corpus of complex texts of Common Czech transformations of Cloze sentences."
+    },
+    {
+      "type": "paragraph",
+      "text": "We plan to use this corpus to analyze a broad spectrum sen tence embeddings models to see to what extent the con tinuous space they induce reflects semantic relations be tween sentences in our corpus. The very first analysis using LASER embeddings indicates a lack of \"meaning retaining ability\", i.e., the ability to move along the trajectory in the space in order to embed related sentences with a similar distance. Eventu ally, not even paraphrases appear in close neighbourhoods of embedded sentences. More \"semantic\" sentence emb eddings methods are thus the goal to be further studied."
+    },
+    {
+      "type": "paragraph",
+      "text": "The corpus is freely available at the following link:"
+    },
+    {
+      "type": "paragraph",
+      "text": "http://hdl.handle.net/11234/1-3123"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aside from extending the corpus in Czech and adding other language variants, we are also planning to wrap COSTRA 1.0 into an API such as SenTeval making the evaluation of sentence embeddings in terms of \"reliability\" effortless."
+    },
+    {
+      "type": "heading",
+      "text": "6. Acknowledgment",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The research reported in this paper has been supported by the grant no. 19-26934X (NEUREM3) of the Czech Sci ence Foundation and by the grant no. 852303 (Bergaman) of European Union's Horizon 2020 research and innovation programme."
+    },
+    {
+      "type": "paragraph",
+      "text": "This work has been using language resources stored and distributed by the project No. LM2015071, LINDAT CLARIN, of the Ministry of Education, Youth and Sports of the Czech Republic."
+    },
+    {
+      "type": "heading",
+      "text": "7. Bibliographical References",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Adi, Y., Kermany, E., Belinkov, Y., Lavi, O., and Goldberg, Y. (2016). Fine-grained similarity analysis of sentence embeddings using auxiliary prediction tasks. CoRR, abs/1608.05457."
+    },
+    {
+      "type": "paragraph",
+      "text": "Avora, S. O., Liu, Y., Jiang, Y. Ma, T., and Risteski, A. (2016). Linear algebra scrubbing of word senses, true variations to polysemy. CoRR, abs/1601.03764x."
+    },
+    {
+      "type": "paragraph",
+      "text": "Artex, M. and Schwenk, H. (2018). Massively multi lingual sentence embeddings for zero-shot cross-lingual transfer. CoRR, abs/1810.04648."
+    },
+    {
+      "type": "paragraph",
+      "text": "Baranொொ, P. and Bojar, O. (2019). In search for linear relations in sentence embeddings space. In Proceedings of the 19th Conference ITAT 2019: SLOVENEǎsKOǎsKY NLP Workshop (SLONTP 2019), pages 125-132, Koǎsice, Slo vaka. doi: 10.5290/Slovo.19.1."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bureǎn, Y., Dǎnǉ, N. Dalby, P., and ǎnǉ, G. and Glass, J. R. (2017). What do neural machine translation models learn about lymph morphology? CoRR, abs/1704.03471."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bojar, O., Machǎnǉ, M., Tmachyna, A., and Zeman, D. (2013). Scratching the surface of possible translations. In Text, Speech and Dialogue - 16th International Conference, TSD 2013, Proceedings, pages 465-474, Berlin and / Heidelberg, Springer Verlag."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bojar, O., Bernardi, R., and Webber, W. (2019). Represen tation of sentence meaning (a jpl special issue). Natural Language Processing 25(4)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Brown, R. A. Arnold, G. Potts, C., and Manning, C. D. (2015). A large annotated corpus for learning natural language inference. In Proceedings of the 2015 Confer ence on Empirical Methods in Natural Language Pro cessing (EMNLP), Association for Computational Lin guistics."
+    },
+    {
+      "type": "paragraph",
+      "text": "CǏika, O., and Bojar, O. (2018). Are BLEU and Mean ing Representation in Opposition? In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1362-1371, Association for Computational Linguistics, Florence, Italy."
+    },
+    {
+      "type": "paragraph",
+      "text": "Conneau, A. and Kiela, D. (2018). SentEval: An evalua tion toolkit for universal sentence representations. arXiv preprint arXiv:1803.05549."
+    },
+    {
+      "type": "paragraph",
+      "text": "Conneau, A., Kiela, D., Schwenk, H., Barrault, L., and Bordes, A. (2017). Supervised learning of universal sentence representations from natural language inference data. CoRR, abs/1705.02364."
+    },
+    {
+      "type": "paragraph",
+      "text": "Conneau, A., Kruszewski, G., Gample, L., Barrault, L., and Baroni, M. (2018). What can you cram into a single vec-"
+    }
+  ]
+}

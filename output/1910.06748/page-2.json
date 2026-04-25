@@ -8,19 +8,17 @@
     },
     {
       "type": "table",
-      "text": "Table 1. Summary of literature results comparing various language identification methods (Tromp & Pechenizky 2011, Carter et al. 2013, Gamallo et al. 2014, Jaech et al. 2016, Kocmi & Bojer 2017, Jurgens et al. 2017) based on input type, algorithm used, evaluation metric, and results for accuracy and langid.py.",
+      "text": "Table 1. Summary of literature results. This table compares different language identification approaches by Paper (Tromp & Pechenizki 2011, Carter et al. 2013, Gamallo et al. 2014, Jaech et al. 2016, Kocmi & Bojar 2017, Jurgens et al. 2017), their Input (Character n-grams, Social network information, Words), the Algorithm used (Graph, Prior probabilities, Dictionary, LSTM, GRU, Encoder-decoder), the Metric (Accuracy, F1-score), and the resulting langid.py scores."
+    },
+    {
+      "type": "paragraph",
+      "text": "2017; Jurgens et al., 2017) approach the problem by designing a deep and complex architecture like gated recurrent unit (GRU) or encoder-decoder net. These models use the message text itself as input using a sequence of character embeddings, and automatically learn its hidden structure via a deep neural network. Consequently, they obtain better results in the task but with an efficiency trade-off. To alleviate these drawbacks, our second contribution in this paper is to propose a shallow but efficient neural LID algorithm. We followed previous neural LID (Kocmi & Bojar, 2017; Jurgens et al. 2017) in using character n-grams as inputs. However, instead of using a deep neural net, we propose to use a shallow non-grammatical convolution neural network (CNN) with an attention mechanism to learn input representation. We experimentally prove that the non-grammatical CNN is the best choice to tackle the bottleneck problem in neural LID. We also illustrate the behaviour of the proposed architecture in learning the most important features in the text. In comparison with other benchmarks on our Twitter datasets, our proposed model consistently achieves new state-of-the-art results with an improvement of 5% in accuracy and on F1 score and a competitive performance time.",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "2017; Jurgens et al., 2017) approach the problem by designing a deep and complex architecture like gated recurrent unit (GRU) or encoder-decoder net. These models use the message text itself as input using a sequence of character embeddings, and automatically learn its hidden structure via a deep neural network. Consequently, they obtain better results in the task but with an efficiency trade-off. To alleviate these drawbacks, our second contribution in this paper is to propose a shallow but efficient neural LID algorithm. We followed previous neural LID (Kocmi & Bojer, 2017; Jurgens et al, 2017) in using the character embeddings as inputs. However, instead of using a deep neural net, we propose to use a shallow non-gram convolutional neural network (CNN) with an attention mechanism to learn important representations. We experimentally prove that the non-regional CNN is the best choice to tackle the bottleneck problem in neural LID. We also illustrate the behaviour of the proposed architecture in learning the most important features in the text for the task. Compared with other benchmarks on our Twitter datasets, our proposed model consistently achieves new state-of-the-art results with an improvement of 5% in accuracy and on F1 score and a competitive performance time.",
-      "level": null,
-      "indexing_type": null
-    },
-    {
-      "type": "paragraph",
-      "text": "The rest of this paper is structured as follows. After a background review in the next section, we will present our Twitter dataset in Section 3. Our novel LID algorithm will be described in Topic of Section 4. We will then present and analyze some experiments we conducted with our algorithm in Section 5, along with benchmarking tests of the popular existing LID systems, before drawing some concluding remarks in Section 6. Our Twitter dataset and our LID algorithm's source code are publicly available1.",
+      "text": "The rest of this paper is structured as follows. After a background review in the next section, we will present our Twitter dataset in Section 3. Our novel LID algorithm will be described in Section 4. We will then present and analyze some experiments conducted with our algorithm in Section 5, along with benchmarking tests of our proposed LID system, before drawing some concluding remarks in Section 6. Our Twitter dataset and our LID learning system's source code are publicly available1.",
       "level": null,
       "indexing_type": null
     },
@@ -32,13 +30,7 @@
     },
     {
       "type": "paragraph",
-      "text": "In this section, we will consider recent advances on the specific challenge of language identification in short text messages. Readers interested in a general overview of the state of area, are encouraged to read the thorough survey of (Jauhiainen et al., 2018).",
-      "level": null,
-      "indexing_type": null
-    },
-    {
-      "type": "paragraph",
-      "text": "1https://github.com/duytinvo/LID_NN",
+      "text": "In this section, we will consider recent advances on the specific challenge of language identification in short text messages. Readers interested in a general overview of the area of LID, including older work and other challenges in the area, are encouraged to read the thorough survey of (Jauhiainen et al., 2018).",
       "level": null,
       "indexing_type": null
     },
@@ -50,19 +42,25 @@
     },
     {
       "type": "paragraph",
-      "text": "One of the first, if not the systems, for LID specialized for short text messages is the graph-based method of (Tromp & Pechenizky, 2011). Their graph is composed of vertices, or character n-grams (n = 3) embedded in messages in all languages, and of edges, or connections between successive n-grams, weighted by the observation of how often that connection in each language. Identifying the language of a new message is then done by identifying the most probable path in the graph that generates that message. Their method achieves an accuracy of 0.975 on their own Twitter corpus. Carter, Weekamp, and Tsagkias proposed an approach for LID that exploits the very nature of social media text (Carter et al., 2013). Their approach uses the prior probability of the message being in a given language, independently of the content of the message itself, in five different ways: identifying the language of external content linked to by the message, the language of previous messages by the same user, the language used by other users explicitly mentioned in the message, the language of previous messages in the on-going conversation, and the language of other messages that share the same hashtags. They achieve a top accuracy of 0.972 when combining these five priors with a linear interpolation.",
+      "text": "One of the first, if not the stems, LID systems for idealized short text messages is the graph-based method of (Tromp & Pechenizki, 2011). Their graph is composed of vertices, or character n-grams (n = 3) embedded in messages in all languages, and of edges, or connections between successions of n-grams weighted by the observed frequency of that connection in each language. Identifying the language of a new message is then done by identifying the most probable path in the graph that generates that message. Their method achieves an accuracy of 0.975 on their own Twitter corpus. Carter, Weemprakash, and Tsagkias proposed an approach for LID that exploits the very nature of social media text (Carter et al., 2013). Their approach uses prior probabilities of the probability of the message being in a given language, independently of the content of the message itself, in five different ways: identifying the language of external content linked to by the message, the language of previous messages by the same user, the language used by other users explicitly mentioned in the message, the language of the previous messages on the on-going conversation, and the language of other messages that share the same hashtags. They achieve a top accuracy of 0.972 when combining these five priors with a linear operation.",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
-      "text": "One of the most popular language identification packages is the langid.py library proposed in (Lui & Baldwin, 2012), thanks to the fact that it is an open-source nails-ready library written in python, a popular programming language. It is a modified Naive Bayes classifier trained on character n-grams (1 <= n <= 4) from 97 different languages. The training data comes from longer document sources, both formal ones (governments publications, software documentation, and newswire) and informal ones (online encyclopedias and websites). While their system is not specialized for short messages, the authors claim an algorithm a general purpose across domains off-the-shelf, and conducted experiments using the Twitter datasets of (Tromp & Pechenizky, 2011) and (Carter et al., 2013) that achieved accuracies of 0.941 and 0.886 respectively, which is weaker than the specialized short-message LID systems of (Tromp & Pechenizky, 2011) and (Carter et al., 2013).",
+      "text": "One of the most popular language identification packages is the langid.py library proposed in (Lui & Baldwin, 2012), thanks to the fact that it is an open-source library written in Python, a broadly popular programming language. It is a modified Naive Bayes classifier trained on character n-grams (1 ≤ n ≤ 4) with 97 different languages. The training data comes from longer document sources, both formal ones (government publications, software documentation, and newswire), and informal ones (online encyclopedias, data and websites). While their system is not specialized for short messages, the authors claim an algorithm that generalizes across domains off-the-shelf, and reported experiments using the Twitter datasets of (Tromp & Pechenizki, 2011) and (Carter et al., 2013) that achieved accuracies of 0.941 and 0.886 respectively, which is weaker than the specialized short-message LID systems of (Tromp & Pechenizki, 2011) and (Carter et al., 2013).",
       "level": null,
       "indexing_type": null
     },
     {
       "type": "paragraph",
       "text": "Starting from the basic observation of Zipf's Law, that each language has a small number of words that occur very fre-",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "1https://github.com/duytinvo/LID_NN",
       "level": null,
       "indexing_type": null
     }

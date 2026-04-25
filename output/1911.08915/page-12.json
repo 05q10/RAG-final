@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Russian",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "table",
+      "text": "A table containing linguistic measurements (Length, Vocabulary, sigma_h, sigma_k, k_min, p-value, sigma_z, f_min, p-value, beta, and sigma_beta) for various Russian books including Don Quixote, The Count of Monte Cristo, The Three Musketeers, Anna Karenina, War and Peace, Brothers Karamazov, Twenty Thousand Leagues Under the Sea, Anton Chekhov, Oscar Wilde, Honore de Balzac, Twenty Years Later, Moby Dick, and Prometheus."
+    },
+    {
+      "type": "heading",
+      "text": "Icelandic",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "table",
+      "text": "A table containing linguistic measurements (BookName, Length, Vocabulary, sigma_h, sigma_k, k_min, p-value, sigma_z, f_min, p-value, beta, and sigma_beta) for various Icelandic authors and works including Torfhild Holme, SagaI, SagaII, SagaIII, SagaIV, SagaV, SagaVI, SagaVII, JonTransI, JonTransII, BjorgolfGullanda, SnorriGullanda, and SmasariG."
+    },
+    {
+      "type": "heading",
+      "text": "Random",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "table",
+      "text": "A table containing linguistic measurements (Book Name, Length, Vocabulary, sigma_h, sigma_k, k_min, p-value, sigma_z, f_min, p-value, beta, and sigma_beta) for a series of randomly selected samples labeled Random I through Random B."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "dle two LSTM layers apply a temporal subsampling [18] by skipping every other input, reducing the length of the sequence X from T to T/4. All LSTM and projection layers have 320 hidden units. The forward-pass of the encoder produces the source embeddings on top of which attention will be applied within the decoder. The hidden and cell states of all LSTM layers are initialized with 0. The decoder is a 2-layer stacked GRU [19], where the first GRU receives the previous hidden state of the second GRU in a transitional way. GRU projection layer attention layers are 320-dimensional units. We share the input and output embeddings to reduce the number of parameters [20]. At timestep t=0, the attention state of the first GRU is initialized with the average-pooled source encoding states.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.2. Deliberation-based NMT",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "A human translator typically produces a translation draft first, and then refines it towards the final translation. The idea behind the deliberation networks [21] simulates this draft-and-refine process by extending the conventional attention-based encoder-decoder architecture [22] with a second refinement decoder. Specifically, the encoder first induces a source sentence of length N to a sequence of hidden states H = (h1, h2, ..., hN) on top of which the first pass decoder 1P applies the attention. The so-called pre-refines states (s1, s2, ..., sM) produced by the decoder 1P leads to a second pass 2P between points at and generates a translation sentence by attending separately to both H and the concentrated states (s1, s2, ..., sM) of the first pass decoder. The vectors produced as a result, and they are joint inputs with s1, ..., sM, hidden states of 1P and y1, ..., yM-1 (previous output of 2P) to y2 and s2, and then y3 and s3.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "A transformer-based deliberation architecture is proposed by [2], It follows the same two-pass refinement process, with every second-pass decoder block attending to both the encoder output H and the first-pass pre-softmax hidden states S. However, it differs from [21] in that the actual first-pass translation Y is not used for the second-pass attention.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.3. Multimodality",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "2.3.1. Visual Features",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We experiment with three types of video features, namely average-pooled vector representations (AvgPool), convolutional layer outputs (Conv), and Ten-Hot action category embeddings (Emb). The AvgPool features are provided by the How2 dataset using the following approach: a video is segmented into smaller parts of 16 frames each, and the segments are fed to a 3D ResNet-101 CNN [23], trained to recognise 400 action classes [24]. The 2048-D fully-connected features are then averaged across the average segments to the obtain a single AvgPool feature vector for the overall video.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to obtain the Conv features, 16 equi-distant frames are sampled from a video, and they are then used as input to an inflated 3D ResNet-50 CNN [25] fine-tuned on the Moments in Time video action dataset. The CNN hence takes in a video and classifies it into one of 139 categories. The Conv features, taken at the CONV, layer of the network, has a dimension of 2048 computationally.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Higher-level semantic information can be more helpful than convolutional features. We apply the same CNN to a video as we do for Conv features, but this time the focus is on the softmax layer output: we process the embedding matrix to keep the 10 most probable category embeddings instead while zeroing out the remaining ones. We call this representation ten-hot action category embeddings (Emb).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.3.2. Integration Approaches",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "Encoder with Additive Visual Conditioning (Enc-Cond)",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this approach, inspired by [8], we add a projection of the visual features to each output of the vanilla transformer encoder (Enc-Van). This projection is strictly linear from the 2048-D AvgPool features to the 1024-D in phase with the signal in Enc-Van. Thus, the visual resides in the encoder and the projection matrix is learned jointly with the translation model.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Decoder with Visual Attention (Dec-Attn)",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to accommodate attention to visual features at the decoder side and inspired by [26], we insert one layer of visual cross attention at a decoder block, immediately before the self-attention layer. We name the transformer decoder with such an extra layer as Trans-Dec-Attn, where the attention is applied laterally to the attention token of the encoder output. Specifically, we experiment with attention to Conv, Emb and AvgPool features separately. The visual attention is distributed across the 49 video regions in Conv, the 339 action category word embeddings in Emb, or the 32 values in AvgPool. We reshape the 2048-D AvgPool vector into a size of 32 x 64 dimensions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.3.3. Multimodal Transformers",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The vanilla text-only transformer (Trans-Baseline) is used as a baseline, and we design two variants: with additive visual conditioning (Trans-Cond) and with attention to visual features (Trans-Attn). A Trans-Cond feature uses a Enc-Cond and a vanilla transformer decoder (Dec-Van), therefore utilising visual information only at the encoder side. In contrast, a Trans-Attn is configured with a Enc-Van and a Trans-Dec-Attn, exploiting visual cues only at the decoder. Figure 1 summarises the two approaches.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

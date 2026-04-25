@@ -1,0 +1,112 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "tent of the tweet in UTF-8 characters, the tweet's language as determined by Twitter's automated LID software, and the user's self-declared language.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We begin by filtering the corpus to keep only those tweets where the user's self-declared language and the tweet's detected language correspond; that language becomes the tweet's correct language label. This operation cuts out roughly half the tweets, and leaves us with a corpus of about 900 million tweets in 54 different languages. Table 2 shows the distribution of languages in that corpus. Surprisingly, it is a very imbalanced distribution of languages, with the top 3 languages together representing 60% of all tweets. This is consistent with other studies and statistics of language use on Twitter, going as far back as 2013. It does however make it very difficult to use this corpus to train a LID system for other languages, especially for one of the dozens of seldom-used languages. This was our motivation for creating a balanced Twitter dataset.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2. Our Balanced Datasets",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "When creating a balanced Twitter LID dataset, we face a design question: should our dataset seek to maximize the number of languages present, so that we make it more interesting and challenging for the task of LID, but at the cost of having fewer tweets per language to include seldom-used languages. Or should we maximize the number of tweets per language to make the dataset more useful for training deep neural networks, but at the cost of having fewer language types present and eliminating the seldom-used languages. To circumvent this trade-off, we propose a three-pronged approach: a small-scale one with more languages but fewer tweets, a large-scale one with more tweets but fewer languages, and a medium-scale one that is a compromise between the two extremes. Moreover, since we plan on our datasets to be come standard benchmarking tools, we have subdivided the tweets of each language in each dataset into training, validation, and testing sets.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Small-scale dataset:",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This dataset is composed of 28 languages with 13,000 tweets per language, subdivided into 7,000 training set tweets, 3,000 validation set tweets, and 3,000 testing set tweets. This here is a total of 364,000 tweets in this dataset. Referring to Table 2, this dataset includes every language that represents 0.002% or more of the Twitter corpus. To be sure, it is possible to create a smaller dataset with all 54 languages, but much fewer tweets per language, but we feel that this is the lowest limit to be useful for training LID deep neural systems.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Medium scale dataset:",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This dataset keeps 22 of the 28 languages of the small-scale dataset, but has 10 times as many tweets per language. In other words, each language has a 70,000-tweet training set, a 30,000-tweet validation set, and a 30,000-tweet testing set, for a total of 2,860,000 tweets.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Large-scale dataset:",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Once again, we increased ten-fold the number of tweets per language, and kept ten of the 14 languages that had sufficient tweets in our initial 900 million tweet corpus. This gives us a dataset where each language has 700,000 tweets in its training set, 300,000 tweets in its testing set, and 300,000 tweets in its testing set, for a total 18,200,000 tweets. Referring to Table 2, this dataset includes every language that represents 0.1% or more of the Twitter corpus.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4. Proposed Model",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Since many languages have unclear word boundaries, character n-grams, rather than words, have become widely used as input in LID systems (Lui & Baldwin, 2012; Kocmi & Bojan, 2017; Tromp & Pechenkina, 2011; Jugens et al., 2017). With this in mind, the LID problem can be defined as such: given a tweet tw consisting of n ordered characters (tw = {ch1, ch2, ..., chn}) selected within the vocabulary set char V of unique characters (char = {ch1, ch2, ..., chv}) and a set L of languages (L = {l1, l2, ..., ll}), the aim is to predict the language l in present in tw using a classifier:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "l = argmaxli L Score(l|tw), (1)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where Score(l|tw) is a scoring function quantifying how likely language l was, used given the observed message tw.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Most statistical LID systems follow the model of (Lui & Baldwin, 2012). They start by using what is called a one-hot encoding technique, which represents each character ch, as a one-hot vector xch in Z2 according to the index of this character in char. This transforms tw into a matrix Xorth:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Xorth = {xch1, xch2, ..., xchn} in Z V x n (2)\nwhere xch[j] = { 1, if chj = charj, 0, otherwise",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The vector Xorth is passed to a feature extraction function, for example row-wise sum or tf-idf weighting, to obtain a feature vector h. If h is finally fed into a classifier for other discriminative scoring (e.g. Support Vector Machine) or generative scoring (e.g. Naive Bayes).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "5https://www.statista.com/statistics/267129/most-used-languages-on-twitter/",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1: Illustration of the NLG module in the overall task-oriented dialog system. (a) The NLG module is highlighted with glowing black bounding boxes. (b) One example of dialog act (including intent and slot-value pairs) and its corresponding natural language response. The figure shows a flowchart of a Task Oriented System involving User Input, Natural Language Understanding (NLU), Intent & Slot, Dialog State Tracking, Dialog Policy Learning, Dialog Act, and Natural Language Generation (NLG) leading to a System Response. A side panel shows a concrete example of a Dialog Act and Response."
+    },
+    {
+      "type": "paragraph",
+      "text": "we develop the SC-GPT model. SC-GPT is a multi-layer Transformer neural language model, trained in three steps: (i) Pre-trained on plain text, similar to GPT-2 (Radford et al.); (ii) Continuously pre-trained on large amounts of dialog-act labeled utterances to acquire the ability to correlate dialog acts and generation; (iii) Fine-tuned for a target domain using very limited amounts of domain labels. Unlike GPT-2, SC-GPT generates semantically controlled responses that are conditioned on the given semantic, form similar to SC-LSTMT but requiring much less domain labels to generalize to new domains."
+    },
+    {
+      "type": "paragraph",
+      "text": "In summary, our key contributions are three-fold:"
+    },
+    {
+      "type": "heading",
+      "text": "A new benchmark FewShotWOZ is introduced to simulate the few-shot adaptation setting where only a handful of training data from each domain is available.",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "We propose a new model SC-GPT. To our best knowledge, this work is the first study of exploiting state-of-the-art pre-trained language models for NLG in task-oriented dialog systems.",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "On the MultiWOZ dataset, SC-GPT creates a new SOTA, outperforming previous models by 4 points in BLEU. On FewShotWOZ, SC-GPT outperforms several strong baselines such as SC-LSTMT and HDSA (Chen et al., 2019), showing that SC-GPT adapts to new domain much more effectively, requiring much smaller amounts of in-domain labels. We release our code 2 and dataset 1 for reproducible research.",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "2 Background",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "A typical task-oriented spoken dialog system uses a pipeline architecture, as shown in Figure 1 (a), where each dialog turn is processed using a four-step procedure. (i) Transcriptions of user utterances are first passed to the natural language understanding (NLU) module, where the users intention and other key information are extracted. (ii) This information is then formatted as the input to the dialog state tracking (DST), which maintains the current state of the dialog. (iii) Outputs of DST are passed to the dialog policy module, which produces a dialog act based on the facts or entities retrieved from external resources (such as a database or a knowledge base). (iv) The dialog act is emitted by the dialog policy module serves as the input to the NLG, through which a system response in natural language is generated. In this paper, we focus on the NLG component of task-oriented dialog systems, i.e., how to produce natural language responses conditioned on dialog acts."
+    },
+    {
+      "type": "paragraph",
+      "text": "Specifically, dialog act A is defined as the combination of intent I and slot-value pairs { (s_i, v_i) }_{i=1}:"
+    },
+    {
+      "type": "table",
+      "text": "Equation (1) defines the Dialog Act A as a sequence consisting of an Intent and a series of slot-value pairs: A = [ Intent, (s1, v1), ..., (sp, vp) ]."
+    },
+    {
+      "type": "paragraph",
+      "text": "where P is the number of pairs 4, which varies in different dialog acts."
+    },
+    {
+      "type": "heading",
+      "text": "Intents are usually employed to distinguish different types of system actions. Typical examples include inform, request, confirm, select etc.",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "2https://github.com/pengbaolin/SC-GPT"
+    },
+    {
+      "type": "paragraph",
+      "text": "1Project website: https://aka.ms/scgpt"
+    },
+    {
+      "type": "paragraph",
+      "text": "4In some literature, dialog act denotes only the type of system actions, slot-value pairs are defined as meaning representations. Throughout this paper, we follow the usage in Budzianowski et al. (2018) and use dialog acts to indicate system action and associated slot-value pairs."
+    }
+  ]
+}

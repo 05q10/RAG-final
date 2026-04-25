@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Yanai Elnagash and Yow Goldberg. 2018. Adversarial removal of demographic attributes from text data. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 11-21, Brussels, Belgium, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Miquel Espla, Mikel Forcada, Gema Ramirez-Sanchez, and Hieu Hoang. 2019. ParaCrawl: Web-scale parallel corpora for the languages of the EU. In Proceedings of Machine Translation Summit XVII Volume 2: Translation Project and User Tracks, pages 118-119, Dublin, Ireland, European Association for Machine Translation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Eric Fonseca, Lisa Yankovich, Andrea E. P. T. Martins, Mark Fish, and Christine Federation. 2019. The findings of the WMT 2019 shared tasks on quality estimation. In Proceedings of the Fourth Conference on Machine Translation (Volume 1: Shared Task Papers, Day 2), pages 1-10, Florence, Italy, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Yaroslav Ganin and Victor Lempitsky. 2015. Unsupervised domain adaptation by backpropagation. In Proceedings of the 32nd International Conference on Machine Learning, volume 37 of Proceedings of Machine Learning Research, pages 1180-1189, Lille, France, PMLR.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Maria Holmqvist and Lars Ahrrenberg. 2011. A gold standard for English-Swedish word alignment. In Proceedings of the 18th Nordic Conference of Computational Linguistics (NODALIDA 2011), pages 106-113, Riga, Latvia, Nordic European Association for Computational Linguistics (NEALTEL).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Dan Kondrutyuk and Milan Strecha. 2019. 75 languages, 1 model. Parsing universal dependencies universally. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 2779-2795, Hong Kong, China, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Sneha Cundu, Ankura Parbat, Isaa Caswell, and Orhan Firat. 2019. Investigating multilingual NMT representations at scale. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 1565-1575, Hong Kong, China, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Laurens van der Maaten and Geoffrey Hinton. 2008. Visualizing data using t-SNE. Journal of machine learning research, 9(Nov):2579-2605.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "David Marecek. 2016. Czech-english manual word alignment. LINDAT/CLARIN digital library at the Institute of Formal and Applied Linguistics (UFAL), Faculty of Mathematics and Physics, Charles University.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Rada Miheleva and Ted Pedersen. 2008. An evaluation exercise for word alignment. In Proceedings of the HLT-NAAC 2008 Workshop on Building and Using Parallel Texts, Doth Driven Machine Translation and Beyond, pages 1-10.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Franz Jose Och and Hermann Ney. 2000. Improved statistical alignment models. In Proceedings of the 38th Annual Meeting of the Association for Computational Linguistics, pages 440-447, Hong Kong, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Telmo Pires, Eva Schlinger, and Dan Garrette. 2019. How multilingual is multilingual BERT? In Proceedings of the 38th Annual Meeting of the Association for Computational Linguistics, pages 4996-5001, Florence, Italy, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Samuel Rönnqvist, Jenna Kanerva, Tinpu Salakoski, and Filip Ginne. 2019. Is multilingual BERT fluent in finnish generation? In Proceedings of the First NLP Workshop on Desk Learning for Natural Language Processing, pages 29-36, Turku, Finland, Linköping University Electronic Press.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Andrew Rosenbloom and Julia Hirschberg. 2007. V-measure: A conditional entropy-based external clustering evaluation measure. In Proceedings of the 2007 Joint Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Processing (EMNLP-CoNLL), pages 410-420, Prague, Czech Republic, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Yuxuan Wang, Wanxiong Che, Jiang Guo, Yijia Liu, and Ting Liu. 2019. Cross-lingual BERT transformation for zero-shot dependency parsing. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5725-5731, Hong Kong, China, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Shuije Wu and Mark Dryden. 2020. Beto, bentz, be-case: The surprising cross-lingual effectiveness of BERT. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 833-844, Hong Kong, China, Association for Computational Linguistics.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

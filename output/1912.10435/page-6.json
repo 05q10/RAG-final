@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "After experimenting with multiple combinations of the ideas we described above, we ensembled our three best networks to create our final predictions. The configurations of our three best networks are described in Table 1.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 1: Model Configurations; BS = Batch Size, GA = Gradient Accum., LR = Learning Rate. The table lists three models with their corresponding Batch Size (BS), Gradient Accumulation (GA), Learning Rate (LR), Dataset percentage, and Architecture Changes.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We constructed the ensembled predictions by choosing the answer from the network that had the highest probability and choosing no answer if any of the networks predicted no answer.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4 Results and Analysis",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 2 reports the F1 and EM scores obtained for the experiments on the base model. The first column reports the base BERT baseline scores, while the second reports the results for the C2Q/Q2C attention addition. The two skip connections report scores for the skip connection connecting the BERT embedding layer to the coattention output (Simple Skip) and for the scores for the same skip connection containing a Transformer block (Transformer Skip). The final column presents the results of the localized feature extraction added to the C2Q/Q2C architecture (Inside Conv - Figure 2).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 2: Performance results for experiments relative to BERT base. The table compares BERT Large with Model 1, Model 2, Model 3, and Ensemble across metrics F1, Has Ans F1, No Ans F1, and EM.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The results presented above verify our hypothesis that adding layers of directed attention to BERT improves its performance. The C2Q/Q2C network produced a significant improvement in the No Ans F1 score while causing a symmetric drop in the Has Answer F1 score. The C2Q/Q2C network now attends the context relative to the query and vice versa instead of a concatenated one whole. This method of attention provides more information regarding whether the answer is there in the question in the context than the original BERT attention. The skip connections improved the scores further by adding the BERT embeddings back in to the coattention vectors and providing information that may have been lost by the C2Q/Q2C network or in adding a convenient path for backpropagation to the BERT embedding layers. The skip connection containing the Transformer provides minimal gains while adding a significant overhead to runtime. Therefore, we built the final convolutional experiments on the Simple Skip architecture. The localized feature extraction within the coattention network produced the best results in the base model, but presented an improvement in our modified BERT large model.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 3 shows the F1 and EM scores obtained for the experiments on the large model. The models labeled 1, 2, and 3 are described in detail in Section 3.6.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 3: Performance results for experiments relative to BERT large. The table compares BERT Large with Model 1, Model 2, Model 3, and Ensemble across metrics F1, Has Ans F1, No Ans F1, and EM.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Each of the models built on BERT Large used our augmented dataset in addition to the coattention architecture, simple skip connection, and separate start and end logit tonic. The Model 1 results show that a moderately augmented (35%) data set helps the training since both unaugmented and highly",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1: The modified GridWorld environment. The goal of the agent (A) is to visit items in the right order as specified in a given language input. R - Red, B - Blue, G - Green. The figure shows a grid with markers A, R, B, and G."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 2: The finite state automaton describing relations between the order connectors in the target languages. The diagram shows states 'start', 'comma', and 'but before' with directed edges between them."
+    },
+    {
+      "type": "paragraph",
+      "text": "The generated language operates on only one task “Go to the …,” and three references: red, blue, and green. An instruction may contain multiple sub-goals, and these sub-goals are concrete in special ways. In the setting of task-oriented language grounding, we denote the connections between twelve sub-goals that define the order of execution as the order connectors."
+    },
+    {
+      "type": "paragraph",
+      "text": "We distinguish between linear and non-linear order connectors. The former refers to the connectors that preserve the order as they appear in the language input, e.g. “Go to the red, go to the blue”, “comma” is a linear connector, as the order of execution is the same as the sub-goals ordered in the input. The non-linear connectors may change the order of execution in any way, e.g., “Go to the red, go to the green, but first go to the blue”, “but first” is a non-linear connector as the last sub-goal in the language input should be executed the first."
+    },
+    {
+      "type": "paragraph",
+      "text": "The generated language contains three order connectors: one linear – “comma”, and two non-linear – “but first”, “but before”. The connector “but before” swaps the order of two consecutive sub-goals, e.g., “Go to the red, go to the green, but before go to the blue” resolves to [red, blue, green]. Figure 2 depicts how the language is generated on the level of order connectors. If “but before” or “but first” connectors are present, we restrict the number of last order connectors in the instruction to avoid ambiguity in the language. The generated language excludes all the instructions that resolve to the visitation of the same item two or more times in a row (e.g “Go to the red, go to the blue, but first go to the red” is not allowed)."
+    },
+    {
+      "type": "heading",
+      "text": "2 Problem Formulation",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "2.1 Environment",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The target environment is the modified version of GridWorld. Figure 1 illustrates one of the possible layouts. The environment is episodic and bounded by a maximum number of steps which can be started indefinitely. The goal of the agent is to visit every object in the right order. For example, in figure 1, if the provided linguistic instruction is “Go to the blue, but first go to the green object” then the agent must visit the green object, and then the blue to win the game. If the agent violates the order of visitation or arrives at the wrong object, the episode terminates."
+    },
+    {
+      "type": "heading",
+      "text": "2.2 Language",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The semantics of the interest are the presence of multiple sub-goals and the order of their execution. To capture them, we generate an instruction’s language, where every sentence describes what objects (referents) the agent should visit and in what order."
+    },
+    {
+      "type": "paragraph",
+      "text": "1 Source code and experiments’ results available at https://github.com/vkurenkov/language-grounding-multigoal"
+    }
+  ]
+}

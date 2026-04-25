@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 2: V-measure for hierarchical clustering of language centroids and grouping languages into genealogical families for languages with at least three languages, covered by mBERT. The table shows scores for mBERT, UDify, and lng-free across different clustering criteria like [cls], [cls], cent., and [cls], proj."
+    },
+    {
+      "type": "table",
+      "text": "Table 3: Average accuracy for sentence retrieval over all 30 language pairs. The table lists accuracy scores for mBERT, UDify, and lng-free across various language pairs (cs, sv, de, fr, ro) for mean-pool, mean-pool, cent., and mean-pool, proj."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 2: Accuracy of sentence retrieval for mean-pooled contextual embeddings from BERT layers. The line chart shows retrieval accuracy % on the y-axis and Layer on the x-axis (1-12) for plain, centered, and projected embeddings."
+    },
+    {
+      "type": "paragraph",
+      "text": "guages. Table 2 confirms that the hierarchical clustering of the language centroids mostly corre- sponds to the language families."
+    },
+    {
+      "type": "heading",
+      "text": "Parallel Sentence Retrieval.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Results in Table 3 reveal that the representation centering dramati- cally improves the retrieval accuracy, showing that it makes the representations more language- neutral. However, an explicitly learned projection is of the representations leads to a much greater im- provement, reaching a close-to-perfect accuracy, even though the projection was fitted on relatively small parallel data. The accuracy is higher for mean-pooled states than for the [cls] embedding and varies according to the layer of mBERT used (see Figure 2)."
+    },
+    {
+      "type": "heading",
+      "text": "Word Alignment.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 4 shows that word- alignment alignment based on mBERT representations sur- passes the outputs of the standard FastAlign tool even if it was trained on a large parallel corpus. This suggests that word-level semantics are well cap- tured by mBERT contextual embeddings. For this task, learning an explicit projection had a negligible effect on the performance."
+    },
+    {
+      "type": "table",
+      "text": "Table 4: Maximum F1 score for word alignment across layers compared with FastAlign baseline."
+    },
+    {
+      "type": "paragraph",
+      "text": "between sentences. Measuring the distance of the non-centered sentence vectors does not correlate with translation quality at all. Centering or explicit projection only leads to a mild correlation, much lower than a supervisely trained regression,3 and even better performance is possible (Fonseca et al., 2019). The results show that the linear projection between the representations only captures a low square semantic correspondence, which does not seem to be sufficient for QE, where the most indicative fea- ture appears to be sentence complexity."
+    },
+    {
+      "type": "heading",
+      "text": "7 Fine-tuning mBERT",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We also considered model fine-tuning towards stronger language neutrality. We evaluate two fine-tuned versions of mBERT: UDify, tuned for a multi-lingual dependency parser, and lng-free, tuned to jettison the language-specific information from the representations."
+    },
+    {
+      "type": "heading",
+      "text": "7.1 UDify",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The UDify model (Kondratyuk and Straka, 2019) uses mBERT to train a single model for depen- dency parsing and morphological analysis of 75"
+    },
+    {
+      "type": "paragraph",
+      "text": "3Supervised regression using either the only source or only MT output also shows a respectable correlation, which implies that structural features of the sentences are more use- ful than the comparison of the source sentence with MT out- put."
+    }
+  ]
+}

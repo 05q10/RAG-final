@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "augmented (50%) models did not perform as well. It seems that adding too much augmented data reduces the f1 because the augmented data is noisy relative to the original data. The performance difference between Model 1 and 2 support the use of the LSTM in creating the End logit predictions. The LSTM is successfully combining the information from the Start logit and the End embeddings to provide a good input to the End logit linear layer. The ensemble model performed the best by far due to a significant increase in the no answer f1 Which can be attributed to the ensemble method which is biased towards models that predict no answer.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 4: Visualization of attention produced by our model. The figure shows two examples of question-answer pairs: (a) Question with answer and (b) Question without answer, illustrating the attention weights across tokens."
+    },
+    {
+      "type": "heading",
+      "text": "Percent Improvement",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "Figure 5: Percent error for different question types. A bar chart showing the percent error across various question types such as Who, What, When, Where, Why, How, Which, and Other."
+    },
+    {
+      "type": "paragraph",
+      "text": "As seen in Figure 5, we conducted an error analysis over different question types. Note that questions that did not fit into the 7 bins were classified as \"Other\". An example of a question in the \"Other\"",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Samuel R Bowman, Dale Zophpreceq, and Samy Bengio. 2016. Generating sentences from a continuous space. In Proceedings of The 20th SIGNL Conference on Computational Natural Language Learning, pages 11-19."
+    },
+    {
+      "type": "paragraph",
+      "text": "Junyoung Chung, Kyle Kuenster, Daanil Lin, Rufeng Xu, Sidney Gold C Courville, and Yoshua Bengio. 2015. A recurrent latent variable model for sequential data. In Advances in neural information processing systems, pages 2980-2988."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mostafa Dehghani, Stephen Gows a, Oriol Vinyals, Alex Zukoski, and Lukasz Kaiser. 2018. Universal transformer. arXiv preprint arXiv:1807.03819."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2018. Bert: Pre-training of deep bidirectional transformers for language understanding. arXiv preprint arXiv:1810.04805."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jiachen Du, Wenjie Li, Yulan He, Ruifeng Xu, Lidong Bing, and Xuan Wang. 2018. Variational autoregressive decoder for neural response generation. In Proceedings of the 2018 Conference on Empirical Methods of Natural Language Processing, pages 3154-3164."
+    },
+    {
+      "type": "paragraph",
+      "text": "Anirudh Goyal, Arash a Parti Goyal, Alessandro Sordoni, Marc-Alexandre Côté, Nan Rosemary Ke, and Yoshua Bengio. 2017. Z-forcing: Training stochastics tic recurrent networks. In Advances in neural information processing systems, pages 1491-1501."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lukasz Kaiser, Samy Bengio, Aurko Roy, Ashish Vaswani, Nikil Parma, Jakub Zukoski, and Noam Shazeer. 2018. Fast decoding in sequence models using discrete latent variables. In International Conference on Machine Learning, pages 2395-2404."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lukasz Kaiser, Aidan N Gomez, Noam Shazeer, Ashish Vaswani, Nikil Parma, Lillian Jones, and Jakob Uszkowski. 2017. One model to learn them all. arXiv preprint arXiv:1706.01537."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dieter P Kingma and Max Welling. 2013. Auto-encoding variational bayes. arXiv preprint arXiv:1312.6114."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hung Le, Truyen Tran, Thin Nguyen, and Svetica Venkatesh. 2018. Variational memory encoder-decoder. In Advances in Neural Information Processing Systems, pages 1508-1518."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jiwei Li, Mikel Galley, Chris Rocktäschel, Jianfeng Gao, and Bill Dolan. 2016a. A diversity-promoting objective function for neural conversation models. In Proceedings of NAACL-HLT, pages 110-119."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jiwei Li, Mikel Galley, Chris Rocktäschel, Georgios Spithouraki, Jianfeng Gao, and Bill Dolan. 2016b. A persona-based neural conversation model. In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 994-1005."
+    },
+    {
+      "type": "paragraph",
+      "text": "Piji Li, Wai Lam, Lidong Bing, and Zhao Wang. 2017. Deep recurrent generative decoder for abstractive text summarization. In Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, pages 2091-2100."
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhangyin Lin, Andrea Madotto, Jamin Shin, Peng Xu, and Pascale Fung. 2019. MoE: Mixture of emphatic listeners. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing (EMNLP-IJCNLP), pages 31-32."
+    },
+    {
+      "type": "paragraph",
+      "text": "Chia-Chi Lin, own Yue, Lillian Sorensen, Mike Noseworthy, Laurent Challen, and Joelle Pineau. 2016. How to evaluate your dialogue system: An empirical study of unsupervised evaluation metrics for dialogue response generation. In Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing, pages 2122-2132."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tomas Mikolov, Edmund Grave, Piotr Bojanowski, Christian Pushkine, and Armand Joulin. 2018. Advances in pre-training distributed word representations. In Proceedings of the International Conference on Language Resources and Evaluation (LREC 2018), pages 3154-3164."
+    },
+    {
+      "type": "paragraph",
+      "text": "Noam Parma, Ashish Vaswani, Jakob Uszkowski, Lukasz Kaiser, Noam Shazeer, Alexander Ku, and Dustin Tran. 2018. Image transformer. In International Conference on Machine Learning, pages 4052-4061."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever. 2019. Language models are unsupervised multitask learners. OpenAI Blog, 18(1)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hannah Rashkin, Eric Michael Smith, Margaret Li, and Y-Lan Boureau. 2019. Towards empathetic open-domain conversation: A new benchmark and dataset. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 5370-5381."
+    },
+    {
+      "type": "paragraph",
+      "text": "Idan Sluban, Ryan Serv a, Lowe Laurent, Challen and Joelle Pineau. 2016. Generative deep neural networks for dialogue: a short review. arXiv preprint arXiv:1607.05311."
+    },
+    {
+      "type": "paragraph",
+      "text": "Iduan Sluban, Vlad Serban, Alessandro Sordoni, Ryan Lowe, Laurent Challen, Joelle Pineau, Aaron Couronne, and Yoshua Bengio. 2017. A hierarchical variant latent variable encoder-decoder model for generating dialogues. In Thirty-First AAAI Conference on Artificial Intelligence. Gen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kiyukh Sohn, Honglak Lee, and Xinchen Yan. 2015. Learning structured output representation using deep conditional generative models. In Advances in neural information processing systems, pages 3483-3491."
+    }
+  ]
+}

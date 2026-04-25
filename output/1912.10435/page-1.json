@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "BERTQA - Attention on Steroids",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ankit Chadha\nankitrc@stanford.edu\nRewa Sood\nrssood@stanford.edu"
+    },
+    {
+      "type": "paragraph",
+      "text": "March 17, 2019"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this work, we extend the Bidirectional Encoder Representations from Transformers (BERT) with an emphasis on directed correction to attention to obtain an improved F1 performance on the SQUAD2.0 dataset. The Transformer architecture on which BERT is based places hierarchical global attention on the concatenation of the context and the query. Our additions to the BERT architecture augment this attention with a more focused query to context (Q2C) and query to context (Q2C) attention via a set of modified Transformer encoder units. In addition, we apply doctrine convolution based feature extraction within the correction attention architecture to add localized information to self-attention. We found that correction attention significantly improves the no answer F1 by 4 points in the base and 1 point in the large architecture. After adding skip connections the no answer F1 improved further without causing an additional loss in has answer F1. The addition of localized feature extraction added to attention further improved the model F1 by 47.01 in the base architecture. We applied our findings to the large BERT model which contained wins twice as many layers and further used our own augmented version of the SQUAD 2.0 dataset created by back translation, which we have named SQUAD 2.0. Finally, we performed hyperparameter tuning and enumerated the best models for a final F1/EM of 82.317/79.442 (Attention on Steroids, PCE Test Leaderboard)."
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Through this CS224N Pre-trained Contextual Embeddings (PCE) project, we tackle the question answering problem which is one of the most popular in NLP and has been brought to the forefront by datasets such as SQUAD 2.0. This problem's success stems from both the challenge it presents by datasets such as approaching human level attention. As most, if not all, of the problems humans solve every day are based on a compression, creating an deep learning basing solution that has access to the entire internet is a critical milestone for NLP. Through our project, our group has tested the limits of applying attention in BERT (4) to improving the network's performance on the SQUAD2.0 dataset (3). BERT's primary contribution is the concatenation of the query and the context within this attention vector in a global fashion. We propose BERTQA (9) which adds Context to Query (C2Q) and Query-to-Context (Q2C) attention in addition to localized feature extraction via 1D convolutions. We implemented the additions ourselves, while the PyTorch baseline BERT code was obtained from (6). The SQUAD2.0 answers span from a length of zero to multiple words and this additional attention provides a way to further optimize this, allow the network to better learn to detect answer spans varying of size. We empirical the findings from this part of our project to the large BERT model, which has twice as many layers as the base BERT model. We also augmented the SQUAD2.0 dataset with additional backtranslated examples. This augmented dataset will be publicly available on our github (8) on the completion of this course. After performing hyperparameter tuning, we ensembled our two best networks to get F1 and EM scores of 82.317 and 79.442 respectively. The experiments took around 300 GPU hours to train."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 1: Comparison of results on the test sets. The table compares PTB-SD and CTB datasets across LAS(%) and UAS(%) metrics for various methods including (Dyer et al. 2016), (Andor et al. 2016), (Zhu et al. 2015), STACKPTR (Ma et al. 2018), and several variations of the proposed 'This work' models (G+E, ELMo, BERT)."
+    },
+    {
+      "type": "paragraph",
+      "text": "If we use the two arc-beating axioms for non-projective dependency trees directly on sfinal, the time complexity will become O(n^3), so we need to modify this assumption to accommodate the non-projective dependency trees. Specifically, we no longer use sfinal directly for greedy search but instead derive each decision into two steps. The first step is to use the order score to sort the pending list in descending order. Then, the second step is to find the edge with the largest arc score s_arc, for this one in the first possible positioning budding list."
+    },
+    {
+      "type": "heading",
+      "text": "3.5 Time Complexity",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The number of decoding steps to build a parse tree for a sentence is the same as its length, n. Combining this with the searching in the pending list (at each step, we need to find the highest-scoring pair in the pending list to attach to. This has a runtime of O(n). The time complexity of a full decoding is O(n^2), since it is equal to 1st-order non-projective graph-based parsing but more efficient than 1st-order projective parsing with O(n^3), and other higher order graph parsing models. Comparing to the current state-of-the-art transition-based parser STACKPTR (Ma et al. 2018), with the same decoding time complexity as ours, since our decoding takes n steps while STACKPTR takes 2n - 1 steps for decoding and needs to compute the attention vector at each step, our model actually would be much faster than STACKPTR in decoding."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the non-projective inference in our model, the complexity is still O(n^3). Since the order source and the arc score are two parts that do not affect each other, we can first order the sources with time complexity of O(nlog n) and then find the best arc in descending order of the sources. The time complexity is O(n) and determining the arc is also O(n), so the overall time complexity is O(nlog n) + O(n^2), simplifying to O(n^2)."
+    },
+    {
+      "type": "heading",
+      "text": "4 Experiments",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We evaluate our parsing model on the English Penn Treebank (PTB), the Chinese Penn Treebank (CTB), treebanks from two CoNLL shared language tasks, the Universal Dependency (UD) Treebanks, using unlabeled attachment score (LAS) and labeled attachment score (LAS) as the metrics. The punctuation is ignored as in previous work (Shao and Manning 2017). For English and Chinese, we use the non-projective inference, while for other languages, we use the projective one."
+    },
+    {
+      "type": "heading",
+      "text": "4.1 Treebanks",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "For English, we use the Stanford Dependency (SD 3.3.0) (De Marneffe and Manning 2008) conversion of the Penn"
+    }
+  ]
+}

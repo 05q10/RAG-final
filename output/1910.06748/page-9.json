@@ -12,31 +12,31 @@
     },
     {
       "type": "paragraph",
-      "text": "Blodgett, S. L., Wei, J., and O'Connor, B. A dataset and classifier for recognizing so social media english. In Proceedings of the 3rd Workshop on noisy User-generated Text, pp. 56-61, 2017."
+      "text": "Bodtlott, S., L. Wei, and J. O'Connor, B. A dataset and classifier for recognizing social media english. In Proceedings of the 3rd Workshop on Nisy User-generated Text, pp. 56-61, 2017."
     },
     {
       "type": "paragraph",
-      "text": "Carter, S., Weekwong, W., and Tsagkas, M. Cribology language identification: Overcoming the limitations of short, unedited and idiomatic text. Language Resources and Evaluation, 47(1):195-215, 2013."
+      "text": "Carter, S., Weekamp, W., and Tsagkας, M. Cribology language identification: Overcoming the limitations of short, unsetted and idiomatic text. Language Resources and Evaluation, 47(1):195-215, 2013."
     },
     {
       "type": "paragraph",
-      "text": "Collobrot, R., Weston, J., Bottou, L., Karlen, M., Kavukoglu, K., and Kuska, P. Natural language processing (almost) from scratch. JMLR, 2017."
+      "text": "Colbertro, R., Weston, J., Bottou, L., Karlen, M., Kavukoglu, K., and Kuksa, P. Natural language processing (almost) from scratch. JMLR, 2017."
     },
     {
       "type": "paragraph",
-      "text": "Gamello, P., Garcia, M., Gimenez, M., and Santos, S. J. A corpus Comparing ranking-based and naive bayes approaches to language detection on tweets. In TweetLID@ SEPLN, pp. 12-16, 2014."
+      "text": "Gamello, P., Garcia, M., Sotelo, S., and Campos, J. R. P. Comparing ranking-based and naive bayes approaches to language detection on tweets. In TweetLID@ SEPLN, pp. 12-16, 2014."
     },
     {
       "type": "paragraph",
-      "text": "Hurtado, L. F., Pla, F., Gimenez, M., and Arnal, S. E. Elirf-up en tweetid: identificación del idioma en the twitter. In TweetLID@ SEPLN, pp. 35-38, 2014."
+      "text": "Hurtado, L. P., Fla, F., Gimenez, M., and Arnal, S. E. Elifrv-up en tweetid: la identificación del idioma en the twitter. In TweetLID@ SEPLN, pp. 35-38, 2014."
     },
     {
       "type": "paragraph",
-      "text": "Jaech, A., Mulcare, G., Hathi, S., Ostendorf, M., and Smith, N. A. Hierarchical character-word model-s els for language identification. arXiv preprint arXiv:1608.0030, 2016."
+      "text": "Jaech, A., Mulcare, G., Hathi, S., Ostendorf, M., and Smith, N. A. Hierarchical character-word model-s for language identification. arXiv preprint arXiv:1608.0030, 2016."
     },
     {
       "type": "paragraph",
-      "text": "Juahainen, T., Lui, M., Zampieri, M., Baldwin, T., and Lindén, K. Automatic language identification in the text: A survey. arXiv preprint arXiv:1804.08186, 2018."
+      "text": "Juahinen, T., Lui, M., Zampieri, M., Baldwin, T., and Lindén, K. Automatic language identification in the atlas: A survey. arXiv preprint arXiv:1804.08186, 2018."
     },
     {
       "type": "paragraph",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Kocmi, T. and Bojar, O. Landinenh: Multilingual language identification on character word, arXiv preprint arXiv:1701.03338, 2017."
+      "text": "Kocmi, T. and Bojar, O. Landeninn: Multilingual language identification on character window. arXiv preprint arXiv:1701.03338, 2017."
     },
     {
       "type": "paragraph",
@@ -68,15 +68,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Yang, J. and Zhang, Y. Ncrfft+: An open-source neural sequence labeling toolkit. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, 2018. URL https://arxiv.org/pdf/1806.05626.pdf."
+      "text": "Yang, J. and Zhang, Y. Ncrf++: An open-source neural sequence labeling toolkit. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, 2018. URL https://arxiv.org/pdf/1806.05626.pdf."
     },
     {
       "type": "paragraph",
-      "text": "Yang, Z., Yang, D., Dyer, C., He, X., Smola, A., and Hovy, E. Hierarchical attention networks for document classification. In Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pp. 1480-1489. Association for Computational Linguistics, 2016. doi: 10.18863/v1/N16-1174. URL http://acclw.org/anthology/N16-1174."
+      "text": "Yang, Z., Yang, D., Dyer, C., He, X. Smola, A., and Hovy, E. Hierarchical attention networks for document classification. In Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pp. 1480-1489. Association for Computational Linguistics, 2016. doi: 10.18653/v1/N16-1174. URL http://aclweb.org/anthology/N16-1174."
     },
     {
       "type": "paragraph",
-      "text": "Zubiga, A., San Vicente, I., Gamello, P., Campos, J. R. P., Loinaz, I. A., Aranberri, N., Ezeiza, A., and Fresno-Fernández, V. Overview of tweetlid: Tweet language identification at sepln 2014. In TweetLID@ SEPLN, pp. 1-11, 2014."
+      "text": "Zubiga, A., San Vicente, I., Gamello, P., Campos, J. R. P., Loinaz, I. A., Aranberri, N., Ezeiza, A., and Fresno-Fernandez, V. Overview of tweetlid: Tweet language identification at sepln 2014. In TweetLID@ SEPLN, pp. 1-11, 2014."
     }
   ]
 }

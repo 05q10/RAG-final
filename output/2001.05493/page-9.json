@@ -1,0 +1,206 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "REFERENCES",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "[1] Stefan Teytaud, Averyon and Gelbrander, 2008. Aggregation in discretion in social media using deep neural networks, data augmentation, and pseudo labeling. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). BIOS-LANI-V8.0."
+    },
+    {
+      "type": "paragraph",
+      "text": "[2] Ignazio Ferraro-Domínguez, Fernando Juan, Joan-Manuel Torres-Moreno, Mauricio Carrasco-Bueno, Thomas Legesse, and Karen Jamette, 2018. Cybersecurity Detection of Trolling and Cyberbullying in Spanish. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). BIOS-LANI-V8.0."
+    },
+    {
+      "type": "paragraph",
+      "text": "[3] Francois Chollet et al., 2018. The Keras deep learning python library. Astropy References."
+    },
+    {
+      "type": "paragraph",
+      "text": "[4] Alexis Guisez, Holger Schwenk, Luc Banirel, and Yann Lecun, 2016. Very deep convolutional networks for natural language processing. arXiv preprint arXiv:1605.07623."
+    },
+    {
+      "type": "paragraph",
+      "text": "[5] Ethan Burns, Chad Smith, and Michael S. Bernstein, 2015. Understanding template-based data augmentation for NLP. In Proceedings of the 2015 CHI Conference on Human Factors in Computing Systems. ACM, 4647-4657."
+    },
+    {
+      "type": "paragraph",
+      "text": "[6] Paula Fontaine, Lars Petit, Guillaume Boutin, Generate l'etude, and Boris Schmitz, 2018. Detection of aggression and cyberbullying in french. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 126-139."
+    },
+    {
+      "type": "paragraph",
+      "text": "[7] Thong Thai et al., 2018. Detection of aggression and cyberbullying in english and multilingual web documents. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 117-125."
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] Viktor Golem, Madlen Kar, and Jan Snedin, 2018. Combining shallow and deep learning for aggression text detection. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 105-116."
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] John Gumbert, 1982. Structures for data storage. Vol 1. Cambridge University Press."
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] J. Hussain, M. S. Al-Sultan, and A. Al-Sultan, 2017. Identifying hate speech into categories: Summarizing patterns of user-human imperfection on language classification. In Syst. Conf. (SYST), 2017, 111-116."
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun, 2016. Deep residual learning for image recognition. In Proceedings of the IEEE conference on computer vision and pattern recognition. 770-778."
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun, 2016. Delving deep into rectification: Miscellaneous training tips. In Proceedings of the arXiv preprint, 679-688."
+    },
+    {
+      "type": "paragraph",
+      "text": "[13] Sunderesh Jundu and Patrizia W. Hutton, 2018. Cyberbullying, bullying, and cyberhate. Social science research of 143, 2018, 200-221."
+    },
+    {
+      "type": "paragraph",
+      "text": "[14] Sep Hodgez and Johannes Schmucker, 1997. Long short-term memory. Neural computation 8(1), 1997, 171-181."
+    },
+    {
+      "type": "paragraph",
+      "text": "[15] Jeremy Howard and Sebastian Ruder, 2018. Universal Language Model Fine-Tuning for Few-Shot Learning. In Proceedings of the 2018 Conference of the Association for Computational Linguistics, ACL 2018, Melbourne, Australia, July 16-20, 2018. Association for Computational Linguistics, 1506-1510."
+    },
+    {
+      "type": "paragraph",
+      "text": "[16] Clayton J Hutto and Eric B. Smith, 2018. VADER: A valence aware tool for sentiment analysis for social media text. In Eighth international AAAI conference on scientific as a computer science, 2018."
+    },
+    {
+      "type": "paragraph",
+      "text": "[17] Wensong Jiao, Hauen Yang, Iwing Kim, and Michael B. Lyu, 2019. HGRU: Hierarchical gated recurrent unit for text classification. In Proceedings of the arXiv preprint arXiv:1904.04496."
+    },
+    {
+      "type": "paragraph",
+      "text": "[18] Haoran Li, et al., 2018. Effective use of word embeddings for text classification with convolutional neural networks. arXiv preprint arXiv:1412.1058."
+    },
+    {
+      "type": "paragraph",
+      "text": "[19] Rob Long and Tong Zhang, 2015. Semi-supervised convolutional neural network for texts for categorization via region embedding. In Advances in neural information processing systems, 2015, 3145-3154."
+    },
+    {
+      "type": "paragraph",
+      "text": "[20] Rob Long and Tong Zhang, 2016. Convolutional neural networks for text categorization: Shallow-wide vs. deep-narrow. arXiv preprint arXiv:1604.01734."
+    },
+    {
+      "type": "paragraph",
+      "text": "[21] Rob Long and Tong Zhang, 2017. Deep pyramidal convolutional neural networks for text categorization. In Proceedings of the 2017 Conference on Empirical Methods for Computational Linguistics (EMNLP, Volume 1), 567-576."
+    },
+    {
+      "type": "paragraph",
+      "text": "[22] S. Lohninger and M. G. Rastegar, 2015. An analysis of the relative performance of ensemble methods with deep convolutional neural networks for text image classification. Journal of Applied Statistics 43 (15), 2800-2809."
+    },
+    {
+      "type": "paragraph",
+      "text": "[23] Y. Liu and A. S. S. & S. S. & S. S. & S. S. & S. S., 2018. Text classification with arXiv preprint arXiv:1805.5882."
+    },
+    {
+      "type": "paragraph",
+      "text": "[24] Dolores Luna-Rodriguez and Bea M. Adam, 2018. A photometric study for option optimization. arXiv preprint arXiv:1104.2239."
+    },
+    {
+      "type": "paragraph",
+      "text": "[25] Robert Kumar, At Kul Ojha, Shervin Malmasi, and Rameshwar Reddy Chen-Moreno, 2018. Tac 1 shred task an aggression identification (im: jungle sol). In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 117-125."
+    },
+    {
+      "type": "paragraph",
+      "text": "[26] Ritesh Kumar, At Kul Ojha, Shervin Malmasi, and Marco Zampieri, 2018. Benchmarking aggression identification in social media. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 2019-1, 11."
+    },
+    {
+      "type": "paragraph",
+      "text": "[27] Ritesh Kumar, At Kul Ojha, Moreover Zamperi, and Shervin Malmasi, 2018. Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018)."
+    },
+    {
+      "type": "paragraph",
+      "text": "[28] Ritesh Kumar, Narendra N. Regat, Akshat Bhatia, and Tushar Mahawale, 2018. Aggression-annotated Corpus of Hindi-English Code-mixed Data. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (Evaluation-LEC 2018). European Language Resources Association (ELRA). Miyazaki, Japan. https://www.arxiv.org/abs/1801.1286."
+    },
+    {
+      "type": "paragraph",
+      "text": "[29] Ritesh Kumar, At Kul Ojha, and Shervin Malmasi, 2018. Aggression detection in social media using deep neural networks. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 117-125."
+    },
+    {
+      "type": "paragraph",
+      "text": "[30] Prajapati Mundenur, Thomas Mand, et al., 2018. Filtering aggression from the Punjabi language using CNN. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 197-201."
+    },
+    {
+      "type": "paragraph",
+      "text": "[31] Tomoko Okumura, Greed Dave, Beatrice Pojmanovich Christiano, and Url R. et al., 2017. On Pre-Training for Deep Learning in Natural Language Processing. In Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2017)."
+    },
+    {
+      "type": "paragraph",
+      "text": "[32] Nishant Rumi, Rahul Palwa, Meher Kumar, and Rohana, Kilham, 2018. Littens with attention for aggression. arXiv preprint arXiv:1807.06151."
+    },
+    {
+      "type": "paragraph",
+      "text": "[33] Ahmed Osman, Rahulma Mahmad, Osmanei Hazza, Quianjia Duan, Jinpan and Lin, 2018. C-SAGE: A cyber-aggression detection system using convolutional and contrastive multi-task learning. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 117-125."
+    },
+    {
+      "type": "paragraph",
+      "text": "[34] Constantín Osman, 2018. Aggressive language identification using word embeddings and sentiment features. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 117-125."
+    },
+    {
+      "type": "paragraph",
+      "text": "[35] Maki Pawlowski and Agatha Chow, 2018. Weights of estimated sentiment analysis for cyberbullying. arXiv preprint arXiv:1801.1286."
+    },
+    {
+      "type": "paragraph",
+      "text": "[36] Hao Peng, Jiansi Lu, Quentin Gong, Shenhang Wang, Li Fei, Lo Boming, Li Huiling, and Yang Liu, 2017. Hierarchical Multi-Label Text Classification with Graph Bipartite Graph for LCNLS-2017 Large-Scale Multi-Label Text Classification."
+    },
+    {
+      "type": "paragraph",
+      "text": "[37] James W Patlewicz; Roger J, Booth and Martha F, Erantz, 2007. Linguistic inquiry and word count [LIWC]. Computer software; Aust. Tx, vol. 135, tex 113."
+    },
+    {
+      "type": "paragraph",
+      "text": "[38] Jeffrey Pennington, Richard Socher, and Christopher Manning, 2014. GloVe: Global Vectors for Word Representation. In Proceedings of the 2014 conference on empirical methods in natural language processing (EMNLP-14), 1532-1543."
+    },
+    {
+      "type": "paragraph",
+      "text": "[39] Kashyap Ratray, Teresa Conlevy, Paula Quevedo, and Nora Virtuous, 2018. Twitter as a tool for monitoring hate speech. In Proceedings of the 2018 conference over facebook and twitter, 2018."
+    },
+    {
+      "type": "paragraph",
+      "text": "[40] Ritesh Kumar, At Kul Ojha, and Shervin Malmasi, 2018. trit in Trac 2018. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 197-201."
+    },
+    {
+      "type": "paragraph",
+      "text": "[41] Ritesh Kumar, At Kul Ojha, and Shervin Malmasi, 2018. Aggression detection and data augmentation. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 126-139."
+    },
+    {
+      "type": "paragraph",
+      "text": "[42] Ritesh Kumar, At Kul Ojha, Shervin Malmasi, Swapna Kar, and Thomas Solerín, RITUA-RIT at TRAC 2018 shared task: Aggression identification. arXiv preprint arXiv:1807.06151."
+    },
+    {
+      "type": "paragraph",
+      "text": "[43] Dinghan Sun, Alexi DiCiccio, Yizhene Zhang, Lujun Chen, Xin Wang, Juncheng Zuo, and –, 2018. Deep Learning for Textual Sentiment Analysis: A Survey of Multi-Label Variable Models. arXiv preprint arXiv:1807.06151."
+    },
+    {
+      "type": "paragraph",
+      "text": "[44] Yelong Shen, Xiaolong He, Junfeng Ji, Li Dong, and Mengzie Chen, 2018. A latent variable model for natural language inference. In Proceedings of the 2018 AAAI international conference on computer vision. 117-125."
+    },
+    {
+      "type": "paragraph",
+      "text": "[45] Karen Simonyan and Andrew Zisserman, 2014. Very deep convolutional networks for large-scale image recognition. arXiv preprint arXiv:1409.1556."
+    },
+    {
+      "type": "paragraph",
+      "text": "[46] Christian Schroeder, Wei Lu, Yangjun Jia, Pierre Smentrost, Scott Reed, Dagruuun Angulora, Dumitru Erhan, Vincent Vincore, and Andreas Bengio, 2015. Robust classification of faces with deep convolutional neural networks. In Proc. of computer vision and pattern recognition 1-7."
+    },
+    {
+      "type": "paragraph",
+      "text": "[47] Heiner Sebold and Winfried Hutton, 2012. Lecture 8: SAT&Turing-Probe Div by the grading a runner of an augmenting set relative course: CURSUREA: Neural Network - 2012-C S a- la-S, 2012. Technical Report. TITA-MAT-2017 E 81. ISBN-KBT-1874E-11.7."
+    },
+    {
+      "type": "paragraph",
+      "text": "[48] Antonia Tomeval, Juan MonRodriguez, and Daniela Gobini, 2018. Textual aggression identification using deep learning. In Proceedings of the First Workshop on Trolling, Aggression and Cyberbullying (TRAC-2018). 177-187."
+    },
+    {
+      "type": "paragraph",
+      "text": "[49] Ruoxi Wang, et al., 2015. Efficient object localization using convolutional networks. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 648-656."
+    }
+  ]
+}

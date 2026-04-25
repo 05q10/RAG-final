@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "[1] Seo et al, Bidirectional Attention Flow For Machine Comprehension, ICLR 2017, https://arxiv.org/abs/1611.01603"
+    },
+    {
+      "type": "paragraph",
+      "text": "[2] Yu et al, QANet: Combining Local Convolution with Global Self-Attention for Reading Comprehension, ICLR 2018, https://arxiv.org/abs/1804.09541"
+    },
+    {
+      "type": "paragraph",
+      "text": "[3] Rajpurkar et al, Know What You Don't Know: Unanswerable Questions for SQuAD, ACL 2018, https://arxiv.org/abs/1806.03822"
+    },
+    {
+      "type": "paragraph",
+      "text": "[4] Devlin et al, BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding, https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "type": "paragraph",
+      "text": "[5] Vaswani et al, Attention Is All You Need, https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "type": "paragraph",
+      "text": "[6] The Big and Extending-Repository-of-Transformers: PyTorch pretrained models for Google's BERT, OpenAI GPT, GPT-2, Google/CMU Transformer-XL, https://github.com/huggingface/pytorch-pretrained-BERT"
+    },
+    {
+      "type": "paragraph",
+      "text": "[7] He et al, Deep Residual Learning for Image Recognition, https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] SQUAD2.0 Augmented Data, https://github.com/ankit-ai/SQUAD2.Q-Augmented-Dataset"
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] BertQA - Attention on Steroids, https://github.com/ankit-ai/BertQA-Attention-on-Steroids"
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] Sun et al, U-Net: Machine Reading Comprehension with Unanswerable Questions, https://arxiv.org/pdf/1810.06638.pdf"
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Cui et al, Attention-over-Attention Neural Networks for Reading Comprehension, https://arxiv.org/abs/1607.04423"
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Tool for visualizing attention in BERT and OpenAI GPT-2, https://github.com/jessevig/bertviz"
+    },
+    {
+      "type": "paragraph",
+      "text": "[13] Huang et al, FlowQA: Grasping Flow in History for Conversational Machine Comprehension, https://arxiv.org/abs/1810.06683"
+    },
+    {
+      "type": "paragraph",
+      "text": "[14] Neural Question Generation from Text: A Preliminary Study, https://arxiv.org/abs/1704.01792"
+    },
+    {
+      "type": "paragraph",
+      "text": "[15] Google Cloud Translation API, https://cloud.google.com/translate/"
+    },
+    {
+      "type": "paragraph",
+      "text": "[16] Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context, https://arxiv.org/abs/1901.02860"
+    }
+  ]
+}

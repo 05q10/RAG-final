@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 2: FEWSHOTWOZ statistics over 7 different domains, providing counts for # Intent, # Slot, # DAs in training, # DAs in testing, Overlap Percentage, Avg. DAs per Instance, # Training Sentences, and # Testing Sentences for domains including Restaurant, Hotel, Laptop, TV, Attraction, Taxi, and Train."
+    },
+    {
+      "type": "paragraph",
+      "text": "details of FEWSHOTWOZ is shown in Table 2."
+    },
+    {
+      "type": "heading",
+      "text": "Collection Protocols.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We construct FEWSHOTWOZ via re-engineering data samples from RNLNG and MultiWOZ datasets (Budzianowski et al., 2018). For each domain in RNLNG, we first group utterances according to their delexicalised dialog acts, and key only one utterance as the target sentence. To ensure diversity, we consider three domains from MultiWOZ: Attraction, Taxi, and Train. Since MultiWOZ is a cross-domain dataset, the dialog act of an utterance may exist in multiple domains. We choose to keep utterances whose dialog act appears only in one domain. Similar delexicalisation processing is applied to ensure each dialog act has only one target utterance. Finally, to simulate the few-shot learning in practice, we randomly sample 50 training examples for each domain, except the Taxi domain, which has 40 examples."
+    },
+    {
+      "type": "heading",
+      "text": "5 Related Work",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "Pre-trained Models.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pre-trained language models (PLMs) have substantially advanced the state-of-the-art across a variety of natural language processing (NLP) tasks (Peters et al., 2018; Devlin et al., 2019; Yang et al., 2019; Liu et al., 2019; Keskar et al., 2019; Raffel et al., 2019). PLMs are often trained to predict words based on their context on massive text data, and the learned models can be fine-tuned to adapt to various downstream tasks. The closest line of research to ours are gpt-2 (Radford et al., 2019), CTRL (Keskar et al., 2019) and Gptnet (Zellers et al., 2019). GPT-2 first provides an intuitive Massage Transformer-based architecture for language models with large-scale plain text data for pre-training. After fine-tuning, GPT-2 achieves dramatic improvements on several generation tasks. One drawback of GPT-2 is the lack of high-level semantic controlling ability in language generation. To alleviate this issue, CTRL (Keskar et al., 2019) was introduced to train the model based on pre-defined codes such as text style, content description, and task-specific behavior, meanwhile Grover (Zellers et al., 2019) was proposed to generate new articles conditioned on authors, date etc. Although conceptually similar to our SG-GPT, CTRL and Grover cannot be readily applied to NLG in task-oriented dialog systems, as the conditioning codes are quite different. Another controllable generation work for GPT-2 is PPLM (Dathatry et al., 2019), which provides a decoding scheme to guide the generation process using key-words or classifiers, without retraining the model. In this paper, we focus on pre-training an NLG model conditioned on finer-grained semantic dialog acts, which are more desirable for dialog systems."
+    },
+    {
+      "type": "heading",
+      "text": "Dialog.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Various dialog systems have been developed (Gao et al., 2019), including task-oriented dialog systems such as Rasa5, Microsoft Bot Framework6, and Conversational Learner7, and dialog state such as XDialogue (Zhao et al., 2019), DialGPT (Zhang et al., 2019), Meena (Adiwarna et al., 2020). In this paper, we focus on task-oriented systems, particularly the NLG module. With the boom of deep learning, neural sequence potential models have shown superb capability and flexibility in NLG. Extensive efforts have been made, including new architecture choices such as RNNs (Wen et al., 2015a), attention RNNs (Dušek and Jurčíková, 2016), SC-LSTM (Wen et al., 2015) and its variants (Tran et al., 2017; Tran and Nguyen, 2017), as well as learning objectives (Zhu et al., 2009). However, they require large amounts of annotated data to reach satisfactory performance. A more realistic scenario is to require much less"
+    },
+    {
+      "type": "paragraph",
+      "text": "5https://rasa.com/\n6https://dev.botframework.com/\n7https://www.microsoft.com/en-us/research/project/conversational-learner/"
+    }
+  ]
+}

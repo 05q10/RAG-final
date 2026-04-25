@@ -2,19 +2,19 @@
   "blocks": [
     {
       "type": "table",
-      "text": "Table 5. Tweets misclassified by the CNN but recognized by the Attention CNN, showing the original tweet text and the classification results for 'att. CNN' and 'CNN'."
+      "text": "Table 5. Tweets misclassified by the CNN but recognized by the Attention CNN. The table shows tweets with attention values and the predictions for att. CNN and CNN columns."
     },
     {
       "type": "paragraph",
-      "text": "fine-grained features within noisy text: in those examples, it was able to focus on read-word components of longer non-word strings."
+      "text": "fine-grained features within noisy text: in those examples, it was able to focus on real-word components of longer non-word strings."
     },
     {
       "type": "paragraph",
-      "text": "The examples of the Table 5 also show that the attention CNN learns to focus on common words to recognize language Sub-games. Some of the highest-weighted characters in the example tweets are common in determiners, adverbs, verbs, and others of each language. These include \"in\" (tw1), \"the\" (tw1), \"des\" (tw2), \"la\" (tw2), and \"le\" (tw2) in French, \"und\" (tw3), \"der\" (tw3), and \"und\" (tw4). These letters and words seriously contribute in identifying the language given a unit of input."
+      "text": "The examples of Table 5 also show that the attention CNN learns to focus on common words to recognize language. Some of the highest-weighted characters in the example tweets are common in determine connectors, adverbs, verbs, and others of each language. These include \"in\" (tw1en1), \"des\" (tw1fr1), \"le\" (tw2fr1), \"est\" (tw3fr1), \"que\" (tw4fr1), and \"nhát\" (tw5vi). These letters and words seriously contribute in identifying the language of a given tweet."
     },
     {
       "type": "paragraph",
-      "text": "Finally, when multiple languages are found within a tweet, the network successfully captures all of them. For example, tw5 switches from French to Spanish and tw6 mixes both English and Vietnamese. In those cases, the network identifies features of both languages: it focuses intensely on \"est\" and \"la\" in tw5, and on \"ư\" and \"ơ\" in tw6 in Vietnamese. The message of tw7 mixes three languages, Vietnamese, English, and Korean, and the network focuses on all three parts, by picking out \"nhát\" and \"ương\" in Vietnamese, and \"#ᄀ#ᅡ#ᄉ\" and \"#ᄀ#ᅦ#ᄉ\" in Korean, and \"have\" in English. Since our system is set to classify each tweet into a single language, the strongest feature of each tweet wins out and the message is classified in the corresponding language. Nonetheless, it is significant to see that features of all languages present in the tweet are picked out, and a"
+      "text": "Finally, when multiple languages are found within a tweet, the network successfully captures all of them. For example, tw1fr1 switches from French to Spanish and tw1vi mixes both English and Vietnamese. In both cases, the network identifies features of both languages: it focuses heavily on \"est\" and \"le\" in tw1fr1, and \"in\" and \"nhát\" in tw1vi. The message of tw1vi mixes three languages, Vietnamese, English, and Korean, and the network focuses on all three parts, by picking out \"nhát\" and \"멍청\" in Vietnamese, \" la\" and \"성질나겠는데\" in Korean, and \"horse\" in English. Since our system is set to classify each tweet into a single language, the strongest feature of each tweet wins out and the message is classified in the corresponding language. Nonetheless, it is significant to see that features of all languages present in the tweet are picked out, and a"
     },
     {
       "type": "paragraph",
@@ -28,7 +28,7 @@
     },
     {
       "type": "paragraph",
-      "text": "In this paper, we first demonstrated how to build balanced, automatically-labelled, and massive LID datasets. These datasets are taken from Twitter, and are thus composed of real-world and noisy messages. We applied our technique to build these datasets ranging from hundreds of thousands to tens of millions of short texts. Next, we proposed our new neural LID system, a CNN-based network with an attention mechanism to mitigate the performance bottleneck while still maintaining a state-of-the-art performance. The results obtained by our system surpassed five benchmark LID systems by 5% to 10%. Moreover, our analysis using the attention mechanism shed light on the manner networks do the typically-black-box neural network, and demonstrated how it helps pick out the most important linguistic features while ignoring noise. All of our datasets and source code are publicly available at https: //github.com/duytinvo/LID_NN."
+      "text": "In this paper, we first demonstrated how to build balanced, automatically-labelled, and massive LID datasets. These datasets are taken from Twitter, and are thus composed of real-world and noisy messages. We applied our technique to build these datasets ranging from hundreds of thousands to tens of millions of short texts. Next, we proposed our new neural LID system, a CNN-based network with an attention mechanism to mitigate the performance bottleneck issue while maintaining a state-of-the-art performance. The results obtained by our system surpassed five benchmark LID systems by 5% to 10%. Moreover, our analysis revealed that the attention mechanism shed light on inner workings of the typically-black-box neural network, and demonstrated how it helps pick out the most important linguistic features while ignoring noise. All of our datasets and source code are publicly available at https://github.com/duytinvo/LID_NN."
     }
   ]
 }

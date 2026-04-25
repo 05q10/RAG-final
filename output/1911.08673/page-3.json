@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 2: Overview for our global greedy parser. The figure illustrates the architectural flow from Scorer, Specific Representation, and BiLSTM Encoder to the final Parsing Inference, showing the interaction between different scoring mechanisms and encoder layers."
+    },
+    {
+      "type": "paragraph",
+      "text": "current decision, reducing both the dimensionality and the risk of model overfitting. Therefore, in order to distinguish the biaffine scorer's head and depend representations and the biaffine order scorer's representations, we adopt a separate contextualized representation layer with a linear layer as its activation function for each syntax head h^head = H_head, specific representations, and dependency h^dep = H_dep specific representations, and parsing order h^order = H_order; h^m = Be(LU(MLP(m(h_i))), m ∈ {head, dep, order}."
+    },
+    {
+      "type": "heading",
+      "text": "3.2 The Scorer",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The traditional easy-first model relies on an incremental tree scoring process with stepwise loss representation and sub-tree removal facilitated by local scoring, relying on the scorer and loss backpropagation to hypothetically obtain the parsing order. Communicating the information from the scorer and the loss requiring the dynamic a runtime oracle, which means the model to conduct the parsing process on erroneous decisions. This parsing process takes time at the token level, not the sentence level, which unfortunately means incremental scoring process verifies parallelized training and causes error propagation. To fix these improperly local scoring, we propose the decoding based on the global scoring models, which instead to choose score at all of the syntactic arc candidates in one-shots, which follow for a global scoring feature at a sentence level; however, the introduction of one-shot scoring brings new problems. Since the one-shot based-greedy method relies in a tree space search scenario, it is hard to find tree with the highest score, parsing order is not important at all as one-shot based-graph inference. If we apply one-shot scoring to greedy parsing, we need a mechanism like a stack (as is used in transition-based parsing) to preserve the parsing order."
+    },
+    {
+      "type": "paragraph",
+      "text": "Both transition-based and easy-first parsers build parse trees in an incremental style, which forces tree formation to follow an order starting from either the root and the working towards the leaf nodes or vice versa. When a parser builds an arc that skips any layer, certain errors exist that will it exist that will be impossible for the parser node to fix. Thus we implement a parsing order estimation module to learn in parsing order objectives that outputs a parsing order scoring order node is attached to its parent only after all (or at least as many as possible) of its children have been collected."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our scorer consists of two parts: a biaffine scorer for one-shot arcs, and a parsing order scorer for parsing order guiding. For the biaffine scorer, we adopt the biaffine attention mechanism (Dozat and Manning 2017) to score all possible head-dependent pairs:"
+    },
+    {
+      "type": "paragraph",
+      "text": "s_{arc} = H_{head} W_{arc} H_{dep} + V_{head}^T H_{head} + V_{dep}^T H_{dep} + b_{arc}"
+    },
+    {
+      "type": "paragraph",
+      "text": "where W_{arc}, V_{head}, V_{dep}, b_{arc} are the weight matrix of the bi-linear term, the two weight vectors of the linear terms, and the bias vector, respectively."
+    },
+    {
+      "type": "paragraph",
+      "text": "If we perform greedy inference only on the s_{arc} directly, as in Figure 3, step i, the decoder takes the current tree in the pending list, and although the current scores are correct structure for the simple case, because backtracking is not allowed in the deterministic greedy inference, according to the maximum score s_{arc}, the edge selected in step i+1 is \"root\"−\"some-word\". This prevents the child nodes (\"today\" and \"the\") from linking to the correct parent node in the subsequent steps. Therefore, the decoder is stuck with this error, which can be solved or mitigated by using a max spanning tree (MST) (decoder) or by adopting beam search method to the inference, but neither guarantees maintaining linear time decoding. Therefore, we propose a new scorer for parsing order s_{order}. In the scoring stage, the parsing order score is passed to the decoder to guide i+1 and prevent (as much as possible) resorting to erroneous choices."
+    }
+  ]
+}

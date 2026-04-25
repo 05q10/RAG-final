@@ -1,0 +1,220 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "learning of language representations. In International Conference on Learning Representations.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Lei, T.; Xin, Y.; Zhang, Y.; Barzilay, R.; and Jaakkola, T. 2014. Low-cost learning for tensors dependency scoring. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Li, Z.; Cai, J.; He, S.; and Zhao, H. 2018a. Seq2seq dependency parsing. In COLING.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Li, Z.; He, S.; Zhang, Z.; and Zhao, H. 2018b. Item learning of POS and dependencies for multilingual universal dependency parsing. In COLING.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Li, Z.; Cai, J.; and Zhao, H. 2019. Effective representation for easy-first dependency parsing. In PRICAI.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Li, Z.; Zhou, J.; and Zhao, H. 2019. Cross language dependency parsing using a bilingual lexicon. In NLPcon.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Liu, Y.; Ott, M.; Goyal, N.; Du, J.; Joshi, M.; Chen, D.; Levy, O.; Lewis, M.; Zettlemoyer, L.; and Stoyanov, V. 2019. Roberta: A robustly optimized bert pretraining network. arXiv preprint arXiv:1907.11992.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Ma, X.; and Hovey, E. 2015. Efficient inner-to-outer greedy algorithm for higher-order labeled dependency parsing. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Ma, X.; and Hovey, E. 2017. Neural probabilistic model for non-projective most parsing. In IJCNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Ma, X.; and Zhao, H. 2012. Fourth-order dependency parsing. In COLING.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Ma, X.; Hu, Z.; Liu, J.; Peng, N.; Neubig, G.; and Hovey, E. 2018. Stack-pointer networks for dependency parsing. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Marcus, M. P.; Marcinkiewicz, M.; and Santorini, B. 1993. Building a large annotated corpus of English: The Penn treebank. CL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Martins, A.; Almeida, M.; and Smith, N. A. 2013. Turning on the turbo: Fast third-order non-projective turbo parsers. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Martins, A. F.; Smith, N. A.; Aguiar, P. M.; and Figueiredo, M. A. 2011. Dual decomposition with many overlapping constraints. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "McDonald, R.; and Nivre, J. 2011. Analyzing and integrating dependency parsing diversities. CL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "McDonald, R.; Pereira, F.; Ribarov, K.; and Hajic, J. 2005. Non-projective dependency parsing using span transition trees. In EMNLP-LT.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "McDonald, R.; Crammer, K.; and Pereira, F. 2005. Online learning-margin dependency parsers. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Nivre, J.; and Scholtze, M. 2004. Deterministic dependency parsing of english text. In ICCL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Pennington, J.; Socher, R.; and Manning, C. 2014. Glove: Global vectors for word representation. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Peters, M. E.; Neumann, M.; Iyyer, M.; Gardner, M.; Clark, C.; Lee, K.; and Zettlemoyer, L. 2018. Deep contextualized word representations. In NAACL-HLT.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Pitler, E.; and McDonald, R. 2015. A linear-time transition system for crossing intervals trees. In NAACL-HLT.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Sanh, V.; Debut, L.; Chaumond, J.; and Wolf, T. 2019. Distilbert, a distilled version of bert: smaller, faster, cheaper and lighter. arXiv preprint arXiv:1910.01108.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Sardeuna, M.; Johansson, R.; Meyers, A.; Marquez, L.; and Nivre, J. 2008. The comb-first shader task on joint parsing of syntactic and semantic dependencies. In CoNLL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Toutanova, K.; Klein, D.; Manning, C. D.; and Singer, Y. 2003. Feature-rich part-of-speech tagging with a cyclic dependency. In NAACL-HLT.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Tratz, S.; and Hovey, E. H. 2011. A fast, accurate, non-projective dependency parser. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Wang, W.; and Zhang, B. 2016. Graph-based dependency parsing with bidirectional LSTM. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Wang, C.; Wang, B.; and Mansur, M. 2018. Improved dependency parsing using implicit word connections learned from unlabeled data. In EMNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Xue, N.; Xia, R.; Chou, F.; and Palmer, M. 2005. The pnn chinese treebank: Phrase structure annotation of a large corpus. NLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Yamada, H.; and Matsumoto, Y. 2003. A statistical dependency analysis system with support vector machines. In IWNLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Yang, Z.; Dai, Z.; Yang, Y.; Carbone, Y.; Salakhutdinov, R. R.; and Lu, Q. V. 2019. Xnet: Generalized autogressive pretraining for language understanding. In NIPS.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhang, H.; and McDonald, R. 2014. Enforcing structural diversity in cube-pruned dependency parsing. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhang, Y.; and Nivre, J. 2011. Transition-based dependency parsing with rich non-local features. In ACL-HLT.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhang, Z.; Hao, H.; and Qin, Q. 2016. Probabilistic graphite-based dependency parsing with convolutional neural network. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhao, H.; Song, Y.; Kit, C.; and Zhou, G. 2009. Cross language dependency parsing using a bilingual lexicon. In the ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhou, J.; and Zhao, H. 2019. Head-driven phrase structure grammar on penn treebank. In ACL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhu, C.; Qiu, X.; Chen, X.; and Huang, X. 2015. A re-ranking model for dependency parser with recursive convolutional neural network. In ACL-IJCNLP.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 10: Examples of generated utterances with novel dialog acts. The table compares responses from Original DA Reference, GPT-2, and SC-GPT across three different scenarios based on model prompts and generated responses."
+    },
+    {
+      "type": "paragraph",
+      "text": "We further simulate the processing line by deploying SC-GPT for a new domain, using the examples provided in the RASA dialog toolkit 10. We first fine-tune SC-GPT for using a few training examples (only 16 instances in this new domain), and then generate utterances based on novel dialog acts that are unseen in training data, shown in Table 10. In practice, it is desirable for an NLG system to deal with an extending domain whose dialog acts change dynamically. We simulate the setting by editing the original input dialog acts, such as inserting or deleting a slot, or substituting a slot value."
+    },
+    {
+      "type": "paragraph",
+      "text": "acts with very limited training data, and produce controllable responses."
+    },
+    {
+      "type": "heading",
+      "text": "7 Conclusion and Future Work",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this paper, we have made two major contributions towards developing a more pragmatic NLG module for task-oriented dialog systems: (i) A new benchmark FewSHOTWoZ is introduced to simulate the use-flat the few-shot learning scenarios with scarce labeled data in real-world applications. (ii) A new model SC-GPT is proposed to endow the NLG module with strong semantically controlling and generalization ability. Empirical results on both FewSHOTWoZ and MultiWOZ show that SC-GPT achieves the best overall performance in both automatic and human evaluations."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here, we briefly discuss interesting directions for future work. The first is to design mechanisms to generate more interpersonal responses which are proven to help improve user experiences (Li et al., 2016; Zhou et al.). The other is to generalize the generating pre-training idea to all four modules in"
+    },
+    {
+      "type": "paragraph",
+      "text": "10https://github.com/RasaHQ/rasa/tree/master/examples/restaurantbot"
+    }
+  ]
+}

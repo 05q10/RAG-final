@@ -1,0 +1,1825 @@
+{
+  "id": "9be36af4-1c42-42f2-a0c8-9a1865035fd8",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 9,
+  "summary": "This collection of research papers presents novel approaches to enhance natural language processing tasks, particularly dependency parsing, through techniques like transition-based models, neural networks, and ensemble methods. A proposed global greedy parser achieves state-of-the-art performance by integrating sequence feature extraction and linear time inference, leveraging structured information to improve parsing efficiency. The parser utilizes a novel neural network architecture to process input sentences and generate dependency trees, evaluated across 14 languages using various treebanks and parsing tasks.",
+  "embedding": null,
+  "children": [
+    {
+      "id": "44b39d7c-5d22-4525-9a25-4278e4a58d81",
+      "type": "heading",
+      "text": "Global Greedy Dependency Parsing",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 9,
+      "summary": "This collection of research papers proposes novel approaches to enhance natural language processing tasks, particularly dependency parsing, through techniques such as transition-based models, neural networks, and ensemble methods. The proposed global greedy parser integrates benefits of sequence feature extraction and linear time inference, leveraging structured information to reduce inference complexity and improve parsing efficiency, and achieves state-of-the-art performance in dependency parsing on various benchmark datasets. The parser utilizes a novel neural network architecture, combining an encoder, modified scorer, and generative greedy layer to process input sentences and generate dependency trees, and is evaluated across 14 languages using various treebanks and parsing tasks.",
+      "embedding": null,
+      "children": [
+        {
+          "id": "8f0e1add-a87d-4a36-9da5-d97d3abb10d3",
+          "type": "paragraph",
+          "text": "Zuchao Li1,2,3, Hai Zhao1,2,3,*, Kevin Parnow1,2,3\n1Department of Computer Science and Engineering, Shanghai Jiao Tong University\n2Key Laboratory of Shanghai Education Commission for Intelligent Interaction and Cognitive Engineering, Shanghai Jiao Tong University, Shanghai, China\n3MoE Key Lab of Artificial Intelligence, AI Institute, Shanghai Jiao Tong University\ncharlee@sjtu.edu.cn, zhaohai@cs.sjtu.edu.cn, parnow@sjtu.edu.cn",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Researchers from Shanghai Jiao Tong University discuss artificial intelligence and intelligent interaction in the context of cognitive engineering.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "2be49b1b-0a41-4ea2-a3a4-f272df407b5e",
+          "type": "heading",
+          "text": "Abstract",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "This paper proposes a novel dependency parsing model that integrates benefits of sequence feature extraction and linear time inference, enhancing training efficiency and supporting projective and non-projective parsing. The model combines global linear time inference and linear time transitions, enabling faster training and decoding. It leverages structured information to reduce inference complexity and improve parsing efficiency, addressing limitations of transition-based and graph-based parsers, which suffer from slow training and weak long-distance dependency modeling. The proposed parser demonstrates good performance and efficiency on various treebanks.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "09337c2f-8d6f-4e7e-9c77-258805030690",
+              "type": "paragraph",
+              "text": "Most syntactic dependency parsing models may fall into one of two categories: transition- and graph-based models. The former models enjoy high inference efficiency with linear time complexity, but they rely on the stacking or re-ranking of partially-built parse trees to build a complete parse tree and are thus subject with slower training for the proposed models. The latter enable exact training and inference based models, may boot better performance but are unfortunately not marred by polynomial time inference. In this paper, we propose a novel parsing model over dependency, resulting in a well-defined parse tree model that integrates the benefits of sequence feature extraction in their representations as a global linear time inference and linear time transitions as in the proposed models. The proposed global greedy model enhances the training efficiency, left and right arcs, for projective parsing. When equipped with two extra non-projective arc-building actions, the proposed parser may also smoothly support non-projective parsing. As shown in the experiments on the CoNLL-2000 and Penn Treebank (PTB), the CoNLL-X Treebanks, and the University Dependency Treebanks, we evaluate our parser and demonstrate that the proposed novel parser achieves good performance with faster training and decoding time.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "This paper proposes a novel dependency parsing model that integrates benefits of sequence feature extraction and linear time inference, enhancing training efficiency and supporting projective and non-projective parsing. The model combines global linear time inference and linear time transitions, enabling faster training and decoding. Experimental results on various treebanks demonstrate good performance and efficiency of the proposed parser.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "3e1fd900-d2d9-47f4-ac30-4447fdf3a103",
+              "type": "figure",
+              "text": "Figure 1: A fully built dependency tree for \"The test may come\". The figure shows a flow chart illustrating the transition process (POS) and tags route with labels such as root, nsubj, punct, det, aux, tnod, and root/ROOT The/DT test/NN may/MD come/VB today/NN /.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The main topics discussed are dependency tree analysis and part-of-speech (POS) tagging. Key concepts and terms include POS tags (DT, NN, MD, VB), dependency tree structure (root, nsubj, punct, det, aux, tnod), and sentence parsing. The purpose of the content is to illustrate the syntactic structure of a sentence using a dependency tree.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c2d4a5a7-5ac2-4fcd-9dff-92c495e8903e",
+              "type": "paragraph",
+              "text": "2005; Ma and Zhao 2012; Zhang, Zhao, and Qin 2016; Li et al. 2018b; Li, Zhao, and Zuo 2019) apply globally optimized graph-based algorithms.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Researchers apply globally optimized graph-based algorithms in various studies from 2005 to 2019.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "432190aa-3ec2-4253-b5c5-fea63fe037d6",
+              "type": "paragraph",
+              "text": "A transition-based dependency parser processes the sentence step-by-word, commonly from left to right, and forms a dependency tree incrementally from the operations defined in the protocol. This method is advantageous in that the inference on the projective dependency tree is linear in time complexity with respect to sentence length, however, it has several obvious drawbacks. Because the parser builds the parse tree step each step is based on partly-built parse trees, preset training methods are required, which results in slow training and error propagation, as well as weak long-distance dependency modeling (McDonald and Yih 2005; Nivre 2008).",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The transition-based dependency parser processes sentences step-by-word, forming a dependency tree incrementally. This method has linear time complexity but suffers from slow training and weak long-distance dependency modeling.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "77987c34-80b4-4c1c-b1b7-76b43483a203",
+              "type": "paragraph",
+              "text": "Graph-based parsers learn scoring functions in one-shot and then perform an exhaustive search over the entire tree space for the highest-scoring tree. This improves the performances of the parsers, particularly the long-distance dependency modeling. But these models generally only have slow inference speed to encourage higher accuracy.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Graph-based parsers learn scoring functions in one-shot, improving long-distance dependency modeling, but often sacrifice inference speed for higher accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "adafe729-b091-4883-a7a2-646a309659a2",
+              "type": "paragraph",
+              "text": "The easy-first parsing approach (KipVereken and Goldberg 2010a; Li, Cai, and Zhao 2019) was designed to integrate the advantages of graph-based parsers between performance and transition-based parsers, linear timedecoding complexity. By processing the input tokens in a stepwise easy-to-hard order, the algorithm makes use of structured information on partially-built parse trees. Because of the presence of rich, structured information, exhaustive inference is not an optimal solution — we can leverage this information to conduct inference much more quickly. Thus, an alternative to exhaustive inference,",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The easy-first parsing approach integrates graph-based and transition-based parsers, leveraging structured information to reduce inference complexity and improve parsing efficiency. This method processes input tokens in a stepwise order, utilizing partially-built parse trees to facilitate faster parsing. By doing so, it offers an alternative to exhaustive inference.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "d2e7462b-983f-45e3-9f47-955c31e1a0a0",
+          "type": "heading",
+          "text": "1 Introduction",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 2,
+          "summary": "This paper proposes a Novel Greedy Parsing Architecture that achieves fast training, high decoding speed, and good performance in dependency parsing through a one-shot scoring scheme and reduced search space in local scoring transition-based parsing. The approach integrates graph-based parsers and transition-based models to alleviate drawbacks of error propagation and lack of parallelism, utilizing a novel neural network architecture that is simple, effective, and efficient. The method exhibits excellent learning ability, enabling simultaneous improvements in accuracy and speed, and achieves state-of-the-art performance in dependency parsing on various benchmark datasets. Key concepts include arc scoring, linear time complexity inference, and stepwise local feature scoring.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "ae8851d9-e617-4fac-b74c-a6eb4fa9ea92",
+              "type": "paragraph",
+              "text": "Dependency parsing predicts the existence and type of linguistic dependency relations between words (as shown in Figure 1), which is a critical step in accomplishing next dual natural language processing. Dependency parsing has been well-studied by Zhang and the Horne 2011; Li et al. 2018a, and it generally refers to two types of parsing models: transition-based models and graph-based models. The former (Yamada and Matsumoto 2003; Nivre and Scholk 2004; Zhang and Nivre 2011; Zhao et al. 2009; Zhang, Zhao, and Qin 2011) traditionally adopts transition-based transition-based algorithms, while the latter (Einisse 1996; McDonald, Cranmer, and Pereira 2005; McDonald et al.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Dependency parsing is a critical step in natural language processing, predicting linguistic dependency relations between words. It encompasses two main parsing models: transition-based models and graph-based models, each with its own set of algorithms and applications. These models have been extensively studied and developed in the field of natural language processing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "045c4405-cec9-4ef4-911a-52884f9c38e8",
+              "type": "paragraph",
+              "text": "* Corresponding author. This paper was partially supported by National Key Research and Development Program of China (No. 2017YFB0304100) and Key Projects of National Natural Science Foundation of China (No. U1836222 and No. 61733011). Copyright © 2020, Association for the Advancement of Artificial Intelligence (www.aaai.org). All rights reserved.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "This paper is partially supported by the National Key Research and Development Program of China and the Key Projects of National Natural Science Foundation of China. It is published under the copyright of the Association for the Advancement of Artificial Intelligence.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "420d211b-94c4-402e-9206-4ea75c41e214",
+              "type": "paragraph",
+              "text": "easy-first chooses to use an approximated greedy search that only explores a tiny fraction of the search space. Compared to graph-based parsers, however, easy-first parsers have two apparent weaknesses: slower training and worse performance. According to our preliminary studies, with the current state-of-the-art systems, we must use either sacrifice training complexity for decoding speed, or sacrifice decoding speed for higher accuracy.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Easy-first parsers use approximated greedy search, sacrificing training complexity and performance for decoding speed. They have slower training and worse performance compared to graph-based parsers. This trade-off affects decoding speed and accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0373d9b2-5893-4eea-8538-2d54ef856bcc",
+              "type": "paragraph",
+              "text": "In this paper, we propose a Novel global (Featuring) Greedy (in preference) parsing architecture that achieves fast training, high decoding speed and good performance. With our approach, we use the one-shot are scoring scheme in as much as it is based parsers, and we reduce the search space in local scoring transition-based. This is an effective for achieving competitive performance, efficient training, and fast decoding. Since, to preserve linear time decoding, we chose a greedy algorithm, we introduce a parsing order scoring scheme, to retain the performance of the parser, to achieve the highest accuracy possible. Just as with one-shot scoring in graph-based parsers, our proposed parser will perform arc-attachment scoring, parsing order scoring, and decoding simultaneously in an incremental, deterministic fashion based on intuition-based greedy search.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "This paper proposes a Novel Greedy Parsing Architecture achieving fast training, high decoding speed, and good performance through a one-shot scoring scheme and reduced search space in local scoring transition-based parsing. The approach uses a greedy algorithm to preserve linear time decoding and introduces a parsing order scoring scheme to retain performance. The parser performs arc-attachment scoring, parsing order scoring, and decoding simultaneously in an incremental, deterministic fashion.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ee685890-4728-473b-9da6-4baf272ff93f",
+              "type": "paragraph",
+              "text": "We evaluated our models on the common benchmark treebanks PTB and CTB, as well as on the multilingual treebanks CoNLL and the University Dependency Treebanks. From the evaluation results, we believe that the benchmark-based proposed model gives significant improvements when compared to the baseline in the parser. Summary, our contributions are thus:",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The evaluation assessed the proposed model on PTB, CTB, CoNLL, and University Dependency Treebanks, showing significant improvements over the baseline parser. Key contributions include the benchmark-based model's performance enhancements.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b18409d7-d86e-4801-9768-362f6e000a31",
+              "type": "heading",
+              "text": "We integrate the arc scoring mechanism of graph-based parsers and the linear time complexity inference approach of training transition-based models, and instead of the stepwise local feature scoring, significantly alleviates the drawbacks of these models, improving their moderate performance caused by error propagation and increasing their training speeds resulting from the lack of parallelism.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses integrating graph-based parsers and transition-based models to improve performance and training speed, alleviating drawbacks of error propagation and lack of parallelism. Key concepts include arc scoring, linear time complexity inference, and stepwise local feature scoring. The purpose is to enhance model performance and efficiency.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d125f230-bbee-41cc-a908-194dc0f47099",
+              "type": "heading",
+              "text": "Our evaluations on three treebanks show that our method achieves state-of-the-art or comparable performance, indicating that our novel neural network architecture for dependency parsing is simple, effective, and efficient.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Our method achieves state-of-the-art performance in dependency parsing, utilizing a novel neural network architecture that is simple, effective, and efficient. Key concepts include dependency parsing and neural network architecture. The purpose is to evaluate and improve parsing performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b0b1fed6-b64e-4788-aa15-27478fd13fab",
+              "type": "heading",
+              "text": "Our work shows that using neural networks excellent learning ability, we can simultaneously achieve both improved accuracy and speed.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Neural networks exhibit excellent learning ability, enabling simultaneous improvements in accuracy and speed.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "3ec437b3-275a-4b4b-ba2a-be95e2efcc18",
+          "type": "heading",
+          "text": "2 The General Greedy Parsing",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The global greedy parser builds dependency trees stepwise using a greedy decoding algorithm, which involves easy-in-first parsing and attachment actions. It utilizes a data structure called \"pending\" to manage unattached nodes and employs an arc scorer to generate scores based on correctness and difficulty. The parser allows two types of actions: ATTACHLEFT and ATTACHRIGHT, which define the allowed operations in the parsing process, enabling the attachment of nodes to existing arcs or creating new arcs with prioritized parsing order.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "5960a77e-5ba7-4d66-93ee-502b6ef3edd3",
+              "type": "paragraph",
+              "text": "The global greedy parser will build its dependency trees in a stepwise manner without backtracking, which takes a general greedy decoding algorithm as an easy-in-first parser.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The global greedy parser builds dependency trees stepwise without backtracking, utilizing a greedy decoding algorithm as an easy-in-first parser. Key concepts include dependency trees and greedy decoding algorithms. This content discusses parser architecture and parsing techniques.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9693b44f-6335-49b2-8a0b-1a89b89a0d24",
+              "type": "paragraph",
+              "text": "Using easy-first parsing's notation, we describe the decoding in our global greedy parsing. As both easy-first and global greedy parsing rely on a series of deterministic parsing actions in a general parsing order until the fixed left-to-right order of standard transitional parsers, they need a specific data structure that consists of when s a list of unattached nodes (including their partial structures) referred to as \"pending\". At each step, the parser chooses",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The main topics discussed are parsing methods, specifically easy-first and global greedy parsing. Key concepts and terms include deterministic parsing actions, parsing order, and a data structure called \"pending\" consisting of unattached nodes. The purpose of the content is to describe the decoding process in a global greedy parsing framework.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0567f843-ad95-4468-a9d8-25b59cdf7c82",
+              "type": "paragraph",
+              "text": "a specific action a on position i with the given arc score score(i), which is generated by an arc scorer in the parser. Given an intermediate state of parsing with pending P = {po1, p1, p2, ..., pn}, the attachment action is determined as follows.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses attachment actions in parsing, specifically determining the action based on an intermediate state with pending parses, and utilizes an arc scorer to generate scores. Key concepts include arc scoring, parsing, and attachment actions. The purpose is to outline the process for determining attachment actions in parsing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "80cc5483-33a7-479d-8e81-cc610d8e6cfc",
+              "type": "paragraph",
+              "text": "a = argmax score(act(p(i)), act, i <= 1, i <= n",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The main topics discussed are optimization and scoring. Key concepts and terms include argmax, score, act, and act(p(i)). The purpose of the content is to describe an optimization process.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f56ab3e9-1908-486a-9ffa-d1053dd359ba",
+              "type": "paragraph",
+              "text": "where A denotes the set of the allowed actions, and i is the index of the node in pending. In addition to distinguishing the correct attachments from the incorrect ones, the arc scorer also assigns the highest scores to the easiest-attachment decisions and lowers the score to the harder decisions. By doing this, the parsing order is determined.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The arc scorer assigns scores to attachments based on their correctness and difficulty, determining the parsing order by prioritizing easiest decisions. This process involves distinguishing correct from incorrect attachments within the set of allowed actions. The scoring system takes into account the index of the node in the pending set.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7ea8ce18-3211-4360-94b8-be802ebe6df8",
+              "type": "paragraph",
+              "text": "For simplicity, our proposed parsing are exactly two types of actions in the allowed action set: ATTACHLEFT(i) and ATTACHRIGHT(i). Let pi refer to i-th element in pending, then the allowed actions can be formally defined as follows:",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The proposed parsing allows two types of actions: ATTACHLEFT(i) and ATTACHRIGHT(i), where i refers to the i-th element in the pending set. These actions define the allowed operations in the parsing process. The formal definition of these actions enables the parsing mechanism to proceed with specific attachment operations.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7fc1d311-45ef-465f-9cec-01909ff1c814",
+              "type": "heading",
+              "text": "ATTACHLEFT(i): attaches pi+1 to pi, which results in an arc (pi, pi+1) headed by pi, and removes pi+1 from pending",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The ATTACHLEFT operation attaches a node to an existing arc in a graph, specifically adding a new arc headed by the node and removing the node from the pending list. This operation involves graph manipulation and node attachment.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "012a5251-8bbf-4c63-81fd-45283584bf10",
+              "type": "heading",
+              "text": "ATTACHRIGHT(i): attaches pi to pi+1, which results in an arc (pi+1, pi) headed by pi+1, and removes pi from pending.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The ATTACHRIGHT operation attaches pi to pi+1, creating an arc with pi+1 as the head. It also removes pi from the pending list. This operation is part of a graph or network manipulation process.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "bd9645a2-57d5-4060-a2bd-7d0496d04ed2",
+          "type": "heading",
+          "text": "3 Global Greedy Parsing Model",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 5,
+          "summary": "The proposed global greedy parsing model combines an encoder, modified scorer, and generative greedy layer to process input sentences and generate dependency trees, utilizing low-dimensional vector space, hidden states, and parsing order. It incorporates various neural network architectures, including BiLSTM models and biaffine scorers, to improve parsing accuracy and reduce overfitting. The model employs a probabilistic dependency parsing approach, factorizing probability into components, and relies on gradient backpropagation for training, with a loss function composed of Larc, Lrel, and Lorder objectives. It also addresses non-projective inference by introducing additional arc-building actions and modifying the assumption to accommodate non-projective dependency trees in a more efficient manner.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "3c9f4ee2-6c9b-4166-95b4-2e9a10d7141c",
+              "type": "paragraph",
+              "text": "Our proposed global greedy model contains three components: (1) an encoder that processes the input sentence and maps it into hidden states that lie in a low dimensional vector space h, and sets it into a specific representation layer to strip away irrelevant information, (2) a modified scorer with a parsing order, and (3) a generative greedy layer to modulate that guarantees the dependency tree.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The proposed global greedy model consists of three components: an encoder, a modified scorer, and a generative greedy layer, which work together to process input sentences and generate dependency trees. Key concepts include low-dimensional vector space, hidden states, and parsing order. The model aims to modulate and guarantee dependency trees.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6000348d-d6b1-4da5-9c77-16d96f2a9d71",
+              "type": "heading",
+              "text": "3.1 Encoder",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 3,
+              "summary": "The text discusses a bi-directional LSTM-CNN architecture that combines word and character-level information to handle out-of-vocabulary words, utilizing external fixed representations from ELMo or BERT to enhance contextual representations. It also explores various neural network architectures, including BiLSTM models, multilayer perceptrons, and recurrent output states, for tasks such as language modeling, classification, and parsing inference. The architectures involve key concepts like word embeddings, language modeling, biaffine scorers, and contextualized representation layers to improve model performance and reduce overfitting.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "f3b603eb-469e-4937-a4e3-8f152967d1d3",
+                  "type": "paragraph",
+                  "text": "We employ a bi-directional LSTM-CNN architecture (BiLSTM-CNN) to encode the context in which convolutional neural networks (CNNs) learn character-level information to better handle out-of-vocabulary words. We then combine these words' context layers' embedded representations with their word embedding eword and ePOS as embedding expos to create a context-independent representation, which we then feed into the BiLSTM. The BiLSTM returns word-level representation, we leverage an external fixed representation eLm from the pre-trained ELMo (Peters et al. 2018) or BERT (Devlin et al. 2019) layer features. Finally, the encoder outputs a sequence of contextual representations p_i.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text discusses a bi-directional LSTM-CNN architecture that combines word and character-level information to handle out-of-vocabulary words. It uses external fixed representations from ELMo or BERT to enhance contextual representations. The architecture outputs a sequence of contextual representations.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "00104f2e-b999-4ef2-8d87-dd1a41964040",
+                  "type": "paragraph",
+                  "text": "hi = BiLSTM(e(word_i, epos_i, echar_i, eLm_i))",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text discusses a BiLSTM model, utilizing an embedding function that combines word, positional, character, and language model embeddings. Key concepts include BiLSTM architecture, word embeddings, and language modeling. The purpose is to generate embeddings for input words.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "43da1cf3-0b18-4d6b-b19c-dd7baaf46072",
+                  "type": "paragraph",
+                  "text": "The concatenated representations which we used be an differ for several generation purposes in the following sections, it is necessary to specify a representation for each purpose. As shown in (Dozat and Manning 2017), applying a multilayer perceptron (MLP) to the recurrent output states before the classifier strips away irrelevant information for the",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text discusses the importance of specifying a representation for different generation purposes in natural language processing. Key concepts include multilayer perceptron (MLP) and recurrent output states, which are used to strip away irrelevant information for classification.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "4ce5f973-c217-4217-8d4f-69a73139df97",
+                  "type": "paragraph",
+                  "text": "1Our code is available at https://github.com/bcmi220/ggdp.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The code for a project is available on GitHub, specifically at the repository https://github.com/bcmi220/ggdp.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "51162b6e-2aad-44b9-9397-56c7ae51a1f1",
+                  "type": "figure",
+                  "text": "Figure 2: Overview for our global greedy parser. The figure illustrates the architectural flow from Scorer, Specific Representation, and BiLSTM Encoder to the final Parsing Inference, showing the interaction between different scoring mechanisms and encoder layers.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The global greedy parser's architecture involves a Scorer, Specific Representation, and BiLSTM Encoder, interacting through different scoring mechanisms and encoder layers to achieve Parsing Inference. Key concepts include BiLSTM Encoder and Parsing Inference. The content outlines the architectural flow of the parser.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a54fd841-e7cf-4e30-bdf7-8273691e4bbc",
+                  "type": "paragraph",
+                  "text": "current decision, reducing both the dimensionality and the risk of model overfitting. Therefore, in order to distinguish the biaffine scorer's head and depend representations and the biaffine order scorer's representations, we adopt a separate contextualized representation layer with a linear layer as its activation function for each syntax head h^head = H_head, specific representations, and dependency h^dep = H_dep specific representations, and parsing order h^order = H_order; h^m = Be(LU(MLP(m(h_i))), m ∈ {head, dep, order}.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses reducing model overfitting by adopting a separate contextualized representation layer for distinguishing between syntax head, dependency, and parsing order representations. Key concepts include biaffine scorer, contextualized representation layer, and linear activation function. The purpose is to improve model performance by reducing overfitting.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "fdc17b81-144b-48f4-8af0-eb64ccc32a23",
+              "type": "heading",
+              "text": "3.2 The Scorer",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 4,
+              "summary": "A global scoring model is proposed to address limitations of traditional easy-first models, incorporating a biaffine scorer and a parsing order scorer. The model uses a neural network architecture to predict arc scores, incorporating head word representations, arc weights, and bias terms, and is composed of a biaffine scorer and a parsing order scorer that learns to attach a node to its parent after its children have been collected. This model aims to improve parsing accuracy while maintaining linear time decoding, and utilizes parameters such as Worder and bborder to determine the order of parsing in a graph-based model with predicted trees and greedy parsing algorithms.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "6fc98041-83c6-431a-8dd2-14eba2ad9577",
+                  "type": "paragraph",
+                  "text": "The traditional easy-first model relies on an incremental tree scoring process with stepwise loss representation and sub-tree removal facilitated by local scoring, relying on the scorer and loss backpropagation to hypothetically obtain the parsing order. Communicating the information from the scorer and the loss requiring the dynamic a runtime oracle, which means the model to conduct the parsing process on erroneous decisions. This parsing process takes time at the token level, not the sentence level, which unfortunately means incremental scoring process verifies parallelized training and causes error propagation. To fix these improperly local scoring, we propose the decoding based on the global scoring models, which instead to choose score at all of the syntactic arc candidates in one-shots, which follow for a global scoring feature at a sentence level; however, the introduction of one-shot scoring brings new problems. Since the one-shot based-greedy method relies in a tree space search scenario, it is hard to find tree with the highest score, parsing order is not important at all as one-shot based-graph inference. If we apply one-shot scoring to greedy parsing, we need a mechanism like a stack (as is used in transition-based parsing) to preserve the parsing order.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The traditional easy-first model uses an incremental tree scoring process with local scoring, but this approach has limitations, including error propagation and parallelization issues. To address these problems, a global scoring model is proposed, which scores all syntactic arc candidates at once, but introduces new challenges, such as finding the optimal tree in a tree space search scenario. A mechanism like a stack is needed to preserve parsing order when applying one-shot scoring to greedy parsing.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "4c31518e-c281-496a-91d8-0f4590b55867",
+                  "type": "paragraph",
+                  "text": "Both transition-based and easy-first parsers build parse trees in an incremental style, which forces tree formation to follow an order starting from either the root and the working towards the leaf nodes or vice versa. When a parser builds an arc that skips any layer, certain errors exist that will it exist that will be impossible for the parser node to fix. Thus we implement a parsing order estimation module to learn in parsing order objectives that outputs a parsing order scoring order node is attached to its parent only after all (or at least as many as possible) of its children have been collected.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Incremental parsing methods, including transition-based and easy-first parsers, form parse trees in a sequential order. Key concepts involve parsing order estimation and objectives to prevent errors caused by skipping layers. The parsing order scoring module learns to attach a node to its parent after its children have been collected.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b3cab80b-2156-4221-bea9-b3936ea9aa63",
+                  "type": "paragraph",
+                  "text": "Our scorer consists of two parts: a biaffine scorer for one-shot arcs, and a parsing order scorer for parsing order guiding. For the biaffine scorer, we adopt the biaffine attention mechanism (Dozat and Manning 2017) to score all possible head-dependent pairs:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses a scorer model consisting of two parts: a biaffine scorer for one-shot arcs and a parsing order scorer. Key concepts include the biaffine attention mechanism and head-dependent pairs, used for scoring in the biaffine scorer.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e3694b63-3274-4b6a-bca5-6d5d3a5edc48",
+                  "type": "paragraph",
+                  "text": "s_{arc} = H_{head} W_{arc} H_{dep} + V_{head}^T H_{head} + V_{dep}^T H_{dep} + b_{arc}",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The equation represents a neural network architecture for modeling sentence structure, incorporating head word representations, arc weights, and bias terms to predict arc scores. Key concepts include sentence structure, neural networks, and word representations. The purpose is to model sentence relationships and predict arc scores.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b430637f-561f-49f6-b69c-4ca815dbfafe",
+                  "type": "paragraph",
+                  "text": "where W_{arc}, V_{head}, V_{dep}, b_{arc} are the weight matrix of the bi-linear term, the two weight vectors of the linear terms, and the bias vector, respectively.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses the components of a bi-linear model, specifically the weight matrix W_{arc} and the two weight vectors V_{head} and V_{dep}, along with the bias vector b_{arc}. These components are used in a linear term. The content focuses on the mathematical representation of a model.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "40b10734-51bd-4e9a-84f6-795993abec7d",
+                  "type": "paragraph",
+                  "text": "If we perform greedy inference only on the s_{arc} directly, as in Figure 3, step i, the decoder takes the current tree in the pending list, and although the current scores are correct structure for the simple case, because backtracking is not allowed in the deterministic greedy inference, according to the maximum score s_{arc}, the edge selected in step i+1 is \"root\"−\"some-word\". This prevents the child nodes (\"today\" and \"the\") from linking to the correct parent node in the subsequent steps. Therefore, the decoder is stuck with this error, which can be solved or mitigated by using a max spanning tree (MST) (decoder) or by adopting beam search method to the inference, but neither guarantees maintaining linear time decoding. Therefore, we propose a new scorer for parsing order s_{order}. In the scoring stage, the parsing order score is passed to the decoder to guide i+1 and prevent (as much as possible) resorting to erroneous choices.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses greedy inference limitations in parsing, specifically the issue of deterministic greedy inference getting stuck due to incorrect edge selection. To address this, a new scorer for parsing order is proposed to guide the decoder and prevent erroneous choices. This aims to improve parsing accuracy while maintaining linear time decoding.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "8af5d3ab-5792-48d6-8908-126307743d59",
+                  "type": "table",
+                  "text": "A table showing a mapping of head, root, The, test, may, come, and today, with associated numerical values. Below the table is a caption: Arc are bone biffaine scorer at step i.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Word Mapping: \n- head: 0.8\n- root: 0.5\n- The: 0.2\n- test: 0.9\n- may: 0.6\n- come: 0.4\n- today: 0.1\n\nArc are bone biffaine scorer at step i.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e2816e98-80f3-42a4-9683-08c8fd784411",
+                  "type": "figure",
+                  "text": "Figure 3: Illustration of the errors of reasons generated when operating only using biffaine arc score for easy-first parsing. The figure shows two states: 'pending list step i' and 'pending list step i+1', illustrating dependencies between words like 'test', 'may', 'root', and 'today' using arrows.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The figure illustrates the errors of reason generation when using only Biaffine arc scores for easy-first parsing, highlighting dependencies between words in two states: 'pending list step i' and 'pending list step i+1'. Key concepts include Biaffine arc scores and easy-first parsing. The purpose is to demonstrate parsing errors.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d0614c10-f7af-4bb6-9ed4-1f791192f978",
+                  "type": "paragraph",
+                  "text": "We formally define the parsing score for decoding order. To decode the nodes at the bottom of the syntax tree first, we define the parsing order priority as the layer \"level\" or \"position\" in the tree. The biffaine output score is the probability of the dependency, depending on the layer level, and so 1, so the greater the probability, the more likely an arc is to exist. Thus, our parsing order gives a scorer layer a score for a node, and then, we add this layer score to the biffaine score. Consequently, the relative score of the same layer can be kept unchanged, and the higher the score of a node in the bottom layer, the higher is its decoding priority will be. Therefore define sborder as:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses parsing score and decoding order in a syntax tree, focusing on layer level and position as priority. Key concepts include parsing order priority, biffaine output score, and relative scorer layer scores. The purpose is to define a parsing order that assigns decoding priority based on node scores and tree layer levels.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "43da2805-dca6-43e0-9b15-56505e81641a",
+                  "type": "paragraph",
+                  "text": "sborder = WorderHorder + bborder",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Main topics discussed: mathematical expression, variable definition. \nKey concepts and terms: sborder, WorderHorder, bborder. \nPurpose of the content: defining a new variable.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "2a28e0ae-42a6-48ca-ad02-d080a326c581",
+                  "type": "paragraph",
+                  "text": "where Worder and bborder are parameters for the parsing order scorer. Finally, the one-shot arc score is:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The parsing order scorer uses parameters Worder and bborder to determine the order of parsing. The one-shot arc score is calculated based on these parameters.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a7d01e7e-18d9-466f-af0c-d3896700bef6",
+                  "type": "paragraph",
+                  "text": "sfinal = sarc + sborder",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The main topics discussed are CSS border styles and adding sarcasm to text. Key concepts and terms include CSS, border styles, and sarcasm. The purpose of the content is to combine CSS border styles with sarcasm in text.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "2180e0a2-c999-484d-bcfe-4c1e28366f2a",
+                  "type": "paragraph",
+                  "text": "Similarly, we use the above MLPs to the contextualized representations before using them in the label classifier as well. As with other graph-based models, the predicted tree at training time has each word as a dependent of its highest-scoring head (although at test time we ensure that the parse is a well-formed tree via the greedy parsing algorithm).",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses the use of Multi-Layer Perceptrons (MLPs) in contextualized representations for label classification. Key concepts include graph-based models, predicted trees, and greedy parsing algorithms. The purpose is to ensure well-formed parse trees for accurate classification.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "41c4ffe4-d73a-4bea-b822-fb03c996f70e",
+                  "type": "paragraph",
+                  "text": "2-layer\" is used to represent the distance between the current node to the \"root\".",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses the concept of \"2-layer\" representation, focusing on distance measurement in a tree-like structure, specifically from the current node to the \"root\". Key concepts include node distance and tree topology. The purpose is to describe a method for calculating node depth.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "9722a336-a38e-4f5d-80a6-6ad37b230e80",
+              "type": "heading",
+              "text": "3.3 Training Objectives",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The proposed model uses a probabilistic dependency parsing approach, factorizing probability into components, and relies on gradient backpropagation for training. It employs a one-shot training method, optimizing the probability of a dependency tree given a sentence, and uses a bottom-up tree structure to represent sentence structure. The model's loss function is composed of Larc, Lrel, and Lorder objectives, which collectively contribute to the overall training loss, evaluating accuracy in tasks such as relation prediction, parsing order prediction, and sequence tagging.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "3ecf4585-b295-452d-ae63-b689d4d63062",
+                  "type": "paragraph",
+                  "text": "To parse the syntax tree y for a sentence x with length l, the easy-first model relies on an action-by-action process performed on parsing. In the training stage, the loss is accumulated once per step (action), and the model is updated by gradient backpropagation according to a preset frequency. This prohibits parallelism during model training lack between and within sentences. Therefore, the traditional easy-first model was trained to maximize following probability:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The easy-first model parses syntax trees using an action-by-action process, relying on gradient backpropagation for training. Key concepts include parsing syntax trees, easy-first model, and gradient backpropagation. The model's training process is sequential, prohibiting parallelism.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a8601183-6333-434e-8dbd-ce4439eab3a6",
+                  "type": "paragraph",
+                  "text": "Po(y|x) = Product from i=1 to l-1 of Po(y_i | pending_i)",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses a probabilistic model, specifically a product of conditional probabilities. Key concepts include Po(y|x), Po(y_i | pending_i), and a product over a range from 1 to l-1. The purpose is to calculate a probability distribution.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "43594490-8786-4a75-b755-41eedbc2d1ce",
+                  "type": "paragraph",
+                  "text": "where pending_i is the pending list at step i at time i. While for our proposed model, it uses the training method similar to that of graph-based models, in which the scores are computed in one-shot. Consequently, it does not rely on the pending list in the training phase and only uses the pending list to promote the process of linear parsing in the inference stage. Our model is trained to optimize the probability of the dependency tree y given w sentence x: Po(y|x), which can be factorized as:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The proposed model uses a one-shot training method similar to graph-based models, optimizing the probability of a dependency tree given a sentence, Po(y|x), in the training phase. It relies on the pending list only in the inference stage for linear parsing. The model factorizes the probability into components.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "61ad6ef4-5ad3-4a18-8f5e-2d398d140007",
+                  "type": "paragraph",
+                  "text": "Po(y|x) = Product from i=1 to l of Po(y_arc_i, y_rel_i | x_i)",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The equation models a probabilistic dependency parsing model, specifically a product of conditional probabilities. Key concepts include probabilistic modeling, dependency parsing, and conditional probability. The purpose is to predict the probability of a parse tree given input x.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a07d4014-2b40-49c2-aa10-fa01e3d5ce28",
+                  "type": "paragraph",
+                  "text": "where r represents filename characters, l denotes the length of the sentence, and y_arc, y_rel denote the highest-scoring head and the golden structure respectively. In our model, the factors distribution are the combination to a bottom-up tree structure.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses a model that uses a bottom-up tree structure, combining factors to represent sentence structure, with key concepts including tree structure and factor distribution. The model's output includes head and structure representations, denoted by y_arc and y_rel. The focus is on parsing and sentence representation.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d576c7db-de34-4738-aa11-9f9273bc7065",
+                  "type": "paragraph",
+                  "text": "Corresponding to multiple objectives, several parts compose the loss of our model. The overall training loss is the sum of three objectives:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses the composition of a model's loss function, which is comprised of three objectives that collectively contribute to the overall training loss. Key concepts include model training, loss function, and objectives. The purpose is to understand the components of a model's loss function.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "c54923b6-59a7-4a9b-84df-446e291ea345",
+                  "type": "paragraph",
+                  "text": "L = Larc + Lrel + Lorder,",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The main topics discussed involve the concept of L, which is composed of three components: Larc, Lrel, and Lorder. Key concepts and terms include Larc, Lrel, and Lorder, which are essential components of L. The purpose of the content is to describe the composition and structure of L.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "24f80008-cb74-4a7f-8a66-9095573e54a1",
+                  "type": "paragraph",
+                  "text": "where the loss for an arc prediction Larc are the negative log-likelihood loss of the golden structure y_arc:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The main topic is arc prediction loss, specifically LARC, which is calculated as the negative log-likelihood loss of the golden structure y_arc. Key concepts include arc prediction, loss function, and log-likelihood. The purpose is to evaluate the accuracy of arc prediction models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "33936435-b4eb-4318-a6f6-9ba8529d65fb",
+                  "type": "paragraph",
+                  "text": "Larc(x) = - log Po(y_arc|x),",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses the Larc function, defined as the negative logarithm of the posterior probability of an arc given a parse tree. Key concepts include probability, logarithm, and parse trees in the context of natural language processing.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "05519f91-29f2-4f7c-978c-1e57d7261ffd",
+                  "type": "paragraph",
+                  "text": "the loss for relation prediction Lrel is implemented as the negative log-likelihood loss of the golden relation y_rel with the golden structure y_arc:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses relation prediction loss, specifically the Lrel loss function, which is implemented as a negative log-likelihood loss based on the golden relation and structure. Key concepts include relation prediction, loss function, and golden relation/structure. The purpose is to evaluate the accuracy of relation prediction models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d92d430f-a6e5-491e-806d-b8e5031db09f",
+                  "type": "paragraph",
+                  "text": "Lrel(x, y_arc) = - log Po(y_rel | x, y_arc),",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The equation defines a loss function, specifically a log-likelihood loss, used in machine learning models for sequence tagging tasks such as part-of-speech tagging and named entity recognition. The function measures the difference between predicted and actual relationships between input elements.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d4b9312a-4422-4e78-b3e0-d12d410781b5",
+                  "type": "paragraph",
+                  "text": "and the loss for parsing order prediction Lorder:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The main topics discussed are parsing order prediction and Lorder, a loss function for predicting parsing order. Key concepts and terms include parsing order, Lorder loss, and parsing prediction. The purpose of the content is to introduce and explain the Lorder loss function for parsing order prediction.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e25c12d0-9c59-4acf-9e22-5b271db308bf",
+                  "type": "paragraph",
+                  "text": "Lorder(x) = - log Po(y_order|x).",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses the Lorder function, which is defined as the negative logarithm of the Poisson distribution probability. Key concepts include the Lorder function, Poisson distribution, and logarithm. The purpose is to describe a mathematical function.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "93cd75d7-b30d-49eb-9c78-bb86f0b94599",
+                  "type": "paragraph",
+                  "text": "Because the parsing order score of each layer in the tree increases by 1, we frame it as a classification problem and therefore it make a multi-class classifier module as the order scorer.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text discusses a classification problem framed as a multi-class classifier module for ordering tree layers based on increasing parsing order scores. Key concepts include parsing order scores, tree layers, and multi-class classification.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "7fae6f30-dbe9-4999-922e-4a9e3e87bd84",
+              "type": "heading",
+              "text": "3.4 Non-Projective Inference",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 5,
+              "summary": "Non-projective inference in dependency parsing introduces two additional arc-building actions to modify traditional parsing, enabling the evaluation of deep learning models such as Dyer et al., Andor et al., and Zhu et al., as well as proposed models like STACKPTR and 'This work' models, across various datasets including PTB-SD and CTB. This approach aims to accommodate non-projective dependency trees in a more efficient manner by modifying the assumption to avoid O(n^3) time complexity, utilizing key concepts like arc-beating axioms and greedy search. The performance of these models is evaluated using metrics such as LAS and UAS.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "ff2d21dc-c928-4b2b-b7f4-4947fb6ead74",
+                  "type": "paragraph",
+                  "text": "For non-projective inference, we introduce two additional arc-building actions as follows.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Non-projective inference involves introducing two additional arc-building actions to modify traditional dependency parsing.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "959433f5-4175-4ca6-a76b-1f29d86b34fb",
+                  "type": "table",
+                  "text": "Table 1: Comparison of results on the test sets. The table compares PTB-SD and CTB datasets across LAS(%) and UAS(%) metrics for various methods including (Dyer et al. 2016), (Andor et al. 2016), (Zhu et al. 2015), STACKPTR (Ma et al. 2018), and several variations of the proposed 'This work' models (G+E, ELMo, BERT).",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The comparison of results on PTB-SD and CTB datasets involves various methods, including LAS and UAS metrics. Key concepts include deep learning models such as Dyer et al., Andor et al., and Zhu et al., as well as proposed models like STACKPTR and 'This work' models incorporating G+E, ELMo, and BERT. The purpose is to evaluate performance across different datasets and models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "628eeb02-2d5c-4cfa-951d-99ad19675a67",
+                  "type": "paragraph",
+                  "text": "If we use the two arc-beating axioms for non-projective dependency trees directly on sfinal, the time complexity will become O(n^3), so we need to modify this assumption to accommodate the non-projective dependency trees. Specifically, we no longer use sfinal directly for greedy search but instead derive each decision into two steps. The first step is to use the order score to sort the pending list in descending order. Then, the second step is to find the edge with the largest arc score s_arc, for this one in the first possible positioning budding list.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses modifying the assumption for non-projective dependency trees to avoid O(n^3) time complexity. Key concepts include arc-beating axioms, non-projective dependency trees, and greedy search. The purpose is to accommodate non-projective dependency trees in a more efficient manner.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "f093af43-789b-4978-b8e0-70a7d3767d53",
+              "type": "heading",
+              "text": "3.5 Time Complexity",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The time complexity of a parsing model's decoding steps is O(n^2) due to searching in a pending list, but its efficiency lies in reduced decoding steps. Optimizing non-projective inference complexity involves reducing computational complexity through techniques such as time complexity analysis, source ordering, and arc scoring.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "d4eabe22-3e64-4598-8fdd-621d75bd6803",
+                  "type": "paragraph",
+                  "text": "The number of decoding steps to build a parse tree for a sentence is the same as its length, n. Combining this with the searching in the pending list (at each step, we need to find the highest-scoring pair in the pending list to attach to. This has a runtime of O(n). The time complexity of a full decoding is O(n^2), since it is equal to 1st-order non-projective graph-based parsing but more efficient than 1st-order projective parsing with O(n^3), and other higher order graph parsing models. Comparing to the current state-of-the-art transition-based parser STACKPTR (Ma et al. 2018), with the same decoding time complexity as ours, since our decoding takes n steps while STACKPTR takes 2n - 1 steps for decoding and needs to compute the attention vector at each step, our model actually would be much faster than STACKPTR in decoding.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses the time complexity of a parsing model, specifically its decoding steps, which is O(n^2) due to searching in a pending list. This complexity is comparable to transition-based parser STACKPTR, but the model's efficiency lies in its reduced decoding steps, taking n steps versus STACKPTR's 2n - 1 steps.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "6e8b4e98-9266-406d-b986-7792861119f7",
+                  "type": "paragraph",
+                  "text": "For the non-projective inference in our model, the complexity is still O(n^3). Since the order source and the arc score are two parts that do not affect each other, we can first order the sources with time complexity of O(nlog n) and then find the best arc in descending order of the sources. The time complexity is O(n) and determining the arc is also O(n), so the overall time complexity is O(nlog n) + O(n^2), simplifying to O(n^2).",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses optimizing non-projective inference complexity in a model. Key concepts include time complexity, source ordering, and arc scoring. The purpose is to reduce computational complexity.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b4022e1c-5e56-4e1c-b69e-a956de9c6aa8",
+          "type": "heading",
+          "text": "4 Experiments",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 8,
+          "summary": "The proposed model is evaluated across 14 languages, including Arabic, Chinese, and English, using various treebanks and parsing tasks, such as UAS and LAS metrics, and compared to existing models like Bi-Att, NeuroMST, and STACKPTR. It utilizes character embeddings, stacked bidirectional LSTMs, and MLP layers, and is trained using the Adam optimizer with learning rate decay and dropout techniques. The model outperforms the easy-first parser and is competitive with graph- and transition-based parsers, achieving higher performance than BIAF and UAS models, with key improvements in UAS and LAS scores. It also demonstrates time efficiency advantages over Original Easy-BIAF, biaf, and STACKPTR systems, and achieves state-of-the-art results on 14 treebanks across languages.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "44021080-6f09-482b-87bd-422b2b2843a1",
+              "type": "paragraph",
+              "text": "We evaluate our parsing model on the English Penn Treebank (PTB), the Chinese Penn Treebank (CTB), treebanks from two CoNLL shared language tasks, the Universal Dependency (UD) Treebanks, using unlabeled attachment score (LAS) and labeled attachment score (LAS) as the metrics. The punctuation is ignored as in previous work (Shao and Manning 2017). For English and Chinese, we use the non-projective inference, while for other languages, we use the projective one.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The evaluation assesses parsing models on various treebanks, including PTB, CTB, CoNLL, and UD, using metrics such as LAS and LAS, ignoring punctuation. The models employ non-projective and projective inference methods for English and Chinese, and other languages respectively.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ad4a3841-fbeb-4aa8-a2eb-9059a1b62d44",
+              "type": "heading",
+              "text": "4.1 Treebanks",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 6,
+              "summary": "The proposed model is evaluated across 14 languages, including Arabic, Chinese, and English, using various treebanks and parsing tasks, such as UAS and LAS metrics, and compared to existing models like Bi-Att, NeuroMST, and STACKPTR. The model utilizes character embeddings, stacked bidirectional LSTMs, and MLP layers for relation and parsing order scores, and is trained using the Adam optimizer with learning rate decay and dropout techniques. The experiments are based on standard treebanks, including the Penn Treebank, UD treebanks, and CoNLL shared tasks, with a focus on language-specific datasets and universal POS tags.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "a911fef9-451e-4ff4-8169-b43de292cb49",
+                  "type": "paragraph",
+                  "text": "For English, we use the Stanford Dependency (SD 3.3.0) (De Marneffe and Manning 2008) conversion of the Penn",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The Penn Treebank conversion of the Penn English treebank is used for English, specifically the Stanford Dependency (SD 3.3.0) conversion by De Marneffe and Manning (2008). This conversion is based on the Penn Treebank. The Stanford Dependency parser is used for syntactic analysis.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "55076ec4-8af4-4925-aeed-efd3ffff87a7",
+                  "type": "table",
+                  "text": "Table 2: UAS and LAS on 14 treebanks from CoNLL shared tasks, comparing the proposed model (Ours) against Bi-Att, NeuroMST, STACKPTR, and the Best Published results across various languages including Arabic, Bengali, Chinese, Danish, English, Finnish, French, German, Italian, Norwegian, Romanian, Russian, Spanish, and Swedish.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The proposed model is compared to existing models in parsing tasks across 14 languages, including Arabic, Chinese, and English, evaluating its performance against Bi-Att, NeuroMST, and STACKPTR. Key concepts involve UAS and LAS metrics, treebanks, and CoNLL shared tasks. The purpose is to assess the model's effectiveness in parsing tasks.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "80e1142e-0d42-43a2-b59a-f8074561a418",
+                  "type": "paragraph",
+                  "text": "Treebank, (Marcus, Marcinkiewicz, and Santorini, 1993), and follow the standard splitting convention for PTB, using sections 2-21 for training, section 22 as a test set and section 23 as a test set. We use the Stanford POS tagger (Tatonen and Toutatos 2004) to generate predefined POS tags.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses the Treebank dataset, specifically the Penn Treebank (PTB), and its standard splitting convention for training and testing. It also mentions the use of the Stanford POS tagger for generating predefined part-of-speech (POS) tags.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "fb92231f-b8d3-476e-9ecb-bf2bc0fd74cb",
+                  "type": "paragraph",
+                  "text": "For UD treebanks, we adopt the same dependencies convention for CTB (Xue et al. 2005) described in (Dye et al. 2015). The dependencies are converted with the Penn2ML converter. Gold segmentation and POS tags are used as proxies in a few word (Dye et al. 2015).",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "UD treebanks adopt dependencies convention from CTB, using Penn2ML converter, with gold segmentation and POS tags as proxies. Key concepts include dependency parsing, CTB, and Penn2ML converter. The purpose is to standardize dependencies in UD treebanks.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "86aed0a1-45b9-47c4-ad3c-8ad4462af792",
+                  "type": "paragraph",
+                  "text": "For the Three Treebanks, we use the English treebank from the CoNLL-2008 shared task (Srudane et al. 2008) and all 13 treebanks from the CoNLL-X shared tasks (Buchholz and BoComputation 2005). The experimental settings are the same as (Ma and Hoyy 2012).",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The summary is about the Three Treebanks, utilizing the English treebank from CoNLL-2008 and 13 treebanks from CoNLL-X shared tasks, with experimental settings based on Ma and Hoyy 2012. Key concepts include CoNLL-2008, CoNLL-X, and treebanks. The purpose is to describe experimental settings.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "0fbcf9a9-2dc9-4be6-b62e-8b88f51e8453",
+                  "type": "paragraph",
+                  "text": "For UD Treebanks, following the selection of (Ma et al. 2018), we use 12 treebanks from UD version 2.1 (Nivre et al. 2017): Bulgarian (bg), Catalan (ca), Czech (cs), Dutch (nl), English (en), French (fr), German (de), Italian (it), Norwegian (no), Romanian (ro), Russian (ru) and Spanish (es). We adopt the standard training/dev/split sentences and use the universal POS tags provided in each treebank for all the languages.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "This content discusses UD Treebanks, specifically 12 treebanks from UD version 2.1, focusing on language-specific datasets including Bulgarian, Catalan, Czech, and others, utilizing universal POS tags. The content adopts standard training and dev splits for these languages.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "3f0886ae-077c-4406-a38d-b21773d8d7bf",
+                  "type": "paragraph",
+                  "text": "Hyperparameters The character embeddings are 8-dimensional and randomly initialized. In the character CNN, the convolutions have a window size of 3 and consist of 30 filters. We use stacked bidirectional LSTMs with 512-dimensional hidden states each. The output of the BiLSTM merge is a five-dimensional vector. For each score, we use a 128-dimensional MLP layer for the relation score, and a 128-dimensional MLP layer for the parsing order score, using all ReLU as the activation function. Additionally, for parsing the order score, since considering it as a classification problem over plot tree sizes, we let its range be [0, 100].",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Character embeddings are 8-dimensional, and the character CNN uses 30 filters with a window size of 3. The model employs stacked bidirectional LSTMs with 512-dimensional hidden states and 128-dimensional MLP layers for relation and parsing order scores.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "973d3011-b31d-436d-991c-c403d72123c8",
+                  "type": "paragraph",
+                  "text": "Training Parameter optimization is performed with the Adam optimizer with beta2 = 0.9. We choose an initial learning rate of n0 = 0.0001. The learning rate is adjusted by multiplying by a decay rate rho = 0.75 when parsing performance stops increasing on validation sets. To reduce the effects of an exploding gradient, we use a gradient clipping of 5.0. For the BiLSTM, we use recurrent dropout with a drop rate of 0.33 between hidden states and 0.33 between layers (Gal and Ghahramani 2016, Jozefowicz and Dozat 2015), and we also use embedding dropout with a rate of 0.33 on all word, character, and POS tag embeddings.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses optimizing training parameters for a BiLSTM model using the Adam optimizer with beta2 = 0.9 and an initial learning rate of 0.0001. Key concepts include learning rate decay with a rate of 0.75, gradient clipping, and dropout techniques with a drop rate of 0.33.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "b9ab5703-8c8c-449c-acac-b582a7dc177b",
+              "type": "heading",
+              "text": "4.2 Implementation Details",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This section discusses the implementation details of using pre-trained embeddings, such as GloVe and fastText, to enhance parsing performance on various treebanks, including CoNLL-X and UD, utilizing BERT layer features to improve results.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "f0402a12-3f83-405a-b8ef-ba0fb955c5da",
+                  "type": "paragraph",
+                  "text": "Pre-trained Embeddings. We use the GloVe (Pennington, Socher, and Manning 2014) trained on Wikipedia and Gigaword as external embeddings for English parsing. For other languages, we use the word vectors from 157 languages trained on Wikipedia and Crawl using fastText (Grave et al. 2018). We use the extracted BERT layer features to enhance the performance on CoNLL-X and UD treebanks.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The text discusses the use of pre-trained embeddings for English and other languages, specifically mentioning GloVe and fastText, to enhance parsing performance on various treebanks, including CoNLL-X and UD. Key concepts include GloVe, fastText, BERT layer features, and treebanks. The purpose is to improve parsing performance.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "876acd86-61be-464b-ae41-d886a4cd7596",
+              "type": "heading",
+              "text": "4.3 Main Results",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 7,
+              "summary": "Our model outperforms the easy-first parser and is competitive with graph- and transition-based parsers on PTB and CTB datasets, achieving higher performance than BIAF and UAS models, with key improvements in UAS and LAS scores. The proposed system also demonstrates time efficiency advantages over Original Easy-BIAF, biaf, and STACKPTR systems. Notably, 'Ours' model achieves 1.0% and 0.3% improvements in average UAS over STACKPTR and BIAF respectively, with capping scores at 32.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "dd2bc12b-c16f-4624-8f02-f868b1abf961",
+                  "type": "paragraph",
+                  "text": "We now compare our model with several other recently proposed parsers in shown in Table 1. Our global greedy parser significantly outperforms the easy-first parser in (Kiperwasser and Goldberg 2016a) (HT-LSTM) on both PTB and CTB. Compared with other graph- and transition-based parsers, our model is also competitive with the",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Our model outperforms the easy-first parser in (Kiperwasser and Goldberg 2016a) and is competitive with graph- and transition-based parsers on PTB and CTB datasets. Key concepts include global greedy parsing and transition-based parsing. The purpose is to compare parsing models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "fc40914a-2f84-4205-9d93-7e508d7594ab",
+                  "type": "paragraph",
+                  "text": "3Scores above 32 will be truncated to 32.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Scores above 32 are capped at 32.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "bb3dc3a7-f123-42fc-92c8-5db2c72ac3ac",
+                  "type": "table",
+                  "text": "Table 3: Comparison of UAS and LAS scores across different languages (bg, ca, cs, de, en, es, fr, it, nl, nl, ro, avg) for BIAF, UAS [LAS], and Ours models. It shows that the 'Ours' model generally achieves higher performance, especially in the average scores.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The comparison of UAS and LAS scores across languages highlights the performance of BIAF, UAS, and Ours models. Key concepts include UAS, LAS, and BIAF models, with 'Ours' model achieving higher performance. The results show improved average scores for the 'Ours' model.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "6310c354-9e1e-466f-be1a-8401a8290f43",
+                  "type": "table",
+                  "text": "Table 4: Comparison of training and decoding time (in seconds/token) for Systems including Original Easy-BIAF, biaf, STACKPTR, and Ours.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "This table compares training and decoding times for various systems, including Original Easy-BIAF, biaf, STACKPTR, and the proposed system, highlighting performance differences in terms of time efficiency.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "210d85fd-a895-4e6b-b4db-e507bdb4251d",
+                  "type": "paragraph",
+                  "text": "our model reports more than 1.0% higher average UAS than STACKPTR and 0.3% higher than BIAF.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Our model outperforms STACKPTR and BIAF with higher average UAS, achieving 1.0% and 0.3% improvements respectively.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "41ead5d9-b2f1-4a4e-b706-192aa67e73f6",
+              "type": "heading",
+              "text": "4.6 Runtime Analysis",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The text compares three models' performance on the PTB dataset using the projective parsing algorithm, focusing on convergence time and decoding time, with key concepts including time complexity analysis, convergence time, decoding time, and attention scoring to verify the author's model's time complexity analysis.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "da811151-d395-4301-84be-63ef80d39603",
+                  "type": "paragraph",
+                  "text": "In order to verify the time complexity analysis of our model, we measured the running time and speed of BIAF, STACKPTR and our model on PTB training and development set using the projective parsing algorithm. The comparison in Table 4 shows that in terms of convergence time, our model is baseline for the same speed as BIAF, while STACKPTR is much slower. For the decoding time, our model is the fastest powered by BIAF. BIAF is unexpectedly the slowest. This is because the time attention scoring of decoding is not negligible when compared with the processing speed and actually even accounts for a significant portion of the running time.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The text discusses a comparison of three models (BIAF, STACKPTR, and the author's model) in terms of convergence time and decoding time using the projective parsing algorithm on the PTB dataset. Key concepts include time complexity analysis, convergence time, decoding time, and attention scoring. The purpose is to verify the time complexity analysis of the author's model.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "3f998536-cc8a-43da-a739-6e1c8fe77bd7",
+              "type": "heading",
+              "text": "4.7 Results under Pretrain-finetune Pattern",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Fine-tuning pre-trained language models has led to significant performance gains in dependency parsing, with the FT-PLM-based BIAF baseline achieving state-of-the-art results using models like XLNet and ELMo. The proposed parsing objective also shows slight performance improvement over traditional MST parsing algorithm (BIAF) with greedy inference. PTB parsing performance is compared to state-of-the-art models, achieving better or comparable results while being faster in training and decoding.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "424c562b-d868-4ba1-87e4-2bf838a35515",
+                  "type": "paragraph",
+                  "text": "Using the fixed representation from pre-trained language models has led to significant performance gains. However, the pre-trained language model may be more flexibly used in a fine-tuning way rather than only activating the embeddings from the models.We consider three baseline parsers for the fine-tuning usage of the pre-trained language models (EFLM). The first is the BIAF baseline. Basic, we uses MST as the parsing algorithm, the second is the proposed global greedy parser, which uses the proposed global greedy projective inference algorithm; the third is the BIAF based global greedy parser with the non-projective inference algorithm. We implement these three baselines on PTB. For the BERT model, we select 6 pre-trained representations model (Bertv Devin et al. 2019) (bert-large-cased), XLNet (Yang et al. 2019) (xlnet-large-cased), RoBERTa (Liu et al. 2019) (roberta-large), ELMo (Conneau et al. 2019) (xlnet-large-startla), DistilBERT (Sanh et al. 2019) (distilbert-base-uncased), ALBERT (Lan et al. 2019) (albert-xxlarge-v-XLanguage-v2). In the table, we only account the Accuracy (Acc.) of the parsing. The orders in our proposed global greedy model which shows that the pre-trained language model parsing outperforms the projection model to that order of the tune et al.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Fine-tuning pre-trained language models has led to significant performance gains. Three baseline parsers are considered for fine-tuning usage: BIAF, global greedy parser, and BIAF-based global greedy parser. These parsers are implemented on PTB using pre-trained models such as BERT, XLNet, RoBERTa, ELMo, DistilBERT, and ALBERT.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "4ca9415d-641f-4a5c-97bf-dab60d81150e",
+                  "type": "paragraph",
+                  "text": "The results are shown in Tables 5, 6 and 7. Table 5 shows the results of our re-implementation of the FT-PLM-based BIAF baseline. It can be seen from the results that we have provided strong baselines for the dependency parsing held only with the help of pre-trained language model and the xlnet-large-cased achieved state-of-the-art parsing",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Dependency parsing results are presented in Tables 5, 6, and 7, with the FT-PLM-based BIAF baseline achieving strong performance using pre-trained language models, particularly the xlnet-large-cased model. This model achieves state-of-the-art parsing results. Key concepts include dependency parsing, pre-trained language models, and BIAF.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d34d349b-1eca-46cc-9bb9-c3507ee8dfd0",
+                  "type": "paragraph",
+                  "text": "state-of-the-art on PTB when considering the UAS metrics. Compared to state-of-the-art parsers in translation and graph types, BIAF and STACKPTR respectively, our model gets better or comparable results but way much faster in training and decoding. Additionally, with the help of the pre-trained language model, our ELMo-based model can achieve state-of-the-art even greater results.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "PTB parsing performance is compared to state-of-the-art models BIAF and STACKPTR, achieving better or comparable UAS results while being faster in training and decoding. Our ELMo-based model utilizes pre-trained language models to achieve state-of-the-art results.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ce02f8b5-302c-4835-bb10-26e77bed97fe",
+                  "type": "paragraph",
+                  "text": "In order to explore the impact of the parsing our objective on the parsing performance, we replace the greedy inference with the traditional MST parsing algorithm (i.e., BIAF + parsing objective and result), and the result is shown as the \"MST (work)\", giving slight Verbesserung in performance compared to the greedy inference, which shows globally optimized decoding of graph model still takes its advantage. Results based on the standard training objective for training graph model based parser, the Performance improvement is slight but still shows the proposed parsing objective is indeed helpful.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The text discusses the impact of a proposed parsing objective on parsing performance, comparing greedy inference to traditional MST parsing algorithm (BIAF) and observing slight performance improvement. Key concepts include parsing objectives, greedy inference, and MST parsing algorithm (BIAF). The purpose is to evaluate the effectiveness of the proposed parsing objective.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "171953ba-3100-4c94-bb4c-2cb7777a85f5",
+              "type": "heading",
+              "text": "4.4 CONLL Results",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The model achieves top results on 14 treebanks across languages, outperforming BIAF on UAS and LAS metrics, except for Japanese, where it surprisingly generalizes well despite using pre-trained embeddings in roman alphabet. This results in a 1% higher average UAS and LAS compared to BIAF.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "90675ad1-177c-4e72-8229-38ca0a2513f0",
+                  "type": "paragraph",
+                  "text": "Table 2 presents the results on 14 treebanks from the CONLL shared tasks. Our model yields the best results on both UAS and LAS metrics of all languages except the language. As for Japanese, our model generalizes surprisingly because the result of the other languages written in roman alphabet instead of hiragana, which is used by common Japanese sentence writing and our pre-trained embeddings. Despite this, our model overall still gives 1.0% higher average UAS and LAS than the previous best parser, BIAF.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The model achieves top results on 14 treebanks across languages, outperforming BIAF on UAS and LAS metrics, except for Japanese. It surprisingly generalizes well despite using pre-trained embeddings in roman alphabet, not hiragana. The model yields 1% higher average UAS and LAS than BIAF.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "74cb0bdd-8d46-4953-b691-37beb21202e0",
+              "type": "heading",
+              "text": "4.5 UD Results",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 8,
+              "summary": "The study evaluates and compares the performance of different parsing models, including BIAF and STACKPTR parsers, on 12 languages from the UD treebanks, achieving state-of-the-art results for UAS and LAS. The FT-PLM-based model achieves high accuracy in UAS, LAS, and Order Acc using a global greedy non-projective inference algorithm with a fixed pre-trained language model representation, demonstrating the helpfulness of pre-trained language models in parsing performance. Experimental results on treebanks demonstrate its effectiveness, offering a better tradeoff between parsing accuracy and efficiency by combining graph-based and transition-based models.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "a081bb4d-ad8a-48f2-b149-d4132521e747",
+                  "type": "paragraph",
+                  "text": "Following (Ma et al. 2018), we report results on the test sets of 12 different languages from the UD treebanks along with the current state-of-the-art: BIAF and STACKPTR. Although both BIAF and STACKPTR parsers have clearly achieved relatively high parsing accuracies on the 12 languages and leave all UAS higher than 60%, our model achieves state-of-the-art results in all languages for both UAS and LAS. Overall,",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "This summary focuses on the main topics, key concepts, and purpose of the content:\n\nThe study compares parsing accuracies of BIAF and STACKPTR parsers with a new model on 12 languages from the UD treebanks, achieving state-of-the-art results for both UAS and LAS. Key concepts include parsing accuracy, UAS, LAS, and UD treebanks. The purpose is to evaluate and compare the performance of different parsing models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b1f5ba8e-2fcd-4f89-b78e-7827a1251e15",
+                  "type": "table",
+                  "text": "Table 5: The results of FT-PLM-based BIAF baseline with MST inference algorithm, indicating the results of model using fix pre-trained language model representation, showing accuracy and F1 scores for UAS and LAS metrics.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The text discusses the results of a baseline model using FT-PLM-based BIAF with MST inference, focusing on accuracy and F1 scores for UAS and LAS metrics. Key concepts include FT-PLM, BIAF, MST inference, and language model representation. The purpose is to evaluate the performance of the model.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "0808b8da-b430-4c02-b8f1-a1682d444967",
+                  "type": "table",
+                  "text": "Table 6: The results of our FT-PLM-based model with global greedy projective inference algorithm, indicating the results of model using fix pre-trained language model representation, showing accuracy for UAS, LAS and Order Acc.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The FT-PLM-based model achieves high accuracy in UAS, LAS, and Order Acc using a global greedy projective inference algorithm with fixed pre-trained language model representation. Key metrics include UAS, LAS, and Order Acc. The model utilizes a pre-trained language model for representation.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "8ba6faff-f06d-4d65-b6be-5e5493f71a5d",
+                  "type": "paragraph",
+                  "text": "performance, which verifies that pre-trained language model is helpful in improving parsing performance.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "This content discusses the improvement of parsing performance using pre-trained language models, verifying their helpfulness in this context. Key concepts include parsing performance and pre-trained language models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "99321425-99b7-4d70-b106-4a73c6376982",
+                  "type": "paragraph",
+                  "text": "Tables 6 and 7 show the performance of our global greedy model under different inference algorithms. The results of our proposed global greedy model is slightly lower than that of baseline, but the time complexity of our inference algorithm is lower than that of baseline.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The performance of a global greedy model is compared under different inference algorithms, showing slightly lower results than a baseline but with lower time complexity. Key concepts include global greedy model, inference algorithms, and time complexity.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e8ff44f2-8b8c-4dff-90c2-b67e5a5132bf",
+                  "type": "table",
+                  "text": "Table 7: The results of our FT-PLM-based model with global greedy non-projective inference algorithm, indicating the results of model using fix pre-trained language model representation, showing accuracy for UAS, LAS and Order Acc.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The summary is: \n\nThe FT-PLM-based model achieves high accuracy in UAS, LAS, and Order Acc using a global greedy non-projective inference algorithm with a fixed pre-trained language model representation.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "7611864a-aeff-45b2-a5c1-f0fe5ed04309",
+                  "type": "paragraph",
+                  "text": "The proposed parser can perform projective parsing when only using two arc-building actions, and it also supports non-projective parsing when introducing two extra non-projective arc-building actions. Compared to graph-based and transition-based parsers, our parser achieves a better tradeoff between parsing accuracy and efficiency by taking advantages of both graph-based models' training methods and transition-based models' linear time parsing strategies. Experimental results on threebanks show the effectiveness of our parser by achieving good performance on two treebanks, including the Pitz a and TCB treebanks.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The parser achieves a better tradeoff between parsing accuracy and efficiency by combining graph-based and transition-based models. It supports projective and non-projective parsing with a limited number of arc-building actions. Experimental results on treebanks demonstrate its effectiveness.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "60c344a7-d7bb-4442-afd4-dcd10a121457",
+          "type": "heading",
+          "text": "References",
+          "level": 2,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "This collection of papers focuses on enhancing natural language processing tasks, particularly dependency parsing, through various approaches such as transition-based models, neural networks, and ensemble methods. Key techniques include deep contextualized word embeddings, bi-directional attention, and cross-lingual representation, which improve parsing performance and language understanding. Researchers also developed methods for multilingual word embeddings, dual decomposition, and lightweight models like Albert for self-supervised learning, facilitating cross-lingual learning and efficiency in NLP.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "bc9303a0-cce1-4ce6-8ec3-ff1a42061ba0",
+              "type": "paragraph",
+              "text": "Andor, D.; Alberti, C.; Weiss, D.; Severyn, A.; Presta, A.; Ganchev, K.; Petroff, S. and Collins, M. 2016. Globally normalized transition-based neural networks. In ACL.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper discusses globally normalized transition-based neural networks for natural language processing, introducing a new approach to improve transition-based models. Key concepts include transition-based models, neural networks, and global normalization. The purpose is to enhance the performance of transition-based models in tasks such as parsing and semantic role labeling.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ba44fb49-08d2-472b-b83e-323563a90f46",
+              "type": "paragraph",
+              "text": "Buchholz, S. and Nurse, E. 2006. CoNLL-X Shared task on multilingual dependency parsing. In CoNLL.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "The CoNLL-X Shared task on multilingual dependency parsing discusses dependency parsing techniques and their application across various languages. Key concepts include multilingual dependency parsing, parsing techniques, and language processing. The purpose is to evaluate and compare parsing methods for different languages.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b3b898cb-bf96-46ff-aa03-b1fc1dd633a3",
+              "type": "paragraph",
+              "text": "Che, W.; Liu, Y.; Wang, Y.; Zheng, B.; and Liu, T. 2018. Towards better UD parsing: Deep contextualized word embeddings, ensemble, and treebank concatenation. In CoNLL.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This study improves Universal Dependency (UD) parsing using deep contextualized word embeddings, ensemble methods, and treebank concatenation techniques. Key concepts include deep contextualized word embeddings, ensemble methods, and treebank concatenation. The purpose is to enhance UD parsing performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "530c7d58-6cc9-475a-8aff-eb885e63ad9e",
+              "type": "paragraph",
+              "text": "Cheng, H.; Fang, H.; He, X.; Gao, J.; and Deng, L. 2016. Bi-directional attention with agreement for dependency parsing. In EMNLP.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper presents a dependency parsing model using bi-directional attention with agreement, improving parsing accuracy by capturing contextual relationships and semantic dependencies. Key concepts include bi-directional attention, agreement mechanisms, and dependency parsing. The purpose is to enhance parsing performance in natural language processing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b69e165e-8fc6-4ce2-a76d-1dc4fdd6d93b",
+              "type": "paragraph",
+              "text": "Conneau, A.; Khandelwal, K.; Goyal, N.; Chaudhary, V.; Wenzek, G.; Guzmán, F.; Grave, E.; Ott, M.; Zettlemoyer, L. and Voelki, V. 2019. Unsupervised cross-lingual representation learning at scale. arXiv preprint arXiv:1901.02116.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper discusses unsupervised cross-lingual representation learning at scale, focusing on key concepts and terms such as cross-lingual representation, unsupervised learning, and multilingual models. The main topics include developing a large-scale multilingual language model and evaluating its performance on various tasks. The purpose is to improve language understanding and representation across different languages.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f1f00823-516c-46ec-944a-39045ac2b7b7",
+              "type": "paragraph",
+              "text": "De Marneff, M. and Cummings, C. M. 2008. Standard typedef dependency manuals. Technical report.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This technical report discusses standard typedef dependency manuals, focusing on key concepts and terms in software development. The report explores the importance of typedef dependencies in programming, likely providing guidelines and best practices for implementation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2256864f-726b-47f6-8f62-0fad113c54b8",
+              "type": "paragraph",
+              "text": "Devlin, J.; Chang, M.-W.; Lee, K.; and Toutanova, K. 2019. BERT: Pre-training of deep bidirectional transformers for language understanding. In NAACL-HLT.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper introduces BERT, a pre-training method for deep bidirectional transformers in language understanding. Key concepts include pre-training, deep bidirectional transformers, and language understanding. The purpose is to improve language understanding through pre-training.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "64c0cb97-feb8-4984-806a-c74f2b7eaae3",
+              "type": "paragraph",
+              "text": "Dozat, T. and Manning, C. D. 2017. Deep biaffine attention for neural dependency parsing. In ICLR.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper presents a deep biaffine attention model for neural dependency parsing, improving parsing accuracy and efficiency. Key concepts include biaffine attention, neural networks, and dependency parsing. The purpose is to advance parsing techniques in natural language processing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "3f0c4b08-1dee-479c-89e6-da64b65f959c",
+              "type": "paragraph",
+              "text": "Dyer, C.; Ballesteros, M.; Ling, W.; Matthews, A.; and Smith, N. A. 2015. Transition-based dependency parsing with stack and long short-term memory. In ACL-IJCNLP.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper discusses transition-based dependency parsing, incorporating a stack and long short-term memory (LSTM) for improved parsing efficiency and accuracy. Key concepts include transition-based parsing, stack-based parsing, and the application of LSTM in natural language processing. The purpose is to enhance parsing models with LSTM for more effective dependency parsing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f8458f43-fb63-4218-a077-b0c7c3071370",
+              "type": "paragraph",
+              "text": "Eisner, J. M. 1996. Three new probabilistic models for dependency parsing: An exploration. In ACL.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "Dependency parsing models are explored, introducing three probabilistic models, including a probabilistic context-free grammar and two stochastic dependency models, to improve parsing accuracy. Key concepts include probabilistic context-free grammar, stochastic dependency models, and dependency parsing. The purpose is to investigate new approaches for dependency parsing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "3e3f468f-0f4b-4e79-890e-90c331f7c535",
+              "type": "paragraph",
+              "text": "Grave, E.; Bojanowski, P.; Gupta, P.; Joulin, A.; and Mikolov, M. 2018. Learning word vectors for 157 languages. In LREC.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "Researchers developed a method to learn word vectors for 157 languages, enabling cross-lingual word embeddings and improving language understanding. Key concepts include multilingual word embeddings, language representation, and cross-lingual learning. The purpose is to facilitate language understanding and improve machine translation capabilities.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f5dae679-02d6-4453-8e2f-befff87f7c04",
+              "type": "paragraph",
+              "text": "Kiperwasser, E., and Goldberg, Y. 2016a. Easy-first dependency parsing with hierarchical LSTMs. NAACL.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper discusses easy-first dependency parsing using hierarchical LSTMs, a key concept in natural language processing. The main topic is the application of hierarchical LSTMs in parsing dependencies, with a focus on efficient parsing methods. The purpose is to improve parsing accuracy and efficiency.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "cd740955-e7bf-4f18-9bcc-29a1ea3a21ed",
+              "type": "paragraph",
+              "text": "Kiperwasser, E., and Goldberg, Y. 2016b. Simple and accurate dependency parsing using bidirectional LSTM feature representations. NAACL.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper presents a simple and accurate dependency parsing method using bidirectional LSTM feature representations. Key concepts include dependency parsing, bidirectional LSTMs, and feature representations. The purpose is to improve parsing accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "963006ad-e122-4f5e-8e83-dcba8427674c",
+              "type": "paragraph",
+              "text": "Koo, T.; aash, A. M.; Collins, M.; Jaakkola, T.; and Sontag, D. 2010. Dual decomposition for parsing with non-projective head automata. In EMNLP.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "This paper discusses dual decomposition for parsing with non-projective head automata, exploring key concepts in natural language processing and computational linguistics. The main topic revolves around parsing techniques, specifically non-projective head automata, and their application in EMNLP.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a9e0db98-33af-4067-8933-598968db7160",
+              "type": "paragraph",
+              "text": "Lan, Z.; Chen, M.; Goodman, S.; Gimpel, K.; Sharma, P.; and Soricut, R. 2019. Albert: A lite bert for self-supervised",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "Albert is a lightweight BERT model for self-supervised learning, improving efficiency and scalability. It uses a novel sparse variant of the BERT architecture, reducing computational requirements. This model enables faster and more cost-effective pre-training.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "34f82071-d51a-4fbc-87e7-37c2f232137d",
+          "type": "heading",
+          "text": "5 Conclusion",
+          "level": 2,
+          "page_start": 8,
+          "page_end": 9,
+          "summary": "This collection of research papers on natural language processing (NLP) focuses on improving parsing efficiency and accuracy through novel approaches, representation optimization, and efficient algorithms for higher-order labeled dependency parsing. Key concepts include greedy parsing, graph-based parsing models, neural embeddings, word representations, and optimization techniques, as well as the use of annotated corpora, probabilistic modeling, and neural network architectures. The studies explore various NLP topics, including word representation models, efficient data structure manipulation, model compression, and joint parsing of syntactic and semantic dependencies, with applications in language understanding and linguistic analysis.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "d0c5291e-964a-4c47-9c8d-69a8ba130747",
+              "type": "paragraph",
+              "text": "This paper presents a new global greedy parser in which we enable greedy parsing inference compatible with the global arc scoring of graph-based parsing models instead of the local feature scoring system of transitional parsing models.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "The paper introduces a new global greedy parser that combines global arc scoring with greedy parsing inference, compatible with graph-based parsing models. Key concepts include greedy parsing, global arc scoring, and graph-based parsing models. The purpose is to improve parsing efficiency and accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2e8a8ccd-4a5a-4fa4-bfa0-fc3bd0b21eff",
+              "type": "paragraph",
+              "text": "learning of language representations. In International Conference on Learning Representations.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Language representations are discussed in the context of the International Conference on Learning Representations, focusing on advancements in natural language processing and deep learning techniques. Key concepts include neural embeddings, word representations, and semantic understanding. The purpose is to explore and improve language modeling and representation learning.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "947bfe56-4135-4180-bc07-c69aeb973f6d",
+              "type": "paragraph",
+              "text": "Lei, T.; Xin, Y.; Zhang, Y.; Barzilay, R.; and Jaakkola, T. 2014. Low-cost learning for tensors dependency scoring. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Researchers Lei et al. propose a low-cost learning approach for tensor dependency scoring in ACL, focusing on improving tensor-based models for natural language processing tasks. Key concepts include tensor dependency scoring, low-cost learning, and ACL. The purpose is to enhance tensor-based models for NLP tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2353931b-60ab-4d19-8b67-93e279f7e0ee",
+              "type": "paragraph",
+              "text": "Li, Z.; Cai, J.; He, S.; and Zhao, H. 2018a. Seq2seq dependency parsing. In COLING.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses seq2seq dependency parsing, a method for parsing sentence structures using sequence-to-sequence models. Key concepts include sequence-to-sequence models and dependency parsing. The purpose is to improve parsing accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "38aa537d-6035-4205-90c3-89272f7974d6",
+              "type": "paragraph",
+              "text": "Li, Z.; He, S.; Zhang, Z.; and Zhao, H. 2018b. Item learning of POS and dependencies for multilingual universal dependency parsing. In COLING.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses multilingual universal dependency parsing, focusing on item learning of POS and dependencies. Key concepts include part-of-speech (POS) and dependency parsing, with a goal of improving parsing accuracy across languages.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "abd09c40-1b08-47b8-950b-db40fd23623e",
+              "type": "paragraph",
+              "text": "Li, Z.; Cai, J.; and Zhao, H. 2019. Effective representation for easy-first dependency parsing. In PRICAI.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper proposes an effective representation for easy-first dependency parsing, focusing on key concepts and terms such as dependency parsing and easy-first parsing. The main topic discussed is improving parsing efficiency and accuracy through representation optimization. The purpose of the content is to present a novel approach for dependency parsing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0319f33a-09a7-4789-aff4-90571c876645",
+              "type": "paragraph",
+              "text": "Li, Z.; Zhou, J.; and Zhao, H. 2019. Cross language dependency parsing using a bilingual lexicon. In NLPcon.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses cross-language dependency parsing, utilizing a bilingual lexicon to facilitate the process. Key concepts include bilingual lexicons and dependency parsing, with the purpose of improving parsing accuracy across languages.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a0c35b61-4ab3-4ecf-ba5b-3659e6387bb5",
+              "type": "paragraph",
+              "text": "Liu, Y.; Ott, M.; Goyal, N.; Du, J.; Joshi, M.; Chen, D.; Levy, O.; Lewis, M.; Zettlemoyer, L.; and Stoyanov, V. 2019. Roberta: A robustly optimized bert pretraining network. arXiv preprint arXiv:1907.11992.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper discusses the development of Roberta, a robustly optimized BERT pretraining network, focusing on key concepts and terms such as BERT pretraining, optimization techniques, and natural language processing. The main topic is the improvement of BERT through optimization, with the purpose of enhancing its performance in various NLP tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ba7baa72-56bf-4cbf-91bc-d13fddbb1124",
+              "type": "paragraph",
+              "text": "Ma, X.; and Hovey, E. 2015. Efficient inner-to-outer greedy algorithm for higher-order labeled dependency parsing. In EMNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents an efficient algorithm for higher-order labeled dependency parsing, specifically an inner-to-outer greedy approach. The key concept is a parsing method that uses a greedy algorithm to efficiently parse higher-order dependencies. The purpose is to improve parsing efficiency.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b77443a5-6271-428c-a272-feb1e889be85",
+              "type": "paragraph",
+              "text": "Ma, X.; and Hovey, E. 2017. Neural probabilistic model for non-projective most parsing. In IJCNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This study presents a neural probabilistic model for non-projective dependency parsing, focusing on improving parsing accuracy and efficiency. The key concepts include neural networks, probabilistic modeling, and non-projective dependency parsing. The purpose is to develop a more effective parsing model.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "851d7713-bcd0-45c4-9837-bee5a055f3b6",
+              "type": "paragraph",
+              "text": "Ma, X.; and Zhao, H. 2012. Fourth-order dependency parsing. In COLING.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Fourth-order dependency parsing is discussed, focusing on key concepts and terms in natural language processing. The content explores advanced parsing techniques, specifically fourth-order dependencies, to improve grammatical analysis.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0d9397b9-dffd-40ae-86fd-123a9b6896c5",
+              "type": "paragraph",
+              "text": "Ma, X.; Hu, Z.; Liu, J.; Peng, N.; Neubig, G.; and Hovey, E. 2018. Stack-pointer networks for dependency parsing. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper introduces Stack-Pointer Networks for dependency parsing, a novel approach that combines stack-based and pointer networks to improve parsing accuracy. Key concepts include stack-pointer networks, dependency parsing, and neural network architectures. The purpose is to develop an efficient and effective parsing model.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0527aff3-045c-4065-8744-f348135bdcd4",
+              "type": "paragraph",
+              "text": "Marcus, M. P.; Marcinkiewicz, M.; and Santorini, B. 1993. Building a large annotated corpus of English: The Penn treebank. CL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The Penn Treebank is a large annotated corpus of English, created to improve natural language processing. Key concepts include annotated corpora, treebank structure, and linguistic annotation. The purpose is to provide a standardized resource for linguistic research and NLP applications.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b9c4ca47-c69f-4848-a874-cc02ff36fc51",
+              "type": "paragraph",
+              "text": "Martins, A.; Almeida, M.; and Smith, N. A. 2013. Turning on the turbo: Fast third-order non-projective turbo parsers. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses fast third-order non-projective turbo parsers, presenting a method to improve parsing efficiency. Key concepts include third-order non-projective parsing and turbo parsing techniques. The purpose is to accelerate parsing processes in natural language processing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "3a050881-029e-4f0b-8cc3-6d79a7f0ad03",
+              "type": "paragraph",
+              "text": "Martins, A. F.; Smith, N. A.; Aguiar, P. M.; and Figueiredo, M. A. 2011. Dual decomposition with many overlapping constraints. In EMNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses dual decomposition with many overlapping constraints, a method for solving optimization problems. It focuses on key concepts such as constraint decomposition and overlapping constraints in optimization. The purpose is to improve optimization techniques.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "2b5f052d-0dc4-49cc-89fa-4d9f8c96561f",
+              "type": "paragraph",
+              "text": "McDonald, R.; and Nivre, J. 2011. Analyzing and integrating dependency parsing diversities. CL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses dependency parsing diversities, analyzing and integrating various approaches to improve parsing accuracy. Key concepts include dependency parsing, parsing diversities, and integration methods. The purpose is to enhance parsing performance by combining different parsing techniques.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "11de0ab7-05d6-44fc-8ae9-c891353f63e4",
+              "type": "paragraph",
+              "text": "McDonald, R.; Pereira, F.; Ribarov, K.; and Hajic, J. 2005. Non-projective dependency parsing using span transition trees. In EMNLP-LT.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents a non-projective dependency parsing approach using span transition trees, a novel parsing model that allows for non-projective structures. Key concepts include span transition trees and non-projective dependency parsing. The purpose is to improve parsing efficiency and accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0dc7f6ed-a7d9-45e9-adfb-2a9bf88a771f",
+              "type": "paragraph",
+              "text": "McDonald, R.; Crammer, K.; and Pereira, F. 2005. Online learning-margin dependency parsers. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses online learning-margin dependency parsers, focusing on key concepts such as margin dependency parsing and online learning. The main topic is the development of a parser that can learn and adapt to new data in real-time, improving parsing accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "1cbbc2df-3e99-4a84-9b06-6dda5f655dff",
+              "type": "paragraph",
+              "text": "Nivre, J.; and Scholtze, M. 2004. Deterministic dependency parsing of english text. In ICCL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses deterministic dependency parsing of English text, focusing on key concepts and terms in natural language processing, specifically dependency parsing and its application to English language texts. The main topic is the development of a deterministic dependency parsing method for English text, with an emphasis on parsing efficiency and accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "125ea04f-76b1-492f-bb92-be3188c6f0ea",
+              "type": "paragraph",
+              "text": "Pennington, J.; Socher, R.; and Manning, C. 2014. Glove: Global vectors for word representation. In EMNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper introduces GloVe, a word representation model that uses global vectors to capture semantic relationships between words. Key concepts include word embeddings, matrix factorization, and semantic similarity. The purpose is to improve natural language processing tasks by learning dense vector representations of words.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "928e3eaf-290c-4550-b09f-c933b207fef8",
+              "type": "paragraph",
+              "text": "Peters, M. E.; Neumann, M.; Iyyer, M.; Gardner, M.; Clark, C.; Lee, K.; and Zettlemoyer, L. 2018. Deep contextualized word representations. In NAACL-HLT.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper introduces deep contextualized word representations, a key concept in natural language processing, to improve language understanding and model performance. The main topic discussed is the development of a new word representation method, BERT, which captures contextual relationships and nuances in language. The purpose of the content is to present a novel approach to word embeddings for improved language modeling and downstream NLP tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4b85b299-73a0-43fa-9ec6-bea95a297ace",
+              "type": "paragraph",
+              "text": "Pitler, E.; and McDonald, R. 2015. A linear-time transition system for crossing intervals trees. In NAACL-HLT.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents a linear-time transition system for crossing interval trees, focusing on efficient data structure manipulation. Key concepts include interval trees and transition systems, with the goal of improving computational efficiency. The research aims to optimize data processing in a linear time complexity.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "03c0d663-44c9-48d1-92ac-0ecff3c3a803",
+              "type": "paragraph",
+              "text": "Sanh, V.; Debut, L.; Chaumond, J.; and Wolf, T. 2019. Distilbert, a distilled version of bert: smaller, faster, cheaper and lighter. arXiv preprint arXiv:1910.01108.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper introduces DistilBERT, a compressed version of BERT, achieving smaller, faster, and more cost-effective language models. Key concepts include model distillation, knowledge transfer, and model compression. The purpose is to improve BERT's efficiency while maintaining its performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c49b1c57-e86c-4847-88cd-94f681f87c62",
+              "type": "paragraph",
+              "text": "Sardeuna, M.; Johansson, R.; Meyers, A.; Marquez, L.; and Nivre, J. 2008. The comb-first shader task on joint parsing of syntactic and semantic dependencies. In CoNLL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The joint parsing of syntactic and semantic dependencies is discussed, focusing on the comb-first shader task. Key concepts include syntactic and semantic dependencies, parsing, and joint parsing. The content aims to explore this task in the context of the CoNLL conference.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "baeaf3c0-ca2f-41ee-a520-30b413e50fb3",
+              "type": "paragraph",
+              "text": "Toutanova, K.; Klein, D.; Manning, C. D.; and Singer, Y. 2003. Feature-rich part-of-speech tagging with a cyclic dependency. In NAACL-HLT.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents a feature-rich part-of-speech tagging model with a cyclic dependency, improving tagging accuracy by incorporating additional features and dependencies in the tagging process. Key concepts include part-of-speech tagging, cyclic dependency, and feature-rich models. The purpose is to enhance tagging performance by leveraging more features and relationships in the language.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0b271e0d-b5de-4354-b199-52040bf894b0",
+              "type": "paragraph",
+              "text": "Tratz, S.; and Hovey, E. H. 2011. A fast, accurate, non-projective dependency parser. In EMNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "A fast, accurate non-projective dependency parser is presented, achieving high performance in parsing complex sentence structures. Key concepts include non-projective dependency parsing, parser accuracy, and parsing efficiency. The parser's purpose is to efficiently analyze sentence dependencies.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "91b65579-585a-4f42-bac4-b13d225299fa",
+              "type": "paragraph",
+              "text": "Wang, W.; and Zhang, B. 2016. Graph-based dependency parsing with bidirectional LSTM. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses graph-based dependency parsing using bidirectional LSTM, a key concept in natural language processing. The main topic is the application of bidirectional LSTM in parsing grammatical dependencies in sentences. The purpose is to improve parsing accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b319b00b-f416-4730-985b-7a83b8fa4eef",
+              "type": "paragraph",
+              "text": "Wang, C.; Wang, B.; and Mansur, M. 2018. Improved dependency parsing using implicit word connections learned from unlabeled data. In EMNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses improved dependency parsing using implicit word connections learned from unlabeled data, focusing on key concepts in natural language processing and machine learning. The study explores the use of unlabeled data to enhance parsing accuracy, incorporating terms such as dependency parsing and implicit word connections. The purpose is to improve parsing efficiency and accuracy in natural language processing tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "01653212-5dcf-47ef-987a-abbdb2a4642a",
+              "type": "paragraph",
+              "text": "Xue, N.; Xia, R.; Chou, F.; and Palmer, M. 2005. The pnn chinese treebank: Phrase structure annotation of a large corpus. NLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The pnn chinese treebank is a large corpus with phrase structure annotation. It discusses the creation and characteristics of the treebank, focusing on its application in NLP. The treebank's annotation provides valuable data for Chinese language research and analysis.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "863e1d30-9b4b-45f4-bdb2-a429c4b1f7d5",
+              "type": "paragraph",
+              "text": "Yamada, H.; and Matsumoto, Y. 2003. A statistical dependency analysis system with support vector machines. In IWNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "A statistical dependency analysis system is presented, utilizing support vector machines for analysis. Key concepts include statistical dependency analysis and support vector machines. The system aims to improve dependency analysis.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "bf84d26a-c180-4b35-bcb5-dc552b735d3e",
+              "type": "paragraph",
+              "text": "Yang, Z.; Dai, Z.; Yang, Y.; Carbone, Y.; Salakhutdinov, R. R.; and Lu, Q. V. 2019. Xnet: Generalized autogressive pretraining for language understanding. In NIPS.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper introduces XNet, a generalized autoregressive pretraining method for language understanding, focusing on improving language models' ability to capture long-range dependencies and contextual relationships. Key concepts include autoregressive pretraining, language understanding, and generalized models. The purpose is to enhance language model performance through improved pretraining techniques.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "e0dfaa99-cdb9-4016-b383-8f597b96ce09",
+              "type": "paragraph",
+              "text": "Zhang, H.; and McDonald, R. 2014. Enforcing structural diversity in cube-pruned dependency parsing. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses enforcing structural diversity in cube-pruned dependency parsing, focusing on key concepts and terms such as structural diversity, cube-pruned dependency parsing, and parsing techniques. The main topic is improving parsing models to generate more diverse and accurate parse trees.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "cab29c14-a50f-4563-b22b-b22361960dd4",
+              "type": "paragraph",
+              "text": "Zhang, Y.; and Nivre, J. 2011. Transition-based dependency parsing with rich non-local features. In ACL-HLT.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses transition-based dependency parsing, incorporating rich non-local features, and presents a method for improving parsing accuracy. Key concepts include transition-based parsing and non-local features in dependency parsing. The purpose is to enhance parsing performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0d7e9969-6cf8-4308-9a6e-bcf142dde09c",
+              "type": "paragraph",
+              "text": "Zhang, Z.; Hao, H.; and Qin, Q. 2016. Probabilistic graphite-based dependency parsing with convolutional neural network. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses probabilistic graphite-based dependency parsing using a convolutional neural network. Key concepts include probabilistic models, graphite-based parsing, and convolutional neural networks. The purpose is to improve dependency parsing performance.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "32546b6f-b3a4-4696-8841-3f396dd74322",
+              "type": "paragraph",
+              "text": "Zhao, H.; Song, Y.; Kit, C.; and Zhou, G. 2009. Cross language dependency parsing using a bilingual lexicon. In the ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses cross-language dependency parsing using a bilingual lexicon, focusing on key concepts and terms such as bilingual lexicon, cross-language dependency parsing, and parsing techniques. The main topic is the application of a bilingual lexicon in parsing languages, with the purpose of improving cross-language parsing efficiency.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4aeb3a71-8817-46ae-9f7e-75cb82a37e73",
+              "type": "paragraph",
+              "text": "Zhou, J.; and Zhao, H. 2019. Head-driven phrase structure grammar on penn treebank. In ACL.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper discusses the application of Head-Driven Phrase Structure Grammar (HPSG) to the Penn Treebank dataset, exploring its effectiveness in parsing and analyzing linguistic structures. Key concepts include HPSG, Penn Treebank, and linguistic parsing. The purpose is to evaluate HPSG's performance on a large-scale linguistic dataset.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "5d37ab91-965d-4dc8-a2e9-8104de2f7074",
+              "type": "paragraph",
+              "text": "Zhu, C.; Qiu, X.; Chen, X.; and Huang, X. 2015. A re-ranking model for dependency parser with recursive convolutional neural network. In ACL-IJCNLP.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper presents a re-ranking model for dependency parsing using a recursive convolutional neural network to improve parsing accuracy. Key concepts include dependency parsing, recursive convolutional neural networks, and re-ranking models. The purpose is to enhance parsing performance.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Variational Transformers for Diverse Response Generation",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhaojiang Lin1, Genta Indira Winata, Peng Xu, Zihan Liu, Pascale Fung\nCenter for Artificial Intelligence Research (CAIRe)\nDepartment of Electronic and Computer Engineering\nThe Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong\ntzlinao@connect.ust.hk"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite the great promise of Transformers in many sequence modeling tasks (e.g., machine translation), their deterministic nature hinders them from generalizing to high entropy tasks such as dialogue response generation. Previously, we proposed a conditional variational autoencoder (CVAE) to address this problem. However, the autoregressive supervision of the RNN limits the training efficiency. Therefore, we propose the Variational Transformer (VT), a variational self-attention feed-forward sequence model. The VT combines the parallelizability and global receptive field of the Transformer with the variational nature of the CVAE by incorporating stochastic latent variables into Transformers. We explore two types of VT: 1) modeling the coarse-grained diversity with a global latent variable; and 2) augmenting the Transformer decoder with a sequence of fine-grained latent variables. Then, the proposed models are evaluated on three conversational datasets incorporating both automatic measures and human evaluation. The experimental results show that our models improve standard Transformers and other baselines in terms of diversity, semantic relevance, and human judgment."
+    },
+    {
+      "type": "paragraph",
+      "text": "via a self-attention mechanism. It acts as an effectively global receptive field across the whole sequences which absence in RNNs. Despite the powerful modeling capability of transformers, they often fail to model one-to-many 1 relation in dialogue response generation tasks (Zhao et al., 2017) due to their deterministic nature. As a result, they generate dull and generic response (e.g., \"I am not sure\"), especially when greedy and beam search are used. The issue is rooted in software modeling tasks. There were then attempts to generate diverse and informative dialogue responses by incorporating latent variable(s) into the RNN encoder-decoder architecture. In particular Zhao et al. (2017) adapted a conditional variational autoencoder (CVAE) to capture discourse-level variations of dialogue, while Goyal et al. (2017) and Du et al. (2018) integrates latent variables in the hidden states of the RNN decoder. However, the inherently sequential computation of aforementioned models limits the efficiency for large scale training.\n\nIn this paper, we introduce the Variational Transformer (VT): a variational self-attentive feed-forward sequence model to address the aforementioned issues. The VT combine the parallelizability and global receptive field of the transformer with the variational nature of the CVAE by incorporating stochastic latent variables into Transformers. We explore two types of VT: 1) Global Variational Transformer (GVT), and 2) Sequential Variational Transformer. The GVT is the extension of CVAE in Zhao et al. (2017), with modeling the discourse-level diversity with a global latent variable, While SVT, inspired by variational autoregressive models (Goyal et al., 2017; Du et al., 2018), incorporates a sequence of latent variables into decod-"
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Convolutional and fully-attentional feed-forward architectures, such as Transformers (Waswani et al., 2017), have emerged as effective alternatives to RNNs (Dehghani et al., 2018) in wide areas of NLP tasks. These architectures remove the computational bottleneck dependency during training and effectively address the long-standing vanishing gradients problem of recurrent models by processing all inputs simultaneously. Notably, transformers apply a fully attention strategy, where each token in the sequence is informed by other tokens"
+    },
+    {
+      "type": "paragraph",
+      "text": "1Given a similar dialogue history, there may exist many valid responses.\n2The source code is available in https://github.com/zlinao/Variational-Transformer"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "category would be an \"Is it?\" question which is a minority set in SQUAD 2.0. Over the baseline, our model pretty much presents an overall improvement across the board in the different type of questions in the SQUAD 2.0 data set. In the case of \"Which\" questions, our model goes wrong 69 times, whereas the baseline model goes wrong 64 times, a very small numeric difference. However, for the \"What\" questions the baseline model produces incorrect outputs for 776 examples while our model produces 30 fewer incorrect outputs. The reason for this lapse appears to be related to data augmentation where we observed that many times a times \"Which\" was backtranslated as \"What\" and vice versa. Thus, the questions in these two classes are mixed and a completely accurate analysis of improvements in these classes is not possible.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 6: Comparison of BERT large and Ensemble performance on an example. The figure shows a comparison of a specific question and its corresponding answer extracted by a BERT large model versus an ensemble model, demonstrating the differences in accuracy."
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 6 shows an example cropped context and question that our ensemble model answers correctly while the BERT large model answers incorrectly. It seems that the BERT large model combined the words spirit and Christian to answer this question even though the word spirit belongs to martial spirit and the word Christian belongs to piety. Our model was able to keep the paired words together and realize that the question has no answer. We believe that our model was able to get the correct answer because of the coattention with which is able to keep the words paired together correctly.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Overall, our model has shown marked qualitative and quantitative improvement over the base and large BERT models. Our SQUAD 2.0 data set helps improve performance by mimicking the natural variance in questions present in the SQUAD 2.0 dataset. BertQA produces a significant improvement in the No Answer T1 f1 by being able to maintain associations between words via coattention, as seen in Figure 6, and by ensambling our three best models.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "5 Conclusion",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We present a novel architectural scheme to use transformers to help the network learn directed co-attention which has improved performance over BERT baseline. We experimented with several architectural modifications and presented an ablation study. We present SQuAD 2.0, an augmented dataset, developed using NMT Backtranslation which helps our model generalize better over synthetic and grammatical variance of human writing. Our ensemble model gives a 3.5 point improvement over the Bert Large Dev f1. We learned a lot about neural architectural techniques through experi-menting with various model configurations. We also learned about how different model components do or don't work together and that some architectural choices like convolutional layers that work so well in computer vision do not necessarily work well in NLP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We would like to improve on the quality of the data augmentation to limit noise in the dataset and further extend this work to context augmentation as well. Apart from that, we would also like to try recent architectures like Transformer-XL (16) which has potential to offer additional improvement on HansF1 by further improving long term dependencies and evaluate how it scales with our model as a next step. Given sufficient compute resources we would also like to pre-train our C2Q and Q2C layers similar to BERT pre-training to learn deeper language semantics and then fine-tune it on the SQuAD dataset for the task of Question Answering.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We would like to thank the CS224n Team for all the support throughout the course and also thank the folks at Azure for providing us with Cloud credits.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

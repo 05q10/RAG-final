@@ -1,0 +1,54 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "A PREPRINT"
+    },
+    {
+      "type": "paragraph",
+      "text": "Diego Espitia\nCentro de Investigaciones en Ciencias,\nUniversidad Autónoma del Estado de Morelos, and\nInstituto de Ciencias Fisicas\nUniversidad Nacional Autónoma de México\ndespitia@icf.unam.mx"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hernán Larralde Ridaura\nInstituto de Ciencias Fisicas\nUniversidad Nacional Autónoma de México\nhernan@icf.unam.mx"
+    },
+    {
+      "type": "paragraph",
+      "text": "December 10, 2019"
+    },
+    {
+      "type": "heading",
+      "text": "ABSTRACT",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this work we analyze statistical properties of 91 relatively small texts in 7 different languages (Spanish, English, French, German, Turkish, Russian, Icelandic) as well as texts with randomly inserted spaces. Despite the size (around 11260 different words), the well known universal statistical laws -namely Zipf and Herdan-Heap's laws- are confirmed, and are in close agreement with results obtained elsewhere. We also construct a word co-occurrence network of each text. While the degree distribution is again universal, we note that the distribution of clustering coefficients, which depend strongly on the local structure of networks, can be used to differentiate between languages, as well as to distinguish natural languages from random texts."
+    },
+    {
+      "type": "paragraph",
+      "text": "Keywords Language Statistics . Zipf's Law . Heaps' Law . Co-occurrence network . Clustering coefficient . Language identification"
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Statistical characterization of languages has been a field of study for decades[1, 2, 3, 4, 5, 6]. Even simple quantities, like letter frequency, can be used to decode simple substitution cryptograms[7, 8, 9, 10, 11]. However, probably the most surprising result in the field is Zipf's law, which states that if one ranks words by their frequency in a text, the resulting rank frequency distribution is approximately a power law, for all languages [11, 12]. These kind of universal results have long played the pivotal role in the history of physics and mathematics, as well as linguistics[13, 14, 15]. Indeed, a lange time after the effort that led to uncover the origin of Zipf's law, in some cases arguing that it arises from the fact that texts carry information, it is only at the very end that it is the result of an imbalance [17, 18]. Another interesting characterization of texts is the Heaps-Herdan law, which describes how the vocabulary -that is, the set of different words- grows with the size of a text, the number of which, empirically, has been found to grow as a power of the text size [19, 20]. It is worth noting that it has been argued that this law is a consequence of Zipf's law. [21, 22]"
+    },
+    {
+      "type": "paragraph",
+      "text": "A different tool used to characterize texts is the adjacency (or co-occurrence) network [23, 24, 25, 26]. The nodes in this network represent the words in the text, and a link is placed between nodes if the corresponding words are adjacent in the text. These links can be directed -according to the order in which the words appear-, or undirected. In this work we study properties of the adjacency network of various texts in several languages, using undirected links. The advantage of representing the text as a network is that we can describe properties of the text using the tools of network theory [27]. The simplest characterization of a network is its degree distribution, that is, the fraction of nodes with a given number of links, and we will see that this distribution is also a universal power law for all languages. As we argue ahead, this may follow from the fact that Zipf's law is satisfied."
+    }
+  ]
+}

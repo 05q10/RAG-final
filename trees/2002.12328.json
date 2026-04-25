@@ -1,0 +1,1648 @@
+{
+  "id": "be017d16-2686-42ef-a88c-77acf2f1f4ba",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 12,
+  "summary": "Microsoft Research proposes FewSHOTWOZ, a benchmark dataset, and the SC-GPT model to address few-shot learning in task-oriented dialog systems, achieving state-of-the-art performance on MultiWOZ and FewShotWOZ datasets. The SC-GPT model leverages generative pre-training and Transformers to adapt to new domains with minimal labels, enabling semantically controlled responses in applications like ticket booking and restaurant reservations. This advancement builds on conversational AI approaches, including human-like chatbots and task-oriented dialogue systems, using neural conversation models and deep learning techniques.",
+  "embedding": null,
+  "children": [
+    {
+      "id": "1ec5c1fb-ff5c-493b-ac99-431987384d11",
+      "type": "heading",
+      "text": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 12,
+      "summary": "Researchers from Microsoft Research propose FewSHOTWOZ, a benchmark dataset, and the SC-GPT model to address few-shot learning in Natural Language Generation for task-oriented dialog systems, achieving state-of-the-art performance on MultiWOZ and FewShotWOZ datasets. The SC-GPT model utilizes generative pre-training and Transformers to adapt to new domains with minimal in-domain labels, enabling semantically controlled responses and improving user experience in applications like ticket booking and restaurant reservations. This advancement builds on existing conversational AI approaches, including human-like chatbots and task-oriented dialogue systems, which leverage neural conversation models, transformer models, and deep learning techniques to improve language understanding and generation capabilities.",
+      "embedding": null,
+      "children": [
+        {
+          "id": "b0f00ce0-eb4e-40f3-9207-36227d3106da",
+          "type": "paragraph",
+          "text": "Baolin Peng, Chenguang Zhu, Chunyuan Li\nXiujun Li, Jinchao Li, Michael Zeng, Jianfang Gao\nMicrosoft Research, Redmond\n{bapeng, chezhu, chunyl, xiul, jincli, nzeng, jfgao}@microsoft.com",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Researchers from Microsoft Research, including Baolin Peng, Chenguang Zhu, and others, collaborate on a project.",
+          "embedding": null,
+          "children": []
+        },
+        {
+          "id": "890c1da6-ec52-4681-8048-0e53d604bf88",
+          "type": "heading",
+          "text": "Abstract",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The Natural Language Generation (NLG) module in task-oriented dialog systems converts dialog acts into natural language responses. To address the challenge of few-shot learning in NLG, we present FewSHOTWOZ, a benchmark dataset and the SC-GPT model, which adapts to new domains with limited labeled data. Few-shot learning involves meta-learning, episodic training, and model-agnostic meta-learning (MAML) to improve model adaptability and generalizability, particularly in complex domains with limited data.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "a2cff5b1-50d0-4d02-a371-dcf3d350819c",
+              "type": "paragraph",
+              "text": "As a crucial component in task-oriented dialog systems, the Natural Language Generation (NLG) module converts a dialog act representation in a semantic form into a response in natural language. The success of traditional template-based or statistical models typically relies on heavily annotated data which is infeasible for all domains. Therefore, it is pivotal for an NLG system to generalize well with limited labeled data in real applications. To this end, we present FewSHOTWOZ, the first NLG benchmark to simulate the few-shot learning setting in task-oriented dialog systems. Further, we develop the SC-GPT model. It is pre-trained on a large set of annotated NLG corpora to acquire the controllable regeneration ability, and fine-tuned with only a few domain-specific labeled acts to adapt to new domains. Experiments on FewSHOTWOZ and the large Multi-DOMAIN-WOZ datasets show that the proposed SC-GPT significantly outperforms existing methods, measured by various automatic metrics and human evaluations.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The Natural Language Generation (NLG) module in task-oriented dialog systems converts dialog acts into natural language responses. To generalize well with limited labeled data, we present FewSHOTWOZ, a benchmark for few-shot learning in NLG, and the SC-GPT model, which adapts to new domains with few labeled acts. The SC-GPT outperforms existing methods on FewSHOTWOZ and Multi-DOMAIN-WOZ datasets.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "9ebdbf86-6ecf-47d8-8250-a4faa4469f39",
+              "type": "paragraph",
+              "text": "Existing methods for NLG can be broadly summarized into two major categories. (i) Template-based methods require domain experts to handcraft templates for each domain, and the system fills in slot-values afterward (Cheyyer and Guzdial, 2014; Langkilde and Young, 1998). Thus, the produced responses are often adequate to contain the required semantic information, but not always fluent and natural, hurting users' experiences. (ii) Statistical language models such as neural networks (Gao et al., 2019) learn to generate fluent responses via training from labeled corpora. One canonical model is semantically conditioned LSTM (SC-LSTM) (Wen et al., 2015b), which encodes dialog acts one with hot-representations and uses it as an extra feature to inform the sentence generation process. Despite its good performance on simple domains, it requires large amounts of domain-specific annotated data which is not available for many domains in real-world scenarios. Even worse, the model suffers from scalability issues when the number of possible combinations of dialog acts grows exponentially with the number of slots in more complex domains.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "NLG methods are categorized into template-based and statistical language models. Template-based methods rely on handcrafted templates, while statistical models like neural networks learn to generate fluent responses from labeled corpora, but often require large amounts of domain-specific data and struggle with scalability in complex domains.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "efd0cdba-4574-4f10-b0fb-57b3e3fae5c7",
+              "type": "paragraph",
+              "text": "We revisit the current research benchmarks for NLG, and notice that each dialog domain is extensively labeled to favor model training. However, this is in contrast to the real-world application scenarios, where only very limited amounts of labeled data are available for new domains. To simulate such a few-shot learning setting, we have developed a new benchmark dataset, called FewSHOTWOZ, based on the MultiWOZ (Budzianowski et al., 2018) dataset. Cambridge NLG datasets (Wen et al., 2016a) contain 7 domains. FewSHOTWOZ consists of dialog utterances from 7 domains. For each domain, we provide less than 50 labeled utterances for fine-tuning. We believe that FewSHOTWOZ can better inspire research to address the challenge of learning data-hungry statistical models with very limited amounts of labeled data in real-world scenarios.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The FewSHOTWOZ benchmark dataset simulates real-world few-shot learning scenarios for Natural Language Generation (NLG) by providing limited labeled data for 7 domains, contrasting with extensively labeled training data. This dataset is based on MultiWOZ and Cambridge NLG datasets, with less than 50 labeled utterances per domain for fine-tuning. FewSHOTWOZ aims to inspire research addressing data-hungry models with limited labeled data in real-world applications.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "232ff359-948e-4f5d-a108-29fbfcf25e76",
+              "type": "paragraph",
+              "text": "To deal with the challenge of few-shot learning,",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Few-shot learning is a challenging problem in machine learning, particularly when dealing with limited data. Key concepts include meta-learning, episodic training, and model-agnostic meta-learning (MAML), which aim to improve model adaptability and generalizability. The purpose of these approaches is to enable models to learn quickly from a small number of examples and adapt to new tasks.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "825cb242-cb74-4dde-b87f-3b7aa3709293",
+          "type": "heading",
+          "text": "1 Introduction",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 2,
+          "summary": "This text discusses a proposed new model, SC-GPT, which utilizes generative pre-training and semantic conditioning to enhance Natural Language Generation (NLG) in task-oriented dialog systems. SC-GPT integrates with other components like Natural Language Understanding (NLU), Dialog State Tracking, and Dialog Policy Learning, and achieves state-of-the-art performance on MultiWOZ and FewShotWOZ datasets, demonstrating its effectiveness in conversational AI and ability to adapt to new domains with minimal in-domain labels. The model's advancements in machine learning and natural language processing enable semantically controlled responses, improving user experience in applications like ticket booking and restaurant reservations.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "f3def4d9-4722-4de0-9e99-3acc82913ebb",
+              "type": "paragraph",
+              "text": "Task-oriented dialog systems are becoming increasingly popular, as they can assist users in various daily activities such as ticket booking and restaurant reservations. In a typical task-oriented dialog system, the Natural Language Generation (NLG) module plays a crucial role : it converts a system action (e.g., often specified in a semantic form selected by a dialog policy) into a final response in natural language. Hence, the response should be adequate to represent semantic dialog actions, and fluent to engage users' attention. As the ultimate interface to interact with users with users, NLG plays a significant impact on the users' experience.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Task-oriented dialog systems utilize Natural Language Generation (NLG) to convert system actions into natural language responses, enhancing user experience through adequate and fluent representation of semantic dialog actions. NLG plays a crucial role in dialog systems, impacting user interaction and experience. Effective NLG is essential for engaging users in daily activities like ticket booking and restaurant reservations.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "50324216-77f3-4274-a1de-09586307be4f",
+              "type": "paragraph",
+              "text": "Semantically Conditioned Generative Pre-Training",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "This text discusses a generative pre-training approach that incorporates semantic conditioning, enabling models to capture nuanced relationships between input data and generate coherent outputs. Key concepts include generative pre-training, semantic conditioning, and model coherence. The purpose is to improve the performance of language models by leveraging semantic understanding.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c7176d82-79cc-420b-8329-062511a67511",
+              "type": "figure",
+              "text": "Figure 1: Illustration of the NLG module in the overall task-oriented dialog system. (a) The NLG module is highlighted with glowing black bounding boxes. (b) One example of dialog act (including intent and slot-value pairs) and its corresponding natural language response. The figure shows a flowchart of a Task Oriented System involving User Input, Natural Language Understanding (NLU), Intent & Slot, Dialog State Tracking, Dialog Policy Learning, Dialog Act, and Natural Language Generation (NLG) leading to a System Response. A side panel shows a concrete example of a Dialog Act and Response.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses a task-oriented dialog system, focusing on the Natural Language Generation (NLG) module and its integration with other components. Key concepts include Natural Language Understanding (NLU), Dialog State Tracking, and Dialog Policy Learning. The purpose is to illustrate the flowchart of a task-oriented system and its components.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f037a204-0558-43f6-bb88-c01c9eae282b",
+              "type": "paragraph",
+              "text": "we develop the SC-GPT model. SC-GPT is a multi-layer Transformer neural language model, trained in three steps: (i) Pre-trained on plain text, similar to GPT-2 (Radford et al.); (ii) Continuously pre-trained on large amounts of dialog-act labeled utterances to acquire the ability to correlate dialog acts and generation; (iii) Fine-tuned for a target domain using very limited amounts of domain labels. Unlike GPT-2, SC-GPT generates semantically controlled responses that are conditioned on the given semantic, form similar to SC-LSTMT but requiring much less domain labels to generalize to new domains.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The SC-GPT model is a multi-layer Transformer neural language model developed through three training steps: pre-training on plain text, continuous pre-training on dialog-act labeled utterances, and fine-tuning for a target domain. It enables semantically controlled responses conditioned on given semantics, similar to SC-LSTMT, with reduced domain label requirements. This allows for generalization to new domains with limited domain labels.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "54eadca7-4b7a-4a54-8f7c-39f6619b9419",
+              "type": "paragraph",
+              "text": "In summary, our key contributions are three-fold:",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Our research presents three main contributions, including advancements in machine learning, improvements to natural language processing, and the development of a novel framework for text analysis.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "134c8a67-ba91-4d7a-8d80-8e899361b3fd",
+              "type": "heading",
+              "text": "A new benchmark FewShotWOZ is introduced to simulate the few-shot adaptation setting where only a handful of training data from each domain is available.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "FewShotWOZ is introduced as a benchmark for few-shot adaptation, simulating scenarios with limited training data from each domain. It focuses on key concepts such as few-shot learning and domain adaptation. The purpose is to evaluate models' ability to adapt to new domains with minimal training.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b353641b-88b9-411e-8999-855486be6678",
+              "type": "heading",
+              "text": "We propose a new model SC-GPT. To our best knowledge, this work is the first study of exploiting state-of-the-art pre-trained language models for NLG in task-oriented dialog systems.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "This summary focuses on the main topic of a proposed new model, SC-GPT, and its application in task-oriented dialog systems, specifically exploiting pre-trained language models for Natural Language Generation (NLG).",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a68a2732-f133-4ed1-9531-ba91153b7f67",
+              "type": "heading",
+              "text": "On the MultiWOZ dataset, SC-GPT creates a new SOTA, outperforming previous models by 4 points in BLEU. On FewShotWOZ, SC-GPT outperforms several strong baselines such as SC-LSTMT and HDSA (Chen et al., 2019), showing that SC-GPT adapts to new domain much more effectively, requiring much smaller amounts of in-domain labels. We release our code 2 and dataset 1 for reproducible research.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "SC-GPT achieves state-of-the-art performance on MultiWOZ and FewShotWOZ datasets, outperforming previous models in BLEU score and adapting to new domains with minimal in-domain labels. Key concepts include SC-GPT, MultiWOZ, FewShotWOZ, and SC-LSTMT. The purpose is to demonstrate SC-GPT's effectiveness in conversational AI.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "6888f224-4b3d-42e5-bcb6-e2a56e275b29",
+          "type": "heading",
+          "text": "2 Background",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 3,
+          "summary": "This section discusses a task-oriented spoken dialog system with a pipeline architecture, focusing on the natural language generation (NLG) component. It formalizes dialog acts as sequences of intent and slot-value pairs, essential for representing user interactions in conversational systems. The content also introduces SC-GPT, a self-consistent generative pre-trained transformer model for coherent text generation, and its application in developing context-aware responses to user input.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "b08eb3f3-049c-49b5-a090-93aaa6a0ee4b",
+              "type": "paragraph",
+              "text": "A typical task-oriented spoken dialog system uses a pipeline architecture, as shown in Figure 1 (a), where each dialog turn is processed using a four-step procedure. (i) Transcriptions of user utterances are first passed to the natural language understanding (NLU) module, where the users intention and other key information are extracted. (ii) This information is then formatted as the input to the dialog state tracking (DST), which maintains the current state of the dialog. (iii) Outputs of DST are passed to the dialog policy module, which produces a dialog act based on the facts or entities retrieved from external resources (such as a database or a knowledge base). (iv) The dialog act is emitted by the dialog policy module serves as the input to the NLG, through which a system response in natural language is generated. In this paper, we focus on the NLG component of task-oriented dialog systems, i.e., how to produce natural language responses conditioned on dialog acts.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "A task-oriented spoken dialog system uses a pipeline architecture with four steps: natural language understanding (NLU), dialog state tracking (DST), dialog policy, and natural language generation (NLG). The NLU module extracts user intention and key information, while the NLG component generates system responses in natural language. This paper focuses on the NLG component and producing natural language responses conditioned on dialog acts.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ed7844d5-f9b3-4ba9-b01e-a9073eabd3d1",
+              "type": "paragraph",
+              "text": "Specifically, dialog act A is defined as the combination of intent I and slot-value pairs { (s_i, v_i) }_{i=1}:",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The main topics discussed are dialog acts and their definitions. Key concepts and terms include intent and slot-value pairs. The purpose of the content is to provide a formal definition of dialog act A.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b7e82432-74b1-4f40-a641-2cd6e9f9fd75",
+              "type": "table",
+              "text": "Equation (1) defines the Dialog Act A as a sequence consisting of an Intent and a series of slot-value pairs: A = [ Intent, (s1, v1), ..., (sp, vp) ].",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses Dialog Acts, defined as sequences of Intent and slot-value pairs, used to represent user interactions in conversational systems. Key concepts include Intent and slot-value pairs, which are essential components of Dialog Acts. The purpose is to formalize user interactions in a structured format.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "e51f0534-6b7d-4f77-a79c-77b792a74789",
+              "type": "paragraph",
+              "text": "where P is the number of pairs 4, which varies in different dialog acts.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The number of pairs P varies in different dialog acts, with a specific value of 4.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "38c1fb87-3540-411b-9ccb-0c4611bfb361",
+              "type": "heading",
+              "text": "Intents are usually employed to distinguish different types of system actions. Typical examples include inform, request, confirm, select etc.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 3,
+              "summary": "This repository implements SC-GPT, a self-consistent generative pre-trained transformer model for coherent text generation, focusing on system actions, dialog acts, and context-aware responses. Key concepts include self-consistent generation, pre-trained transformer models, dialog acts, and natural language responses. The purpose is to provide a framework for developing and training SC-GPT models to generate human-like responses to user input.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "4a9a9510-6306-46bb-bf13-0d2bc635a517",
+                  "type": "paragraph",
+                  "text": "2https://github.com/pengbaolin/SC-GPT",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "This repository implements SC-GPT, a self-consistent generative pre-trained transformer model for generating coherent and context-aware text. The key concepts and terms include self-consistent generation, pre-trained transformer models, and coherent text generation. The purpose of the content is to provide a framework for developing and training SC-GPT models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a061fab0-0b67-4a5d-9cfc-7faa404b8e35",
+                  "type": "paragraph",
+                  "text": "1Project website: https://aka.ms/scgpt",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "I don't see any text provided. Please provide the text you'd like me to summarize.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "7c61dd8a-6cf3-4844-a0e9-ab7d90c878af",
+                  "type": "paragraph",
+                  "text": "4In some literature, dialog act denotes only the type of system actions, slot-value pairs are defined as meaning representations. Throughout this paper, we follow the usage in Budzianowski et al. (2018) and use dialog acts to indicate system action and associated slot-value pairs.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "This paper follows the definition of dialog acts as system actions and associated slot-value pairs, aligning with Budzianowski et al. (2018), and uses them to indicate system actions and meaning representations.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "b1797090-9f52-4796-957a-06694f7d82d5",
+                  "type": "figure",
+                  "text": "Figure 2: Illustration of SC-GPT. The figure shows a diagram of the SC-GPT model architecture, depicting the process of generating a system response based on a dialog act and context. The top part shows the output sequence \"[BOS] Let me confirm that you are searching for Hinton hotel in the center area [EOS]\", and the bottom part shows the input dialog act \"Confirm ( name = Hinton , area = center ) [BOS] Let me confirm that you are searching for Hinton hotel in the center area [EOS]\", mapping the dialog act to the system response.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The SC-GPT model architecture is discussed, focusing on its process of generating system responses based on dialog acts and context. Key concepts include dialog acts, context, and system responses, with a focus on mapping dialog acts to specific responses. The purpose of the content is to illustrate the SC-GPT model architecture.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d1a85072-92f4-4807-80e3-e63ec8babd35",
+                  "type": "paragraph",
+                  "text": "Slot-value pairs indicate the category and content of the information to express in the utterance, respectively.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The main topics discussed are slot-value pairs and utterance information. Key concepts include categories and content. The purpose is to express information in a structured format.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "fa4ff6c8-f399-41bc-9675-94cca5d4f3a4",
+                  "type": "paragraph",
+                  "text": "The goal of NLG is to translate A into a natural language response x = [x1, ..., xT], where T is the sequence length. In Figure 1 (b), we show an example of the dialog act confirm(name=Hilton, area=center), and the corresponding natural language response is \"Let me confirm that you are searching for Hilton in the center area\".",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "NLG translates input into natural language responses, generating sequences of words. Key concepts include dialog acts and natural language responses. The goal is to produce human-like responses to user input.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "79a3834c-195d-46d4-af2d-98eeefb603c3",
+          "type": "heading",
+          "text": "3 Semantically Conditioned GPT",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 4,
+          "summary": "This section discusses the development of a semantically conditioned GPT model, leveraging conditional neural language models and probabilistic frameworks to tackle the generation problem. The model utilizes Transformers to parameterize conditionals, enabling strong generalization and controllable model ability, and is pre-trained on large annotated dialog act and response pairs to improve dialog act guidance in response generation. The SC-GPT model offers improved fluency and semantic guidance, making it suitable for generating text in various domains, including healthy meal options with favorable properties.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "d28f3e62-814c-40ad-b191-67ea82eb9aa9",
+              "type": "paragraph",
+              "text": "We tackle this generation problem using conditional neural language models. Given training data of N samples D = {(An, xn)n=1...N}, our goal is to build a statistical model representative of p(θ) to characterize px(|A, θ). To leverage the sequential structure of one response, one may furthermore decompose the joint probability of x using a chain rule, casting an auto-regressive generation process as follows:",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Conditional neural language models are used to tackle the generation problem, leveraging training data to build a statistical model representative of p(θ) to characterize px(|A, θ). The sequential structure of one response is decomposed using a chain rule, casting an auto-regressive generation process. This process models the joint probability of x as a sequence of conditional probabilities.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a60579fb-f11b-4ba4-aee7-4ce526d7356b",
+              "type": "paragraph",
+              "text": "px(x|A) = ∑∑ T p(x_t | x_{1...t-1}, A, θ) t=1 (2)",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "This equation represents a probabilistic model, specifically a recursive formula for calculating the probability of a sequence, where px(x|A) denotes the probability of a sequence x given a parameter A and model θ. The formula involves a summation of probabilities of individual time steps, p(x_t | x_{1...t-1}, A, θ), conditioned on previous sequence elements and model parameters.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f1cb97b7-8b8d-48a0-bd03-b806fa7bf381",
+              "type": "paragraph",
+              "text": "where x_t indicates all tokens before t.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Token sequence models with attention mechanisms utilize the context of preceding tokens, denoted as x_t, to inform the prediction of the current token. This context includes all tokens before t, enabling the model to capture long-range dependencies and relationships. The use of x_t facilitates more accurate and informative predictions in sequence modeling tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "cc729083-c5ab-4ce8-9cc5-fa6bbbb48366",
+              "type": "paragraph",
+              "text": "Learning θ is performed via maximizing the log-likelihood (MLE) of the conditional probabilities (2) over the entire training dataset:",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The main topic discussed is learning θ, which involves maximizing the log-likelihood of conditional probabilities over a training dataset. Key concepts include log-likelihood and conditional probabilities. The purpose is to optimize model parameters.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "e8b22eac-a494-45fa-ba7c-2d336a0bb181",
+              "type": "paragraph",
+              "text": "L(θ) = ∑∑ N T log p(θ, x_{tn} | x_{1...t-1,n}, A_n) n=1 t=1 (3) |D| Tn",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The text discusses a probabilistic model, specifically the log-likelihood function L(θ), which is calculated as a sum over all data points and time steps. The key concept is the probability p(θ, x_{tn} | x_{1...t-1,n}, A_n), which is used to model the relationship between the parameters θ, the data x, and the model A. The purpose is to estimate the model parameters θ.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6cdf51f5-0692-4a0b-9412-15ccdaa1c40b",
+              "type": "paragraph",
+              "text": "In this paper, we employ the Transformers (Vaswani et al., 2017) to parameterize the conditionals in (2). To enable strong generalization and controllable ability for the learned model, we propose the following three-stage procedure as the training recipe.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The paper employs Transformers to parameterize conditionals, proposing a three-stage training procedure for strong generalization and controllable model ability. Key concepts include Transformers and conditional parameterization. The purpose is to enable model generalization and control.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ba89d93e-0311-46ec-961d-4d7602c09cc9",
+              "type": "heading",
+              "text": "Massive Plain Language Pre-training",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Large language models, like GPT-2, trained on massive text datasets, such as OpenWebText, exhibit superior performance in characterizing human language and knowledge transfer, leveraging architectures like auto-regressive Transformers with masked, multi-head self-attention.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "6109840e-be1d-4055-80e7-6d8fa7b1705b",
+                  "type": "paragraph",
+                  "text": "Large models trained on massive training corpus usually generalize better to new domains. Inspired by this, we inherit the GPT-2 architecture (Radford et al.) as the backbone language model. GPT-2 is an auto-regressive language model that leverages 12-24 layers of masked, multi-head self-attention Transformers. GPT-2 is pre-trained on extremely massive text data OpenWebText (Radford et al.). It has demonstrated superior performance on characterizing human language data distribution and knowledge transfer. Given five prompts, GPT-2 can often generate realistic sentences.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Large models trained on massive training corpus generalize better to new domains, leveraging architectures like GPT-2, an auto-regressive language model with masked, multi-head self-attention Transformers. GPT-2 is pre-trained on large text data, such as OpenWebText, for superior performance in characterizing human language data distribution and knowledge transfer.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "c4c22dbd-297a-4e6d-9b5e-39d1d0f26296",
+              "type": "heading",
+              "text": "Dialog-Act Conditioned Pre-training",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 4,
+              "summary": "This section discusses pre-training GPT-2 on large annotated dialog act and response pairs to improve dialog act guidance in response generation. The pre-training dataset includes various corpora, and the text also touches on dialog act representation, GPT-2 training, and fine-tuning, as well as NLG datasets comparison and SC-GPT model architecture, highlighting concepts such as sets, sequences, tuples, dexicalisation, and dataset statistics. The goal is to develop a training approach for GPT-2 using dialog act representation and to evaluate and improve natural language generation performance.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "75e6f019-e935-4bb0-ab10-ac75ef702c41",
+                  "type": "paragraph",
+                  "text": "To enable the guidance of dialog act in response generation, we propose to continuously pre-train the GPT-2 model on large amounts of annotated (dialog act, response) pairs. The pre-training dataset includes annotated training pairs from Schema-Guided Dialog corpus, MultiWOZ corpus, Frame corpus, and Facebook Multilingual Dialog Corpus. The total size of the pre-training corpus is around 400k examples.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "We propose pre-training GPT-2 on large annotated dialog act and response pairs to guide response generation. The pre-training dataset includes Schema-Guided Dialog corpus, MultiWOZ corpus, Frame corpus, and Facebook Multilingual Dialog Corpus, totaling 400k examples. This aims to improve dialog act guidance in response generation.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "655e585b-3ff6-4217-8518-8580d0cda8d1",
+                  "type": "paragraph",
+                  "text": "We first pre-process dialog act A into a sequence of condensed codes using the following format:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses pre-processing dialog act A into condensed codes, focusing on format and sequence. Key concepts include dialog act A and code condensation. The purpose is to prepare dialog act A for further processing.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "18fee57d-7938-47bb-81a1-801a049a5b1c",
+                  "type": "paragraph",
+                  "text": "A' = [ I ( s1 = v1 , ... , sp = vp ) ] (4)",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text discusses a mathematical expression involving a set A' with a sequence of elements, where each element is a tuple of variables with values. Key concepts include sets, sequences, and tuples. The purpose is to represent a mathematical structure.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "4d097d0c-00a3-444b-863f-c2d715d0a948",
+                  "type": "paragraph",
+                  "text": "Meanwhile, the output sequence x is pre-processed via appending x with a special start-token [BOS] and an end token [EOS]. Finally, the sequentialized dialog act A' is concatenated with its augmented response x', and then fed into GPT-2. During training, the prediction loss is only computed for x', and A' provides the attended conditions. Since the dialog act represents the semantics of the generated sentences, we follow the naming",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The main topics discussed are dialog act representation and GPT-2 training. Key concepts include sequentialized dialog act, attended conditions, and prediction loss. The purpose of the content is to describe a training approach for GPT-2 using dialog act representation.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "1e8cb5f5-a2c2-482c-a9b3-0da3454ee770",
+                  "type": "paragraph",
+                  "text": "5The domains appearing in fine-tuning are excluded.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Fine-tuning excludes specific domains from consideration.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "936d707a-4eee-439e-bead-3a61a0bae36c",
+                  "type": "table",
+                  "text": "Table 1: Comparison of existing NLG datasets, including E2E NLG (Novikova et al., 2017), BAGEL (Mairesse et al., 2010), Cambridge NLG (Wen et al., 2016a) and proposed FEWSHOTWOZ, showing statistics on number of domains, intents, slots, and dexicalised vs non-dexicalised training instances, as well as overlap percentages.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "NLG datasets comparison focuses on existing benchmarks like E2E NLG, BAGEL, Cambridge NLG, and proposed FEWSHOTWOZ, highlighting domain, intent, and slot statistics, as well as dexicalised vs non-dexicalised training instances and overlap percentages. Key concepts include NLG datasets, dexicalisation, and dataset statistics. The purpose of this comparison is to evaluate and improve natural language generation performance.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "88c0bb49-c54a-4cea-83e1-7d2f0ddb2332",
+                  "type": "paragraph",
+                  "text": "convention of SC-LSTM, and term our model as Semantically Conditioned Generative Pre-training (SC-GPT). The overall architecture of SC-GPT is illustrated in Figure 2.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The SC-GPT model is based on the SC-LSTM convention, with a focus on Semantically Conditioned Generative Pre-training. The architecture of SC-GPT is detailed in Figure 2.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "5b21417e-892d-4aeb-91b8-62da315ad2e8",
+              "type": "heading",
+              "text": "Fine-tuning.",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Fine-tuning SC-GPT enables adaptation to novel domains with limited labels, utilizing domain-specific labels for dialog-act conditioned pre-training. This process, combined with its flexible representation and pre-training on large datasets, enhances SC-GPT's generalizability and controllability. The model offers improved fluency and semantic guidance, making it suitable for generating healthy meal options with favorable properties, such as low calorie count and high nutritional value.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "c441828f-aff0-40a3-9246-0e8e61fb34e6",
+                  "type": "paragraph",
+                  "text": "For a new domain, a domain lug also contains novel intents or slot-value pairs, and annotated training samples are often limited. We fine-tune SC-GPT on limited amounts of domain-specific labels for adaptation. The fine-tuning follows the same procedure of dialog-act conditioned pre-training, as described above, but uses only a few dozen of domains labels.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Fine-tuning SC-GPT adapts to novel domains with limited labels, utilizing a few dozen domain-specific labels for dialog-act conditioned pre-training. This process enables adaptation to new domains with novel intents and slot-value pairs.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a8ee110b-b9f3-4eef-847b-3e357055d78c",
+                  "type": "paragraph",
+                  "text": "It is worth noticing that the above recipe has several favorable properties:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The recipe has favorable properties, including low calorie count and high nutritional value, making it suitable for health-conscious individuals. Key concepts include calorie management and nutritional balance. The purpose is to provide a healthy meal option.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "477ef768-e671-4051-8678-7ae51d8b1f95",
+                  "type": "heading",
+                  "text": "Flexibility.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "SC-GPT's flexible representation allows it to handle novel dialog acts by operating on token sequences without delexicalization, extending its capabilities beyond fixed one-hot or tree-structured dialog act representations.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "00d09084-2d41-446c-8d94-50df8e37cdea",
+                      "type": "paragraph",
+                      "text": "SC-GPT operates on a sequence of tokens without delexicalization, which means that SC-GPT does not assume a fixed one-hot or tree-structured dialog act representation. Hence, it has great flexibility in extending to novel dialog acts.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "SC-GPT operates on token sequences without delexicalization, offering flexibility in handling novel dialog acts. It employs a flexible representation, unlike fixed one-hot or tree-structured dialog act representations. This flexibility enables SC-GPT to extend to new dialog acts.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "85b0e77b-543a-4515-ad22-8f085384edd9",
+                  "type": "heading",
+                  "text": "Controllability.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "SC-GPT offers improved controllability by generating sentences with intent and slot-value information, enhancing fluency and semantic guidance compared to GPT-2.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "d07995d8-b376-4411-a33a-7ddc445523c0",
+                      "type": "paragraph",
+                      "text": "In contrast to GPT-2 that generates natural sentences without high-level semantic guidance, SC-GPT can generate sentences with adequate intent and slot-value information and maintain its fluency.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "SC-GPT generates sentences with intent and slot-value information while maintaining fluency, contrasting with GPT-2's lack of high-level semantic guidance.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2abd93d6-0435-4be7-aa38-4de9b1bc23ae",
+                  "type": "heading",
+                  "text": "Generalizability.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "SC-GPT's generalizability is enhanced by its pre-training on large plain text and dialog datasets, outperforming SC-LSTM.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "ff0d20d2-2687-4986-89b6-ba1234ec493c",
+                      "type": "paragraph",
+                      "text": "SC-GPT is able to generalize significantly better than SC-LSTM, due to the pre-training on massive plain text corpora and annotated dialog dataset corpora.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "SC-GPT generalizes better than SC-LSTM due to pre-training on large plain text and dialog datasets, enabling improved performance.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dd8f04fe-db4d-468b-9e3b-4970025509fb",
+          "type": "heading",
+          "text": "4 Dataset: FEWSHOTWOZ",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 5,
+          "summary": "The FEWSHOTWOZ dataset is a re-engineered collection of dialog acts and key utterances from existing datasets, covering seven domains with varying intent distributions and statistics. It simulates real-world NLG complexity with fewer training instances, lower training/testing overlap, and unique dialog acts per domain, requiring models to generalize over new intent compositions and evaluate few-shot learning ability. The dataset features multiple intents per instance, delexicalisation, and diversity, making it suitable for training task-oriented dialog systems. It is designed to assess models' ability to adapt to new scenarios with limited training data.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "be7fca03-5492-4dbb-98e9-2414dcb31143",
+              "type": "heading",
+              "text": "Revisiting NLG Benchmarks.",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "NLG datasets for training task-oriented dialog systems, such as E2E NLG, BAGEL, and RNNLG, have large labelled training samples, but are limited by high annotation costs and poor generalization ability due to small differences in delexicalised dialog acts between training and testing data.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "b14e1b95-751b-4397-891c-181f89f398ef",
+                  "type": "paragraph",
+                  "text": "The three commonly used NLG datasets in Training task-oriented dialog systems are E2E NLG (Novikova et al., 2017) BAGEL (Mairesse et al., 2010) and RNNLG (Wen et al., 2016a), as summarized in Table 1. We observe two issues from their dataset statistics: (i) All the datasets contain a large number of labelled training samples for each domain, ranging from hundreds to tens of thousands. However, the cost of labeling is high in practice, e.g., labeling 50 utterances is 5 hours per domain. Creating such an extensively annotated dataset for each new domain is prohibitively expensive. (ii) The percentage of distinct delexicalised dialog acts between training and testing data is quite small. For example, the delexicalised dialog acts in testing is 100% covered by the training set for the E2E NLG dataset. It renders difficulties in evaluating the model's generalization ability on new domains for several properties.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "NLG datasets for training task-oriented dialog systems include E2E NLG, BAGEL, and RNNLG. These datasets have large labelled training samples, but high annotation costs and limited generalization ability due to small distinct delexicalised dialog acts between training and testing data.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "64074b8d-d3ad-48e5-916f-60b889fa7002",
+              "type": "heading",
+              "text": "FEWSHOTWOZ.",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 5,
+              "summary": "The FEWSHOTWOZ dataset simulates real-world NLG complexity with seven domains, fewer training instances, and lower training/testing overlap, requiring models to generalize over new intent compositions and evaluate few-shot learning ability. It features multiple intents per instance, varying intent distributions, and key statistics across domains including Restaurant, Hotel, Laptop, TV, Attraction, Taxi, and Train. The dataset's composition and characteristics are highlighted in a table format, providing insight into intent, slot, and dialogue act counts, overlap percentage, and average DAs per instance.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "aac3c648-c837-49d8-8acb-7256f381f0eb",
+                  "type": "paragraph",
+                  "text": "To build a setting for more pragmatic NLG scenarios, we introduce a new dataset FEWSHOTWOZ to better reflect real-application complexity, and encourage the community to develop algorithms that are capable of generalizing with only a few domain-specific labels for each (new) domain. The dataset statistics are shown in the second column of Table 1. We see that FEWSHOTWOZ is different from the other datasets in three aspects: (i) More domains. FEWSHOTWOZ contains seven domains in total, which is larger than any existing NLG datasets. (ii) Less training instances. Approximately, FEWSHOTWOZ has a much smaller number of training instances per domain, aiming to evaluate the few-shot learning ability. (iii) Lower training/testing overlap. FewSHOTWOZ has only 8.82% overlap, significantly smaller than the other datasets, which amount to more than 90% overlap. The average number of intents per instance is 4.4 (closest: BAGEL 4.1), and the distribution is 2, 1.33, and 2.05, respectively. In contrast, there is only one intent for each example in the other datasets. The NLG task definition on FEWSHOTWOZ requires the models to learn to generalize over new compositions of intents.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The FEWSHOTWOZ dataset is introduced to simulate real-world NLG complexity, featuring seven domains, fewer training instances, and lower training/testing overlap compared to existing datasets. This dataset aims to evaluate few-shot learning ability and requires models to generalize over new intent compositions. Key statistics include multiple intents per instance and varying intent distributions.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "e75ce31f-440e-46fb-b029-9f564b3848a3",
+                  "type": "table",
+                  "text": "Table 2: FEWSHOTWOZ statistics over 7 different domains, providing counts for # Intent, # Slot, # DAs in training, # DAs in testing, Overlap Percentage, Avg. DAs per Instance, # Training Sentences, and # Testing Sentences for domains including Restaurant, Hotel, Laptop, TV, Attraction, Taxi, and Train.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The table presents statistics for the FEWSHOTWOZ dataset across 7 domains, including Restaurant, Hotel, Laptop, TV, Attraction, Taxi, and Train. Key metrics discussed include intent, slot, and dialogue act (DA) counts in training and testing, overlap percentage, and average DAs per instance. These statistics provide insight into the dataset's composition and characteristics.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "10a47798-16df-4276-aa65-796386a46d7f",
+                  "type": "paragraph",
+                  "text": "details of FEWSHOTWOZ is shown in Table 2.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "FEWSHOTWOZ details are presented in a table format, highlighting key characteristics and attributes.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "910d53e5-cc67-44c7-809a-00a7fa6085ce",
+              "type": "heading",
+              "text": "Collection Protocols.",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The FEWSHOTWOZ dataset is a re-engineered collection of dialog acts and key utterances from RNLNG and MultiWOZ datasets, covering domains like Attraction, Taxi, and Train, with a focus on delexicalisation and diversity. It ensures unique dialog acts per domain and applies delexicalisation processing. The dataset simulates few-shot learning by randomly sampling a limited number of training examples for each domain.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "664e18a8-2ea6-4504-b384-4fa25f1f460e",
+                  "type": "paragraph",
+                  "text": "We construct FEWSHOTWOZ via re-engineering data samples from RNLNG and MultiWOZ datasets (Budzianowski et al., 2018). For each domain in RNLNG, we first group utterances according to their delexicalised dialog acts, and key only one utterance as the target sentence. To ensure diversity, we consider three domains from MultiWOZ: Attraction, Taxi, and Train. Since MultiWOZ is a cross-domain dataset, the dialog act of an utterance may exist in multiple domains. We choose to keep utterances whose dialog act appears only in one domain. Similar delexicalisation processing is applied to ensure each dialog act has only one target utterance. Finally, to simulate the few-shot learning in practice, we randomly sample 50 training examples for each domain, except the Taxi domain, which has 40 examples.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The FEWSHOTWOZ dataset is constructed by re-engineering data samples from RNLNG and MultiWOZ datasets, focusing on delexicalised dialog acts and key utterances in various domains, including Attraction, Taxi, and Train. The dataset ensures diversity by considering unique dialog acts per domain and applying delexicalisation processing. It simulates few-shot learning by randomly sampling a limited number of training examples for each domain.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "167f8f5d-8784-4977-bd22-2a24ba44a68e",
+          "type": "heading",
+          "text": "5 Related Work",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 6,
+          "summary": "Recent advancements in pre-trained language models, such as GPT-2 and CTRL, have improved NLP tasks, enabling fine-tuning for downstream tasks like language generation and dialog systems. Task-oriented dialog systems, including Rasa and Microsoft Bot Framework, leverage neural sequence models to enhance NLG capabilities, but require large annotated datasets for satisfactory performance. Researchers have proposed new models and datasets, such as SC-GPT and FewSHOTWOZ, to improve model efficiency and adaptability in conversational dialogue systems, facilitating the creation of conversational interfaces for various applications.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "89f26ced-4cfb-4cc9-aea7-6fe426b5cd34",
+              "type": "heading",
+              "text": "Pre-trained Models.",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "Pre-trained language models have advanced NLP tasks, enabling fine-tuning for various downstream tasks, such as language generation and dialog systems. Key concepts include GPT-2, CTRL, and PPLM, which address limitations in language generation. This paper focuses on pre-training an NLG model for dialog systems conditioned on finer-grained semantic dialog acts.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "fd93f996-f865-471b-9606-aaa4ee9b6b46",
+                  "type": "paragraph",
+                  "text": "Pre-trained language models (PLMs) have substantially advanced the state-of-the-art across a variety of natural language processing (NLP) tasks (Peters et al., 2018; Devlin et al., 2019; Yang et al., 2019; Liu et al., 2019; Keskar et al., 2019; Raffel et al., 2019). PLMs are often trained to predict words based on their context on massive text data, and the learned models can be fine-tuned to adapt to various downstream tasks. The closest line of research to ours are gpt-2 (Radford et al., 2019), CTRL (Keskar et al., 2019) and Gptnet (Zellers et al., 2019). GPT-2 first provides an intuitive Massage Transformer-based architecture for language models with large-scale plain text data for pre-training. After fine-tuning, GPT-2 achieves dramatic improvements on several generation tasks. One drawback of GPT-2 is the lack of high-level semantic controlling ability in language generation. To alleviate this issue, CTRL (Keskar et al., 2019) was introduced to train the model based on pre-defined codes such as text style, content description, and task-specific behavior, meanwhile Grover (Zellers et al., 2019) was proposed to generate new articles conditioned on authors, date etc. Although conceptually similar to our SG-GPT, CTRL and Grover cannot be readily applied to NLG in task-oriented dialog systems, as the conditioning codes are quite different. Another controllable generation work for GPT-2 is PPLM (Dathatry et al., 2019), which provides a decoding scheme to guide the generation process using key-words or classifiers, without retraining the model. In this paper, we focus on pre-training an NLG model conditioned on finer-grained semantic dialog acts, which are more desirable for dialog systems.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "Pre-trained language models (PLMs) have significantly advanced NLP tasks, enabling fine-tuning for various downstream tasks. Key concepts include GPT-2, CTRL, and PPLM, which address limitations in language generation, such as high-level semantic controlling ability and task-oriented dialog systems. This paper focuses on pre-training an NLG model conditioned on finer-grained semantic dialog acts for dialog systems.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "07fe8aa8-bdec-46f4-977e-56e7c129e40d",
+              "type": "heading",
+              "text": "Dialog.",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 6,
+              "summary": "Recent advancements in deep learning have led to the development of task-oriented dialog systems, such as Rasa and Microsoft Bot Framework, which leverage neural sequence potential models to improve Natural Language Generation (NLG) capabilities. However, these models require large amounts of annotated data to achieve satisfactory performance. Researchers have compared the performance of various models, including SL-LSTM, GPT-2, and SC-GPT, across different domains, and proposed new datasets and models, such as FewSHOTWOZ and SC-GPT, to improve model efficiency and adaptability in conversational dialogue systems. These advancements aim to facilitate the creation and deployment of conversational interfaces for various applications, with a focus on natural language processing and conversational design.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "61d2f361-2c71-4c62-97c2-d944425c8b8e",
+                  "type": "paragraph",
+                  "text": "Various dialog systems have been developed (Gao et al., 2019), including task-oriented dialog systems such as Rasa5, Microsoft Bot Framework6, and Conversational Learner7, and dialog state such as XDialogue (Zhao et al., 2019), DialGPT (Zhang et al., 2019), Meena (Adiwarna et al., 2020). In this paper, we focus on task-oriented systems, particularly the NLG module. With the boom of deep learning, neural sequence potential models have shown superb capability and flexibility in NLG. Extensive efforts have been made, including new architecture choices such as RNNs (Wen et al., 2015a), attention RNNs (Dušek and Jurčíková, 2016), SC-LSTM (Wen et al., 2015) and its variants (Tran et al., 2017; Tran and Nguyen, 2017), as well as learning objectives (Zhu et al., 2009). However, they require large amounts of annotated data to reach satisfactory performance. A more realistic scenario is to require much less",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "Task-oriented dialog systems, such as Rasa and Microsoft Bot Framework, have been developed with a focus on the Natural Language Generation (NLG) module. Recent advancements in deep learning have led to the use of neural sequence potential models, including RNNs and attention RNNs, to improve NLG capabilities. However, these models require large amounts of annotated data to achieve satisfactory performance.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d9b6f047-1a51-4acb-93ba-c875b18f4947",
+                  "type": "paragraph",
+                  "text": "5https://rasa.com/\n6https://dev.botframework.com/\n7https://www.microsoft.com/en-us/research/project/conversational-learner/",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "Conversational AI platforms and tools are discussed, including Rasa for building conversational interfaces and Bot Framework for developing chatbots. Key concepts involve natural language processing (NLP) and conversational design. The purpose is to facilitate the creation and deployment of conversational interfaces for various applications.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "33e6e1fe-a384-412b-bb04-47f0a4648385",
+                  "type": "table",
+                  "text": "Table 3: Performance of different models on FEWSHOTWOZ. The table compares SL-LSTM, GPT-2, and SC-GPT across several domains including Restaurant, Laptop, Hotel, TV, Attraction, Train, and Taxi, using BLEU scores.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The performance of SL-LSTM, GPT-2, and SC-GPT models is compared across various domains, including Restaurant, Laptop, and Hotel, using BLEU scores. Key concepts include model performance, natural language processing, and domain adaptation. The comparison aims to evaluate the effectiveness of different models in conversational dialogue systems.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "499da280-6e15-4003-ba2c-03f9e9dc5d92",
+                  "type": "table",
+                  "text": "Table 4: Human evaluation on FewSHOTWOZ. The table shows informativeness and naturalness scores for SL-LSTM, GPT-2, SC-GPT, and Human benchmarks.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Human evaluation of FewSHOTWOZ conversational models compares SL-LSTM, GPT-2, SC-GPT, and Human benchmarks on informativeness and naturalness scores.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "983d88d3-c8ed-4bbd-9c05-77c9b25e5f71",
+                  "type": "paragraph",
+                  "text": "p < 0.005, comparison with SC-LSTM\np < 0.05, comparison with GPT-2",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Significant improvements in language modeling are demonstrated through comparisons with SC-LSTM and GPT-2 models, with p-values of 0.005 and 0.05 respectively, indicating statistical significance.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "3e5af5dc-af24-4604-b879-f39a93590b0b",
+                  "type": "paragraph",
+                  "text": "and improve the sample efficiency of models. This is especially important when deploying the models to new domains, where dialog acts need to be learned from scratch. Our paper aims to formally set up such a research scenario by proposing a new dataset FewSHOTWOZ, and a new model SC-GPT.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Improving model efficiency and adaptability, particularly in new domains, is crucial for dialog act learning. A new dataset FewSHOTWOZ and model SC-GPT are proposed to facilitate this research.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "88461446-23f2-47f3-8914-9e0c7ebd9cc3",
+          "type": "heading",
+          "text": "6 Experiments",
+          "level": 2,
+          "page_start": 6,
+          "page_end": 9,
+          "summary": "This section evaluates SC-GPT's effectiveness in dialog response generation and controllability on FewSHOTWOZ and MultiWOZ datasets, assessing its generalization and controllability in few-shot learning settings. SC-GPT outperforms baseline methods, including GPT-2, HDSA, and SC-LSTM, in achieving high entity coverage accuracy and BLEU scores, particularly in multi-domain dialogue systems. The model's performance is evaluated using metrics like Entity F1 and BLEU score, and its ability to utilize dialog act structures enables transfer learning in multi-domain settings, highlighting its potential applications in conversational AI tasks.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "e08b7da0-f85c-42d4-a1fa-715549a27ce9",
+              "type": "paragraph",
+              "text": "In this section, we evaluate the proposed SC-GPT on the FewSHOTWOZ and MultiWOZ datasets to answer two research questions: (i) Is SC-GPT an effective model for strong generalization and controllability in dialog response generation? (ii) Does FewSHOTWOZ meet the goal of effectively evaluating the generalization of NLG models in the few-shot learning setting?",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "This section evaluates SC-GPT's effectiveness in dialog response generation and controllability on FewSHOTWOZ and MultiWOZ datasets, assessing its generalization and controllability. Key concepts include FewSHOTWOZ, MultiWOZ, SC-GPT, and few-shot learning in natural language generation (NLG). The purpose is to answer research questions on SC-GPT's performance and FewSHOTWOZ's evaluation of NLG model generalization.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "cd51cc79-3cfb-4af0-ae09-5c931d2f18ba",
+              "type": "heading",
+              "text": "6.1 Experimental Setup",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 7,
+              "summary": "The model utilizes Huggingface's PyTorch Transformer and GPT-2 architecture, trained with Adam optimizer and fine-tuned on FewSHOTWOZ models, and evaluated using metrics such as BLEU scores and slot error rate. Human evaluation was conducted on Amazon Mechanical Turk, assessing the informativeness and naturalness of generated responses. The section also compares baseline methods, including SC-LSTM, GPT-2, and HDSA, on the MultiWOZ dataset, focusing on dialog act vectors and fine-tuning on domain-specific labels.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "4cb4bd82-df85-4cfd-ae71-f59d8e2aeb3f",
+                  "type": "heading",
+                  "text": "Implementation details.",
+                  "level": 4,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The model leverages Huggingface's PyTorch Transformer and GPT-2 Medium architecture, utilizing byte pair encodings for tokenization. It is trained with the Adam optimizer and a linear rate scheduler, and pre-trained on a mini-batch of 8 using 8 Nvidia V100 machines, before being fine-tuned on FewSHOTWOZ models with limited examples per domain.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "fa53d785-bd82-4576-9074-ff5f3cf7a154",
+                      "type": "paragraph",
+                      "text": "The model was built using Huggingface PyTorch Transformer (Wolf et al., 2019). We use GPT-2 Medium with 345M parameters as the initial checkpoint, and byte pair encodings (Sennrich et al., 2015) for the tokenization. Linear rate scheduler with start rate as 5e-5 was used for both pre-training and fine-tuning. Adam (Kingma and Ba, 2014) with weight decay was used to optimize the parameters. For pre-training, the model was trained with a mini-batch of 8 on an 8 Nvidia V100 machine until observing no significant progress on validation loss or up to 20 epochs, whichever is earlier. For fine-tuning on FewSHOTWOZ models, were trained on each domain separately with few examples.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "The model utilizes Huggingface PyTorch Transformer, GPT-2 Medium, and byte pair encodings for tokenization. It employs Adam optimizer with weight decay and a linear rate scheduler for pre-training and fine-tuning. The model is pre-trained with a mini-batch of 8 on an 8 Nvidia V100 machine and fine-tuned on FewSHOTWOZ models with few examples per domain.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "10d2c72f-f6e9-4c8a-8952-370c27b6aa3f",
+                  "type": "heading",
+                  "text": "Automatic metrics.",
+                  "level": 4,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The evaluation of generated utterances is assessed using metrics such as BLEU scores and slot error rate (ERR), which measures the accuracy of slot token matching, a key concept in dialog act analysis.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "58c556ac-c4a2-4a07-bca9-9cb18c52f27c",
+                      "type": "paragraph",
+                      "text": "Following Wen et al. (2015b), BLEU scores and the slot error rate (ERR) are reported. BLEU score evaluates how natural the generated utterance is compared with human responses. ERR measures the exact matching of the slot tokens in the candidate utterance (ERR = (p + q)/M, where M is the total number of slots in the dialog act, and p, q is the number of missing and redundant slots in the given realisation. For each dialog act, we generate five utterances and select the one with the lowest ERR as the final output.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "The text discusses evaluating generated utterances using BLEU scores and slot error rate (ERR), with ERR measuring slot token matching accuracy. Key concepts include dialog act, slot tokens, and ERR calculation. The purpose is to assess the quality of generated utterances.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "31418be0-cf2c-47c2-a9c2-9d5fc086a72b",
+                  "type": "heading",
+                  "text": "Human evaluation.",
+                  "level": 4,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "Human evaluation was conducted using Amazon Mechanical Turk, involving 5800 judges who rated generated responses from two systems on informativeness and naturalness, assessing the completeness of information and human-like quality.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "d8bc7c41-c11a-4a47-92b5-c53cd86b09c6",
+                      "type": "paragraph",
+                      "text": "We conducted the human evaluation using Amazon Mechanical Turk to assess subjective quality. We recruit master level workers (who have good prior approval rates) to perform a human comparison between generated responses from two systems (which are randomly sampled from comparison systems). The workers are required to judge each utterance from 1 (bad) to 3 (good) in terms of informativeness and naturalness. Informativeness indicates the extent to which generated utterance contains all the information mentioned specified in the dialog act. Naturalness denotes whether the utterance is as natural as a human does. To reduce judgment bias, we distribute each question to three different workers. Finally, we collected in total of 5800 judges.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "Human evaluation was conducted using Amazon Mechanical Turk to assess subjective quality, comparing generated responses from two systems in terms of informativeness and naturalness, with workers rating utterances from 1 (bad) to 3 (good). Informativeness measures the completeness of information and naturalness assesses the human-like quality of the response. A total of 5800 judges participated in the evaluation.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0b7c9a95-7ff3-4182-8015-603c1d87a214",
+                  "type": "heading",
+                  "text": "Baselines.",
+                  "level": 4,
+                  "page_start": 6,
+                  "page_end": 7,
+                  "summary": "This section discusses baseline methods for evaluating conversational AI models, including SC-LSTM, GPT-2, and HDSA, which are compared for utterance generation using metrics such as BLEU score and human evaluation on the MultiWOZ dataset, focusing on key concepts like dialog act vectors, reading gates, and fine-tuning on domain-specific labels. The evaluation highlights the performance of these models, particularly SC-GPT achieving the highest BLEU score, and also includes human evaluation of their informativeness and naturalness scores.",
+                  "embedding": null,
+                  "children": [
+                    {
+                      "id": "d209b833-64f2-4ec0-bb7a-e03f5c45121e",
+                      "type": "paragraph",
+                      "text": "We compare with three baseline methods. (i) SC-LSTM (Wen et al., 2015b) is a canonical model and a strong baseline that uses an additional dialog act vector and a reading gate to guide the utterance generation. (ii) GPT-2 (Radford et al.) is used to directly fine-tune on the domain-specific labels, without pre-training on the large-scale corpus of (dialog act, response) pairs. (iii) HDSA (Chen et al., 2019) is a state-of-the-art",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "The text discusses three baseline methods for comparison: SC-LSTM, GPT-2, and HDSA. Key concepts include dialog act vectors, reading gates, and fine-tuning on domain-specific labels. The purpose is to evaluate and compare these models for utterance generation.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "821d15b9-a3f2-403f-ab85-21c5941c390c",
+                      "type": "paragraph",
+                      "text": "We also experimented using GPT2 with 117M parameters but observed significant poor performance.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "The text discusses experiments with GPT2, a large language model, specifically with 117M parameters, and notes poor performance.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "0ee008bf-8b61-49d1-bd58-5c0f92f10900",
+                      "type": "table",
+                      "text": "Table 5: Performance on MultiWOZ. The table compares the BLEU scores of different models including SC-LSTM, HDSA, GPT-2, and SC-GPT, with SC-GPT achieving the highest BLEU score of 30.76.",
+                      "level": null,
+                      "page_start": 7,
+                      "page_end": 7,
+                      "summary": "The MultiWOZ dataset is evaluated for conversational AI models, with a focus on SC-GPT achieving the highest BLEU score. Key concepts include conversational AI, MultiWOZ dataset, and BLEU score.",
+                      "embedding": null,
+                      "children": []
+                    },
+                    {
+                      "id": "6460012f-5aca-4ac1-aacf-8e7de3288180",
+                      "type": "table",
+                      "text": "Table 7: Human evaluation on MultiWOZ. Statistical significance was computed with a two-tailed t-test between SC-GPT and HDSA. The table lists informativeness and naturalness scores for SC-LSTM, HDSA, SC-GPT, and Human baseline.",
+                      "level": null,
+                      "page_start": 7,
+                      "page_end": 7,
+                      "summary": "Human evaluation of conversational AI models on MultiWOZ dataset, comparing informativeness and naturalness scores of SC-LSTM, HDSA, SC-GPT, and Human baseline.",
+                      "embedding": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fc25df04-98de-4f0e-8ec0-39a7b08de23a",
+              "type": "heading",
+              "text": "6.3 MultiWOZ",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The MultiWOZ results demonstrate the effectiveness of SC-GPT in achieving high entity coverage accuracy and BLEU scores, outperforming other models such as GPT-2, HDSA, and SC-LSTM across various training data sizes. The model's performance is evaluated using metrics like Entity F1 and BLEU score, and its ability to utilize dialog act structures enables transfer learning in multi-domain settings. This suggests that SC-GPT is a robust model for conversational AI tasks, particularly in multi-domain dialogue systems.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "0811cbbf-07d1-42d8-90ab-ffc40d8dc450",
+                  "type": "paragraph",
+                  "text": "The results on MultiWOZ are shown in Table 5. Following Chen et al. (2019), Entity F1 (Wen et al., 2016b) is used to evaluate the entity coverage accuracy (including all slot values, days, numbers, and reference, etc.). Again, SC-GPT achieves the best performance on BLEU score. Note that GPT-2 performs similarly with SC-GPT on the full MultiWOZ dataset, because this dataset with MultiWOZ contains 57k utterances, which is large enough for GPT-2 to achieve good performance. The results also confirm that with enough annotated data, the conditional language model formulations perform significantly better than HDSA, a strong competitor that leverages dialogue trees for structure-free emergence to induce dialogue acts.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The MultiWOZ results show SC-GPT achieving best performance in entity coverage accuracy and BLEU score. Key concepts include Entity F1, dialogue trees, and conditional language models. The results demonstrate the effectiveness of these models with sufficient annotated data.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "d777064d-eeca-41d1-9d0c-e1484e168001",
+                  "type": "paragraph",
+                  "text": "To study how SC-GPT performs with different training data sizes, we conduct experiments with varying percentages of training data on MultiWOZ, ranging from 0.1% (50 examples) to 50%. As shown in Table 6, the observations are consistent with FewSHOTWOZ, SC-GPT performs consistently better than GPT-2, HDSA, and SC-LSTM for a wide range of dataset sizes, and the improvement is more substantial when the fewer annotated dialog of in-domain labels are used for fine-tuning.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Experiments with SC-GPT on MultiWOZ assess performance with varying training data sizes, from 0.1% to 50%. Results show SC-GPT outperforms GPT-2, HDSA, and SC-LSTM across dataset sizes, with greater improvement using fewer in-domain labels.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "709cf9fa-9df8-4bf7-b7ce-797d780feb22",
+                  "type": "table",
+                  "text": "Table 6: BLEU score of different models on MultiWOZ using training data of different sizes. The table shows BLEU scores for SC-LSTM, HDSA, GPT-2, and SC-GPT across data sizes of 0.1%, 0.5%, 1%, 5%, 10%, 20%, and 50%.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The text discusses BLEU scores of various models on MultiWOZ, comparing their performance with different training data sizes. Key concepts include BLEU score, MultiWOZ, and various models such as SC-LSTM, HDSA, GPT-2, and SC-GPT. The purpose is to evaluate the impact of training data size on model performance.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "73887486-a63a-4bd6-9808-0d79a579d938",
+                  "type": "paragraph",
+                  "text": "model on MultiWOZ. It leverages dialog act structures to enable transfer in the multi-domain setting, showing superior performance than SC-LSTM.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The MultiWOZ model utilizes dialog act structures to achieve transfer learning in multi-domain settings, outperforming SC-LSTM in performance.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "e942c2d1-f08a-44ef-bde7-d74fb2239813",
+              "type": "heading",
+              "text": "6.2 FEWSHOTWOZ",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 8,
+              "summary": "This section evaluates the performance of conversational AI models, specifically SC-GPT, GPT-2, and SC-LSTM, in few-shot learning settings using the FEWSHOTWOZ and MultiWOZ datasets. The results show SC-GPT outperforming its competitors in terms of BLEU, ERR, and human assessment, highlighting its effectiveness in generating accurate and coherent responses. The evaluation focuses on model performance, domain adaptation, and natural language processing, with a particular emphasis on the restaurant domain and NLG model development for pattern researchers.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "a336cd3a-0d45-4d24-838d-f9ba297d3db9",
+                  "type": "paragraph",
+                  "text": "Table 3 reports the automatic evaluation performance of different models on FewSHOTWOZ. The learning the genration effectively on this few-shot learning setting. The generated utterances are poor in quality and suffer from inaccurate slot rendering. In addition, GPT-2 performs consistently better than SC-LSTM in all the domains. It reveals the feasibility of using a pretrained language model for NLG, though only limited annotations are available for fine-tuning. Importantly, SC-GPT performs significantly better than GPT-2 and SC-LSTM in terms of both BLEU and ERR. In all the domains, SC-GPT reduces the ERR to a significantly lower level, revealing its strong controllability power. This verifies the importance of pre-training on large annotated dialogue data, as SC-GPT learns how to generate utterances specified by the dialog acts accurately.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The evaluation performance of models on FewSHOTWOZ is reported, highlighting the effectiveness of learning generation in few-shot learning settings. Key concepts include NLG, few-shot learning, and controllability power, with SC-GPT outperforming GPT-2 and SC-LSTM in terms of BLEU and ERR.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "7ad895c8-10da-4e91-9b95-fb6f2ff87b3a",
+                  "type": "paragraph",
+                  "text": "Table 4 shows the human assessment on FEWSHOTWOZ. The results exhibit the same trend with automatic evaluation. SC-GPT outperforms GPT-2 and SC-LSTM significantly in both metrics, i.e., SC-GPT can better control the generation to convey information in the dialog act while maintaining good fluency. Note that the gap between human and SC-GPT human assessment is still large, indicating that the proposed FEWSHOTWOZ exhibits an under-explored research area, and provides a large space to encourage future research for improvement.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The human assessment of FEWSHOTWOZ shows SC-GPT outperforms GPT-2 and SC-LSTM in conveying information and fluency. The results indicate a significant gap between human and SC-GPT assessment, highlighting an under-explored research area for future improvement.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "0ed0f317-0a65-42b5-9e84-7021bddd8f63",
+                  "type": "paragraph",
+                  "text": "Table 7 shows the human assessment results on MultiWOZ. The results are consistent with the automatic evaluation. It is interesting to see that (i) the gap between the new state-of-the-art method (i.e., SC-GPT) and human performance on FEWSHOTWOZ (as shown in Table 4) is much larger than that on MultiWOZ, (ii) the human rating on the naturalness of SC-GPT is even higher than the human on MultiWOZ, while there is a visible gap on FEWSHOTWOZ. These results demonstrate that FEWSHOTWOZ presents a challenging few-shot learning setting, SC-GPT serves as a simple and strong baseline in this setting, and the combined",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The MultiWOZ dataset is evaluated through human assessment and automatic evaluation, showing consistent results. Key findings include the challenging few-shot learning setting of FEWSHOTWOZ and the strong baseline performance of SC-GPT.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "87b500ab-161a-443a-a285-8fc435269c10",
+                  "type": "table",
+                  "text": "Table 8: Examples of generated utterances from different models, comparing the reference, SL-CSTM, GPT-2, and SC-GPT models across three different scenarios, highlighting differences in correctness and phrasing.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The comparison of language models, including SL-CSTM, GPT-2, and SC-GPT, discusses their generated utterances and correctness in various scenarios, highlighting differences in phrasing and performance. Key concepts include model evaluation, utterance generation, and natural language processing. The purpose is to assess the effectiveness of these models in producing accurate and coherent responses.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "5068f7eb-e2de-4866-90f1-93d9f27c7b3e",
+                  "type": "paragraph",
+                  "text": "Table 8: Examples of generated utterances from different models, along with its corresponding dialog acts (DAs) and reference. The first two examples are sampled from FEWSHOTWOZ and the last one is from MultiWOZ. Each generated utterance is followed by a brief description explaining the errors (starting with \"%\"). (Better viewed in color, wrong, redundant, missing information)",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "Generated utterances from various models are discussed, focusing on dialog acts and reference examples from FEWSHOTWOZ and MultiWOZ datasets. Key concepts include model performance, dialog act classification, and error analysis. The purpose of this content is to compare and evaluate the generated utterances from different conversational AI models.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "03947e4a-3821-4f44-9eea-8311b1f3e2e6",
+                  "type": "table",
+                  "text": "Table 9: Performance of different models (BLEU, SL-CSTM, GPT-2, SC-GPT) on seen and unseen datasets in a restaurant domain.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The text discusses model performance in a restaurant domain, focusing on BLEU, SL-CSTM, GPT-2, and SC-GPT models. Key concepts include model evaluation metrics and domain-specific language understanding. The purpose is to compare model performance on seen and unseen datasets.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "43f1e0ac-5267-47fe-bc74-e6c55df2cf38",
+                  "type": "paragraph",
+                  "text": "Table 9: Performance of different models on seen DAs and unseen DAs in a restaurant domain.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "Performance of models on domain adaptation in a restaurant domain is discussed, focusing on seen and unseen datasets. Key concepts include domain adaptation, model performance, and restaurant domain.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "a7e07016-f840-439a-acd7-09b57d153d00",
+                  "type": "paragraph",
+                  "text": "provides for pattern researchers to develop NLG models that are able to generalize to new domains and generate semantically conditioned but fluent responses.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "NLG model development for pattern researchers focuses on generalizing to new domains and generating semantically conditioned responses.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "584d6046-be84-4196-9c88-6a82f6f13478",
+              "type": "heading",
+              "text": "6.4 Analysis",
+              "level": 3,
+              "page_start": 8,
+              "page_end": 9,
+              "summary": "This section analyzes the capabilities and limitations of AI models, specifically SC-GPT, in generating controllable responses with minimal training data. It evaluates the model's performance in various domains, including the restaurant domain, and assesses its ability to adapt to new domains through fine-tuning. Key concepts include dialog acts, generalization, fluency, and domain adaptation, highlighting the model's potential applications and challenges in generating novel responses with limited training data.",
+              "embedding": null,
+              "children": [
+                {
+                  "id": "05eba826-88af-4eab-b467-7c0fa48e812e",
+                  "type": "paragraph",
+                  "text": "We perform detailed analysis to investigate SG-GPT's flexibility, controllability and generalizability. The test set is split into two subsets - seen and",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "SG-GPT's flexibility, controllability, and generalizability are investigated through detailed analysis. Key concepts include test set subsets (seen and unseen) and model performance evaluation. The purpose is to assess the model's capabilities and limitations.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "3e4bf5e0-e2f7-4c00-8cbe-69c8de19149e",
+                  "type": "paragraph",
+                  "text": "unseen. If a dialog act of an example appears in the training set, the example is marked as seen; otherwise, it is marked as unseen. Table 9 compares different models on the seen and unseen subsets in the restaurant domain. SC-GPT yields higher BLEU and lower ERR, and the improvement is more significant on the unseen set. For example, SC-GPT reduces ERR to 4.96, an order of magnitude lower than SC-LSTM and only 1/3 of GPT-2. This demonstrates that SC-GPT generalizes well to novel dialog acts, and is able to precisely ground in them to compose fluent responses. This is further evidenced by the quantitative results in Table 8, where we compare the generated utterance of examples from different models. While the baseline methods prone to over-generate or miss important slots, SC-GPT can successfully generate fluent natural language utterances that share precise semantic conditions with the ground-truth references.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "The text discusses the performance of SC-GPT in the restaurant domain, comparing it to SC-LSTM and GPT-2 on seen and unseen subsets. Key concepts include dialog acts, generalization, and fluency, with SC-GPT showing significant improvement in reducing ERR and generating precise responses.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "40688494-a3fa-4896-8700-fe0dd460c318",
+                  "type": "table",
+                  "text": "Table 10: Examples of generated utterances with novel dialog acts. The table compares responses from Original DA Reference, GPT-2, and SC-GPT across three different scenarios based on model prompts and generated responses.",
+                  "level": null,
+                  "page_start": 9,
+                  "page_end": 9,
+                  "summary": "The table compares responses from different models, specifically Original DA Reference, GPT-2, and SC-GPT, across various scenarios based on model prompts and generated responses. Key concepts include dialog acts, model performance, and generated utterances. The purpose is to evaluate and compare the effectiveness of different models in generating novel dialog acts.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "013afcfa-e6cd-4b4a-9538-c214666cc1d9",
+                  "type": "paragraph",
+                  "text": "We further simulate the processing line by deploying SC-GPT for a new domain, using the examples provided in the RASA dialog toolkit 10. We first fine-tune SC-GPT for using a few training examples (only 16 instances in this new domain), and then generate utterances based on novel dialog acts that are unseen in training data, shown in Table 10. In practice, it is desirable for an NLG system to deal with an extending domain whose dialog acts change dynamically. We simulate the setting by editing the original input dialog acts, such as inserting or deleting a slot, or substituting a slot value.",
+                  "level": null,
+                  "page_start": 9,
+                  "page_end": 9,
+                  "summary": "Fine-tuning SC-GPT for a new domain using RASA dialog toolkit examples, SC-GPT generates novel dialog acts and utterances based on unseen training data. Key concepts include domain adaptation, fine-tuning, and NLG system flexibility. The purpose is to simulate dynamic domain changes and evaluate SC-GPT's ability to adapt to evolving dialog acts.",
+                  "embedding": null,
+                  "children": []
+                },
+                {
+                  "id": "ee28f695-e606-4f60-a156-5ae2934df7ec",
+                  "type": "paragraph",
+                  "text": "acts with very limited training data, and produce controllable responses.",
+                  "level": null,
+                  "page_start": 9,
+                  "page_end": 9,
+                  "summary": "This content discusses AI models that can act with minimal training data and generate controllable responses, focusing on the capabilities and limitations of such models. Key concepts include controllable responses, limited training data, and AI model capabilities. The purpose is to explore the potential applications and challenges of using AI models with restricted training data.",
+                  "embedding": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "72984ce5-b3fb-4691-8414-722b642da4cf",
+          "type": "heading",
+          "text": "7 Conclusion and Future Work",
+          "level": 2,
+          "page_start": 9,
+          "page_end": 10,
+          "summary": "This section introduces a new benchmark FewSHOTWoZ for simulating few-shot learning scenarios and proposes a model SC-GPT for task-oriented dialog systems, enabling strong semantic control and generalization. The contributions aim to improve the NLG module's pragmatic capabilities and are demonstrated through a conversational AI model for a restaurant booking system, utilizing natural language processing (NLP) and dialogue management. The dialog system pipeline involves four modules that process information in order, enabling segment-level pre-training of an autoregressive model for end-to-end training.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "f92d2e03-56a6-4c39-9911-3fc3bcedb1c1",
+              "type": "paragraph",
+              "text": "In this paper, we have made two major contributions towards developing a more pragmatic NLG module for task-oriented dialog systems: (i) A new benchmark FewSHOTWoZ is introduced to simulate the use-flat the few-shot learning scenarios with scarce labeled data in real-world applications. (ii) A new model SC-GPT is proposed to endow the NLG module with strong semantically controlling and generalization ability. Empirical results on both FewSHOTWoZ and MultiWOZ show that SC-GPT achieves the best overall performance in both automatic and human evaluations.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper introduces a new benchmark FewSHOTWoZ for simulating few-shot learning scenarios and proposes a new model SC-GPT for task-oriented dialog systems, enabling strong semantic control and generalization. SC-GPT achieves the best performance in automatic and human evaluations on FewSHOTWoZ and MultiWOZ. The contributions aim to improve the NLG module's pragmatic capabilities.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "96c6c7da-08c6-4c89-988b-05589f8fa0d0",
+              "type": "paragraph",
+              "text": "Here, we briefly discuss interesting directions for future work. The first is to design mechanisms to generate more interpersonal responses which are proven to help improve user experiences (Li et al., 2016; Zhou et al.). The other is to generalize the generating pre-training idea to all four modules in",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Future work directions include designing mechanisms for generating interpersonal responses to improve user experiences and generalizing pre-training to all four modules.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "5f730c96-ba9d-430e-9329-4f60962d9b68",
+              "type": "paragraph",
+              "text": "10https://github.com/RasaHQ/rasa/tree/master/examples/restaurantbot",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The Rasa restaurantbot example demonstrates a conversational AI model for a restaurant booking system, utilizing natural language processing (NLP) and dialogue management. Key concepts include intent recognition, entity extraction, and response generation. The purpose of this content is to showcase a real-world application of the Rasa framework.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "e0adab93-70e2-489e-b5d4-f53fe291de4d",
+              "type": "paragraph",
+              "text": "the dialog system pipeline for end-to-end training. Since these four modules process information, in order, one may organize their input/output as segments, and pre-train a segment-level autoregressive model.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The dialog system pipeline involves four modules that process information in order, enabling segment-level pre-training of an autoregressive model for end-to-end training. Key concepts include modular processing and autoregressive modeling.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "d305387a-528b-4a48-a083-5a1f437ab597",
+          "type": "heading",
+          "text": "References",
+          "level": 2,
+          "page_start": 10,
+          "page_end": 12,
+          "summary": "Researchers have proposed various conversational AI approaches, including human-like chatbots, task-oriented dialogue systems, and controllable text generation models, focusing on dialogue generation, context understanding, and natural language processing. Key concepts include neural conversation models, transformer models, and deep learning techniques, which aim to improve language understanding and generation capabilities in dialogue systems. Recent advancements include the Transformer model and stochastic language generation using recurrent neural networks, with applications in areas such as dialogue modeling, text generation, and user interaction. The goal is to develop more personalized, intuitive, and coherent conversational systems through effective response generation, emotional understanding, and multi-task learning.",
+          "embedding": null,
+          "children": [
+            {
+              "id": "8b2b446a-97fa-413f-a08a-0b1e3bba59e7",
+              "type": "paragraph",
+              "text": "Daniel Adiwardana, Minh-Thang Luong, David R So, Jamie Hall, Noah Fiedel, Roman Thoppi- Ian, Zi Yang, Apoorv Kulshreshtha, Gaurav Nemade, Yifeng Lu, et al. 2020. Towards a human-like open-domain chatbot. arXiv preprint arXiv:2001.00977.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "Researchers propose a human-like open-domain chatbot, focusing on conversational flow and coherence, utilizing a combination of natural language processing and machine learning techniques. Key concepts include dialogue generation, context understanding, and response evaluation. The purpose is to develop a chatbot that engages in natural-sounding conversations.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c69a5ddb-2ee0-4d7d-9f08-026dc12e82fa",
+              "type": "paragraph",
+              "text": "Pawel Budzianowski, Tsung-Hsen Wen, Bo- Hsiang Tseng, Ingo Caseafrican, Stefan Ultes, Osman Ramadan, and Milica Gašic. 2018. Multiwiz - a large-scale multi-domain wizard-of- oz dataset for task-oriented dialogue modelling. arXiv preprint arXiv:1810.00278.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The paper introduces MultiWiz, a large-scale multi-domain Wizard-of-Oz dataset for task-oriented dialogue modeling. It focuses on key concepts such as task-oriented dialogue, Wizard-of-Oz datasets, and multi-domain modeling. The purpose is to provide a benchmark for evaluating dialogue systems in various domains.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "ca5f346a-5527-4e44-95f7-4d2c6f14a47b",
+              "type": "paragraph",
+              "text": "Wenhu Chen, Jianshu Chen, Pengda Qin, Xifeng Yan, and William Yang own. 2019. Semantically conditionally dialogue response generation via hierarchically disentangled self-attention. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 3696–3709, Florence, Italy, Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This paper discusses semantically conditional dialogue response generation using hierarchically disentangled self-attention. Key concepts include dialogue response generation, self-attention, and hierarchical disentanglement. The purpose is to improve conditional dialogue response generation models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a9c09f65-522c-4bb5-9b6b-dddf8dab288d",
+              "type": "paragraph",
+              "text": "Adam Cheyer and Didier Guzzoni. 2014. Method and apparatus for building an intelligent user- automated assistant. US Patent 8,677,337.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This patent discusses a method for building an intelligent user-automated assistant, focusing on key concepts such as natural language processing, machine learning, and user interaction. The assistant's functionality is based on integrating various technologies, including speech recognition, intent identification, and knowledge retrieval. The purpose is to create a more personalized and intuitive user experience.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "a2679a6c-3de0-4434-8a98-502ebd3f064a",
+              "type": "paragraph",
+              "text": "Suman Dathathri, Andrea Madotto, Janice Han, Jane Hung, Eric Frank, Piero Molino, Jason Yosinski, and Rosanne Liu. 2019. Plug and play language models: a simple approach to controlled text generation. arXiv preprint arXiv:1912.02164.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This paper discusses controlled text generation using plug and play language models, a simple approach to generating text with specific attributes. Key concepts include controlled text generation, language models, and plug and play architecture. The purpose is to provide a straightforward method for generating text with desired characteristics.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "539f8d9d-f58d-4094-ab94-818b48b66dd6",
+              "type": "paragraph",
+              "text": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2019. BERT: Pre-training of deep bidirectional transformers for language understanding. NAACL.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This text discusses the BERT model, a pre-training method for deep bidirectional transformers in language understanding, presented by Jacob Devlin et al. at the 2019 NAACL conference. Key concepts include pre-training, deep bidirectional transformers, and language understanding. The purpose is to introduce the BERT model for natural language processing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "4417f7f9-6533-443e-9d22-9dfb00a70aea",
+              "type": "paragraph",
+              "text": "Ondđej Dušek and Filip Jurčečeđ. 2016. Sequence- to-sequence generation for spoken dialogue via deep syntax trees and strings. In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), pages 45–51, Berlin, Germany. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This paper discusses sequence-to-sequence generation for spoken dialogue using deep syntax trees and strings. It focuses on computational linguistics and dialogue systems, employing deep learning techniques. The research aims to improve spoken dialogue systems.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7e3e6acd-9c1f-4a26-96bb-d35f1fec4a21",
+              "type": "paragraph",
+              "text": "Jianfeng Gao, Michel Galley, and Lihong Li. 2019. Neural approaches to conversational ai. Foundations and Trends® in Information Retrieval, 13(2-3):127–298.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This article discusses neural approaches to conversational AI, focusing on key concepts and terms such as neural networks, conversational models, and dialogue systems. It explores the foundations and trends in conversational AI, including natural language processing and machine learning techniques. The purpose is to provide an in-depth review of the field.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b410ae52-59d8-4339-960a-c1f03e03fa30",
+              "type": "paragraph",
+              "text": "Nitish Shirish Keskar, Bryan McCann, Lav R Varshney, Caiming Xiong, and Richard Socher. 2019. Ctrl: A conditional transformer lan- guage model for controllable generation. arXiv preprint arXiv:1909.05858.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "Researchers propose Ctrl, a conditional transformer language model for controllable text generation, enabling control over specific aspects of generated text. Key concepts include conditional generation and transformer models. The purpose is to develop a controllable language model.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "dd3d5148-39f6-4b31-8469-4093af1e7c37",
+              "type": "paragraph",
+              "text": "Diederik P Kingma and Jimmy Ba. 2014. Adam: A method for stochastic optimization. arXiv preprint arXiv:1412.6980.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The paper discusses stochastic optimization methods, specifically introducing Adam, a technique for adaptive learning rate optimization. Key concepts include adaptive learning rates, gradient descent, and stochastic optimization. The purpose is to improve the convergence speed and stability of stochastic gradient descent algorithms.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "57fc1739-97cd-46ee-987e-84524dc5193b",
+              "type": "paragraph",
+              "text": "Irene Langilde and Kevin Knight. 1998. Generation that exploits corpus-based statistical knowledge. In Proceedings of the 36th Annual Meeting of the Association for Computational Linguistics and 17th International Conference on Computational Linguistics-Volume 1, pages 704– 710.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This paper discusses corpus-based statistical knowledge for natural language generation. Key concepts include statistical knowledge exploitation and corpus-based approaches. The purpose is to improve language generation capabilities.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "615ab2f1-04ad-4330-90b8-a23c91b59ac1",
+              "type": "paragraph",
+              "text": "Jiwei Li, Michel Galley, Chris Brockett, Jian feng Gao, and Bill Dolan. 2016. A diversity- promoting objective function for neural conver- sation models. In Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, pages 110–119.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This paper introduces a diversity-promoting objective function for neural conversation models, focusing on improving response variety in dialogue systems. Key concepts include neural conversation models, diversity-promoting objective function, and dialogue systems. The purpose is to enhance response diversity in neural conversation models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "dfbba92f-c27b-4677-8cc4-bd1b05a9af6b",
+              "type": "paragraph",
+              "text": "Yinhan Liu, Mylle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Luzdeya, Kett Lemmeleyter, and Veselin Soy- anov. 2019. Roberta: A robustly optimized BERT pretraining approach. arXiv preprint arXiv:1907.11692.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This text discusses the Roberta model, a robustly optimized BERT pretraining approach, and its development by a team of researchers. Key concepts include BERT pretraining, model optimization, and natural language processing. The purpose is to present a new approach to BERT pretraining.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c8494e72-ec84-4697-b095-5963c0149c2a",
+              "type": "paragraph",
+              "text": "François Mareesse, Milica Gašic, Filip Jurčečeđ, Simon Keizer, Blaise Thomson, Kai You, and Steve Young. 2010. Phrase-based statistical language generation using graphical models and active learning. In Proceedings of the 48th Annual Meeting of the Association for Computational Linguistics, pages 1552–1561.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "This paper discusses phrase-based statistical language generation using graphical models and active learning, focusing on key concepts and techniques in natural language processing. The main topics include language generation, graphical models, and active learning, with a purpose of improving language generation models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "73b955d1-f089-487b-aa30-a07da34369db",
+              "type": "paragraph",
+              "text": "Jaketarina Novikova, Ondđej Dušek, and Verena Rieser. 2017. The e2e dataset: New chal- lenges for end-to-end generation. arXiv preprint arXiv:1706.09254.",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The e2e dataset presents new challenges for end-to-end generation, focusing on conversational dialogue systems and natural language processing. Key concepts include end-to-end generation, conversational dialogue systems, and natural language processing. The purpose is to evaluate and improve the performance of end-to-end generation models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "f9e044a0-aa40-4136-869c-585f3dcef2a1",
+              "type": "paragraph",
+              "text": "Matthew E Peters, Mark Neumann, Mohit Iyyer, Matt Gardner, Christopher Clark, Kenton Lee,",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "Researchers Matthew Peters, Mark Neumann, Mohit Iyyer, Matt Gardner, Christopher Clark, and Kenton Lee discuss advancements in natural language processing. Key concepts include transformer models and language generation. The purpose is to explore and improve language understanding and generation capabilities.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "b58ac9b8-a73b-430a-a4cf-b6514e395d9f",
+              "type": "paragraph",
+              "text": "and Luke Zettlemoyer. 2018. Deep contextualized word representations. arXiv preprint arXiv:1802.05365.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper introduces deep contextualized word representations, a key concept in natural language processing, developed by researchers including Luke Zettlemoyer in 2018. The method utilizes contextualized word embeddings to improve language understanding and model performance. The purpose is to enhance representation learning for NLP tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "701ec0c0-150f-490d-9bd1-69a86aae4abc",
+              "type": "paragraph",
+              "text": "Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever. Language models are unsupervised multitask learners.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "Language models are unsupervised multitask learners, enabling them to perform various tasks without explicit supervision. Key concepts include multitask learning and unsupervised learning in the context of language models.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "c337494d-e6e5-47ec-b84d-0921cd7d3385",
+              "type": "paragraph",
+              "text": "Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J. Liu. 2019. Exploring the limits of transfer learning with a unified text-to-text transformer. arXiv preprint arXiv:1910.10683.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper explores the limits of transfer learning using a unified text-to-text transformer, discussing key concepts and terms such as transfer learning, text-to-text transformer, and unified transformer architecture. The main topic is the application and evaluation of transfer learning in a text-to-text transformer model.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d5d20979-e2cd-4fb8-8cf0-5b2f7539a333",
+              "type": "paragraph",
+              "text": "Rico Sennrich, Barry Haddow, and Alexandra Birch. 2015. Neural machine translation of rare words with subword units. arXiv preprint arXiv:1508.07909.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses neural machine translation, focusing on handling rare words using subword units, a technique to improve translation quality. Key concepts include neural machine translation, subword units, and rare word handling. The purpose is to enhance translation accuracy.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "6514227d-d226-4fdf-bde8-cc50a3895b0c",
+              "type": "paragraph",
+              "text": "Van-Khanh Tran and Le-Min Nguyen. 2017. Natural language generation for spoken dialogue system using RNN encoder-decoder networks. In Proceedings of the 21st Conference on Computational Natural Language Learning (CoNLL 2017), pages 442-451, Vancouver, Canada. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses natural language generation for spoken dialogue systems using RNN encoder-decoder networks, a key concept in computational natural language learning. The main topic is the application of recurrent neural networks in spoken dialogue systems, focusing on encoder-decoder networks. The purpose is to improve dialogue systems through natural language generation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "09fb92b0-ee98-4251-9e83-6dde106e5efe",
+              "type": "paragraph",
+              "text": "Van-Khanh Tran, Le-Min Nguyen, and Sotohiko Tojo. 2017. Neural-based natural language generation in dialogue using RNN encoder-decoder networks with semantic aggregation. In Proceedings of the 18th Annual SIGdial Meeting on Discourse and Dialogue, pages 231-240, Saarbrücken, Germany. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses neural-based natural language generation in dialogue using RNN encoder-decoder networks with semantic aggregation, a technique for improving dialogue systems. Key concepts include RNN encoder-decoder networks and semantic aggregation, which enhance language generation in dialogue systems. The purpose is to improve the performance of dialogue systems.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "84af2d5d-c747-4c3a-9677-e59f10b35357",
+              "type": "paragraph",
+              "text": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Lukasz Kaiser, and Illia Polosukhin. 2017. Attention is all you need. In Advances in neural information processing systems, pages 5998-6008.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "The paper \"Attention is all you need\" discusses the Transformer model, a key concept in natural language processing, which replaces traditional recurrent neural networks with self-attention mechanisms. The main topic is the development of a new architecture for sequence-to-sequence tasks, utilizing attention-based models. The purpose is to improve the efficiency and effectiveness of neural machine translation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "0f480ca2-e9ba-413e-96be-d798bec176a2",
+              "type": "paragraph",
+              "text": "Tsung-Hsen Wen, Milica Gašić, Dongho Kim, Nikola Mrkšić, Pei-Hao Su, David Vandyke, and Steve Young. 2015a. Stochastic language generation in dialogue using recurrent neural networks with convolutional sentence reranking. In Proceedings of the 16th Annual Meeting of the Special Interest Group on Discourse and Dialogue, pages 275-284, Prague, Czech Republic. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses stochastic language generation in dialogue using recurrent neural networks with convolutional sentence reranking, a technique for improving dialogue systems. Key concepts include recurrent neural networks, convolutional sentence reranking, and stochastic language generation. The purpose is to enhance dialogue systems with more natural and effective language.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "29d6addb-c35e-4f1f-9ba3-348bd3b34690",
+              "type": "paragraph",
+              "text": "Tsung-Hsen Wen, Milica Gasic, Nikola Mrksic, Lina M Rojas-Barahona, Pei-Hao Su, David Vandyke, and Steve Young. 2016a. Multi-domain neural network language generation for spoken dialogue systems. arXiv preprint arXiv:1603.01232.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses neural network language generation for spoken dialogue systems, focusing on multi-domain capabilities. Key concepts include neural network architecture and language generation in dialogue systems. The purpose is to improve spoken dialogue systems' ability to handle diverse domains and user queries.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "de42bf78-007a-477a-b423-69fcaa8df95c",
+              "type": "paragraph",
+              "text": "Tsung-Hsen Wen, Milica Gašić, Nikola Mrkšić, Pei-Hao Su, David Vandyke, and Steve Young, 2015b. Semantically conditioned LSTM-based natural language generation for spoken dialogue systems. In Proceedings of the 2015 Conference on Empirical Methods in Natural Language Processing, pages 1711-1721, Lisbon, Portugal. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses semantically conditioned LSTM-based natural language generation for spoken dialogue systems, focusing on key concepts and terms such as semantic conditioning, LSTMs, and natural language generation. The main topic is the application of these techniques in spoken dialogue systems.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "404a1291-7a09-4876-8105-e5c1239e16d1",
+              "type": "paragraph",
+              "text": "Tsung-Hsen Wen, David Vandyke, Nikola Mrksic, Milica Gasic, Lina M Nos Rojas-Barahona, Pei-Hao Su, Stefan Ultens, and Steve Young. 2016b. A network-based end-to-end trainable task-oriented dialogue system. arXiv preprint arXiv:1604.04562.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper presents a network-based end-to-end trainable task-oriented dialogue system, focusing on dialogue management and response generation. Key concepts include task-oriented dialogue systems, end-to-end training, and network-based architectures. The purpose is to develop a trainable system for efficient and effective dialogue management.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "8e794fed-04fd-4991-bec1-1d2ee91eb43f",
+              "type": "paragraph",
+              "text": "Thomas Wolf, Lysandre Detrofs, Victor Sanh, Julien Chaumond, Clement DelCasetto, Anthony Moi, Pierric Cistac, Tim Rault, Rémi Louf, Morgan Funtowicz, and Jamie Bowie. 2019. Huggingface: Transformers State-of-the-art natural language processing. arXiv, abs/1910.03771.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "Researchers at Hugging Face present a state-of-the-art natural language processing library, Transformers, enabling efficient and accurate language understanding and generation. The library utilizes deep learning models, specifically transformer architectures, to process and analyze text data. This library aims to advance the field of natural language processing.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "fe063bf6-7932-4636-a8aa-80c797491ab4",
+              "type": "paragraph",
+              "text": "Zhilin Yang, Zhang Dai, Yiming Yang, Jaime Carbonell, Ruslan Salakhutdinov, and Quoc V Le. 2019. XLNet: Generalized autoregressive predictive pre-training for language understanding. NeurIPS.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "XLNet is a generalized autoregressive predictive pre-training method for language understanding, introduced in 2019 by Zhilin Yang et al. It improves upon previous models by using a combination of autoencoding and autoregressive objectives. The model is designed for language understanding tasks.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "3eda711e-3030-4099-a093-8fd40dc9203a",
+              "type": "paragraph",
+              "text": "Rowan Zellers, Ari Holtzman, Hannah Rashkin, Yonatan Bisk, Ali Farhadi, Franciska Roesner, and Yejin Choi. 2019. Detecting and generating natural fake news. In Advances in Neural Information Processing Systems.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "The paper discusses detecting and generating natural fake news, focusing on key concepts and terms such as deep learning models and natural language processing. The main topics include the development of methods to identify and create convincing fake news, with implications for misinformation and media manipulation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "d1460fda-8209-4dc0-8a7a-d7d40b324102",
+              "type": "paragraph",
+              "text": "Yizhe Zhang, Siyi Sun, Michael Galley, Yen-Chun Chen, Chris Brockett, Xiang Gao, Jianfeng Gao, Jingjing Liu, and Bill Dolan. 2019. Dialgpt: Large-scale generative pre-training for conversation response generation. arXiv preprint arXiv:1911.00836.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper introduces DialoGPT, a large-scale generative pre-training model for conversation response generation, focusing on key concepts and terms such as generative pre-training, conversation response generation, and large-scale models. The model aims to improve dialogue systems by learning from a massive dataset of conversational text. The purpose of DialoGPT is to advance the field of conversational AI through effective response generation.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "5eca77c9-edbe-45e8-8adc-9af07e3818c6",
+              "type": "paragraph",
+              "text": "Li Zhou, Jianfang Gao, Di Li, and Heung-Yeung Shum. The design and implementation of xiao-aoice, an empathetic social chatbot. Computational Linguistics, (Just Accepted):1-62.",
+              "level": null,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "This paper discusses the design and implementation of Xiao-AoIce, an empathetic social chatbot, focusing on its architecture and emotional intelligence capabilities. Key concepts include natural language processing, emotional understanding, and human-computer interaction. The purpose is to develop a more human-like conversational AI system.",
+              "embedding": null,
+              "children": []
+            },
+            {
+              "id": "7ecfa33d-449e-4f63-b29b-d378bc96fb31",
+              "type": "paragraph",
+              "text": "Chenguang Zhu, Michael Zeng, and Xuedong Huang. 2019. Multi-task learning for natural language generation in task-oriented dialogue. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 1261-1266, Hong Kong, China. Association for Computational Linguistics.",
+              "level": null,
+              "page_start": 12,
+              "page_end": 12,
+              "summary": "This paper discusses multi-task learning for natural language generation in task-oriented dialogue, focusing on key concepts and terms such as multi-task learning, natural language generation, and task-oriented dialogue. The main topic is applying multi-task learning to improve natural language generation in dialogue systems. The purpose is to enhance dialogue systems' ability to generate coherent and contextually relevant responses.",
+              "embedding": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 1: Averages for each language of the length, vocabulary size, maximum word frequency and number of hapax legomena of the texts studied in this work. The table lists values for Spanish, English, French, German, Turkish, Russian, Icelandic, and Random."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 1: Word frequency f(n) versus rank n illustrating Zipf's Law f(n) ~ 1/n^alpha for single randomly chosen texts in each language: English, Russian, Turkish, French, German, Spanish and Icelandic, using Log-binned data (colored symbols). Black dots represent the random texts constructed as described in the sect. The dashed line corresponds to alpha = 1."
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure (1) is the typical rank vs frequency plot for a randomly chosen text in each language. From the figure, we see that alpha approx 1, obtained by least squares fits to the plot, describes very well all the texts. Therefore, given that n/Ntot is the fraction of the words with frequencies greater or equal to f(n), then"
+    },
+    {
+      "type": "paragraph",
+      "text": "n/Ntot sum_{f(n)} f(n) df, (1)"
+    },
+    {
+      "type": "paragraph",
+      "text": "where p(f) approx 1/f^alpha is the frequency distribution of the vocabulary. Now, if f(n) approx 1/n^alpha, then p(f) approx 1/f^{1+1/alpha}, i.e., alpha_z = 1 + 1/alpha. Substituting alpha = 1, we have alpha_z = 2, which is close in agreement with what we observe. See figure (2) and the tables in Appendix (A)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure (3) shows the size of the vocabulary V(L), as a function of the length L of the text considered. Once again, all the texts, including the random texts, follow the Heaps-Herdan law V(L) ~ L^beta reasonably well. Again, the parameters describing the various texts are given in Appendix(A)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Continuing with the universal laws describing texts, in figure (4) we show an example of the degree distribution for the adjacency network of the texts studied in this work. It is clear that except for the low odd degrees (k = 1, 3, 5, 7, see"
+    },
+    {
+      "type": "paragraph",
+      "text": "the distribution (which comprises over 99% of the vocabulary), and is also the region for which the Maximum Likelihood Estimator (MLE) method described in Appendix A is best suited for bur."
+    }
+  ]
+}

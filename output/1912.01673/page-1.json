@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Petra Barančiková, Ondrej Bojar\nCharles University\nFaculty of Mathematics and Physics\nInstitute of Applied Linguistics\n{baranckova,bojar}@ufal.mff.cuni.cz"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We present COSTRA 1.0, a dataset of complex sentence transformations. The dataset is intended for the study of sentence-level embeddings beyond simple word alternations or standard paraphrasing. This first version of the dataset is limited to sentences in Czech but the construction method is universal and we plan to use it also for other languages, wherever available.\nThe dataset consists of 4,262 unique sentences with an average length of 10 words, illustrating 15 types of modifications, such as simplification, generalization, or formal and informal language variation. The hope is that with this dataset, we should be able to test semantic properties of sentence embeddings and perhaps even to some extent topologically \"skeleton\" in the sentence embeddings. A preliminary analysis using LASER, multi-purpose multi-lingual sentence embeddings suggests that the LASER space does not exhibit the desired structural properties."
+    },
+    {
+      "type": "paragraph",
+      "text": "Keywords: sentence embeddings, sentence transformations, paraphrasing, semantic relations"
+    },
+    {
+      "type": "heading",
+      "text": "1. Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vector representations are essential in the majority of natural language processing tasks. The popularity of word embeddings started with the introduction of word2vec (Mikolov et al., 2013a) and GloVe (Pennington et al., 2014), and their properties have been analyzed at length from various aspects."
+    },
+    {
+      "type": "paragraph",
+      "text": "Studies of word embeddings range from word similarity (Hill et al., 2014), Faruqui and Dyer (2014), over the ability to capture derivational relations (Musil et al., 2019), linear superposition of multiple senses ( Arora et al., 2016), the ability to predict semantic hierarchies (Fu et al., 2014) or POS tags (Musil et al., 2019) up to data efficiency (Zastrowski et al., 2017)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Several studies (Mikolov et al., 2013c; Mikolov et al., 2013b; Levy and Goldberg, 2014; Vglomenova et al., 2015), show that vector representations have a capacity of capturing meaning in a relative and semantic similar fashion. These include, for example, mutation of gender representation by the pairs \"man:woman\", \"king:queen\" and the country/capital relation (\"Russia:Moscow\", \"Japan:Tokyo\"). These representations could to some arithmetic operations in the vector space."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sentence embeddings are becoming equally ubiquitous in NLP, with novel representations appearing almost every other week. With an overwhelming number of methods to compute sentence vector representations, the study of their general properties becomes difficult. Furthermore, it is not entirely clear which way in the embeddings we should be evaluating."
+    },
+    {
+      "type": "paragraph",
+      "text": "In an attempt to bring more together traditional representations of sentence meanings and the emerging vector representations, Bojar et al. (2019) introduce several objective as dersitable properties of sentence embeddings. One of them, \"relativity\", highlights the correspondence of semantic-oriented differences between sentences on the one hand and geometric-relational relations between their respective embeddings in the highly dimensional continuous vector space on the other hand, if we could found corresponding transformations in geometrical operations in the space to induce meaningful changes in sentences."
+    },
+    {
+      "type": "paragraph",
+      "text": "In this work, we present COSTRA, a new dataset of Complex Sentence Transformations. In its first version, the dataset is limited to sample sentences in Czech. The goal is to support studies of semantic and syntactic relations between sentences in the continuous space. Our dataset is the prerequisite for one of the possible ways of exploring sentence meaning reliability1. We envision that the correspondence between linguistic induced by semantic transformations method would exhibit topological similarity to the graph of sentence variations. For instance, one could argue that a subset of sentences could be generalized along a linear scale reflecting the refinement of the language used. Another set of sentences could form a partially ordered set of gradualy intensifying core statements. And yet other bet, intersecting sets of the previous ones in multiple sentences could be partially or linearly ordered according to the strength of the speaker's confidence in the claim."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our long term goal is to search for a sentence embedding method that is sensitive to behaviour, i.e., that the topological map of the sentence embedding space corresponds to meaningful operations or changes in the set of sentences of a language (or more languages at once). We prefer this behaviour to emergence, as it happened for word vector operations, but reigning in the semantic space is emerging behavior. We introduced a dataset of sentences illustrating these patterns. A language dataset could serve for training; small one would provide a test set. In their cases, these sentences could provide a \"skeleton\" to the continuous space of sentence embeddings2."
+    },
+    {
+      "type": "paragraph",
+      "text": "1The term, \"reliability\" is used in that we indicate that we search for specific types of relations among sentences. The common term \"relativeness\", in our opinion, suggests somewhat vagueness on the relation type. We do not build a dataset of sentences relations in just one way, some we seek for a set of a clear-cut, \"orthogonal\" relations."
+    },
+    {
+      "type": "paragraph",
+      "text": "2The Czech word for \"skeleton\" is \"kostra\"."
+    }
+  ]
+}

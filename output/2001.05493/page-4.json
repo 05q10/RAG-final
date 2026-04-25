@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 1: Details of NLP Features showing the count of features for Emotion Sensor Feature, Parts-of-Speech(POS), Punctuation, Sentiment analysis, Topic Signals from text, and TF-IDF Emotion Feature."
+    },
+    {
+      "type": "paragraph",
+      "text": "features, tools to obtain them and the number of features resulted from each type."
+    },
+    {
+      "type": "heading",
+      "text": "3.3 Deep Pyramidal CNN (DPCNN)",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Since it has been proved that CNNs are great image feature extractors for text classification [18-21, 23, 25], dlee deeper networks(withoutreference RNNs) [24] has been proven for learning long-range association: state-of-the-art deeper like character level CNN [17, 36, 43, 51, 53], Deep Pyramidal CNN (DPCNN)[21] has 15 layers of word-level CNNs and 5 contains system bilinear pre-activation as proposed in improved Resnet[12], DPCNN outperforms the state-of-the-art advantage due to that its pyramid structure it does not require dimension matching by stop token in contractions defines set s = {x + hz} as [12] where {hz} represents the keyed slanted characters essentially two convolutional layers with pre-activation. It uses enhanced region embedding which combines the consecutive three words (trigrams) in one embedding instead of separate pre-training."
+    },
+    {
+      "type": "heading",
+      "text": "Enhanced Region Embedding",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The current DPCNN[21], uses two-way enhanced region embedding. For the text categorization, it defines a region of text as view- 1 and 1-1 and its adjacent regions as view- 2. Then using unlabeled data, it trains a neural network of one hidden layer with an artificial task of predicting view-2 from view-1. The obtained hidden layer, which is an embedding function that takes view-1 as input, serves as an unsupervised embedding function in the model for text categorization. The detailed architecture has been shown in Figure 2."
+    },
+    {
+      "type": "paragraph",
+      "text": "Let each word input xj = Rd be the d-dimensional vector for the jth word wj and the sentence s1 contains sequence of n words {w1, w2, ..., wn} as shown in Figure 2. In comparison to conventional convolution layer, DPCNN proposes to use pre-activation, thus essentially the convolutional layer of DPCNN is WR(x) = W(x) + b, where W and b (biquadratic) tune as the layer (w) are the weights matrix and bias respectively, we use x as PRELU[10]. During implementation we used kernel size of 3x represented by k to denote the small overlapping region. The number of filters in each convolutional layer is denoted by the number of rows of W (w) is 128 as depicted in Figure 2. With the number of filters same in each convolution layer and max-pooling with stride 2 makes the computation time halved, and doubles the net coverage of the convolution kernel. Thus the deeper long-range association can emerge associated with the refined text. Let's say Rdpcnn = Rp be the hidden state obtained from DPCNN just before the classification layer and fnn = Rd be the NLP features computed from the text. Let's z1 = Rp Rdpcnn + Rd fnn be another hidden state obtained as\n\nz1 = hdpcnn + fnlp (1)\n\nwhere , denotes concatenation. The vector z1, obtained then, fed to the fully connected layer with softmax activation. Let Y1 be the softmax probability, for specific classes is given as L = \n\nY1K = P(yk = k | z1) = softmax(Wdpcnn z1+b dpcnn)[k V k {1...K] (2)\n\nwhere K is the number of classes, Wdpcnn and bdpcnn are the weight matrix and bias respectively."
+    },
+    {
+      "type": "heading",
+      "text": "3.4 Disconnected RNN(DRNN)",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Given a sequence s1 = {x1, x2, ..., xn} where xi = Rd represents the d-dimensional vector word for word wi and n is the length of input text applied to a variant of RNN called Long Short-Term Memory (LSTM)[14] as shown in Figure 3. It is widely used for"
+    }
+  ]
+}

@@ -1,0 +1,2095 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Document Debug Tree</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 20px;
+    border-left: 1px dashed #334155;
+}
+
+.node-card {
+    background: #1e293b;
+    margin: 8px 0;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #334155;
+}
+
+.node-header {
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.node-title {
+    color: #e2e8f0;
+}
+
+.node-body {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5f5;
+}
+
+.full-text {
+    margin-top: 8px;
+    background: #020617;
+    padding: 8px;
+    border-radius: 4px;
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+.summary {
+    margin-top: 8px;
+    background: #052e16;
+    padding: 8px;
+    border-radius: 6px;
+    color: #bbf7d0;
+}
+
+.embedding {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #94a3b8;
+    font-style: italic;
+}
+
+/* TYPE COLORS */
+.heading { border-left: 4px solid #38bdf8; }
+.paragraph { border-left: 4px solid #a78bfa; }
+.table { border-left: 4px solid #facc15; }
+.table-row { border-left: 4px solid #4ade80; }
+.figure { border-left: 4px solid #f472b6; }
+
+.node-type {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.children {
+    margin-top: 8px;
+}
+
+</style>
+
+<script>
+function toggle(el) {
+    const body = el.nextElementSibling;
+    const children = el.parentElement.querySelector(".children");
+
+    if (body) {
+        body.style.display = body.style.display === "none" ? "block" : "none";
+    }
+
+    if (children) {
+        children.style.display = children.style.display === "none" ? "block" : "none";
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>📄 Document Structure Debug View</h2>
+
+<ul>
+
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">ROOT</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 127d75e7-1cde-4789-9c05-5385d654d941</div>
+                <div><b>Level:</b> 0</div>
+                <div><b>Pages:</b> 1 → 6</div>
+                <div><b>Children:</b> 1</div>
+                <div><b>Parent:</b> None</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This study evaluates deep reinforcement learning algorithms for task-oriented language grounding, developing a language for GridWorld and applying it in a Double DQN model. Researchers investigate whether an agent can learn to determine the order of execution based on language input, improving performance with both linear and non-linear connectors. The work focuses on enabling semantically meaningful representations for task performance and incorporates semantics and sub-goal reasoning to improve task completion.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>ROOT
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">Task-Oriented Language Grounding for Language Input with Multiple Sub-Goals of Non-Linear Order</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+                <div><b>Level:</b> 1</div>
+                <div><b>Pages:</b> 1 → 6</div>
+                <div><b>Children:</b> 8</div>
+                <div><b>Parent:</b> 127d75e7-1cde-4789-9c05-5385d654d941</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This study evaluates deep reinforcement learning algorithms for task-oriented language grounding with non-linear sub-goal execution order, developing a simple language for the GridWorld environment and applying it in a Double DQN model with extensions. Researchers investigate whether an agent can learn to determine the order of execution based on language input, improving performance on linear order connectors when training with both linear and non-linear connectors simultaneously. The work focuses on task-oriented language grounding, enabling semantically meaningful representations for task performance, and explores language input with multiple sub-goals, incorporating semantics and sub-goal reasoning to improve task completion.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Task-Oriented Language Grounding for Language Input with Multiple Sub-Goals of Non-Linear Order
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Vladislav Kurenkov Innopolis University {v.kurenkov, b.maksudov, a.khan}@innopolis.ru Bulat Maksudov Innopolis Universit</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> f4dd81dc-3c0f-4fb4-9013-244ca4b8e2f9</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This text appears to be an email signature or author list from Innopolis University, listing the names and email addresses of Vladislav Kurenkov, Bulat Maksudov, and Adil Khan.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Vladislav Kurenkov Innopolis University {v.kurenkov, b.maksudov, a.khan}@innopolis.ru Bulat Maksudov Innopolis University Adil Khan Innopolis University
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">Abstract</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+                <div><b>Level:</b> 2</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 8</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This study evaluates the performance of deep reinforcement learning algorithms in task-oriented language grounding with non-linear sub-goal execution order, focusing on the development of a simple language for the GridWorld environment and its application in a Double DQN model with extensions. The introduction of non-linear order connectors improves task execution, but deep reinforcement learning algorithms still struggle with complex instructions and generalization to unseen sub-goals, highlighting key challenges in parsing language and adapting to novel tasks. The study investigates whether an agent can learn to determine the order of execution based on language input, with results showing improved performance on linear order connectors when training with both linear and non-linear connectors simultaneously.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Abstract
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">In this work, we analyze the performance of general deep reinforcement learning algorithms for a task-oriented language </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 7d4862b0-f840-4b26-8a86-78104d5c8406</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This work analyzes the performance of general deep reinforcement learning algorithms for task-oriented language grounding with non-linear sub-goal execution order. Key concepts include deep reinforcement learning, task-oriented language grounding, and sub-goal execution order. The purpose is to evaluate algorithm performance in this complex language grounding scenario.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>In this work, we analyze the performance of general deep reinforcement learning algorithms for a task-oriented language grounding problem, where language input contains multiple sub-goals and their order of execution is non-linear.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">We generate a simple instructional language for the GridWorld environment, that is built around three language elements </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> f1b9cbc3-faf3-44bb-a8f7-f6a151d4a430</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses the development of a simple language for the GridWorld environment, focusing on order connectors, and its application in a Double DQN reinforcement learning model with extensions such as Prioritized Experience Replay and Gated-Attention architecture.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>We generate a simple instructional language for the GridWorld environment, that is built around three language elements (order connectors) defining the order of execution: one linear – “comma” and two non-linear – “but first”, “but before”. We apply one of the deep reinforcement learning baselines – Double DQN with frame stacking and prioritize selective external extensions such as Prioritized Experience Replay and Gated-Attention architecture.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Our results show that the introduction of non-linear order connectors improves the successive rate on instructions with </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> dc723575-dead-4eb9-b05b-0bede1f5db51</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The introduction of non-linear order connectors improves successive rate on instructions with high sub-goals, but still falls short. Gated-Attention offers no competitive advantage over concatenation in this setting.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Our results show that the introduction of non-linear order connectors improves the successive rate on instructions with a high number of sub-goals in 2-3 times, but it still does not exceed 20%. Also, we observe that the usage of Gated-Attention provides no competitive advantage against concatenation in this setting.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">cusing on the order of execution, as the natural language contains elements that may lead to the non-linear order of exe</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 061c258b-5819-4e19-9a95-c36d1906ef75</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses task-oriented language grounding, focusing on non-linear order connectors that can alter the expected order of execution in natural language instructions. Key concepts include non-linear order connectors and their impact on task execution. The purpose is to address the challenges posed by these connectors in language grounding.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>cusing on the order of execution, as the natural language contains elements that may lead to the non-linear order of execution (e.g., “Take the garbage out, but first wash the dishes”). We refer to this kind of elements as non-linear order connectors in the setting of task-oriented language grounding.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">In particular, we want to answer: what is the performance of general deep reinforcement learning algorithms with this ki</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 6e9ee10c-4696-40b4-ba61-ab5129644308</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Deep reinforcement learning algorithms perform variably with language input, struggling to learn complex instructions and generalize to unseen sub-goals. Key challenges include parsing language and adapting to novel tasks. Successful generalization remains a significant open question in the field.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>In particular, we want to answer: what is the performance of general deep reinforcement learning algorithms with this kind of language input? Can it successfully learn all of the training instructions? Can it generalize to an unseen number of sub-goals?
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">To answer these questions, we generate an instruction’s language for a modified GridWorld environment, where the agent n</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 4202f341-851f-41cb-9846-916d4bc3cdfd</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The study generates language for a modified GridWorld environment where an agent must visit items specified in an instruction. The language uses order connectors like "comma", "but first", and "but before" to determine the order of execution. This setting aims to investigate whether an agent can learn to determine the order of execution based on the language input.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>To answer these questions, we generate an instruction’s language for a modified GridWorld environment, where the agent needs to visit items specified in a given instruction. The language is built around three order connectors: one linear – “comma” and two non-linear – “but first”, “but before”, producing instructions like “Go to the red, go to the blue, but first go to the green”. In contrast to Oh et al. (2017), where the sub-goals are separated in advance and the order is known, in this setting, specifically aim to study whether the agent can learn to determine the order of execution based on the connectors present in the language input.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">We apply one of the offline deep reinforcement learning baselines – Double DQN and examine the impact of several extensi</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 992872c3-f8b8-44e3-b424-d2ad93deab20</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This summary focuses on the offline deep reinforcement learning baselines and their extensions, including Double DQN, Gated-Attention architecture, and Prioritized Experience Replay.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>We apply one of the offline deep reinforcement learning baselines – Double DQN and examine the impact of several extensions such as Gated-Attention architecture (Chaplot et al., 2018) and Prioritized Experience Replay (Schaul et al., 2016).
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">First, we discover that training for both non-linear and linear order connectors at the same time improves the performan</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> c0ce5198-8ac8-4966-8f84-0e40b50125b6</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 8758d48e-7652-46db-bcdd-bc5f55fd2183</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Training for both non-linear and linear order connectors simultaneously improves performance on linear ones. Generalization to unseen sub-goals is possible but limited in deep reinforcement learning for both linear and non-linear connectors.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>First, we discover that training for both non-linear and linear order connectors at the same time improves the performance on the latter when compared to training using only linear ones. Second, we observe that the generalization to an unseen number of sub-goals using general methods of deep reinforcement learning is possible but still very limited for both linear and non-linear con-
+                </div>
+            </div>
+    </div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">1 Introduction</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+                <div><b>Level:</b> 2</div>
+                <div><b>Pages:</b> 1 → 2</div>
+                <div><b>Children:</b> 8</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This work focuses on task-oriented language grounding, enabling semantically meaningful representations for task performance. It explores language input with multiple sub-goals, incorporating semantics and sub-goal reasoning to improve task completion. The research involves analyzing colors, positions, and sizes, as well as task complexity, and utilizes the GridWorld environment to accommodate an agent visiting items in a specified order based on language input. The generated language includes order connectors for linear and non-linear instructions, allowing for flexible task ordering while avoiding ambiguity and repetition.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>1 Introduction
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Task-oriented language grounding refers to the process of extracting semantically meaningful representations of language</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 97c49721-c3f2-4dce-8e61-927be031be2a</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Task-oriented language grounding involves mapping language to visual elements and actions for task performance, enabling semantically meaningful representations. Key concepts include language grounding, task-oriented, and semantic representations. This process facilitates task execution based on instruction.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Task-oriented language grounding refers to the process of extracting semantically meaningful representations of language by mapping it to visual elements and actions in the environment in order to perform the task specified by the instruction (Chaplot et al., 2018).
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Recent works in this paradigm focus on wide spectrum of natural language instructions’ semantics: different characterist</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> bdc100e5-359e-4e6a-9440-2c202fffaa47</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Recent works in natural language instructions focus on understanding semantics, including reference characteristics, multiple tasks, and sub-goals. Key concepts involve analyzing colors, positions, and sizes, as well as task complexity. This research aims to improve language understanding and task completion.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Recent works in this paradigm focus on wide spectrum of natural language instructions’ semantics: different characteristics of references (colors, relative positions, relative sizes), multiple tasks, and multiple sub-goals (Chaplot et al., 2018; Hermann et al., 2017; Yu et al., 2017, 2018b,a; Chevalier-Boisvert et al., 2018; Oh et al., 2017).
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">In this work, we are interested in the language input with the semantics of multiple sub-goals, fo-</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 005b9895-bd69-4306-bcf0-1380452da146</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 1 → 1</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This work explores language input with multiple sub-goals, incorporating semantics and sub-goal reasoning, aiming to improve task-oriented dialogue systems.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>In this work, we are interested in the language input with the semantics of multiple sub-goals, fo-
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card figure">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">FIGURE</span>
+                <span class="node-title">Figure 1: The modified GridWorld environment. The goal of the agent (A) is to visit items in the right order as specifie</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 10ba9a34-69d6-4fc1-920e-ac16f0c679b1</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The GridWorld environment is modified to accommodate an agent visiting items in a specified order based on language input. Key concepts include language input, item order, and agent navigation. The environment features a grid with colored markers (R, B, G) for the agent (A) to visit.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Figure 1: The modified GridWorld environment. The goal of the agent (A) is to visit items in the right order as specified in a given language input. R - Red, B - Blue, G - Green. The figure shows a grid with markers A, R, B, and G.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card figure">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">FIGURE</span>
+                <span class="node-title">Figure 2: The finite state automaton describing relations between the order connectors in the target languages. The diag</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> f29c7e23-7170-4856-9a07-8cc66557b543</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The diagram illustrates a finite state automaton describing relations between order connectors in target languages, featuring states 'start', 'comma', and 'but before' with directed edges. Key concepts include finite state automaton, order connectors, and target languages. The purpose is to visually represent the relationships between these language elements.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Figure 2: The finite state automaton describing relations between the order connectors in the target languages. The diagram shows states 'start', 'comma', and 'but before' with directed edges between them.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The generated language operates on only one task “Go to the …,” and three references: red, blue, and green. An instructi</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 662f180a-9c37-4b8b-87e0-d6df7ae57d60</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The generated language focuses on task-oriented language grounding, specifically executing sub-goals in a defined order. Key concepts include order connectors and sub-goals, with references to colors (red, blue, green) and task execution.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The generated language operates on only one task “Go to the …,” and three references: red, blue, and green. An instruction may contain multiple sub-goals, and these sub-goals are concrete in special ways. In the setting of task-oriented language grounding, we denote the connections between twelve sub-goals that define the order of execution as the order connectors.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">We distinguish between linear and non-linear order connectors. The former refers to the connectors that preserve the ord</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> d8bd69a8-b8b2-4b0e-aacd-6db9dba81711</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses linear and non-linear order connectors in language input, with linear connectors preserving the original order and non-linear connectors altering the execution sequence. Key concepts include sub-goals, order of execution, and connectors such as "comma" and "but first". This content explores the distinction between these two types of connectors.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>We distinguish between linear and non-linear order connectors. The former refers to the connectors that preserve the order as they appear in the language input, e.g. “Go to the red, go to the blue”, “comma” is a linear connector, as the order of execution is the same as the sub-goals ordered in the input. The non-linear connectors may change the order of execution in any way, e.g., “Go to the red, go to the green, but first go to the blue”, “but first” is a non-linear connector as the last sub-goal in the language input should be executed the first.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The generated language contains three order connectors: one linear – “comma”, and two non-linear – “but first”, “but bef</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 847db10b-ef0c-4b85-b6ac-fa35578e4333</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> a6a12ffd-27f0-462e-bca6-35459f8886ca</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The generated language includes order connectors for linear and non-linear instructions, such as "but first" and "but before". These connectors allow for flexible task ordering, but with restrictions to avoid ambiguity and repetition. The language excludes instructions that result in visiting the same item multiple times in a row.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The generated language contains three order connectors: one linear – “comma”, and two non-linear – “but first”, “but before”. The connector “but before” swaps the order of two consecutive sub-goals, e.g., “Go to the red, go to the green, but before go to the blue” resolves to [red, blue, green]. Figure 2 depicts how the language is generated on the level of order connectors. If “but before” or “but first” connectors are present, we restrict the number of last order connectors in the instruction to avoid ambiguity in the language. The generated language excludes all the instructions that resolve to the visitation of the same item two or more times in a row (e.g “Go to the red, go to the blue, but first go to the red” is not allowed).
+                </div>
+            </div>
+    </div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">2 Problem Formulation</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 80760ef1-6af9-4642-b36d-cf2e839e9f2f</div>
+                <div><b>Level:</b> 2</div>
+                <div><b>Pages:</b> 2 → 3</div>
+                <div><b>Children:</b> 3</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The GridWorld environment is an episodic setting where an agent follows linguistic instructions to visit objects in a specific order, with sequence violations or incorrect visits terminating episodes. The research focuses on semantics, including sub-goals, instruction language generation, and referent objects, exploring language grounding through experiments and implementation details. It evaluates model adaptability in complex instruction scenarios using metrics like success rate, varying training instruction proportions, and analyzing the environment's layout through sampling methods.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>2 Problem Formulation
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">2.1 Environment</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> effb0ab0-1559-4106-8bba-4b5f0d107ce8</div>
+                <div><b>Level:</b> 3</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 1</div>
+                <div><b>Parent:</b> 80760ef1-6af9-4642-b36d-cf2e839e9f2f</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The GridWorld environment is an episodic, bounded environment where an agent must follow linguistic instructions to visit objects in a specific order, with episode termination resulting from sequence violations or incorrect object visits.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>2.1 Environment
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The target environment is the modified version of GridWorld. Figure 1 illustrates one of the possible layouts. The envir</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> f89e450a-a113-44f1-9c49-26d1e370cc39</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> effb0ab0-1559-4106-8bba-4b5f0d107ce8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The modified GridWorld environment is episodic with a bounded maximum number of steps, where the agent must visit every object in the correct order according to given linguistic instructions. The goal is to achieve this order without violating the sequence or visiting the wrong object, resulting in episode termination. This environment requires the agent to follow specific instructions and constraints.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The target environment is the modified version of GridWorld. Figure 1 illustrates one of the possible layouts. The environment is episodic and bounded by a maximum number of steps which can be started indefinitely. The goal of the agent is to visit every object in the right order. For example, in figure 1, if the provided linguistic instruction is “Go to the blue, but first go to the green object” then the agent must visit the green object, and then the blue to win the game. If the agent violates the order of visitation or arrives at the wrong object, the episode terminates.
+                </div>
+            </div>
+    </div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">2.2 Language</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 648efb1c-129b-4b6e-89cf-daea4c88bb42</div>
+                <div><b>Level:</b> 3</div>
+                <div><b>Pages:</b> 2 → 3</div>
+                <div><b>Children:</b> 4</div>
+                <div><b>Parent:</b> 80760ef1-6af9-4642-b36d-cf2e839e9f2f</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses the semantics of interest, focusing on sub-goals, instruction language generation, and referent objects in multi-goal settings. It explores language grounding through experiments and shares implementation details, including language subsets and their variations, such as Comma, Comma-ButFirst, and Comma-ButBefore. The research aims to capture and demonstrate these semantics in a descriptive format, with a focus on comma usage and language grounding in various settings.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>2.2 Language
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The semantics of the interest are the presence of multiple sub-goals and the order of their execution. To capture them, </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> cc3a2a73-bd8b-4e3f-b835-ee3fd1b54ba0</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 648efb1c-129b-4b6e-89cf-daea4c88bb42</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses the semantics of interest, focusing on sub-goals and their execution order. Key concepts include instruction language generation and referent objects. The purpose is to capture these semantics in a descriptive format.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The semantics of the interest are the presence of multiple sub-goals and the order of their execution. To capture them, we generate an instruction’s language, where every sentence describes what objects (referents) the agent should visit and in what order.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">1 Source code and experiments’ results available at https://github.com/vkurenkov/language-grounding-multigoal</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 9cc51152-38e1-412a-8298-50061547fa3c</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 2 → 2</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 648efb1c-129b-4b6e-89cf-daea4c88bb42</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Language grounding in multi-goal settings is explored through experiments and source code available on GitHub. Key concepts include language grounding, multi-goal settings, and experimental results. The purpose is to demonstrate and share research findings and implementation details.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>1 Source code and experiments’ results available at https://github.com/vkurenkov/language-grounding-multigoal
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card table">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">TABLE</span>
+                <span class="node-title">Table 1: Examples instructions of the target language subsets. The table lists Language Subset (Comma, Comma-ButFirst, C</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 338d6598-9fca-4adc-a9ed-407d4f6ca6d9</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 648efb1c-129b-4b6e-89cf-daea4c88bb42</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The table discusses language subsets, specifically Comma, Comma-ButFirst, and Comma-ButBefore, with examples of instructions and orders. Key concepts include language subsets and their variations, with a focus on comma usage. The purpose is to illustrate and compare these language subsets.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Table 1: Examples instructions of the target language subsets. The table lists Language Subset (Comma, Comma-ButFirst, Comma-ButBefore) and their corresponding Example Instruction and Example Order.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card table">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">TABLE</span>
+                <span class="node-title">Table 2: Description of the target language subsets. The table lists Language Subset (Comma, Comma-ButFirst, Comma-ButBe</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> e27a5d23-08c3-4f79-8c4c-63db9ed74898</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 648efb1c-129b-4b6e-89cf-daea4c88bb42</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The table describes target language subsets, listing Language Subset types (Comma, Comma-ButFirst, Comma-ButBefore) and their corresponding counts of Order Connectors and Testing instances.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Table 2: Description of the target language subsets. The table lists Language Subset (Comma, Comma-ButFirst, Comma-ButBefore) and the count of Order Connectors and Testing instances.
+                </div>
+            </div>
+    </div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">2.3 Evaluation</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> b6712300-0e58-4d49-8b95-43a3f2508aaa</div>
+                <div><b>Level:</b> 3</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 6</div>
+                <div><b>Parent:</b> 80760ef1-6af9-4642-b36d-cf2e839e9f2f</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The evaluation assesses the performance of different order connectors in language subsets, measuring model adaptability in complex instruction scenarios. It involves splitting subsets into training and testing parts, with a focus on training performance, generalization to multiple sub-goals, and subset classification. The evaluation uses metrics such as success rate to quantify model performance, varying training instruction proportions and analyzing the environment's layout through sampling methods.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>2.3 Evaluation
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The evaluation is built around instructions' allocation in order to assess the effect of different order connectors. We </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> c374bda2-f5a6-4770-b1ea-e5b5793d038d</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6712300-0e58-4d49-8b95-43a3f2508aaa</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The evaluation assesses the effect of different order connectors through instructions' allocation. Three language subsets are extracted: Comma, Comma-ButFirst, and Comma-ButBefore, evaluating performance with linear and non-linear connectors. The goal is to measure performance in the presence of absolute and relative position changes.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The evaluation is built around instructions' allocation in order to assess the effect of different order connectors. We extract three subsets of the language: Comma, Comma-ButFirst, Comma-ButBefore. The first subset is designated to assess the performance on the language up with linear order connectors only. The goal of the two last subsets is to measure the performance in the presence of one-linear connectors of different type: absolute position change (Comma-ButFirst) and the relative position change (Comma-ButBefore).
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card figure">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">FIGURE</span>
+                <span class="node-title">Figure 3: The split of instructions within the generated language subsets. In the end, we obtain two splits: training an</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 8e4e553b-5907-42d4-9318-cacba94ad750</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6712300-0e58-4d49-8b95-43a3f2508aaa</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses instruction splitting for language subsets, resulting in training and testing splits. Key concepts include sampling instructions with 1-3 sub-goals for training.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Figure 3: The split of instructions within the generated language subsets. In the end, we obtain two splits: training and testing. The N% of the instructions with 1-3 sub-goals are sampled for training.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">For every subset, we make two splits, one - for the evaluation of training performance, the other - for the evaluation o</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 067065e9-1fd0-45df-9cf3-7f5358958c3e</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6712300-0e58-4d49-8b95-43a3f2508aaa</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The content discusses splitting subsets into training and testing parts for evaluation, with a focus on training performance and generalization to multiple sub-goals. Key concepts include subset division, training performance evaluation, and generalization to higher sub-goal numbers. The purpose is to assess model performance and adaptability in complex instruction scenarios.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>For every subset, we make two splits, one - for the evaluation of training performance, the other - for the evaluation of generalization to a higher number of sub-goals. The splits are obtained as depicted in Figure 3. We limit every subset to include instructions with six sub-goals at max. Then we split it into the training and testing parts. The training part contains all the instructions bounded by 3 sub-goals, and the testing part contains the rest.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Table 2 describes what order connectors are present in every subset, and how many instructions are in the training and t</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 32877d5f-3d7c-4df6-a3c8-cba1bec1e08c</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6712300-0e58-4d49-8b95-43a3f2508aaa</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Order connectors present in subsets include Comma, Comma-ButFirst, and Comma-ButBefore. Key concepts are subset classification and instruction quantity in training and testing splits. The purpose is to describe subset relationships and data distribution.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Table 2 describes what order connectors are present in every subset, and how many instructions are in the training and testing splits. The Comma is a subset of both Comma-ButFirst and Comma-ButBefore.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">To measure the training performance, we vary the proportion of training instructions from 0.1 to 0.9 with a step of 0.1.</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 4e9f32a1-6c86-41bb-b319-cc3422141752</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6712300-0e58-4d49-8b95-43a3f2508aaa</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Training performance is measured by varying training instruction proportions from 0.1 to 0.9, with success rate as the metric. Testing performance is evaluated by training on the largest proportion of training instructions, then assessing model success. Model performance is quantified through success rates on training and testing instructions.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>To measure the training performance, we vary the proportion of training instructions from 0.1 to 0.9 with a step of 0.1. The performance on the training instructions is quantified as the success rate on these instructions. To measure the testing performance, we train the models on the biggest proportion of the training instructions.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">As for the environment's layout, we randomly sampled only one instance, and utilize it in both</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> fe5a2cf7-097d-41ef-8557-fa40dd5f9d46</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6712300-0e58-4d49-8b95-43a3f2508aaa</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The environment's layout is analyzed through a single sampled instance, utilized for both training and testing purposes. Key concepts include layout analysis and sampling methods. The purpose is to evaluate the effectiveness of this approach.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>As for the environment's layout, we randomly sampled only one instance, and utilize it in both
+                </div>
+            </div>
+    </div></li></ul></div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">3 Methods</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 31b8a8ac-ea5f-4fbe-badf-0d6435c2b688</div>
+                <div><b>Level:</b> 2</div>
+                <div><b>Pages:</b> 3 → 4</div>
+                <div><b>Children:</b> 2</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This section modifies the offline reinforcement learning baseline algorithm, specifically Dual-DQN, by incorporating various architectures such as Gated-Attention and Concatenation, and proposes network modifications, including replacing recurrence with a stacking pattern. The study also examines the impact of language input in the Viz-DOOM environment, particularly with instructions having multiple sub-goals, and enhances the learning process through a reward shaping scheme that incorporates information on remaining steps to sub-goal execution.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>3 Methods
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">3.1 Algorithms</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> d68d2c1d-624c-4198-8e86-532449f6f9d3</div>
+                <div><b>Level:</b> 3</div>
+                <div><b>Pages:</b> 3 → 4</div>
+                <div><b>Children:</b> 6</div>
+                <div><b>Parent:</b> 31b8a8ac-ea5f-4fbe-badf-0d6435c2b688</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This section explores various modifications to the offline reinforcement learning baseline algorithm, specifically Dual-DQN (DDQN), and its architectures, including Gated-Attention (GA) and Concatenation (Cat), to improve learning and adaptation. The study also examines the impact of language input in the Viz-DOOM environment, particularly with instructions having multiple sub-goals, and proposes modifications to the network architecture by replacing recurrence with a stacking pattern. Additionally, the training loop is organized with a constant number of target network updates for all instructions, leveraging prior work by Misra et al. (2017) and Schaul et al. (2016).
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>3.1 Algorithms
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">We focus on one of the offline reinforcement learning baseline algorithms - single-actor Dual- DQN (DDQN) (Wang et al., </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 44ab6049-bb56-42c5-bfbe-26d4e9f77901</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d68d2c1d-624c-4198-8e86-532449f6f9d3</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This summary focuses on the offline reinforcement learning baseline algorithm, specifically Dual-DQN (DDQN), varying its architecture and experience replay term.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>We focus on one of the offline reinforcement learning baseline algorithms - single-actor Dual- DQN (DDQN) (Wang et al., 2016). In particular, we vary two components: the networks's architecture and the term for the experience replay.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">For the latter, we examine the Prioritized Experience Replay (Schaul et al., 2016), which is hypothesized to provide a f</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 29f1e872-1130-48a0-bfbb-9a0d7021bdcd</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d68d2c1d-624c-4198-8e86-532449f6f9d3</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Prioritized Experience Replay is examined for its implicit curriculum hypothesis, leveraging Schaul et al.'s (2016) work. This involves prioritizing experiences to facilitate learning and adaptation.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>For the latter, we examine the Prioritized Experience Replay (Schaul et al., 2016), which is hypothesized to provide a form of implicit curriculum.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">For the former, we experiment with Gated-Attention (GA) and Concatenation (Cat) architectures (Chaplot et al., 2018). As</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> a1a6a024-84d6-436f-820b-c34c8f5ea794</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 3 → 3</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d68d2c1d-624c-4198-8e86-532449f6f9d3</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This text discusses the comparison of Gated-Attention (GA) and Concatenation (Cat) architectures in machine learning, specifically highlighting the performance of the Gated-Attention architecture. Key concepts include Gated-Attention and Concatenation architectures, and the study is based on a 2018 paper by Chaplot et al. The purpose is to evaluate and compare these architectures.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>For the former, we experiment with Gated-Attention (GA) and Concatenation (Cat) architectures (Chaplot et al., 2018). As the GA was shown
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">to be advantageous for the language input in Viz- DOOM environment (Kempka et al., 2016; Chaplot et al., 2018). But, the</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> e0424a46-f267-4670-aa9b-512f53954e7d</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d68d2c1d-624c-4198-8e86-532449f6f9d3</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Language input in Viz-DOOM environment is explored for advantageous effects, particularly with instructions having multiple sub-goals. Key concepts include Viz-DOOM environment and language input mechanisms. The study aims to evaluate the impact on instructions with multiple sub-goals.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>to be advantageous for the language input in Viz- DOOM environment (Kempka et al., 2016; Chaplot et al., 2018). But, the language input in Chaplot et al. (2018) primarily concentrated on different object attributes, we are interested in whether this mechanism will have a positive impact on instructions with multiple sub-goals as well.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The network architecture is in Chaplot et al. (2018), but instead of recurrence pattern, we utilize stacking of 4 previo</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 2edd8dca-2337-4259-ace2-857011ed2e40</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d68d2c1d-624c-4198-8e86-532449f6f9d3</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses modifications to a network architecture, specifically replacing recurrence with a stacking pattern using 4 previous observations.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The network architecture is in Chaplot et al. (2018), but instead of recurrence pattern, we utilize stacking of 4 previous observations as in Misra et al. (2017).
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The training loop is organized such that the number of the target network updates is kept constant for all instructions.</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 3f22bf9e-7cd2-439d-ab33-c4862f76f181</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d68d2c1d-624c-4198-8e86-532449f6f9d3</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The training loop is organized with a constant number of target network updates for all instructions, iterating over all training instructions like Misra et al. (2017), and then updating the target network. This involves a fixed number of updates to the target network.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The training loop is organized such that the number of the target network updates is kept constant for all instructions. Meaning, that instead of random instruction sampling, we iterate over all training instructions in a similar way to Misra et al. (2017) and only then update our target network.
+                </div>
+            </div>
+    </div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">3.2 Reward Shaping</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 82f920a9-a005-4f93-84e8-9585e8e5abbd</div>
+                <div><b>Level:</b> 3</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 2</div>
+                <div><b>Parent:</b> 31b8a8ac-ea5f-4fbe-badf-0d6435c2b688</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The reward shaping scheme enhances the learning process by incorporating information on remaining steps to sub-goal execution, utilizing potential-based reward transformation to preserve the optimal policy in Markov Decision Processes.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>3.2 Reward Shaping
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The problem is tackled under the most informative reward shaping scheme. It incorporates the information on how many ste</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 44107071-4780-438d-92f7-09bf60e49d4c</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 82f920a9-a005-4f93-84e8-9585e8e5abbd</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The problem is tackled using a reward shaping scheme that incorporates information on remaining steps to sub-goal execution, enhancing the learning process.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The problem is tackled under the most informative reward shaping scheme. It incorporates the information on how many steps are left to the successful execution of the current sub-goal.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">In order to preserve the optimal policy for the original Markov Decision Process, we apply a potential-based reward tran</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 130954af-ff56-4f3d-acdb-939bc76cec3f</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 82f920a9-a005-4f93-84e8-9585e8e5abbd</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Applying potential-based reward transformation to preserve optimal policy in Markov Decision Process.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>In order to preserve the optimal policy for the original Markov Decision Process, we apply a potential-based reward transformation (Ng et al., 1999).
+                </div>
+            </div>
+    </div></li></ul></div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">4 Results and Discussion</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 6f23c0e7-5481-4320-8e96-67f2b7657e51</div>
+                <div><b>Level:</b> 2</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 5</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The Duel-ing DQN algorithm's performance is evaluated through Tables 3 and 4, comparing different extensions, including subset training and non-linear connections. The comparison of concatenation and gated-attention mechanisms in object description also highlights the effectiveness of frame stacking in training and partial testing, while prioritized experience replay outperforms simple replay buffer in Atari domain. These results challenge traditional expectations in language subset training and suggest potential applications in multi-task reinforcement learning and task-oriented language grounding.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>4 Results and Discussion
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The training and testing performance of the Duel-ing DQN algorithm with different extensions can be found in the Tables </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> ee85d678-9a6f-4eb4-a191-63f3db02b0c5</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 6f23c0e7-5481-4320-8e96-67f2b7657e51</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The Duel-ing DQN algorithm's performance is evaluated through Tables 3 and 4, comparing different extensions. Key concepts include Duel-ing DQN and performance evaluation.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The training and testing performance of the Duel-ing DQN algorithm with different extensions can be found in the Tables 3 and 4.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The training at language subsets Comma-ButFirst and Comma-ButBefore substantially improves the training and generalizati</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> ddc8a456-65d1-45b3-8d9e-8e56ffd8faca</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 6f23c0e7-5481-4320-8e96-67f2b7657e51</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Training on Comma-ButFirst and Comma-ButBefore subsets improves performance on Comma subset, suggesting non-linear connections enhance linear connection performance. Key concepts include subset training, generalization performance, and non-linear connections. This outcome challenges traditional expectations in language subset training.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The training at language subsets Comma-ButFirst and Comma-ButBefore substantially improves the training and generalization performance at Comma subset when compared to training only on Comma subset. This is quite an unexpected outcome that suggests that the exposition to the non-linear order connections may improve the performance for linear connections however.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">We notice that the concatenation considerably outperforms the gated-attention mechanism for both training and testing in</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 90c59788-9d47-4183-8372-dd9620e13525</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 6f23c0e7-5481-4320-8e96-67f2b7657e51</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The main topics discussed are the comparison of concatenation and gated-attention mechanisms in object description. Key concepts include gated-attention and concatenation, with a focus on their performance in training and testing instructions. The purpose of the content is to evaluate and contrast the effectiveness of these mechanisms in object description scenarios.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>We notice that the concatenation considerably outperforms the gated-attention mechanism for both training and testing instructions. We suspect that the gated-attention is useful in the scenarios where objects are described in terms of multiple attributes, but it has no to training effect when it comes to the order connections.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The frame stacking was enough to achieve the success at training and at some part of the testing instructions. The reaso</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 78567e25-9754-4b11-a634-0604b83d959e</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 6f23c0e7-5481-4320-8e96-67f2b7657e51</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Frame stacking achieves success in training and partial testing due to potential lack of layout variability and offloading mechanism. Further investigation is needed to clarify the reasons behind this success.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The frame stacking was enough to achieve the success at training and at some part of the testing instructions. The reason is not clear, but we hypothesize that it can be explained by the lack of the layouts variability and by the offloading mechanism (Carvalho and Nolfi, 2016). This requires further investigation.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">The usage of prioritized experience replay outperforms the simple replay buffer by a big margin - from 10% to 20% succes</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 21689108-937f-4ae0-93e6-97d08e28e77d</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> 6f23c0e7-5481-4320-8e96-67f2b7657e51</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Prioritized experience replay outperforms simple replay buffer, improving successive replay time by 10-20% in Atari domain, but its effectiveness in multi-task reinforcement learning and task-oriented language grounding remains unexplored.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>The usage of prioritized experience replay outperforms the simple replay buffer by a big margin - from 10% to 20% successive replay time. This is a well-established fact for the Atari domain (Schaul et al., 2016), but not quite explored in the areas of multi-task reinforcement learning or task-oriented language grounding.
+                </div>
+            </div>
+    </div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">5 Conclusion</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> b6ce722d-cba3-4f8b-a3cd-e6c40d22978a</div>
+                <div><b>Level:</b> 2</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 3</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This work applies deep reinforcement learning to task-oriented language grounding, focusing on handling linear and non-linear order connections in language inputs, and proposes a baseline approach for this problem. To achieve high generalization performance, the study incorporates prioritized experience replay, trains on both linear and non-linear order connections, and explores recurrence or hindsight experience replay, improving semantics capture and increasing generalization performance. Key concepts include multi-task reinforcement learning, task-oriented language grounding, experience replay mechanisms, and visually rich environments with natural language instruction semantics.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>5 Conclusion
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">In this work, we apply baseline methods of general deep reinforcement learning to the problem of task-oriented language </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> a4f56bca-4f16-427b-b3c8-08784e689cbb</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6ce722d-cba3-4f8b-a3cd-e6c40d22978a</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This work applies deep reinforcement learning methods to task-oriented language grounding, focusing on handling linear and non-linear order connections in language inputs. Key concepts include deep reinforcement learning and task-oriented language grounding. The purpose is to develop a baseline approach for this problem.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>In this work, we apply baseline methods of general deep reinforcement learning to the problem of task-oriented language grounding, where a language input contains linear and non-linear order connections.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">We found that even baseline models can capture the semantics of linear and non-linear order connections at the training </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 77b47fba-694d-4837-8473-0093f1971acc</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6ce722d-cba3-4f8b-a3cd-e6c40d22978a</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The text discusses achieving high generalization performance in reinforcement learning through prioritized experience replay and training on both linear and non-linear order connections, which improves semantics capture and increases generalization performance by 2-3 times. Key concepts include multi-task reinforcement learning, task-oriented language grounding, and experience replay mechanisms.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>We found that even baseline models can capture the semantics of linear and non-linear order connections at the training instructions, but it is not enough to achieve high generalization performance even up to this sub-goals. The best results are achieved with the prioritized experience replay mechanism. This suggests in principle that the exposition to general multi-task reinforcement learning and task-oriented language grounding. And the most importantly, we found that training both at linear and non-linear order connections helps to capture the semantics of the order connections better than comparing it to just training on linear connections - the generalization performance increases in 2-3 times.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">These findings suggest that we should look for a model that would generalize better even in a similar setting; for insta</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> dd5b9c1e-8007-442a-bcc5-9a38685362de</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> b6ce722d-cba3-4f8b-a3cd-e6c40d22978a</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The study proposes improving model generalization by incorporating recurrence or hindsight experience replay. Key concepts include visually rich environments and natural language instruction semantics, with a focus on multiple tasks and referent attributes.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>These findings suggest that we should look for a model that would generalize better even in a similar setting; for instance, by introducing recurrence (Chaplot et al., 2018; Mei et al., 2016; Herman et al., 2017) or hindsight experience replay (Andrychowicz et al., 2017). But as the training performance is shown to be near perfect, we would be interesting to investigate whether the order connections in visually rich environments or/and in the presence of other natural language instruction's semantics: outperforms, multiple tasks, multiple referent attributes, and etc.
+                </div>
+            </div>
+    </div></li></ul></div></li>
+    <li>
+        <div class="node-card heading">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">HEADING</span>
+                <span class="node-title">References</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+                <div><b>Level:</b> 2</div>
+                <div><b>Pages:</b> 4 → 6</div>
+                <div><b>Children:</b> 18</div>
+                <div><b>Parent:</b> 40e246e7-956c-48d9-91b4-7d9677c4d779</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers have developed various techniques to enhance reinforcement learning, including Hindsight Experience Replay, gated-attention architectures, and neural mapping of natural language instructions to action sequences. These advancements aim to improve machine language understanding, task understanding, and learning efficiency in complex environments. Techniques such as human-in-the-loop learning, instruction-to-visual mapping, and prioritized experience replay have been explored for language acquisition and human-computer interaction, leveraging human feedback and reinforcement learning to develop effective frameworks.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>References
+                </div>
+            </div>
+    <ul class='children'>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Marcin Andrychowicz, Filip Wolski, Alex Ray, Jonas Schneider, Rachel Fong, Peter Welding, Bob McDrew, Josh Tobin, Pieter</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> ff12cb81-f773-405d-882d-cd585441e61a</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 4 → 4</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers including Marcin Andrychowicz and Pieter Abbeel introduced Hindsight Experience Replay, a technique for improving reinforcement learning. This method involves re-labelling experiences to facilitate learning from past failures. It is presented in the MIPS conference.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Marcin Andrychowicz, Filip Wolski, Alex Ray, Jonas Schneider, Rachel Fong, Peter Welding, Bob McDrew, Josh Tobin, Pieter Abbeel, and Wojciech Zaremba. 2017. Hindsight experience replay. In MIPS.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card table">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">TABLE</span>
+                <span class="node-title">Table 3: Success rates at training instructions. The table compares success rates across four configurations (DDQN + Cat</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 3794ee8c-9739-489c-99c0-2c1f2194fe06</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Success rates are compared across four DDQN configurations (DDQN + Cat, DDQN + GA, DDQN + Cat + PER, DDQN + GA + PER) for two subsets: Comma and variations (Comma-ButFirst, Comma-ButBefore).
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Table 3: Success rates at training instructions. The table compares success rates across four configurations (DDQN + Cat, DDQN + GA, DDQN + Cat + PER, DDQN + GA + PER) for two subsets: Comma and Comma-ButFirst and Comma-ButBefore.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card table">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">TABLE</span>
+                <span class="node-title">Table 4: Success rates at testing instructions (higher number of sub-goals). The table compares success rates across the</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 74c33eec-347b-4004-acb2-89d8afb7325f</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Success rates in testing instructions are compared across four configurations (DDQN + Cat, DDQN + GA, DDQN + Cat + PER, DDQN + GA + PER) for three subsets (Comma, Comma-ButFirst, Comma-ButBefore).
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Table 4: Success rates at testing instructions (higher number of sub-goals). The table compares success rates across the same four configurations (DDQN + Cat, DDQN + GA, DDQN + Cat + PER, DDQN + GA + PER) for the Comma, Comma-ButFirst, and Comma-ButBefore subsets.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Jnata Carvalhano and Stefano Nolfi. 2016. Cognitive of dosing does not prevent but rather promotes cognitive divergence.</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 692887da-445c-4c3a-b1d2-19ea382016fa</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Cognitive divergence, PLOS ONE study, Jnata Carvalhano, Stefano Nolfi, cognitive dosing.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Jnata Carvalhano and Stefano Nolfi. 2016. Cognitive of dosing does not prevent but rather promotes cognitive divergence. PLOS ONE, 11(4):e0160679.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Sydhendra, Runa Champ Kumar Pasumarthi, Dheeree Rajagopal, and Ruslan R. Salakhutdinov. 2018. Gated-attention architectu</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> bebbb3e5-8496-496f-9be6-c446f88f2a84</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This paper discusses gated-attention architectures for task-oriented language grounding, focusing on key concepts in natural language processing and computer vision. The main topics include task-oriented language grounding, gated-attention mechanisms, and their applications in multimodal learning. The purpose is to explore effective architectures for grounding language in visual scenes.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Sydhendra, Runa Champ Kumar Pasumarthi, Dheeree Rajagopal, and Ruslan R. Salakhutdinov. 2018. Gated-attention architectures for task-oriented language grounding. in AAAI.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Maxime Le Cozanne-Bouterlet, Dzimyny Bahdanau, Salem Bojkoui, Luisa Williams, Cihangir Sahiner, Thien Hua Nguyen, and Yo</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> c49ccec9-cf27-4e34-a402-e54e7dcf1b46</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>The paper "Baby" discusses grounded language learning with a human in the loop, focusing on key concepts and terms such as language acquisition, human feedback, and reinforcement learning. The main topics include the development of a framework for learning grounded language, leveraging human input to improve language understanding. The purpose of the content is to explore the potential of human-in-the-loop learning for language acquisition.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Maxime Le Cozanne-Bouterlet, Dzimyny Bahdanau, Salem Bojkoui, Luisa Williams, Cihangir Sahiner, Thien Hua Nguyen, and Yoshua Bengio. 2018. Baby: first steps towards grounded language learning with a human in the loop. CoRR, abs/1810.08272.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Karl Mor. Hermann, Felix Hill, Simon Green, Fabio Wang, Ryan Faulkner, Hubert Soyer, David Szepesvari, Wojciech Marian C</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 920d59b8-171e-40ab-8603-89da91697e23</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers including Karl Mor. Hermann and others explore ground language learning in a simulated 3D world, utilizing techniques for natural language processing and artificial intelligence. The study focuses on developing models for language understanding and generation in a virtual environment. This research aims to advance language learning capabilities in simulated worlds.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Karl Mor. Hermann, Felix Hill, Simon Green, Fabio Wang, Ryan Faulkner, Hubert Soyer, David Szepesvari, Wojciech Marian Czarnecki, Max Jader- Berg, Denis Teplyashin, Marcus Wainwright, Chris Apps, Denis Habness, and Phil Blunsom. 2017. Ground language learning in a simulated 3d world. CoRR, abs/1706.05553.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">M. Kempka, M. Wydmuch, G. Rune, J. Toczek, and W. M. Jakowski. 2016. Vzdoom: a doom-based ai as research platform for vi</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 1257b45c-f151-4127-9c90-5eb77068dc7d</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers developed Vzdoom, a Doom-based AI research platform for virtual reinforcement learning, presented at the 2016 IEEE Conference on Computational Intelligence and Games.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>M. Kempka, M. Wydmuch, G. Rune, J. Toczek, and W. M. Jakowski. 2016. Vzdoom: a doom-based ai as research platform for virtual reinforcement learning. In 2016 IEEE Conference on Computational Intelligence and Games (CIG), pages 1-8.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Hongyun Mei, Bothan Mansell, and Matthew R. Wal ter. 2016. Listen, attend, and walk: Neural mapping of natural language </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> db8d6c15-8c04-4440-81c9-de17827e4ba0</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers Hongyun Mei, Bothan Mansell, and Matthew R. Walter investigated neural mapping of natural language instructions to action sequences in 2016, presenting a study at AAAI. The study focused on understanding how humans process and execute instructions, with key concepts including neural networks and action sequences. The purpose of the content was to explore the neural mechanisms underlying human action execution in response to natural language instructions.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Hongyun Mei, Bothan Mansell, and Matthew R. Wal ter. 2016. Listen, attend, and walk: Neural mapping of natural language instructions to action sequences. In AAAI.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Dipendra Misra, John Langford, and Yoav Artzi. 2017. Mapping instructions and visual observations to ac-</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> c282e7b8-f1d7-47e6-9873-56adfe7ca855</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers Dipendra Misra, John Langford, and Yoav Artzi (2017) explored mapping instructions to visual observations, leveraging techniques in computer vision and natural language processing to improve task understanding and execution. Key concepts include instruction-to-visual mapping, visual observation, and task understanding. The purpose is to enhance human-computer interaction and task completion.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Dipendra Misra, John Langford, and Yoav Artzi. 2017. Mapping instructions and visual observations to ac-
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">tions with reinforcement learning. In Proceedings of the 2017 Conference on Empirical Methods in Natural Language Proces</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> e22a299b-dcff-4261-aa07-5878f91c2198</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This text discusses natural language processing and reinforcement learning, specifically in the context of a 2017 conference paper.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>tions with reinforcement learning. In Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, pages 1004-1015. Association for Computational Linguistics.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Andrew Y. Ng, Daishi Haruda, and Stuart J. Russell. 1999. Policy invariance under reward transformations: Theory and app</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> d6f232bf-132c-48aa-953a-ca8c01bb42a9</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This paper discusses policy invariance under reward transformations, a theory applied to reward shaping in machine learning. Key concepts include policy invariance, reward transformations, and reward shaping. The purpose is to explore the relationship between rewards and optimal policies in reinforcement learning.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Andrew Y. Ng, Daishi Haruda, and Stuart J. Russell. 1999. Policy invariance under reward transformations: Theory and application to reward shaping. In Proceedings of the Sixteenth International Conference on Machine Learning, ICML '99, pages 278-287, San Francisco, CA, USA. Morgan Kaufmann Publishers Inc.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Junhyuk Oh, Satine P. Singh, Honglak Lee, and Pus poset Kohli. 2017. Zero-shot task generalization with multi-task deep </span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 6d1eed26-da3c-49d3-a8ca-6460b1b178d9</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This paper explores multi-task deep reinforcement learning for zero-shot task generalization, combining multiple tasks to improve performance on unseen tasks. Key concepts include multi-task learning, deep reinforcement learning, and zero-shot generalization. The purpose is to develop a framework for adapting to new tasks without explicit training.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Junhyuk Oh, Satine P. Singh, Honglak Lee, and Pus poset Kohli. 2017. Zero-shot task generalization with multi-task deep reinforcement learning. In ICML.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Tom Schaul, John Quan, Ioannis Antonioglou, and David Silver. 2016. Prioritized experience replay. CoRR, abs/1511.10952.</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> dbc7aad5-0730-4d13-8475-3225e8bd88ec</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This paper discusses prioritized experience replay, a key concept in deep reinforcement learning, introduced by researchers Tom Schaul, John Quan, Ioannis Antonioglou, and David Silver in 2016. The main topic is an algorithmic improvement to experience replay, a technique used to improve the efficiency of reinforcement learning. The purpose is to enhance learning efficiency in deep reinforcement learning.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Tom Schaul, John Quan, Ioannis Antonioglou, and David Silver. 2016. Prioritized experience replay. CoRR, abs/1511.10952.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Ziyu Wang, Nadezde S. Price, and Marc Lanctot. 2016. Dueling networks architecture for deep reinforcement learning. In I</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 7e7c2c16-22f9-4f2b-8683-574c63d1f029</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>This paper introduces the Dueling Networks Architecture for Deep Reinforcement Learning, a key concept in the field of reinforcement learning, specifically addressing the challenge of estimating action values in complex environments. The main topic discussed is the development of a novel neural network architecture, which separates the estimation of state values and action advantages, enabling more efficient learning. The purpose of the content is to present a new approach to deep reinforcement learning.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Ziyu Wang, Nadezde S. Price, and Marc Lanctot. 2016. Dueling networks architecture for deep reinforcement learning. In ICML.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Haonan Xu, Xiaochen Lian, Haichao Zhang, and Wei Xu. 2018a. Guided feature transformation (gft): A neural language groun</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> ce4b5b46-75e6-4089-b66f-5f10b53743a4</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Guided feature transformation (GFT) is a neural language grounding module for embodied agents. It enables robots to understand and process language inputs by transforming features in a guided manner. This module facilitates language grounding in robots.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Haonan Xu, Xiaochen Lian, Haichao Zhang, and Wei Xu. 2018a. Guided feature transformation (gft): A neural language grounding module for embodied agents. In Proceedings of The 2nd Conference on Robot Learning, volume 87 of Proceedings of Machine Learning Research, pages 81-98. PMLR.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Haonan Xu, Haichao Zhang, and Wei Xu. 2017. A deep compositional framework for human-like language acquisition in a virt</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 31ab744b-233f-44be-98e9-40999300d551</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 5 → 5</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers Haonan Xu, Haichao Zhang, and Wei Xu propose a deep compositional framework for human-like language acquisition in a virtual environment, enabling machines to learn language compositionally. Key concepts include deep learning, compositional semantics, and virtual environments for language acquisition. The framework aims to improve machine language understanding.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Haonan Xu, Haichao Zhang, and Wei Xu. 2017. A deep compositional framework for human-like language acquisition in a virtual environment. CoRR, abs/1703.09831.
+                </div>
+            </div>
+    </div></li>
+    <li>
+        <div class="node-card paragraph">
+            <div class="node-header" onclick="toggle(this)">
+                <span class="node-type">PARAGRAPH</span>
+                <span class="node-title">Haonan Yu, Haichao Zhang, and Wei Xu. 2018b. Interactive grounded language acquisition and generalization in a 2d world.</span>
+            </div>
+
+            <div class="node-body">
+                <div><b>ID:</b> 9bb22413-ed86-49b3-9be5-697141e5f37c</div>
+                <div><b>Level:</b> None</div>
+                <div><b>Pages:</b> 6 → 6</div>
+                <div><b>Children:</b> 0</div>
+                <div><b>Parent:</b> d7b1bc48-7b40-460c-be83-e55429df49f8</div>
+
+                
+    <div class="summary">
+        <b>Summary:</b><br>Researchers Haonan Yu, Haichao Zhang, and Wei Xu explore interactive grounded language acquisition and generalization in a 2D world, presenting their findings at ICLR in 2018. The study focuses on language learning and understanding in a simulated environment.
+    </div>
+    
+                
+
+                <div class="full-text">
+                    <b>Full Text:</b><br>Haonan Yu, Haichao Zhang, and Wei Xu. 2018b. Interactive grounded language acquisition and generalization in a 2d world. ICLR.
+                </div>
+            </div>
+    </div></li></ul></div></li></ul></div></li></ul></div></li>
+</ul>
+
+</body>
+</html>

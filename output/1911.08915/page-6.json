@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "4 Language differentiation",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to quantify differences between languages, for each text we define the quantity v(C) as"
+    },
+    {
+      "type": "paragraph",
+      "text": "v(C) = Number of nodes with same C value / Vocabulary (2)"
+    },
+    {
+      "type": "figure",
+      "text": "Figure 6: Fraction of nodes with same Clustering Coefficient for Don Quixote in English, Spanish, Turkish, Russian, French and German. Note that nodes with C = 0 and 1 present the largest variability between different languages. The figure shows a scatter plot of v(C) versus C, with different colored markers representing different languages."
+    },
+    {
+      "type": "paragraph",
+      "text": "In figure (6) we show v(C) vs C for Don Quixote in six different languages. From the graph it is clear that v(0) and v(1) show the largest degree of variation between the various languages, thus, we propose to focus on these two numbers to characterize the various languages."
+    },
+    {
+      "type": "paragraph",
+      "text": "In figure (7) we show a scatter plot of v(1) vs v(0) for the texts in every language presented here. Using maximum likelihood estimators, we set correlated bi-variate Gaussian distributions to the scatter plots of each language, the contour plots of which are also shown in the graph. First and most importantly, we can see in the figure that there is a clear distinction between languages and random texts. Also, we can see that languages tend to cluster in a way that is consistent with the known relationships among the languages. For example, in the figure we note that the contours corresponding to French and Spanish are very close, whereas the contours that have been expected in closely related languages [36]. On the other hand, Russian is far from French and Spanish. This suggest that these contours may be used as a quantitative aid for the classification of languages into families. For example, French and Spanish which are both Romance languages, appear closer to each other than to and Russian and Turkish, which have different origins."
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to test the validity of our results, we calculate v(0) and v(1) for another set of books, (see tables in the appendix (B)) and using the fitted Gaussian distributions for each language, we calculate the probability that a text in each language would have those values, which allows us to assign a likelihood that a text is written in one or another language."
+    },
+    {
+      "type": "paragraph",
+      "text": "In table 2 we can see, for example, that it is most likely that Smágrísir Í slum (Short stories in Icelandic) are written in Icelandic than in any of the languages analyzed, or that they are a random text."
+    },
+    {
+      "type": "paragraph",
+      "text": "Not surprisingly, it is not so easy to tell if Voltaire in French, is really written in French or in Spanish, likewise, it is not so easy to tell if Moby Dick in Spanish is written in Spanish or in French, and in both cases the maximum likelihood prediction fails. Nevertheless, it is clear that these books are not written in any of the other languages presented here, nor do they correspond to a random text. On the other hand, Twenty thousand leagues under the sea in Spanish and Les Miserables in French, are correctly identified, as well as all of the other texts analyzed, including the random texts."
+    },
+    {
+      "type": "paragraph",
+      "text": "To try to pinpoint the origin of the differentiation between different languages, we note that an inspection of the nodes with C = 0 and 1 reveals that they mainly consist of hapax legomena (as noted before, hapax legomena only have C values of 0 and 1). To measure the relative importance of these words, we calculate the ratio of hapax legomena to the total number of words with C = 0 and 1, we call this quantity v_H(C)."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Table 3, we show the fraction of hapax legomena of the words with C = 0.1 for several texts in English. A value close to 1 indicates that most of the nodes that contribute to v_H(C) are words that appear only once in the document."
+    }
+  ]
+}

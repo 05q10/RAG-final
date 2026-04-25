@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Baolin Peng, Chenguang Zhu, Chunyuan Li\nXiujun Li, Jinchao Li, Michael Zeng, Jianfang Gao\nMicrosoft Research, Redmond\n{bapeng, chezhu, chunyl, xiul, jincli, nzeng, jfgao}@microsoft.com"
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "As a crucial component in task-oriented dialog systems, the Natural Language Generation (NLG) module converts a dialog act representation in a semantic form into a response in natural language. The success of traditional template-based or statistical models typically relies on heavily annotated data which is infeasible for all domains. Therefore, it is pivotal for an NLG system to generalize well with limited labeled data in real applications. To this end, we present FewSHOTWOZ, the first NLG benchmark to simulate the few-shot learning setting in task-oriented dialog systems. Further, we develop the SC-GPT model. It is pre-trained on a large set of annotated NLG corpora to acquire the controllable regeneration ability, and fine-tuned with only a few domain-specific labeled acts to adapt to new domains. Experiments on FewSHOTWOZ and the large Multi-DOMAIN-WOZ datasets show that the proposed SC-GPT significantly outperforms existing methods, measured by various automatic metrics and human evaluations."
+    },
+    {
+      "type": "paragraph",
+      "text": "Existing methods for NLG can be broadly summarized into two major categories. (i) Template-based methods require domain experts to handcraft templates for each domain, and the system fills in slot-values afterward (Cheyyer and Guzdial, 2014; Langkilde and Young, 1998). Thus, the produced responses are often adequate to contain the required semantic information, but not always fluent and natural, hurting users' experiences. (ii) Statistical language models such as neural networks (Gao et al., 2019) learn to generate fluent responses via training from labeled corpora. One canonical model is semantically conditioned LSTM (SC-LSTM) (Wen et al., 2015b), which encodes dialog acts one with hot-representations and uses it as an extra feature to inform the sentence generation process. Despite its good performance on simple domains, it requires large amounts of domain-specific annotated data which is not available for many domains in real-world scenarios. Even worse, the model suffers from scalability issues when the number of possible combinations of dialog acts grows exponentially with the number of slots in more complex domains."
+    },
+    {
+      "type": "paragraph",
+      "text": "We revisit the current research benchmarks for NLG, and notice that each dialog domain is extensively labeled to favor model training. However, this is in contrast to the real-world application scenarios, where only very limited amounts of labeled data are available for new domains. To simulate such a few-shot learning setting, we have developed a new benchmark dataset, called FewSHOTWOZ, based on the MultiWOZ (Budzianowski et al., 2018) dataset. Cambridge NLG datasets (Wen et al., 2016a) contain 7 domains. FewSHOTWOZ consists of dialog utterances from 7 domains. For each domain, we provide less than 50 labeled utterances for fine-tuning. We believe that FewSHOTWOZ can better inspire research to address the challenge of learning data-hungry statistical models with very limited amounts of labeled data in real-world scenarios."
+    },
+    {
+      "type": "paragraph",
+      "text": "To deal with the challenge of few-shot learning,"
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Task-oriented dialog systems are becoming increasingly popular, as they can assist users in various daily activities such as ticket booking and restaurant reservations. In a typical task-oriented dialog system, the Natural Language Generation (NLG) module plays a crucial role : it converts a system action (e.g., often specified in a semantic form selected by a dialog policy) into a final response in natural language. Hence, the response should be adequate to represent semantic dialog actions, and fluent to engage users' attention. As the ultimate interface to interact with users with users, NLG plays a significant impact on the users' experience."
+    },
+    {
+      "type": "paragraph",
+      "text": "Semantically Conditioned Generative Pre-Training"
+    }
+  ]
+}

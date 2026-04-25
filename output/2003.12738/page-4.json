@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "when not available) into eSOS, the embedding of the start-of-sequence token SOS:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "eSOS = z + m + eSOS. (3)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Finally, the transformer decoder receives the response x sequentially while attending to the new embedding eSOS of token SOS with latent information.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "This design enhances the CVAE framework with the global receptive field, and each position of the GVT can directly access the latent information via the multi-head self-attention mechanism. However, we still observe that the GVT suffers the vanishing latent variable problem as RNN-based CVAE because the decoder can bypass the latent information by paying less attention to the SOS token. Hence, we apply the KL annealing, and bag-of-word auxiliary loss Lbow as in (Zhao et al., 2017; Zhou and Wang, 2018) to preserve the useful information of the latent variable. Therefore, the learning objective of the GVT is defined as follows:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "L = ELBO + Lbow. (4)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 2: The Sequential Variational Transformer. The diagram illustrates the architecture of the Sequential Variational Transformer, showing the flow from latent variables z, context, and the decoder layers including Prior Net, FFN, Multi-head Attention, and Layer-norm, leading to the response generation."
+    },
+    {
+      "type": "heading",
+      "text": "4 Sequential Variational Transformer",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to augment the capacity of the latent variable with multi-modal distributions and to better utilize the latent information, we further explore incorporating a sequence of latent variables in decoding process. We introduce Sequential Variational Transformer (SVT) with a novel variational decoder layer which generate latent variables for each position: z = (z1, ..., zT). Similar to Goyal et al (2017), we interpret the latent variable as a generative plan for the future sequence. Unlike previous CVAE models which use an extra encoder to encode the response separately (Zhao et al., 2017; Zhou and Wang, 2018) or use a backward RNN to encode the future sequence for each time step (Goyal et al., 2017, Du et al., 2018), SVT uses a Non-Causal Multi-head Attention which leaks the future information to the recognition network for computing the posterior latent variables.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "As shown in Figure 2, the SVT shares the same encoder as the standard Transformer (Vaswani et al., 2017), while its decoder consists of a variational decoder layer followed by a stack of N standard Transformer decoder layers. The variational decoder layer has two paths for computing the posterior latent variable and prior latent variable respectively. We denote them as Posterior Path and Prior Path.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4.1 Prior Path",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Prior Path (solid line in Figure 2) has a masked multi-head self-attention sub-layer which performs causal attention on the shifted response, followed by a multi-head self-attention sub-layer which performs decoder-multi-head attention on the context encoder. The last sub-layer is composed of a MLP prior network which approximates a sequence of prior latent variable for each position, and a Position-wise Feed-Forward Network (FFN) which fuse the latent information z with the observed information representation o⁰ before the prior network (shown in Figure 2). Specifically, we concatenate o⁰ with z as the input to the FFN, and the FFN output is the final blurred representation in next layer. Same as Vaswani et al. (2017), in the variational decoder layer, each sub-layer is followed by a residual connection and layer normalization. That is, the output of each sub-layer is LayerNorm(x + Sublayer(x)).",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

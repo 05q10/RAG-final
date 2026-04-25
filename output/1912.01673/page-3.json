@@ -1,0 +1,94 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "A table comparing 'Change' and 'Instructions' for various paraphrasing types including paraphrase 1, paraphrase 2, different meaning, opposite meaning, nonsense, minimal change, generalization, gossip, formal sentence, non-standard sentence, simple sentence, possibility, ban, future, and past."
+    },
+    {
+      "type": "figure",
+      "text": "Table 2: Sentences transformations requested in the second round of annotation with its instructions to the annotators. The annotators were given no examples (with the exception of nonsense) not to be influenced as much as in the first round."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unfortunately, such a dataset cannot be generated automatically and it is not available to our best knowledge. We attempt to start filling this gap with COSTRA 1.0."
+    },
+    {
+      "type": "paragraph",
+      "text": "In total, we collected 984 sentences with 269 described unique changes. We use them as inspiration for the second round of annotation."
+    },
+    {
+      "type": "heading",
+      "text": "3. Annotation",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We acquired the data in two rounds of annotation. In the first one, we were looking for original and uncommon sentence change suggestions. In the second one, we collected sentence alterations using ideas from the first round. The first two rounds of annotation for COSTRA could be broadly called as collecting ideas and collecting data, respectively."
+    },
+    {
+      "type": "heading",
+      "text": "3.1. First Round: Collecting Ideas",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We manually selected 15 newspaper headlines. Eleven annotations were asked to modify each headline up to 20 times and describe the modification with a short name 3. They were given an example sentence and several of its possible alterations, see Table 1 on the preceding page."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unfortunately, these examples turned out to be highly influential on the annotators' decisions and they consequently altered almost two-thirds of all of the modifications gathered in the first round. Only very common transformations include change of word order or tense or the addition of an interrogative/imperative sentence alteration."
+    },
+    {
+      "type": "paragraph",
+      "text": "Other suggested interesting alterations include change into a fairy-tale style, extensive use of diminutives/augmentatives or daring change of role in the sentence so that the resulting sentence is grammatically correct but nonsensical in our world. Of these suggestions, we selected only the daisies of dank words for the current exploration (see non-sense in Table 2)."
+    },
+    {
+      "type": "paragraph",
+      "text": "3This requirement was not always respected. The annotators sometimes created very complex descriptions such as the specification of information about the society affected by the presence of an alien."
+    },
+    {
+      "type": "heading",
+      "text": "3.2. Second Round: Collecting Data",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "Sentence Transformations",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We selected 15 modifications types to collect COSTRA 1.0. They are presented in Table 2."
+    },
+    {
+      "type": "paragraph",
+      "text": "We asked for two distinct paraphrases of each sentence because we believe that a proper sentence embedding should be robust plus captures together two lexicon in spite tha."
+    },
+    {
+      "type": "paragraph",
+      "text": "Several modification types were explicitly selected to constrain the annotators' embeddings. In a different meaning, the annotators should create a sentence with some other meaning using the same words as the original sentence. Other transformations that should be challenging for embedding include minimal change, in which the sentence meaning should be slightly modified, nominally changing a minimal alteration, or nonsense, in which words of the source sentence should be rearranged into a grammatically correct sentence without any sense."
+    },
+    {
+      "type": "heading",
+      "text": "Seed Data",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The source sentences for annotations were selected from the Czech data of Global Voices (Tiodemnan, 2012) and (OpenSubtitles v1.0 (Lison and Tiodemnan, 2016). Two seed datasets in order to have different styles of seed sentences, both journalistic and common spoken language. We considerably only sentences with more than 5 and less than 15 words and we manually selected 150 of them for further annotation. This step was necessary to remove sentences that are too brevity."
+    },
+    {
+      "type": "paragraph",
+      "text": "• too unreal, out of this world, such as: Jedno fotonový torpédo a je z tebe vesmřník topnka. \"One photon torpedo and you're a space dust particle.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "4http://www.opensubtitles.org/"
+    }
+  ]
+}

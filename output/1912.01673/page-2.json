@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 1: Examples of transformations given to annotators for the source sentence 'Several hunters sleep on a clearing.' The table lists transformation types (e.g., change of aspect, opposite/shifted meaning, etc.) and the number of examples for each, totaling 65."
+    },
+    {
+      "type": "paragraph",
+      "text": "The examples were translated to English for presentation to online persons who."
+    },
+    {
+      "type": "paragraph",
+      "text": "The paper is structured as follows: Section 2. summarizes existing methods of sentence embeddings evaluation and related work. Section 3. describes our methodology for constructing our dataset. Section 4. details the obtained dataset and some first observations. We conclude and pro- vide the link to the dataset in Section 5."
+    },
+    {
+      "type": "paragraph",
+      "text": "Shi et al. (2016) show that NMT Encoder is able to capture syntactic information about the source sentence. Belinkov et al. (2017) examine the ability of NMT to learn morpho- logicalogy through POS and morphological parsing."
+    },
+    {
+      "type": "paragraph",
+      "text": "Still, very little is known about the semantic properties of sentence embeddings. Interestingly, Cifka and Bojar (2018) observe that the better self-attention embeddings serve in NMT, the worse they perform in a distant SotNet- val task."
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhu et al. (2018) generative automatically sentence variations thus on as:"
+    },
+    {
+      "type": "heading",
+      "text": "(1) Generative sentence: A rooster pecked grain.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "(2) Synonym Substitution: A cock pecked grain.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "(3) Not-Negation: A rooster doesnt peck grain.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "(4) Quantifier-Negation: There was no rooster pecking grain.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "and compare their triplets with embedding distances between their embeddings, i.e. distance between (1) and (2) should be smaller than distances between (1) and (3), (2) and (3), similarly, (3) and (4) should be closer together than (1)-(3) or (1)-(4)."
+    },
+    {
+      "type": "paragraph",
+      "text": "In our previous study (Baranðikowaj and Bojan, 2019), we examined the effect of small sentence alterations in sentences used for SotNet. We used sentence pairs that authenticity extracted from datasets for natural language inference SNLI (Bowman et al., 2015) and MultiNLI (Williams et al., 2018). We observed that the vector difference, familiar from word embeddings, serves reasonably well also in sentence embeddings. The examined relations, e.g. the addition of an adjective, etc., the structure of the sentence, the wording remained almost identical."
+    },
+    {
+      "type": "paragraph",
+      "text": "We would like to move to more interesting non-trivial sentence comparison, beyond those in Baranðikowaj and Bojan (2019), such as change of style, a sentence, the introduction of a small modification that drastically changes the meaning of a sentence or reshuffling of words in a sentence so that it is the meaning is altered."
+    },
+    {
+      "type": "heading",
+      "text": "2. Background",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "As hinted above, there are many methods of converting a sentence into a vector in a high dimensionality space. Some to name: BiLSTM with the max-pooling trained for natural language inference (Conneau et al., 2017), masked language modelling and next sentence prediction using bidirectional Transformer (Devlin et al., 2018), max- pooling lasts of neural networks trained for natural language many languages (Artetxe and Schwenk, 2018) and the encoder final state in attentionless neural machine translation (Cifka and Bojan, 2018)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The most common way of evaluating embeddings of sentence embeddings is semantic, using so-called 'transformation tasks', i.e., comparing embeddings via the performance in down- stream tasks such as paraphrasing, entailment, sentence sentiment analysis, natural language inference and other assessments. However, even simple bag-of-words (BOW) approaches give competitive results on such tasks (Wieting et al., 2015)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Adi et al. (2016) introduce intrinsic evaluation by measuring the ability of models to encode basic linguistic properties of a sentence such as its length, word order, and word occurrences. They so-called 'probing tasks' are further extended by Vaswani et al. (2017), tree, top constituent or tense by Verbe tenais et Conneau et al. (2018)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Both transformer and probing tasks are integrated into SotNet- val (Conneau and Kiela, 2018) framework for sentence vector representations. Perone et al. (2018) applied SotNetEval to different encoding methods revealing that there is, to some extent, a well performance pattern across all contenders. SotNetEval was further critiqued for pitfalls such as using different embedding sizes or correlation between tasks (Eger et al., 2019; Wieting and Kiela, 2019)."
+    }
+  ]
+}

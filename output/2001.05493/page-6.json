@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 4: Pooled BILSTM. A diagram showing the architecture of a Pooled BiLSTM, illustrating the flow from LSTM layers to an Average Pool and Max Pool layer, leading to a Last Hidden State."
+    },
+    {
+      "type": "paragraph",
+      "text": "To avoid the loss of information because of modelling the entire sequence, we have concatenated the max-pooled(Cmax) and mean-pooled(Cmean) representation of hidden states calculated over all time steps [15]. We have also concatenated the nlp features, fnlp and R24 the final feature vector z2 is given as\nz2 = hn @ Cmax @ Cmean @ fnlp [13]\nwhere @ denotes concatenation. The final feature vector z2 is then fed to the fully connected layer with softmax activation. Let ykn be the softmax probabilities, specifically for class k label k given as:\nyk,n = P(yk = k | x) = softmax(Wbilstm * z2bilstm[k]W + b[k] W + 1 [K-1]) [14]\nwhere K is the number of classes and W bilstm and b bilstm are the weight matrix and bias respectively."
+    },
+    {
+      "type": "heading",
+      "text": "3.6 Classification Model",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "According to deep learning literature [11, 45, 46], unwarranted averaging may be a reasonable ensemble for similar baseline baselines of comparable performance. Now, similar to the information dissection [22], we can compute the model averaging (unweighted) by combining the softmax probabilities of three different classification models obtained from questions 2, 11, 10. The average class probabilities are computed as:\nyk,n = (y1,k + y2,k + y3,k) / 3 for k = 1, ..., K [15]\ny = arg max(yk,n) [15]\nwhere K is the number of classes and, yn is the predicted class for sentence s1."
+    },
+    {
+      "type": "heading",
+      "text": "4 EXPERIMENT AND EVALUATION",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "4.1 Dataset Description",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have used two datasets in our experimental evaluations: (1) TRAC 2018 Dataset11 and (2) Kaggle Dataset12."
+    },
+    {
+      "type": "paragraph",
+      "text": "TRAC 2018 Dataset: We have used the English code-mixed dataset containing three classes, (a) Non-Aggressive(NAG), (b) Overly-Aggressive (OAG) and (c) Covertly-Aggressive(CAG). The distribution of training, validation and test sets is described in Table 2."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kaggle Dataset: This dataset contains 20001 tweets which are manually labeled. The labels are divided into two categories (indicating presence or absence of aggression in tweets) AGG(Aggressive) or NAG(Non-Aggressive). We have used the same test split available in the baseline code13. The distribution for each of the training and test is given in Table 3."
+    },
+    {
+      "type": "table",
+      "text": "Table 2: TRAC 2018, Details of English Code-Mixed Dataset. The table lists the number of texts, training samples, validation samples, and test samples for three categories: Overly-aggressive, Covertly-aggressive, and Non-aggressive."
+    },
+    {
+      "type": "table",
+      "text": "Table 3: Kaggle, Uni-lingual(English) Dataset. The table lists the number of texts for two categories: Aggressive(AGS) and Non-aggressive(NAG), specifically for training and test sets."
+    },
+    {
+      "type": "heading",
+      "text": "4.2 Experimental Setup",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have used Glove Embeddings[38] concatenated with FastText Embeddings[31] in all the three classification models presented in this paper. Specifically, we have used Glove pre-trained vectors obtained from Twitter corpus containing 2M tokens and 1.2M unique entities where each word is represented using 100-dimensional vector. In the case of FastText the word is represented using 300-dimensional vector. Also, we have applied spatial dropout[49] of 0.3 at embedding layer MatMul (DPNconnection 3.3) and Pooled BiLSTM mention section 3.5. For DPNconnection model (3.3) we have used learning 128-dimensional vector representation for each word and vised embeddings implicitly for task specific representation as in [21]. Additionally, for DPN we all the convolutional layers used 128 filters, kernel size of 3 and max-pooling stride 2. Additionally, in the case of DPN we have used leaky relu as activation function with alpha value of 0.0001 for all convolutional kernels. The pre-activation function used in DPN is Parametric ReLU (PReLU) proposed in [10] within the architecture as activation cell of the convolutional linear. For DRN(dnrton section 3.4) we have used the window size of 8 and rest of the parameters related to the DRN model are the same as given in [50]. For Pooled BiLSTM(in section 3.5) we have used LSTM hidden units size as 256. The maximum sequence length is 200 in all the three models. In each of the classification model the classification layer contains the fully connected layer with softmax activation with output size of 5 equal to number of classes in case of TRAC 2018 dataset and its in 2 in case of Kaggle dataset."
+    }
+  ]
+}

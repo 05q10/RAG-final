@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1: Unimodal and multimodal transformer second-pass blocks with descriptions of Trans-Cond and Trans-Attn. The figure illustrates the architecture for Trans-Cond (green arrows) and Trans-Attn (blue arrows), including components like VideoSum, ResNeXt-101, Action Category Embeddings, and Convolutional Layer Output, showing how these features are integrated into the encoder and decoder blocks."
+    },
+    {
+      "type": "heading",
+      "text": "2.3.4. Multimodal Deliberation",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our multimodal deliberation models differ from each other in two ways: whether to use additive (A) [8] or cascade (C) textual deliberation to integrate the textual attention to the original input and to the first pass, and whether to employ visual attention (Delib-Attn) or additive visual conditioning (Delib-Cond) to integrate the visual features into the textual deliberation model. Figures 2 and 3 show the configurations of our additive and cascade deliberation models. For simplicity, each also showing the connections necessary for Delib-Cond and Delib-Attn."
+    },
+    {
+      "type": "heading",
+      "text": "Additive (A) & Cascade (C) Textual Deliberation",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In an additive-deliberation second-pass decoder (A-Delib-2P) block, the first layer is still self-attention, whereas the second layer is the addition of two separate attention sub-layers. The first sub-layer adds to the encoder in output the same way as Enc-Van does, while the attention of the second sub-layer is distributed across the first-pass output's first pass outputs and hidden states. The input to both sub-layers is the output of the self-attention layer, and the outputs of the sub-layers are summed as the final output and then (with a residual connection) fed to the visual attention layer if the decoder is multimodal or to the fully connected layer otherwise."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the cascade version, the only difference is that, instead of two sub-layers, we have two separate, successive layers with the same functionalities."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is worth mentioning that we introduce the attention to the first pass only at the initial three decoder blocks out of the total six the system's second pass decoder (Delib-2P), following [8]."
+    },
+    {
+      "type": "heading",
+      "text": "Additive Visual Conditioning (Delib-Cond) & Visual Attention (Delib-Attn)",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Delib-Cond and Delib-Attn are simply analogous Enc-Cond and Dec-Attn respectively to a deliberation model, therefore more details have been introduced in Section 2.3.2."
+    },
+    {
+      "type": "paragraph",
+      "text": "For Delib-Cond, similar to Trans-Cond, we add a projection of the visual features to the attention or Enc-Van, and use Dec-Van as the first pass decoder and either additive or cascade deliberation as the Delib-2P."
+    },
+    {
+      "type": "paragraph",
+      "text": "For Delib-Attn, in a sense similar to Vis-Attn, the Trans-Attn, the encoder in this setting is simply Enc-Van and the first pass decoder is just Dec-Van, but this time, Delib-2P is responsible for setting the first pass output as well as the visual features. For both additive and cascade deliberation, a visual attention layer is inserted immediately before the fully-connected layer so, that the penultimate layer of a decoder block now attends to visual information."
+    },
+    {
+      "type": "heading",
+      "text": "3. Experiments",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "3.1. Dataset",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We stick to the default training/validation/test splits and the pre-extracted speech features for the How2 dataset, as provided by the organizers. As for the pre-processing, we low-"
+    }
+  ]
+}

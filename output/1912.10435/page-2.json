@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "2 Related Work",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The SQUAD2.0 creators proposed this dataset as a means for networks to actually understand the text they were being interrogated about rather than simply being extractive parsers. Many networks stepped up to the challenge including BERT, BIDAF, and QANET. BERT is a fully feed forward network that is based on the transformer architecture (5). The base BERT model has 12 transformer encoder layers that terminate in an interchangeable final layer which can be finetuned to the specific task. We chose this network as our baseline because of its use of contextual embeddings and global attention and because of the speed of training. We believe that the base BERT model is a free architecture. Our inspiration for our modifications from the BIDAF and QANET models. BIDAF is an LSTM based network that uses char, word, and contextual embeddings as well as feed through Context-to-Query (C2Q) and Query-to-Context (Q2C) layers. The final logits are derived from separate Start and End output layers, as opposed to BERT which derives these logits together. Our C2Q2C architecture is opposed to BERT which derives these logits together. As for the QANET model, which is also a fully feed forward network that emphasizes the use of convolutions to capture the local structure of text. Based on this paper, we created a convolutional layer within the C2Q2C architecture to add localized information to BERT's global attention and the C2Q2C question attention.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to referencing these papers that helped us build a successful model, we also explored many other papers which either addressed the same problem or used a similar model based only on BERT in combination with our additions to BERT. The three main papers from which we tried to gain ideas are U-Net: Machine Reading Comprehension with Unanswerable Questions (10), Attention-over-Attention Neural Networks for Reading Comprehension (11), and FlowQA: Grasping Flow in History for Conversational Machine Comprehension (13). We tried implementing the multitask learning methodology presented in (13) but found that it taken through a series of substitutions 그러나 to create a problem of whether the question has an answer. We combined this prediction with the prediction of Start and End logits by combining the logits' crossproducty loss and the [CLS] binary crossentropy loss. Unfortunately, this additional loss seemed to be hindering the network's learning ability. We conjecture that this type of multitask learning would benefit from full training instead of the finetuning we were using. Moreover, because of resources on time, line. We looked to Attention-over-Attention as a source of additional ways of injecting attention into our network. Attention-over-Attention has a dot-product based attention mechanism that attends to attention vector instead of embeddings vector. We believe this method did not help in our case because BERT works with the Context and the Query as part of the same vector while the Attention-over-Attention model requires an understanding of the Context and the Query vector separately. As a side note, we do separate the Context and Query vector derived from BERT before the concatenation layers of our model, but these layers are not negatively affected by the fact that these separated vectors contain 'mixed' information between the Context and Query. Finally, we explored the FlowQA paper which proposed combining embeddings from multiple layers as an input to the final prediction layer. We implemented this idea by concatenating embeddings from multiple BERT layers as an input to our final prediction layer. This final layer was simply an additional transformer encoder and we think that the encoder does not have the LSTM's ability of being able to aggregate information from multiple sources.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3 Methods",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We first focused on direct connection via context to query and query to context attention as discussed in BIDAF (1). We then implemented localized feature extraction by 1D convolutions to add local information to connection based on the QANET architecture (2). Subsequently, we experimented with different types of skip connections to inject BERT embedding information back into our modified network. We then applied what we learned using the base BERT model to the large BERT model. Finally, we performed hyperparameter tuning by adjusting the number of concatenation blocks, the batch size, and the number of epochs trained and ensemble our three best networks. Each part of the project is discussed further in the subsections below.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}
