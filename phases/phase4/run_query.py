@@ -134,6 +134,248 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
     return result
 
 
+def run_query_on_combined(query, is_json=False, reason=False):
+
+    tree_path = "trees/combined_tree.json"
+
+    if reason:
+
+        print("\nQuery:")
+
+        print(query)
+
+        print("\nLoading combined tree...")
+
+    try:
+
+        root = load_tree(tree_path)
+
+    except Exception as e:
+
+        print(
+
+            "Failed to load combined tree:",
+
+            str(e)
+
+        )
+
+        sys.exit(1)
+
+    if reason:
+
+        print("Combined tree loaded.")
+
+        print("\nRunning traversal...")
+
+    from phase3.traversal import TraversalEngine
+    from phase4.image_loader import ImageLoader
+    from phase4.verifier import Verifier
+    from phase4.backtracker import Backtracker
+
+    traversal_engine = TraversalEngine()
+
+    result = traversal_engine.traverse(
+        root,
+        query
+    )
+
+    queue = traversal_engine.queue
+
+    backtracker = Backtracker(max_attempts=5)
+
+    answerability_threshold = 0.6
+
+    verifier = Verifier()
+
+    while backtracker.can_continue():
+
+        node = result.best_node
+
+        if node is None:
+
+            print("No node available.")
+
+            break
+
+        # Get paper_name from the node itself
+
+        paper_name = node.paper_name
+
+        if paper_name is None:
+
+            print(
+                "Node missing paper_name, "
+                "cannot resolve images."
+            )
+
+            break
+
+        backtracker.register_visit(node)
+
+        attempt_number = backtracker.attempts
+
+        page_start = result.page_start
+
+        page_end = result.page_end
+
+        print(
+            f"\nAttempt {attempt_number}"
+        )
+
+        print(
+            f"Paper: {paper_name}"
+        )
+
+        print(
+            f"Checking pages: "
+            f"{page_start} to {page_end}"
+        )
+
+        # Load images using node's paper_name
+
+        image_loader = ImageLoader(
+            paper_name=paper_name
+        )
+
+        images = image_loader.load_images(
+            page_start,
+            page_end
+        )
+
+        # Verify
+
+        verification = verifier.verify(
+            query,
+            images
+        )
+
+        print(
+            "Verification:",
+            verification
+        )
+
+        # Acceptance rule
+
+        if (
+
+            verification["can_answer"]
+
+            and
+
+            verification[
+                "answerability"
+            ]
+            >=
+            answerability_threshold
+
+        ):
+
+            return {
+
+                "success": True,
+
+                "answer":
+                verification["answer"] or "",
+
+                "confidence":
+                verification["confidence"],
+
+                "answerability":
+                verification["answerability"],
+
+                "completeness":
+                verification["completeness"],
+
+                "limitations":
+                verification["limitations"],
+
+                "paper_name":
+                paper_name,
+
+                "node_id":
+                node.id,
+
+                "page_start":
+                page_start,
+
+                "page_end":
+                page_end,
+
+                "attempts":
+                attempt_number
+            }
+
+        # Backtrack
+
+        print("Backtracking...")
+
+        next_path = backtracker.next_path(
+            queue
+        )
+
+        if next_path is None:
+
+            print(
+                "No more paths available."
+            )
+
+            break
+
+        next_node = next_path.node
+
+        result.best_node = next_node
+
+        result.page_start = (
+            next_node.page_start
+        )
+
+        result.page_end = (
+            next_node.page_end
+        )
+
+    # Failure case
+
+    result = {
+
+        "success": False,
+
+        "answer": "",
+
+        "confidence": 0.0,
+
+        "reason":
+        "No answer found in documents",
+
+        "attempts":
+        backtracker.attempts
+    }
+
+    if is_json:
+
+        print(
+
+            json.dumps(
+
+                result,
+
+                indent=2
+
+            )
+
+        )
+
+    else:
+
+        format_natural_output(
+
+            result
+
+        )
+
+    return result
+
+
 def main():
 
     parser = argparse.ArgumentParser(

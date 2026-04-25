@@ -1,0 +1,158 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.7067
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T14:35:44.820083"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.7067
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.3867
+      },
+      {
+        "heading": "References",
+        "score": 0.16
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T14:35:47.878702"
+  },
+  {
+    "step": 3,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.8667
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0333
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.6733
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.5467
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.3533
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T14:35:50.897088"
+  },
+  {
+    "step": 4,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "This paper explores a simple and efficient baseline for text classification. Our experiments show that our fast text classifierText is often on par with deep learning classifiers, in terms of accuracy, and many orders of magnitude faster for training and evaluation. We can train fastText on more than one billion words in less than ten minutes using a standard multicore CPU, and classify half a million sentences among 312K classes in less than a minute.",
+        "score": 0.8067
+      },
+      {
+        "heading": "In which, we explore ways to scale these baselines to very large corpus with a large output space, in the context of text classification. Inspired by the recent work in efficient word representation learning (Mikolov et al., 2013; Levy et al., 2015), we show that linear models with a rank constraint and a fast loss approximation can train on a billion words within ten minutes, while achieving performance on par with the state-of-the-art. We evaluate the quality of our approach fastText on two different tasks, namely tag prediction and sentiment analysis.",
+        "score": 0.8533
+      }
+    ],
+    "selected": "In which, we explore ways to scale these baselines to very large corpus with a large output space, in the context of text classification. Inspired by the recent work in efficient word representation learning (Mikolov et al., 2013; Levy et al., 2015), we show that linear models with a rank constraint and a fast loss approximation can train on a billion words within ten minutes, while achieving performance on par with the state-of-the-art. We evaluate the quality of our approach fastText on two different tasks, namely tag prediction and sentiment analysis.",
+    "timestamp": "2026-04-25T14:35:53.945612"
+  }
+]

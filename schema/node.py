@@ -1,7 +1,7 @@
 import uuid
 
 class Node:
-    def __init__(self, node_type, text=None, level=None):
+    def __init__(self, node_type, text=None, level=None, paper_name=None):
         self.id = str(uuid.uuid4())
 
         self.type = node_type   # heading | paragraph | table | table-row | figure
@@ -16,6 +16,7 @@ class Node:
 
         self.summary = None
         self.embedding = None
+        self.paper_name = paper_name
 
     def add_child(self, child):
         child.parent = self
@@ -72,6 +73,7 @@ class Node:
             "page_end": self.page_end,
             "summary": self.summary,
             "embedding": self.embedding.tolist() if self.embedding is not None else None,
+            "paper_name": self.paper_name,
             "children": [child.to_dict() for child in self.children]
         }
         

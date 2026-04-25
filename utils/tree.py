@@ -4,7 +4,8 @@ def from_dict(data):
     node = Node(
         node_type=data["type"],
         text=data["text"],
-        level=data["level"]
+        level=data["level"],
+        paper_name=data.get("paper_name")
     )
 
     node.id = data["id"]
