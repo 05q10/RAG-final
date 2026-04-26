@@ -1,0 +1,234 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.8375
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:55:21.812146"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+        "score": 0.05
+      }
+    ],
+    "selected": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+    "timestamp": "2026-04-25T17:55:24.244837"
+  },
+  {
+    "step": 3,
+    "current_node": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+    "candidates": [
+      {
+        "heading": "Baolin Peng, Chenguang Zhu, Chunyuan Li\nXiujun Li, Jinchao Li, Michael Zeng, Jianfang Gao\nMicrosoft Research, Redmond\n{bapeng, chezhu, chunyl, xiul, jincli, nzeng, jfgao}@microsoft.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0375
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0375
+      },
+      {
+        "heading": "2 Background",
+        "score": 0.0375
+      },
+      {
+        "heading": "3 Semantically Conditioned GPT",
+        "score": 0.15
+      },
+      {
+        "heading": "4 Dataset: FEWSHOTWOZ",
+        "score": 0.0375
+      },
+      {
+        "heading": "5 Related Work",
+        "score": 0.0375
+      },
+      {
+        "heading": "6 Experiments",
+        "score": 0.0625
+      },
+      {
+        "heading": "7 Conclusion and Future Work",
+        "score": 0.0375
+      },
+      {
+        "heading": "References",
+        "score": 0.025
+      }
+    ],
+    "selected": "3 Semantically Conditioned GPT",
+    "timestamp": "2026-04-25T17:55:27.977959"
+  },
+  {
+    "step": 4,
+    "current_node": "3 Semantically Conditioned GPT",
+    "candidates": [
+      {
+        "heading": "We tackle this generation problem using conditional neural language models. Given training data of N samples D = {(An, xn)n=1...N}, our goal is to build a statistical model representative of p(\u03b8) to characterize px(|A, \u03b8). To leverage the sequential structure of one response, one may furthermore decompose the joint probability of x using a chain rule, casting an auto-regressive generation process as follows:",
+        "score": 0.125
+      },
+      {
+        "heading": "px(x|A) = \u2211\u2211 T p(x_t | x_{1...t-1}, A, \u03b8) t=1 (2)",
+        "score": 0.0
+      },
+      {
+        "heading": "where x_t indicates all tokens before t.",
+        "score": 0.0125
+      },
+      {
+        "heading": "Learning \u03b8 is performed via maximizing the log-likelihood (MLE) of the conditional probabilities (2) over the entire training dataset:",
+        "score": 0.125
+      },
+      {
+        "heading": "L(\u03b8) = \u2211\u2211 N T log p(\u03b8, x_{tn} | x_{1...t-1,n}, A_n) n=1 t=1 (3) |D| Tn",
+        "score": 0.025
+      },
+      {
+        "heading": "In this paper, we employ the Transformers (Vaswani et al., 2017) to parameterize the conditionals in (2). To enable strong generalization and controllable ability for the learned model, we propose the following three-stage procedure as the training recipe.",
+        "score": 0.125
+      },
+      {
+        "heading": "Massive Plain Language Pre-training",
+        "score": 0.0125
+      },
+      {
+        "heading": "Dialog-Act Conditioned Pre-training",
+        "score": 0.05
+      },
+      {
+        "heading": "Fine-tuning.",
+        "score": 0.0375
+      }
+    ],
+    "selected": "We tackle this generation problem using conditional neural language models. Given training data of N samples D = {(An, xn)n=1...N}, our goal is to build a statistical model representative of p(\u03b8) to characterize px(|A, \u03b8). To leverage the sequential structure of one response, one may furthermore decompose the joint probability of x using a chain rule, casting an auto-regressive generation process as follows:",
+    "timestamp": "2026-04-25T17:55:32.160891"
+  },
+  {
+    "step": 5,
+    "current_node": "6 Experiments",
+    "candidates": [
+      {
+        "heading": "In this section, we evaluate the proposed SC-GPT on the FewSHOTWOZ and MultiWOZ datasets to answer two research questions: (i) Is SC-GPT an effective model for strong generalization and controllability in dialog response generation? (ii) Does FewSHOTWOZ meet the goal of effectively evaluating the generalization of NLG models in the few-shot learning setting?",
+        "score": 0.15
+      },
+      {
+        "heading": "6.1 Experimental Setup",
+        "score": 0.6775
+      },
+      {
+        "heading": "6.3 MultiWOZ",
+        "score": 0.77
+      },
+      {
+        "heading": "6.2 FEWSHOTWOZ",
+        "score": 0.665
+      },
+      {
+        "heading": "6.4 Analysis",
+        "score": 0.0375
+      }
+    ],
+    "selected": "6.3 MultiWOZ",
+    "timestamp": "2026-04-25T17:55:38.678233"
+  },
+  {
+    "step": 6,
+    "current_node": "6.3 MultiWOZ",
+    "candidates": [
+      {
+        "heading": "The results on MultiWOZ are shown in Table 5. Following Chen et al. (2019), Entity F1 (Wen et al., 2016b) is used to evaluate the entity coverage accuracy (including all slot values, days, numbers, and reference, etc.). Again, SC-GPT achieves the best performance on BLEU score. Note that GPT-2 performs similarly with SC-GPT on the full MultiWOZ dataset, because this dataset with MultiWOZ contains 57k utterances, which is large enough for GPT-2 to achieve good performance. The results also confirm that with enough annotated data, the conditional language model formulations perform significantly better than HDSA, a strong competitor that leverages dialogue trees for structure-free emergence to induce dialogue acts.",
+        "score": 0.79
+      },
+      {
+        "heading": "To study how SC-GPT performs with different training data sizes, we conduct experiments with varying percentages of training data on MultiWOZ, ranging from 0.1% (50 examples) to 50%. As shown in Table 6, the observations are consistent with FewSHOTWOZ, SC-GPT performs consistently better than GPT-2, HDSA, and SC-LSTM for a wide range of dataset sizes, and the improvement is more substantial when the fewer annotated dialog of in-domain labels are used for fine-tuning.",
+        "score": 0.63
+      },
+      {
+        "heading": "Table 6: BLEU score of different models on MultiWOZ using training data of different sizes. The table shows BLEU scores for SC-LSTM, HDSA, GPT-2, and SC-GPT across data sizes of 0.1%, 0.5%, 1%, 5%, 10%, 20%, and 50%.",
+        "score": 0.47
+      },
+      {
+        "heading": "model on MultiWOZ. It leverages dialog act structures to enable transfer in the multi-domain setting, showing superior performance than SC-LSTM.",
+        "score": 0.285
+      }
+    ],
+    "selected": "The results on MultiWOZ are shown in Table 5. Following Chen et al. (2019), Entity F1 (Wen et al., 2016b) is used to evaluate the entity coverage accuracy (including all slot values, days, numbers, and reference, etc.). Again, SC-GPT achieves the best performance on BLEU score. Note that GPT-2 performs similarly with SC-GPT on the full MultiWOZ dataset, because this dataset with MultiWOZ contains 57k utterances, which is large enough for GPT-2 to achieve good performance. The results also confirm that with enough annotated data, the conditional language model formulations perform significantly better than HDSA, a strong competitor that leverages dialogue trees for structure-free emergence to induce dialogue acts.",
+    "timestamp": "2026-04-25T17:55:41.605194"
+  },
+  {
+    "step": 7,
+    "current_node": "6.1 Experimental Setup",
+    "candidates": [
+      {
+        "heading": "Implementation details.",
+        "score": 0.025
+      },
+      {
+        "heading": "Automatic metrics.",
+        "score": 0.0125
+      },
+      {
+        "heading": "Human evaluation.",
+        "score": 0.0
+      },
+      {
+        "heading": "Baselines.",
+        "score": 0.77
+      }
+    ],
+    "selected": "Baselines.",
+    "timestamp": "2026-04-25T17:55:45.944457"
+  },
+  {
+    "step": 8,
+    "current_node": "6.2 FEWSHOTWOZ",
+    "candidates": [
+      {
+        "heading": "Table 3 reports the automatic evaluation performance of different models on FewSHOTWOZ. The learning the genration effectively on this few-shot learning setting. The generated utterances are poor in quality and suffer from inaccurate slot rendering. In addition, GPT-2 performs consistently better than SC-LSTM in all the domains. It reveals the feasibility of using a pretrained language model for NLG, though only limited annotations are available for fine-tuning. Importantly, SC-GPT performs significantly better than GPT-2 and SC-LSTM in terms of both BLEU and ERR. In all the domains, SC-GPT reduces the ERR to a significantly lower level, revealing its strong controllability power. This verifies the importance of pre-training on large annotated dialogue data, as SC-GPT learns how to generate utterances specified by the dialog acts accurately.",
+        "score": 0.15
+      },
+      {
+        "heading": "Table 4 shows the human assessment on FEWSHOTWOZ. The results exhibit the same trend with automatic evaluation. SC-GPT outperforms GPT-2 and SC-LSTM significantly in both metrics, i.e., SC-GPT can better control the generation to convey information in the dialog act while maintaining good fluency. Note that the gap between human and SC-GPT human assessment is still large, indicating that the proposed FEWSHOTWOZ exhibits an under-explored research area, and provides a large space to encourage future research for improvement.",
+        "score": 0.79
+      },
+      {
+        "heading": "Table 7 shows the human assessment results on MultiWOZ. The results are consistent with the automatic evaluation. It is interesting to see that (i) the gap between the new state-of-the-art method (i.e., SC-GPT) and human performance on FEWSHOTWOZ (as shown in Table 4) is much larger than that on MultiWOZ, (ii) the human rating on the naturalness of SC-GPT is even higher than the human on MultiWOZ, while there is a visible gap on FEWSHOTWOZ. These results demonstrate that FEWSHOTWOZ presents a challenging few-shot learning setting, SC-GPT serves as a simple and strong baseline in this setting, and the combined",
+        "score": 0.63
+      },
+      {
+        "heading": "Table 8: Examples of generated utterances from different models, comparing the reference, SL-CSTM, GPT-2, and SC-GPT models across three different scenarios, highlighting differences in correctness and phrasing.",
+        "score": 0.47
+      },
+      {
+        "heading": "Table 8: Examples of generated utterances from different models, along with its corresponding dialog acts (DAs) and reference. The first two examples are sampled from FEWSHOTWOZ and the last one is from MultiWOZ. Each generated utterance is followed by a brief description explaining the errors (starting with \"%\"). (Better viewed in color, wrong, redundant, missing information)",
+        "score": 0.285
+      },
+      {
+        "heading": "Table 9: Performance of different models (BLEU, SL-CSTM, GPT-2, SC-GPT) on seen and unseen datasets in a restaurant domain.",
+        "score": 0.79
+      },
+      {
+        "heading": "Table 9: Performance of different models on seen DAs and unseen DAs in a restaurant domain.",
+        "score": 0.6525
+      },
+      {
+        "heading": "provides for pattern researchers to develop NLG models that are able to generalize to new domains and generate semantically conditioned but fluent responses.",
+        "score": 0.1125
+      }
+    ],
+    "selected": "Table 4 shows the human assessment on FEWSHOTWOZ. The results exhibit the same trend with automatic evaluation. SC-GPT outperforms GPT-2 and SC-LSTM significantly in both metrics, i.e., SC-GPT can better control the generation to convey information in the dialog act while maintaining good fluency. Note that the gap between human and SC-GPT human assessment is still large, indicating that the proposed FEWSHOTWOZ exhibits an under-explored research area, and provides a large space to encourage future research for improvement.",
+    "timestamp": "2026-04-25T17:55:49.061273"
+  }
+]

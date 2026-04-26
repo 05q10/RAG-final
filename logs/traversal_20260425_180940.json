@@ -1,0 +1,234 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0429
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.4143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.4429
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0429
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6829
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6829
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6971
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0429
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0429
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0429
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:09:23.067188"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+        "score": 0.0429
+      },
+      {
+        "heading": "Appendices",
+        "score": 0.6829
+      },
+      {
+        "heading": "B Texts used",
+        "score": 0.7486
+      },
+      {
+        "heading": "References",
+        "score": 0.0286
+      }
+    ],
+    "selected": "B Texts used",
+    "timestamp": "2026-04-25T18:09:26.112640"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "score": 0.6829
+      }
+    ],
+    "selected": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "timestamp": "2026-04-25T18:09:29.331621"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "How Language-Neutral is Multilingual BERT?",
+        "score": 0.0429
+      }
+    ],
+    "selected": "How Language-Neutral is Multilingual BERT?",
+    "timestamp": "2026-04-25T18:09:32.383797"
+  },
+  {
+    "step": 5,
+    "current_node": "B Texts used",
+    "candidates": [
+      {
+        "heading": "Here we present the text used in this work. The vast majority of the texts were obtained from the Gutenberg project, except for the texts in Russian, Turkish and Icelandic, which were obtained from other sources.",
+        "score": 0.7829
+      },
+      {
+        "heading": "Table 5: Source: Gutenberg Project. A table listing authors and their corresponding works in Spanish and English. Examples include Alexandre Dumas, Miguel de Cervantes, and Jane Austen.",
+        "score": 0.6086
+      },
+      {
+        "heading": "Table 6: Source: Gutenberg Project. A table listing authors and their corresponding works in Turkish and Russian. Examples include Alexandre Dumas, Miguel de Cervantes, and Leo Tolstoy.",
+        "score": 0.7829
+      },
+      {
+        "heading": "Table 7: Source: www.ekkitapcilar.com. Turkish I, II and III were obtained from University of Oxford Text Archive (http://ota.ox.ac.uk/desc/0387)",
+        "score": 0.7629
+      },
+      {
+        "heading": "A PREPRINT - DECEMBER 10, 2019",
+        "score": 0.0143
+      },
+      {
+        "heading": "French",
+        "score": 0.7343
+      },
+      {
+        "heading": "German",
+        "score": 0.6543
+      },
+      {
+        "heading": "Icelandic",
+        "score": 0.7486
+      }
+    ],
+    "selected": "Here we present the text used in this work. The vast majority of the texts were obtained from the Gutenberg project, except for the texts in Russian, Turkish and Icelandic, which were obtained from other sources.",
+    "timestamp": "2026-04-25T18:09:35.330517"
+  },
+  {
+    "step": 6,
+    "current_node": "Appendices",
+    "candidates": [
+      {
+        "heading": "A Tables and Results",
+        "score": 0.7771
+      }
+    ],
+    "selected": "A Tables and Results",
+    "timestamp": "2026-04-25T18:09:37.732736"
+  },
+  {
+    "step": 7,
+    "current_node": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "candidates": [
+      {
+        "heading": "Duy Tin Vo * 1 Richard Khoury * 2",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0429
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0429
+      },
+      {
+        "heading": "2. Related Work",
+        "score": 0.0571
+      },
+      {
+        "heading": "3. Our Twitter LID Datasets and Language Labeling",
+        "score": 0.6971
+      },
+      {
+        "heading": "4. Proposed Model",
+        "score": 0.6971
+      },
+      {
+        "heading": "5. Experimental Results",
+        "score": 0.0571
+      },
+      {
+        "heading": "6. Conclusion",
+        "score": 0.0286
+      },
+      {
+        "heading": "References",
+        "score": 0.0143
+      }
+    ],
+    "selected": "3. Our Twitter LID Datasets and Language Labeling",
+    "timestamp": "2026-04-25T18:09:40.932707"
+  }
+]

@@ -1,0 +1,238 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.64
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.64
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:44:30.552567"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.04
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.64
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.0
+      }
+    ],
+    "selected": "A Experimental Setup",
+    "timestamp": "2026-04-25T17:44:33.919972"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "BERTQA - Attention on Steroids",
+        "score": 0.0
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0
+      },
+      {
+        "heading": "3 Methods",
+        "score": 0.64
+      },
+      {
+        "heading": "4 Results and Analysis",
+        "score": 0.02
+      },
+      {
+        "heading": "5 Conclusion",
+        "score": 0.0
+      },
+      {
+        "heading": "References",
+        "score": 0.0
+      }
+    ],
+    "selected": "3 Methods",
+    "timestamp": "2026-04-25T17:44:40.584566"
+  },
+  {
+    "step": 4,
+    "current_node": "A Experimental Setup",
+    "candidates": [
+      {
+        "heading": "A.1 Dataset Statistics",
+        "score": 0.0
+      },
+      {
+        "heading": "A.2 Detailed Setup",
+        "score": 0.64
+      },
+      {
+        "heading": "B.2 SST Word Embeddings Comparison",
+        "score": 0.0
+      },
+      {
+        "heading": "B.3 AG News",
+        "score": 0.0
+      }
+    ],
+    "selected": "A.2 Detailed Setup",
+    "timestamp": "2026-04-25T17:44:43.161896"
+  },
+  {
+    "step": 5,
+    "current_node": "3 Methods",
+    "candidates": [
+      {
+        "heading": "We first focused on direct connection via context to query and query to context attention as discussed in BIDAF (1). We then implemented localized feature extraction by 1D convolutions to add local information to connection based on the QANET architecture (2). Subsequently, we experimented with different types of skip connections to inject BERT embedding information back into our modified network. We then applied what we learned using the base BERT model to the large BERT model. Finally, we performed hyperparameter tuning by adjusting the number of concatenation blocks, the batch size, and the number of epochs trained and ensemble our three best networks. Each part of the project is discussed further in the subsections below.",
+        "score": 0.12
+      },
+      {
+        "heading": "3.1 BERTQA - Directed Coattention",
+        "score": 0.0
+      },
+      {
+        "heading": "3.2 Localized Feature Extraction",
+        "score": 0.0
+      },
+      {
+        "heading": "3.3 Skip Connections",
+        "score": 0.0
+      },
+      {
+        "heading": "3.4 Data Augmentation - SQuAD 2.Q",
+        "score": 0.0
+      },
+      {
+        "heading": "3.5 Hyperparameter Tuning",
+        "score": 0.82
+      },
+      {
+        "heading": "3.6 BERT Lange and Ensembleing",
+        "score": 0.0
+      }
+    ],
+    "selected": "3.5 Hyperparameter Tuning",
+    "timestamp": "2026-04-25T17:44:46.403422"
+  },
+  {
+    "step": 6,
+    "current_node": "3.5 Hyperparameter Tuning",
+    "candidates": [
+      {
+        "heading": "Hyperparameter tuning has been an on-going process for our experiments. Here are the following hyperparameters we have tweaked and tuned for on Bert Base:",
+        "score": 0.82
+      },
+      {
+        "heading": "1. Number of Directed co-Attention layers",
+        "score": 0.72
+      },
+      {
+        "heading": "2. Max Sequence length",
+        "score": 0.64
+      },
+      {
+        "heading": "3. Batch Size",
+        "score": 0.56
+      },
+      {
+        "heading": "4. Number of epochs",
+        "score": 0.48
+      },
+      {
+        "heading": "5. Learning Rate",
+        "score": 0.4
+      }
+    ],
+    "selected": "Hyperparameter tuning has been an on-going process for our experiments. Here are the following hyperparameters we have tweaked and tuned for on Bert Base:",
+    "timestamp": "2026-04-25T17:44:50.705302"
+  }
+]

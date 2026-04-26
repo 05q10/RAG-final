@@ -1,0 +1,214 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6567
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:51:36.364399"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "score": 0.1167
+      }
+    ],
+    "selected": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "timestamp": "2026-04-25T17:51:38.880212"
+  },
+  {
+    "step": 3,
+    "current_node": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "candidates": [
+      {
+        "heading": "Duy Tin Vo * 1 Richard Khoury * 2",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0167
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0167
+      },
+      {
+        "heading": "2. Related Work",
+        "score": 0.0167
+      },
+      {
+        "heading": "3. Our Twitter LID Datasets and Language Labeling",
+        "score": 0.1167
+      },
+      {
+        "heading": "4. Proposed Model",
+        "score": 0.0167
+      },
+      {
+        "heading": "5. Experimental Results",
+        "score": 0.0167
+      },
+      {
+        "heading": "6. Conclusion",
+        "score": 0.0167
+      },
+      {
+        "heading": "References",
+        "score": 0.0167
+      }
+    ],
+    "selected": "3. Our Twitter LID Datasets and Language Labeling",
+    "timestamp": "2026-04-25T17:51:43.815532"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Topic Spotting using Hierarchical Networks with Self Attention",
+        "score": 0.0167
+      }
+    ],
+    "selected": "Topic Spotting using Hierarchical Networks with Self Attention",
+    "timestamp": "2026-04-25T17:51:46.380250"
+  },
+  {
+    "step": 5,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.0
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.0
+      },
+      {
+        "heading": "References",
+        "score": 0.0167
+      }
+    ],
+    "selected": "References",
+    "timestamp": "2026-04-25T17:51:50.496660"
+  },
+  {
+    "step": 6,
+    "current_node": "3. Our Twitter LID Datasets and Language Labeling",
+    "candidates": [
+      {
+        "heading": "Unlike other authors who build Twitter datasets, we chose not to mine tweets from Twitter directly through their API, but instead use tweets that were already been downloaded and archived on the Internet Archive^3. This has two important benefits: this site makes their content free and available for purpose researchers, unlike Twitter which comes with restrictions (especially on distribution), and the tweets are backed-up permanently, as opposed to Twitter where tweets may be deleted at any time and become unavailable for future research or replication of past work. The Internet Archive has made available a set of 1.7 billion tweets collected over the year of 2017 in a 60GB JSON file, which includes all four metadata tweeted attributes^4. Five of these attributes are of particular importance to us. They are tweet.id, tweet.user_id, tweet.text, tweet.text_lang, and tweet.user_lang, corresponding respectively to the unique tweet ID, the unique number, the user ID number, the text content,",
+        "score": 0.1333
+      },
+      {
+        "heading": "2https://blog.twitter.com/en/us/a/2015/evaluating-language-identification-performance.html",
+        "score": 0.1167
+      },
+      {
+        "heading": "3https://archive.org/details/twitterstream",
+        "score": 0.0167
+      },
+      {
+        "heading": "4https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json.html",
+        "score": 0.0
+      },
+      {
+        "heading": "tent of the tweet in UTF-8 characters, the tweet's language as determined by Twitter's automated LID software, and the user's self-declared language.",
+        "score": 0.1167
+      },
+      {
+        "heading": "We begin by filtering the corpus to keep only those tweets where the user's self-declared language and the tweet's detected language correspond; that language becomes the tweet's correct language label. This operation cuts out roughly half the tweets, and leaves us with a corpus of about 900 million tweets in 54 different languages. Table 2 shows the distribution of languages in that corpus. Surprisingly, it is a very imbalanced distribution of languages, with the top 3 languages together representing 60% of all tweets. This is consistent with other studies and statistics of language use on Twitter, going as far back as 2013. It does however make it very difficult to use this corpus to train a LID system for other languages, especially for one of the dozens of seldom-used languages. This was our motivation for creating a balanced Twitter dataset.",
+        "score": 0.2767
+      },
+      {
+        "heading": "3.2. Our Balanced Datasets",
+        "score": 0.0167
+      }
+    ],
+    "selected": "We begin by filtering the corpus to keep only those tweets where the user's self-declared language and the tweet's detected language correspond; that language becomes the tweet's correct language label. This operation cuts out roughly half the tweets, and leaves us with a corpus of about 900 million tweets in 54 different languages. Table 2 shows the distribution of languages in that corpus. Surprisingly, it is a very imbalanced distribution of languages, with the top 3 languages together representing 60% of all tweets. This is consistent with other studies and statistics of language use on Twitter, going as far back as 2013. It does however make it very difficult to use this corpus to train a LID system for other languages, especially for one of the dozens of seldom-used languages. This was our motivation for creating a balanced Twitter dataset.",
+    "timestamp": "2026-04-25T17:51:54.563375"
+  }
+]

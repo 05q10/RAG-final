@@ -1,0 +1,446 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0455
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0455
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0455
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0455
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:54:09.812151"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "score": 0.0364
+      },
+      {
+        "heading": "I. INTRODUCTION",
+        "score": 0.0455
+      },
+      {
+        "heading": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+        "score": 0.0364
+      },
+      {
+        "heading": "III. METHODS",
+        "score": 0.0273
+      },
+      {
+        "heading": "IV. EXPERIMENT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ACKNOWLEDGEMENT",
+        "score": 0.0273
+      },
+      {
+        "heading": "V. CONCLUSION",
+        "score": 0.0273
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0273
+      }
+    ],
+    "selected": "I. INTRODUCTION",
+    "timestamp": "2026-04-25T17:54:13.978806"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+        "score": 0.1545
+      }
+    ],
+    "selected": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "timestamp": "2026-04-25T17:54:16.945198"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Transformer-based Cascaded Multimodal Speech Translation",
+        "score": 0.0545
+      }
+    ],
+    "selected": "Transformer-based Cascaded Multimodal Speech Translation",
+    "timestamp": "2026-04-25T17:54:19.395324"
+  },
+  {
+    "step": 5,
+    "current_node": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "candidates": [
+      {
+        "heading": "Suwon Son\u00b9, Ahmed Ali\u00b2, James Glass\u00b9",
+        "score": 0.0
+      },
+      {
+        "heading": "MIT Computer Science and Artificial Intelligence Laboratory (CSAIL), Cambridge, MA, USA\u00b9\nQatar Computing Research Institute, HBKU, Doha, Qatar\u00b2",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.0364
+      },
+      {
+        "heading": "1. INTRODUCTION",
+        "score": 0.0455
+      },
+      {
+        "heading": "2. MGB-3 ARABIC DIALECT IDENTIFICATION",
+        "score": 0.0364
+      },
+      {
+        "heading": "3. DIALECT IDENTIFICATION TASK & SYSTEM",
+        "score": 0.1545
+      },
+      {
+        "heading": "4. ADI EXPERIMENTS",
+        "score": 0.4455
+      },
+      {
+        "heading": "5. CONCLUSION",
+        "score": 0.0182
+      },
+      {
+        "heading": "6. REFERENCES",
+        "score": 0.0364
+      }
+    ],
+    "selected": "4. ADI EXPERIMENTS",
+    "timestamp": "2026-04-25T17:54:22.428212"
+  },
+  {
+    "step": 6,
+    "current_node": "4. ADI EXPERIMENTS",
+    "candidates": [
+      {
+        "heading": "For experiments and evaluation, we use i-vectors and transcriptions that are provided by the challenge organizers. Please refer to [24] for descriptions of i-vector extraction and Arabic speech-to-text configuration.",
+        "score": 0.1364
+      },
+      {
+        "heading": "4.3. Performance Evaluation of Submission",
+        "score": 0.7945
+      }
+    ],
+    "selected": "4.3. Performance Evaluation of Submission",
+    "timestamp": "2026-04-25T17:54:31.231661"
+  },
+  {
+    "step": 7,
+    "current_node": "4.3. Performance Evaluation of Submission",
+    "candidates": [
+      {
+        "heading": "Tables 6 and 7 show detailed performance evaluations of our three submitted systems. System 1 was trained using only the training data as shown in Table 6. Systems 2 and 3 were",
+        "score": 0.1636
+      },
+      {
+        "heading": "Table 5. i-vector evaluation on DEV set: both TRN and DEV sets were used for training. The table compares Accuracy, Precision, and Recall for i-vector (SVM) and i-vector (CDS) models across Averaged and Interpolated settings for both DEV and TST sets.",
+        "score": 0.1455
+      },
+      {
+        "heading": "Table 6. Detailed performance of evaluation submission system: only TRN dataset was used for training. The table compares Accuracy, Precision, and Recall for i-vector (SVM) and i-vector (CDS) systems, including variations with calibration and fusion on DEV and TST sets.",
+        "score": 0.1455
+      },
+      {
+        "heading": "Table 7. Performance of MGB-3 ADI systems: TRN and DEV sets used for training. All calibrated with DEV set. The table provides Accuracy, Precision, and Recall for various i-vector configurations (SVM, CDS, calibrated, interpolated, fused) on DEV and TST sets.",
+        "score": 0.1455
+      },
+      {
+        "heading": "trained using both the training and development sets as shown in Table 7. We found the best linear fusion weight based on System 1 to prevent over-fitting was 0.7, 0.2 and 0.1 for i-vector, character, and phonetic based scores respectively. We applied the same weights to Systems 2 and 3 for fusion.",
+        "score": 0.1364
+      },
+      {
+        "heading": "From Table 6, we see that the Siamese network domain-strata effectiveness on both the development and test sets without using any information of the test domain. The interpolated i-vector dialect model also demonstrates that it reflects test domain information well as shown by Systems 2 and 3 in Table 7. Although we expected that the linguistic features would not affected by the domain mismatch, character and phoneme features show useful contributions for all systems. We believe the reason for the performance degradation of Systems 2 and 3 after fusion on the development data is that the development data as part of their training. Systems 2 and 3 are super-effectively overfit on the development data, which is why we used the fusion rule of System 1. From the excellent fusion performance on the test data for Systems 2 and 3, we believe that the fusion rule from System 1 prevented an over-fitted result.",
+        "score": 0.1636
+      }
+    ],
+    "selected": "Tables 6 and 7 show detailed performance evaluations of our three submitted systems. System 1 was trained using only the training data as shown in Table 6. Systems 2 and 3 were",
+    "timestamp": "2026-04-25T17:54:34.564011"
+  },
+  {
+    "step": 8,
+    "current_node": "Transformer-based Cascaded Multimodal Speech Translation",
+    "candidates": [
+      {
+        "heading": "Zixiu Wu1, Ozan Caglayan1, Julia Ive2, Josiah Wang1, Lucia Specia1",
+        "score": 0.0091
+      },
+      {
+        "heading": "1Department of Computing, Imperial College London, UK\n2Department of Computer Science, University of Sheffield, UK\n{zixiu.wul8, o.caglayan, josiah.wang, 1.specia}@imperial.ac.uk\nj.ive@sheffield.ac.uk",
+        "score": 0.1091
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0364
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0364
+      },
+      {
+        "heading": "2. Methods",
+        "score": 0.0273
+      },
+      {
+        "heading": "3. Experiments",
+        "score": 0.0545
+      },
+      {
+        "heading": "4. Results & Analysis",
+        "score": 0.6945
+      },
+      {
+        "heading": "5. Conclusions",
+        "score": 0.0364
+      },
+      {
+        "heading": "6. Acknowledgements",
+        "score": 0.0091
+      },
+      {
+        "heading": "7. References",
+        "score": 0.0455
+      }
+    ],
+    "selected": "4. Results & Analysis",
+    "timestamp": "2026-04-25T17:54:37.861773"
+  },
+  {
+    "step": 9,
+    "current_node": "I. INTRODUCTION",
+    "candidates": [
+      {
+        "heading": "The cocktail party problem [1], [2], referring to multi-talker overlapped speech recognition, is critical to enable automatic speech recognition (ASR) scenarios such as automatic meeting transcription, automatic captioning for audio/video recordings, and multi-party human-machine interactions, where overlapping speech is commonly observed and all streams need to be transcribed. The problem is still one of the hardest problems in ASR, despite encouraging progresses [3], [4], [5], [6].",
+        "score": 0.1364
+      },
+      {
+        "heading": "In this paper, we address the speech recognition problem when multiple people speak at the same time and only a single channel of overlapped speech is available. This is unless a system is present, or when microphone",
+        "score": 0.1364
+      },
+      {
+        "heading": "array based algorithms fail to perfectly separate the speech. Specifically, the paper focuses on an unsupervised inference method, which does not need any prior knowledge of speakers. To obtain transcriptions of all speakers from the overlapped speech, joint inference is conducted based on multiple knowledge sources: frequency domain voice discrimination, temporal speaker tracing, linguistic information and speech recognition.",
+        "score": 0.1273
+      },
+      {
+        "heading": "Pit work in unsupervised single-channel overlapped speech recognition generally separates the problem into speech separation and recognition stages. Before the deep learning era, the most popular speech separation technique is computational auditory scene analysis (CASA) [3]. There are two main stages in CASA approaches: segmentation and grouping. The segmentation stage decomposes mixed speech into several streams, and the grouping stage assigns each stream to the corresponding speakers based on perceptual grouping cues [7]. The grouping stage systematically analyzes and concatenates the segments to generate independent streams for each speaker. Non-negative matrix factorization (NMF) [8] is another popular technique which aims to learn a set of non-negative bases that can be used to estimate mixing factors during reconstruction. Recently, several deep learning-based techniques have been proposed but seldom concentrate on the unsupervised case, which is more applicable in a real-world scenario. In [9], [10], [11], the authors propose deep clustering (DPCL), in which a deep network is trained to produce speaker embedding representations that determine for classification in partitioning given labels in the training data. The semi-supervised zoo that in the neural network embedding, the speaker time-frequency bins belonging to the same speaker are closer and those of different speakers are farther away. Speech segmentations are therefore implicitly encoded in the embeddings, and can beB obtained by clustering algorithm. In [12], a DNN-based gender distinction meter is used to switch and three gender-dependent speech separation systems are constructed. The latter ones directly infer the interface structures of the speaker-dependent spectra. For all these methods, speech separation and recognition are two separate components and the latter is applied to the separated feature streams. The mismatched feature in the speech recognition stage is one of the limitation in these methods.",
+        "score": 0.3145
+      },
+      {
+        "heading": "In light of permutation invariant training (PIT) proposed in speech separation [13] originally, the PIT-ASR model [14] is the first attempt in joint modeling of unsupervised single-channel mixed speech recognition. Whereas the original PIT technique jointly models the voice discrimination and speaker tracing, PIT-ASR further integrates speech recognition into the",
+        "score": 0.4473
+      },
+      {
+        "heading": "Zhehuai Chen is with the Computer Science and Engineering Department, Shanghai Jiao Tong University, Shanghai 200400, China. He conducted this work while working as an intern at Microsoft Research, email: chenzhehuai@sjtu.edu.cn.",
+        "score": 0.1091
+      },
+      {
+        "heading": "Jasha Droppo, Jinyu Li and Wayne Xiong are with Microsoft AI and Research, 1560 Nob Hill Way, Redmond, WA 98052, U.S.A. (e-mail: {jdroppo,jinyuli,wayne.xiong}@microsoft.com)",
+        "score": 0.1091
+      },
+      {
+        "heading": "Corresponding authors are Jasha Droppo and Zhehuai Chen (email: jdroppo@microsoft.com, chenzhehuai@sjtu.edu.cn, Phone: +1 425 703-7114).",
+        "score": 0.1273
+      },
+      {
+        "heading": "neural network with a unified cross entropy (CE) criterion. Although PIT-ASR shows promising results, it suffers from several disadvantages, which are analyzed in Section II.",
+        "score": 0.4382
+      },
+      {
+        "heading": "In this paper, progressive joint modeling is proposed to divide the single channel overlapped speech recognition problem into three sub-problems for initialization: frame-wise interpreting, speaker tracing and speech recognition (Figure 1). Each module is initialized by placing it into a series of networks that solve progressively more difficult problems. After the initialization, modules are jointly trained with two novel strategies, namely transfer learning and multi-output sequence discriminative training. Transfer learning is introduced in the problem, whereas progressively parallel clean speech to improve the training targets for the network. Our discriminative training is a modification of an existing standard formulations, that also penalizes competing outputs of the system. The proposed framework achieves 30% relative improvement over both a strongly joint trained system, PIT-ASR, and a sequentially optimal system, PIT for speech separation and a clean speech ASR. The framework can learn from better model generation, training effectiveness and the sequence level linguistic knowledge integration.",
+        "score": 0.6255
+      },
+      {
+        "heading": "The rest of the paper is organized as follows. In Section II, the unsupervised single-channel overlapped speech recognition problem is briefly reviewed. In Section III-A, the modular initialization and progressive joint training is proposed. In Section III-B, the transfer learning is proposed and in Section III-C, multi-output sequence discriminative training is proposed. In Section IV, the experimental results are reported for artificial overlapped Swisschorte Corpus and Eval2000 hub5e-sw0 sub-set twofold, set followed by the conclusions in Section V.",
+        "score": 0.2873
+      }
+    ],
+    "selected": "In this paper, progressive joint modeling is proposed to divide the single channel overlapped speech recognition problem into three sub-problems for initialization: frame-wise interpreting, speaker tracing and speech recognition (Figure 1). Each module is initialized by placing it into a series of networks that solve progressively more difficult problems. After the initialization, modules are jointly trained with two novel strategies, namely transfer learning and multi-output sequence discriminative training. Transfer learning is introduced in the problem, whereas progressively parallel clean speech to improve the training targets for the network. Our discriminative training is a modification of an existing standard formulations, that also penalizes competing outputs of the system. The proposed framework achieves 30% relative improvement over both a strongly joint trained system, PIT-ASR, and a sequentially optimal system, PIT for speech separation and a clean speech ASR. The framework can learn from better model generation, training effectiveness and the sequence level linguistic knowledge integration.",
+    "timestamp": "2026-04-25T17:54:41.680823"
+  },
+  {
+    "step": 10,
+    "current_node": "4. Results & Analysis",
+    "candidates": [
+      {
+        "heading": "4.1. Quantitative Results",
+        "score": 0.6855
+      },
+      {
+        "heading": "4.2. Incongruence Analysis",
+        "score": 0.2055
+      }
+    ],
+    "selected": "4.1. Quantitative Results",
+    "timestamp": "2026-04-25T17:54:44.361879"
+  },
+  {
+    "step": 11,
+    "current_node": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+    "candidates": [
+      {
+        "heading": "Zhehuai Chen, Student Member, IEEE,, Jasha Droppo, Senior Member, IEEE,, Jinyu Li, Member, IEEE,, Wayne Xiong, Member, IEEE,,",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract\u2014Unsupervised single-channel overlapped speech recognition (OSR) is one of the hardest problems in automatic speech recognition (ASR). Formation intersection training (FIT) is one of the art of the model-based approach, which applies a single neural network to solve this single-input, multiple-output modeling problem. We propose to advance the current state of the art by imposing a modular structure on the neural network, applying a joint training regime prioritizing recognition and discriminative training criterion. The modular structure splits the problem into three sub-tasks: frame-wise interpreting, utterance-level speaker tying, and recognition. We recognize that the current FIT-based methods use to solve progressively harder tasks. Transfer learning leverages parallel clean speech to improve the training regime of target overlapped speech. We propose a progressive joint modeling, is a modification of standardization formats that selanjutnya also penalizes competing outputs of the system. Experiments are conducted on the artificial overlapped Switchboard and hub55-swb dataset. The proposed method outperforms the baseline FIT and the state-of-the-art WER over both a strong jointly trained system, PIT for ASR, and a separately optimized system, PIT for speech separation with clean target. The improvement comes from better model form, training dramatization, training efficiency and the science level of linguistic knowledge interpretation.",
+        "score": 0.8036
+      },
+      {
+        "heading": "Index Terms\u2014unsupervised single channel overlapped speech recognition, speech separation, permutation invariant training, progressive joint training, transfer learning, sequence discriminative training",
+        "score": 0.4982
+      }
+    ],
+    "selected": "Abstract\u2014Unsupervised single-channel overlapped speech recognition (OSR) is one of the hardest problems in automatic speech recognition (ASR). Formation intersection training (FIT) is one of the art of the model-based approach, which applies a single neural network to solve this single-input, multiple-output modeling problem. We propose to advance the current state of the art by imposing a modular structure on the neural network, applying a joint training regime prioritizing recognition and discriminative training criterion. The modular structure splits the problem into three sub-tasks: frame-wise interpreting, utterance-level speaker tying, and recognition. We recognize that the current FIT-based methods use to solve progressively harder tasks. Transfer learning leverages parallel clean speech to improve the training regime of target overlapped speech. We propose a progressive joint modeling, is a modification of standardization formats that selanjutnya also penalizes competing outputs of the system. Experiments are conducted on the artificial overlapped Switchboard and hub55-swb dataset. The proposed method outperforms the baseline FIT and the state-of-the-art WER over both a strong jointly trained system, PIT for ASR, and a separately optimized system, PIT for speech separation with clean target. The improvement comes from better model form, training dramatization, training efficiency and the science level of linguistic knowledge interpretation.",
+    "timestamp": "2026-04-25T17:54:54.371659"
+  },
+  {
+    "step": 12,
+    "current_node": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+    "candidates": [
+      {
+        "heading": "Unsupervised single-channel overlapped speech recognition refers to the speech recognition problem when multiple users speak at the same time and only a single channel of overlapped speech is available. Different from supervised mode, there's not any prior knowledge of speakers in the evaluation stage.",
+        "score": 0.1273
+      },
+      {
+        "heading": "In the problem, only the linearly overlapped single-channel signal is known, which is defined as,",
+        "score": 0.1182
+      },
+      {
+        "heading": "O^(n) = sum_{n=1}^N O_n^(n) (1)",
+        "score": 0.0273
+      },
+      {
+        "heading": "where O_n^(n) is the clean signal stream of speaker n at utterance u and O^(n) is the overlapped speech stream of utterance u. N is the number of streams. Single channel ASR is always formulated as a supervised sequence learning problem where P(L_n|O^(n)) is the posterior probability of transcription sequence L_n given the feature sequence O^(n) in the utterance u. Nevertheless, the multi-speaker problem is no to the joint distribution of N streams of transcriptions given the overlapped speech signal, P(L_1, ..., L_N|O^(n)). Due to the symmetric labels given the mixture signal, it is no longer a supervised optimization problem. One branch of methods assumes the inference streams are conditionally independent, and tries to assign the correct transcription stream L_n to the corresponding output stream n,",
+        "score": 0.1364
+      },
+      {
+        "heading": "P(L_1, ..., L_N|O^(n)) approx sum_{n=1}^N P(L_n|O_n^(n)) (2)",
+        "score": 0.0273
+      },
+      {
+        "heading": "P(L_1, ..., L_N|O^(n)) approx sum_{n=1}^N P(L_n|O_n^(n)) (3)",
+        "score": 0.6673
+      },
+      {
+        "heading": "However, neither assumption is precise. For the first assumption, there is no pre-determined motion to obtain the ideal label, which is called the speaker tracing problem. The second assumption is that the speech separation and recognition are independent processes, which introduces an artificial bottleneck information turbulence.",
+        "score": 0.1364
+      },
+      {
+        "heading": "In [13], the reference streams are treated as an unordered set. PIT framework is proposed to address the speech separation by firstly determining the assignment of the reference stream and inference stream that minimizes the error at the utterance level based on the forward-pass result. This is followed by minimizing the error given the utterance level best assignment. [14] extends this by integrating the speech recognition into the neural network with a unified cross entropy (CE) training criterion.",
+        "score": 0.4564
+      },
+      {
+        "heading": "J_{CE, PIT} = sum_{u=1}^U sum_{n=1}^N CE(t_u^(n), y_u^(n)) (4)",
+        "score": 0.5873
+      },
+      {
+        "heading": "Here, S is the permutation set of the reference representation and the inference representation. t_u^(n) is the n-th reference label of permutation s at frame t in utterance u and y_u^(n) is the corresponding transcription label obtained by clean speech postcard-aligned [15].",
+        "score": 0.1982
+      },
+      {
+        "heading": "The aforementioned criterion [14] elegantly integrates speech separation, separating trace and speech recognition together as Figure 2a). Its joint modeling approach eliminates the artificial bottleneck between the speech separation and speech recognition tasks. But the method suffers from several disadvantages which deteriorate the performance:",
+        "score": 0.3582
+      },
+      {
+        "heading": "Previous PIT-ASR work attempts to solve three of the most difficult problems in speech processing with one large neural network. An over-sized model can lead to poor generalization and slow training.",
+        "score": 0.6073
+      },
+      {
+        "heading": "Speaker tracing and speech recognition are both sequence modeling problems. PIT-ASR concatenates frame level CE as the criteria of the sequence level problem, which limits the modeling effect of the neural network.",
+        "score": 0.2873
+      },
+      {
+        "heading": "PIT-ASR with a monolithic model is difficult to integrate with other speech separation and segmentation technologies. For instance, although linguistic information can be valuable for solving the speaker tracing problem [6], there is no natural way to incorporate it into a joint PIT-ASR.",
+        "score": 0.5364
+      }
+    ],
+    "selected": "P(L_1, ..., L_N|O^(n)) approx sum_{n=1}^N P(L_n|O_n^(n)) (3)",
+    "timestamp": "2026-04-25T17:54:59.995482"
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:07:23.868520"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+        "score": 0.14
+      },
+      {
+        "heading": "Appendices",
+        "score": 0.02
+      },
+      {
+        "heading": "B Texts used",
+        "score": 0.02
+      },
+      {
+        "heading": "References",
+        "score": 0.0267
+      }
+    ],
+    "selected": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+    "timestamp": "2026-04-25T18:07:27.118705"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.1267
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.1267
+      },
+      {
+        "heading": "References",
+        "score": 0.02
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T18:07:29.819251"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Kunneman et al.",
+        "score": 0.0267
+      },
+      {
+        "heading": "RESEARCH",
+        "score": 0.0333
+      },
+      {
+        "heading": "Abbreviations",
+        "score": 0.0333
+      }
+    ],
+    "selected": "RESEARCH",
+    "timestamp": "2026-04-25T18:07:37.952039"
+  },
+  {
+    "step": 5,
+    "current_node": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+    "candidates": [
+      {
+        "heading": "A PREPRINT",
+        "score": 0.0267
+      },
+      {
+        "heading": "Diego Espitia\nCentro de Investigaciones en Ciencias,\nUniversidad Aut\u00f3noma del Estado de Morelos, and\nInstituto de Ciencias Fisicas\nUniversidad Nacional Aut\u00f3noma de M\u00e9xico\ndespitia@icf.unam.mx",
+        "score": 0.1133
+      },
+      {
+        "heading": "Hern\u00e1n Larralde Ridaura\nInstituto de Ciencias Fisicas\nUniversidad Nacional Aut\u00f3noma de M\u00e9xico\nhernan@icf.unam.mx",
+        "score": 0.0
+      },
+      {
+        "heading": "December 10, 2019",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.0333
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0333
+      },
+      {
+        "heading": "2 Texts and Universal laws in texts",
+        "score": 0.1267
+      },
+      {
+        "heading": "3 Clustering coefficient",
+        "score": 0.0333
+      },
+      {
+        "heading": "4 Language differentiation",
+        "score": 0.0333
+      },
+      {
+        "heading": "5 Conclusions",
+        "score": 0.0333
+      },
+      {
+        "heading": "6 Acknowledgments",
+        "score": 0.0267
+      }
+    ],
+    "selected": "2 Texts and Universal laws in texts",
+    "timestamp": "2026-04-25T18:07:41.801710"
+  },
+  {
+    "step": 6,
+    "current_node": "4 Discussion and conclusion",
+    "candidates": [
+      {
+        "heading": "In this work, we propose a simple baseline method for text classification. Unlike unsupervisedly trained word vectors from word2vec, our word features can",
+        "score": 0.1067
+      },
+      {
+        "heading": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Acknowledgement.",
+        "score": 0.0133
+      }
+    ],
+    "selected": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+    "timestamp": "2026-04-25T18:07:44.452674"
+  },
+  {
+    "step": 7,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.1133
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.02
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0333
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.0267
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.0267
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.0267
+      }
+    ],
+    "selected": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+    "timestamp": "2026-04-25T18:07:48.602940"
+  },
+  {
+    "step": 8,
+    "current_node": "RESEARCH",
+    "candidates": [
+      {
+        "heading": "Monitoring stance towards vaccination in Twitter messages",
+        "score": 0.1333
+      }
+    ],
+    "selected": "Monitoring stance towards vaccination in Twitter messages",
+    "timestamp": "2026-04-25T18:07:51.102050"
+  },
+  {
+    "step": 9,
+    "current_node": "Abbreviations",
+    "candidates": [
+      {
+        "heading": "EMM: Europe Media Monitor MMR: Mumps, Measles, Rubella LDA: Latent Dirichlet Allocation ML: Machine learning SVM: Support Vector Machines AUC: Area under the ROC Curve Clf: Classifier NB: Naive Bayes Pr: Precision Re: Recall",
+        "score": 0.12
+      },
+      {
+        "heading": "Declarations",
+        "score": 0.0333
+      },
+      {
+        "heading": "Author details",
+        "score": 0.02
+      },
+      {
+        "heading": "References",
+        "score": 0.0333
+      },
+      {
+        "heading": "Figure legends",
+        "score": 0.02
+      }
+    ],
+    "selected": "EMM: Europe Media Monitor MMR: Mumps, Measles, Rubella LDA: Latent Dirichlet Allocation ML: Machine learning SVM: Support Vector Machines AUC: Area under the ROC Curve Clf: Classifier NB: Naive Bayes Pr: Precision Re: Recall",
+    "timestamp": "2026-04-25T18:07:53.851650"
+  },
+  {
+    "step": 10,
+    "current_node": "References",
+    "candidates": [
+      {
+        "heading": "[1] George Zipt. Human behavior and the principle of least effort: an introduction to human ecology. Addison-Wesley Press, Cambridge, MA, 1st edition, 1949.",
+        "score": 0.12
+      },
+      {
+        "heading": "[2] Murray Gell Mann and Merritt Ruhlen. The origin and evolution of word order. Proceedings of the National Academy of Sciences of the United States of America, 108:17290-5, 10 2011.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[3] I. Kontoyiannis, P. H. Aloget, Y. M. Subov, and A. J. Wyner. Nonparametric entropy estimation for stationarity and resources random field, with applications to english text. IEEE Transactions on Information Theory, 44(3):1319-1327, May 1998.",
+        "score": 0.12
+      },
+      {
+        "heading": "[4] Reinhard K\u00f6bler. Syntactic structures: Properties and interrelations. Journal of Quantitative Linguistics, 6(1):46-57, 1999.",
+        "score": 0.12
+      },
+      {
+        "heading": "[5] D. H. Zamette. Statistical patterns in written language. arXiv:1412.3336, 2014.",
+        "score": 0.12
+      },
+      {
+        "heading": "[6] Eduardo Altmann and Martin Gerlach. Statistical laws in linguistics. arXiv: 1502.03296, 2015.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[7] Kevin Strygan Lawrena Reddy. What we know about the voicing of nouns in pymetric music. Proceedings of the 5th ACL-HLT Workshop on Language Technology for Cultural Heritage, Social Sciences, and Humanities, page 78-86, 2011.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[8] Diego R. ownesco, Eduardo G. Altmann, Diego Rybski, Osvaldo N. Oliveira, Jr, and Luciano da P. Costa. Probing the statistical properties of unknown lexicons: Application to the voicing myn phonetic laws. PLOS ONE, 8(1):1-10, 07 2013.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[9] Marcelo A. Montenegro and Damian H. Zante. Keywords and co-occurrence patterns in the voicing myn manuscript: An information-theoretic analysis. PLOS ONE, 8(6):1-9, 06 2013.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[10] Kevin Knight, Beata Megyesi, and Christiansen Schaefer. The secrets of the copiala cipher. Journal for Research into Freemasonry and Fraternalsim, 05 2012.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[11] Kevin Knight, Beata Megyesi, and Christiansen Schaefer. The copiale cipher. In Proceedings of the 4th Workshop on Building and Using Comparable Corpora: Comparable Corpora and the Web, pages 2-9, Portland, Oregon, June 2011. Association for Computational Linguistics.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[12] Steven T. Pianistici. Zipf's word frequency law in natural language: A critical review and future directions. Psychonomic Bulletin & Review, 21(5):1112-1130, Oct 2014.",
+        "score": 0.12
+      },
+      {
+        "heading": "[13] Jake Ryan Williams, Paul R. Lessard, Suma Des, Eric M. Clark, James P. Bagrow, Christopher M. Danforth, and Peter Sheridan Dodds. Zipf's law for phrases, not words. Scientific Reports, 5:12209 EP - Aug 2015. arXiv: 1505.01133.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[14] Isabel Moreno-S\u00e1nchez, Frances Conti-Flos, and \u00c1lvaro Corral. Large-scale analysis of zipf's law in english texts. PLOS ONE, 11(1):1-19, 01 2016.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[15] Mark Newman. The power of design. Nature, 405(6785):412-413, 2000.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[16] R. Ferreri I Cancho. The variation of zipf's law in human language. The European Physical Journal B - Condensed Matter and Complex Systems, 4(2):249-257, Mar 2005.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[17] Peter Z\u00f6rig. Zipf's law for randomly generated frequencies: explicit tests for the goodness-of-fit. Journal of Statistical Computation and Simulation, 85(11):2002-2213, 2015.",
+        "score": 0.12
+      },
+      {
+        "heading": "[18] W. Li. Random texts exhibit zipf's law-like word frequency distribution. IEEE Transactions on Information Theory, 38(6):1842-1845, Nov 1992.",
+        "score": 0.0267
+      },
+      {
+        "heading": "[19] Gustav Herdan. Type-token mathematics. The Hague: Mouton, 1960.",
+        "score": 0.12
+      },
+      {
+        "heading": "[20] Harold Stanley Heaps. Information Retrieval: Computational and Theoretical Aspects. Academic Press, 1977.",
+        "score": 0.12
+      },
+      {
+        "heading": "[21] Ricardo Bueno-Yates and Gonzalo Navarro. Block addressing indexes for approximate text retrieval. Proceedings of the sixth international conference on Information and knowledge management - CIKM 97, pages 69-82, 2000.",
+        "score": 0.12
+      },
+      {
+        "heading": "[22] Leo Egge. Untangling herding laws and heaps law: Mathematical and informetric arguments. Journal of the American Society for Information Science and Technology, 58(5):702-709, 2007.",
+        "score": 0.12
+      },
+      {
+        "heading": "[23] Ramon Ferrer I Cancho, Ricard V. Sole, and Reinhard Kohler. Patterns in syntactic dependency networks. Phys. Rev. E, 69:051915, May 2004.",
+        "score": 0.12
+      },
+      {
+        "heading": "[24] Camilo Akimushkin, Diego Raphael Amanda, and Osvaldo Novaes Oliveira, Jr. Text authorship identifying using the dynamics of word with co-occurrence networks. PLOS ONE, 12(1):1-15, 01 2017.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[25] HaiTao Liu and Jin Cong. Language clustering with word co-occurrence networks based on parallel texts. Chi-nese Science Bulletin, 58(10):1139-1144, Apr 2013.",
+        "score": 0.1133
+      },
+      {
+        "heading": "A PREPRINT - DECEMBER 10, 2019",
+        "score": 0.0067
+      },
+      {
+        "heading": "[26] Y. Matsuo and M. Ishizuka. Keyword extraction from a single document using word co-occurrence statistical information. International Journal on Artificial Intelligence Tools, 13(01):157-169, 2004.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[27] Albert-L\u00e1szl\u00f3 Barab\u00e1si. Network Science. Cambridge University Press, 1st edition, 2016.",
+        "score": 0.02
+      },
+      {
+        "heading": "[28] Pablo Gamello, Jos\u00e9 Ramon Pichel, and Inaki Alegra. From language identification to language distance. Physica A: Statistical Mechanics and its Applications, 484:152 - 162, 2017.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[29] Barry R. Chiswick and Paul W. Miller. Linguistic distance: A quantitative measure of the distance between english and other languages. Journal of Multilingual and Multicultural Development, 26(1):1-11, 2005.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[30] Filippo Petroni and Maurizio Serva. Measures of lexical distance between languages. Physica A: Statistical Mechanics and its Applications, 389(11):2280 - 2283, 2010.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[31] Agata Fronczak, Piotr Fronczak, and Janusz A. Holyst. Mean-field theory for clustering coefficients in barabasi-albert networks. Phys. Rev. E, 68:046126, Oct 2003.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[32] George A. Miller. Some effects of intermittent silence. The American Journal of Psychology, 70(2):311-314, 1959.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[33] Ramon Ferrer-i Cancho and Brita Elvev\u00e4 g. Random texts do not exhibit the real zipf's law-like rank distribution. PLOS ONE, 5(3):1-10, 03 2010.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[34] Ramon Ferrer i Cancho and Ricard V. Sol\u00e9. Two regimes in the frequency of words and the origins of complex lexicons: Zipf's law revisited. Journal of Quantitative Linguistics, 8(3):165-173, 2001.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[35] G.G. Naumnis and G. Cocho. Tail universalities in rank distributions as an algebraic problem: The beta-like function. Physica A: Statistical Mechanics and its Applications, 387(1):84 - 96, 2008.",
+        "score": 0.1267
+      },
+      {
+        "heading": "[36] Haspelmath Martin Hammarstr\u00f6m Harald, Forkel Robert. Glottolog 4.0. Available at https://glottolog.org/resource/languoid/id/roma1334 (2019/08/15).",
+        "score": 0.02
+      },
+      {
+        "heading": "[37] Aaron Clauset, Cosma Rohilla Shalizi, and M. E. J. Newman. Power-law distributions in empirical data. SIAM Review, 51(4):661-703, 2009.",
+        "score": 0.1333
+      },
+      {
+        "heading": "17",
+        "score": 0.0067
+      }
+    ],
+    "selected": "[15] Mark Newman. The power of design. Nature, 405(6785):412-413, 2000.",
+    "timestamp": "2026-04-25T18:08:05.300421"
+  }
+]

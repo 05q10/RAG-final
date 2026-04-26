@@ -1,0 +1,302 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.665
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:06:34.602065"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "A Byte-sized Approach to Name Entity Recognition",
+        "score": 0.025
+      }
+    ],
+    "selected": "A Byte-sized Approach to Name Entity Recognition",
+    "timestamp": "2026-04-25T18:06:37.102096"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "score": 0.025
+      },
+      {
+        "heading": "I. INTRODUCTION",
+        "score": 0.025
+      },
+      {
+        "heading": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+        "score": 0.0125
+      },
+      {
+        "heading": "III. METHODS",
+        "score": 0.0125
+      },
+      {
+        "heading": "IV. EXPERIMENT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ACKNOWLEDGEMENT",
+        "score": 0.0125
+      },
+      {
+        "heading": "V. CONCLUSION",
+        "score": 0.0125
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0125
+      }
+    ],
+    "selected": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+    "timestamp": "2026-04-25T18:06:46.454955"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+        "score": 0.0375
+      }
+    ],
+    "selected": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "timestamp": "2026-04-25T18:06:48.885296"
+  },
+  {
+    "step": 5,
+    "current_node": "A Byte-sized Approach to Name Entity Recognition",
+    "candidates": [
+      {
+        "heading": "Emily Sheng\nUSC Information Sciences Institute\nMarina del Rey, CA\newsheng@isi.edu",
+        "score": 0.0
+      },
+      {
+        "heading": "Prem Natarajan\nUSC Information Sciences Institute\nMarina del Rey, CA\npnataraj@isi.edu",
+        "score": 0.0125
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.025
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.025
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.6775
+      },
+      {
+        "heading": "3 Datasets",
+        "score": 0.0375
+      },
+      {
+        "heading": "4 Methods",
+        "score": 0.505
+      },
+      {
+        "heading": "5 Results",
+        "score": 0.3575
+      },
+      {
+        "heading": "6 Conclusion",
+        "score": 0.0125
+      }
+    ],
+    "selected": "1 Introduction",
+    "timestamp": "2026-04-25T18:06:53.818504"
+  },
+  {
+    "step": 6,
+    "current_node": "1 Introduction",
+    "candidates": [
+      {
+        "heading": "While NER tasks across domains share similar blueprints of ambiguous abbreviations, homonyms, and other entity variations, the domain of biomedical text poses some unique challenges. While, in principle, there is a known set of biomedical entities (e.g., all known proteins), there is a surprising amount of variation for any given entity. For example, PPCA, P4 CEPCase, C4 PEPCase, and Photynthetic PEPcase ALL refer to the same entity. Additionally, certain entities such as proteins and genes can naturally span less than a \"word\" (e.g., pA-HPG, APO12 is separate proteins in pHA-APG12). Most state-of-the-art NER methods tag entities at the \"word\" level, and rely on pre- or post-processing rules to extract subword entities. Our goal is to develop a subword approach that does not rely on ad hoc processing steps.",
+        "score": 0.1125
+      },
+      {
+        "heading": "To that end, we introduce a novel subword approach to identifying named entities. Our DER-",
+        "score": 0.0125
+      },
+      {
+        "heading": "1https://github.com/ewsheng/byteNER",
+        "score": 0.0125
+      },
+      {
+        "heading": "Subword models have mostly been developed in the context of multilingual datasets (Gillick et al., 2015), machine translation (Sutskever et al.,",
+        "score": 0.025
+      },
+      {
+        "heading": "2014), and processing for character-based languages (Misawa et al., 2017). Kuru et al. (2016) develop a model that tags sequences of bytes, though they ultimately relies on word boundaries to determine appropriate tags. Abujabal and Gaspers (2018) use characters, phonemes, and bytes as subnetword features, and similarly tag entities at word-level boundaries.",
+        "score": 0.125
+      },
+      {
+        "heading": "Byte-pair encoding iteratively combines frequent characters to build a \"codebook\" of character n-grams merge operations (Senrich et al., 2015; Gage, 1994). Verga et al. (2018) also use BPE as features in their biological relation extraction and NER multi-task model, though they primarily focus on the former task.",
+        "score": 0.1375
+      }
+    ],
+    "selected": "Byte-pair encoding iteratively combines frequent characters to build a \"codebook\" of character n-grams merge operations (Senrich et al., 2015; Gage, 1994). Verga et al. (2018) also use BPE as features in their biological relation extraction and NER multi-task model, though they primarily focus on the former task.",
+    "timestamp": "2026-04-25T18:06:56.795340"
+  },
+  {
+    "step": 7,
+    "current_node": "4 Methods",
+    "candidates": [
+      {
+        "heading": "We compare variations of the byte-level model with two word-level models for each dataset, and also include state-of-the-art results. For the NN models, we take sentences from 10% of the files in the Bio-ID dataset and JNLPBA dataset and 10% of the sentences in the GENETAG dataset to be the development set. Our NN models learn to predict IOBES tags output for each byte. The IOBES and IOB schemes are similar in terms of effectiveness (Reimers and Gurevych, 2021); (Collobort et al., 2011) chose IOBES for expressiveness. Our NN models are relatively large, and because the amount of the network parameters would allow us to use to the more aggressive scheme at a negligible cost.",
+        "score": 0.1375
+      },
+      {
+        "heading": "4.1 Word CRF model",
+        "score": 0.0125
+      },
+      {
+        "heading": "4.2 Word-level NN model",
+        "score": 0.0125
+      },
+      {
+        "heading": "4.3 Byte-level NN model",
+        "score": 0.025
+      }
+    ],
+    "selected": "We compare variations of the byte-level model with two word-level models for each dataset, and also include state-of-the-art results. For the NN models, we take sentences from 10% of the files in the Bio-ID dataset and JNLPBA dataset and 10% of the sentences in the GENETAG dataset to be the development set. Our NN models learn to predict IOBES tags output for each byte. The IOBES and IOB schemes are similar in terms of effectiveness (Reimers and Gurevych, 2021); (Collobort et al., 2011) chose IOBES for expressiveness. Our NN models are relatively large, and because the amount of the network parameters would allow us to use to the more aggressive scheme at a negligible cost.",
+    "timestamp": "2026-04-25T18:07:00.935288"
+  },
+  {
+    "step": 8,
+    "current_node": "5 Results",
+    "candidates": [
+      {
+        "heading": "Table 2 compares the F1 scores of entities in the Bio-ID dataset tagged by our models. The byte NN model is better at finding cell type or lines, organisms or species, or protein or genes than",
+        "score": 0.0125
+      },
+      {
+        "heading": "Table 2: F1 scores across Bio-ID categories. It compares Entity type (cell type or line, cellular component, organisms or species, protein or gene, small molecules or tissues, and Total) across Word CRF, Word NN, Byte CRF, and Best @ BioCreative VI.",
+        "score": 0.1125
+      },
+      {
+        "heading": "Table 3: F1 scores across JNLPBA categories. It compares Entity type (cell line, dna, protein, rusa, and Total) across Word CRF, Word NN, Byte CRF, and (Gridach, 2017).",
+        "score": 0.1125
+      },
+      {
+        "heading": "Table 4: F1 scores across GENETAT proteins/genes. It compares protein/gene across Word CRF, Word NN, Byte CRF, and (Gridach, 2017).",
+        "score": 0.1125
+      },
+      {
+        "heading": "the word NN model. We examine the fact that the word NN model has an F1 score 10% higher than that of other models for small molecules. Although a large number (55%) of the entities in the Bio-ID dataset are protein and genes, we find that the proportion of small molecules mistaken for protein or genes is higher than that of other entities mistaken for protein or genes. Looking at overall sequences of words may be necessary for more accurate identification of small molecules.",
+        "score": 0.125
+      },
+      {
+        "heading": "The best model submitted to BioCreative VI Tracks 1 used a word-level CRF-based approach, along with preprocessing and heuristics (Kaw-phan et al., 2017). The byte NN model outperforms the previous works for protein or genes categories; importantly, the byte NN model is the only fully learned model that does not rely on heuristics for tokenization and other preprocessing.",
+        "score": 0.125
+      },
+      {
+        "heading": "Tables 3 and 4 show that the byte-level model does not beat the word-level model on the JNLPBA and GENETAT datasets. Because the annotation of JNLPBA and GENETAT were ex-",
+        "score": 0.1125
+      },
+      {
+        "heading": "plictly constrain s, codewords, to believe they do not serve as useful bases for our exploration of byte-level models. Our initial results on these datasets indicate that they could fully end-to-end byte-level models may be more suitable for entities whose spans do not align with a word spans.",
+        "score": 0.0125
+      },
+      {
+        "heading": "Table 5: F1 scores across Bio-ID categories for byte NN model. Columns are features's used. Best entity results are bolded. The table contains F1 scores for various categories (cell type or line, cellular component, organisms or species, protein or gene, small molecule, tissues or organs) and a total score, comparing Bypes, BPE, Pre-trained BPE, and Bytes + Pre-trained BPE.",
+        "score": 0.47
+      },
+      {
+        "heading": "We also look at the effect of bytes, BPE, and word features in Table 5. Previous works have shown that pre-trained word embeddings are important for features word-level NER models; we find that they are less useful for byte-level models. Els. for a consistent feature set across byte lines, contiguous bytes belonging to the same word have the same word feature. This repetition of information may diminish the effectiveness of word embeddings in the byte-level NER models. However, even though we repeat BPE features in the same way, table 5 shows that BPE features are beneficial. Because the Bio-ID dataset is dominated by protein or gene, the byte NN model trained on bytes and pre-trained BPE NN models both obtain a high overall micro-F1 score that the byte NN model that only uses pre-trained BPE embeddings. With these results, we emphasize that BPE features are useful subword information for NER at the byte-level.",
+        "score": 0.6175
+      }
+    ],
+    "selected": "We also look at the effect of bytes, BPE, and word features in Table 5. Previous works have shown that pre-trained word embeddings are important for features word-level NER models; we find that they are less useful for byte-level models. Els. for a consistent feature set across byte lines, contiguous bytes belonging to the same word have the same word feature. This repetition of information may diminish the effectiveness of word embeddings in the byte-level NER models. However, even though we repeat BPE features in the same way, table 5 shows that BPE features are beneficial. Because the Bio-ID dataset is dominated by protein or gene, the byte NN model trained on bytes and pre-trained BPE NN models both obtain a high overall micro-F1 score that the byte NN model that only uses pre-trained BPE embeddings. With these results, we emphasize that BPE features are useful subword information for NER at the byte-level.",
+    "timestamp": "2026-04-25T18:07:04.218396"
+  }
+]

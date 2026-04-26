@@ -1,0 +1,302 @@
+[
+    {
+        "paper_id": "1912.10435",
+        "title": "BERTQA -- Attention on Steroids",
+        "query": "What ensemble methods are used for best model?",
+        "gold_answer": "choosing the answer from the network that had the highest probability and choosing no answer if any of the networks predicted no answer"
+    },
+    {
+        "paper_id": "1912.10435",
+        "title": "BERTQA -- Attention on Steroids",
+        "query": "What hyperparameters have been tuned?",
+        "gold_answer": "number of coattention blocks, the batch size, and the number of epochs trained and ensembled our three best networks"
+    },
+    {
+        "paper_id": "1912.10435",
+        "title": "BERTQA -- Attention on Steroids",
+        "query": "How much F1 was improved after adding skip connections?",
+        "gold_answer": "Simple Skip improves F1 from 74.34 to 74.81\nTransformer Skip improes F1 from 74.34 to 74.95 "
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "How many sentence transformations on average are available per unique sentence in dataset?",
+        "gold_answer": "27.41 transformation on average of single seed sentence is available in dataset."
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "What annotations are available in the dataset?",
+        "gold_answer": "For each source sentence, transformation sentences that are transformed according to some criteria (paraphrase, minimal change etc.)"
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "How are possible sentence transformations represented in dataset, as new sentences?",
+        "gold_answer": "Yes, as new sentences."
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "What are all 15 types of modifications ilustrated in the dataset?",
+        "gold_answer": "- paraphrase 1\n- paraphrase 2\n- different meaning\n- opposite meaning\n- nonsense\n- minimal change\n- generalization\n- gossip\n- formal sentence\n- non-standard sentence\n- simple sentence\n- possibility\n- ban\n- future\n- past"
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "Is this dataset publicly available?",
+        "gold_answer": "True"
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "Are some baseline models trained on this dataset?",
+        "gold_answer": "True"
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "Do they do any analysis of of how the modifications changed the starting set of sentences?",
+        "gold_answer": "True"
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "How do they introduce language variation?",
+        "gold_answer": " we were looking for original and uncommon sentence change suggestions"
+    },
+    {
+        "paper_id": "1912.01673",
+        "title": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "query": "Do they use external resources to make modifications to sentences?",
+        "gold_answer": "False"
+    },
+    {
+        "paper_id": "2002.12328",
+        "title": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+        "query": "What was the criteria for human evaluation?",
+        "gold_answer": "to judge each utterance from 1 (bad) to 3 (good) in terms of informativeness and naturalness"
+    },
+    {
+        "paper_id": "2002.12328",
+        "title": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+        "query": "What automatic metrics are used to measure performance of the system?",
+        "gold_answer": "BLEU scores and the slot error rate (ERR)"
+    },
+    {
+        "paper_id": "2002.12328",
+        "title": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+        "query": "What existing methods is SC-GPT compared to?",
+        "gold_answer": "$({1})$ SC-LSTM BIBREF3 $({2})$ GPT-2 BIBREF6  $({3})$ HDSA BIBREF7"
+    },
+    {
+        "paper_id": "1809.08386",
+        "title": "A Byte-sized Approach to Named Entity Recognition",
+        "query": "Do they evaluate ablated versions of their CNN+RNN model?",
+        "gold_answer": "False"
+    },
+    {
+        "paper_id": "1911.08673",
+        "title": "Global Greedy Dependency Parsing",
+        "query": "What are performance compared to former models?",
+        "gold_answer": "model overall still gives 1.0% higher average UAS and LAS than the previous best parser, BIAF our model reports more than 1.0% higher average UAS than STACKPTR and 0.3% higher than BIAF"
+    },
+    {
+        "paper_id": "1911.08673",
+        "title": "Global Greedy Dependency Parsing",
+        "query": "How faster is training and decoding compared to former models?",
+        "gold_answer": "Proposed vs best baseline:\nDecoding: 8541 vs 8532 tokens/sec\nTraining: 8h vs 8h"
+    },
+    {
+        "paper_id": "1707.07048",
+        "title": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "query": "How is the discriminative training formulation different from the standard ones?",
+        "gold_answer": "the best permutation is decided by $\\mathcal {J}_{\\text{SEQ}}(\\mathbf {L}_{un}^{(s^{\\prime })},\\mathbf {L}_{un}^{(r)})$ , which is the sequence discriminative criterion of taking the $s^{\\prime }$ -th permutation in $n$ -th output inference stream at utterance $u$"
+    },
+    {
+        "paper_id": "1707.07048",
+        "title": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "query": "How are the two datasets artificially overlapped?",
+        "gold_answer": "we sort the speech segments by length we take segments in pairs, zero-padding the shorter segment so both have the same length These pairs are then mixed together"
+    },
+    {
+        "paper_id": "2003.12738",
+        "title": "Variational Transformers for Diverse Response Generation",
+        "query": "What approach performs better in experiments global latent or sequence of fine-grained latent variables?",
+        "gold_answer": "PPL: SVT\nDiversity: GVT\nEmbeddings Similarity: SVT\nHuman Evaluation: SVT"
+    },
+    {
+        "paper_id": "2003.12738",
+        "title": "Variational Transformers for Diverse Response Generation",
+        "query": "What baselines other than standard transformers are used in experiments?",
+        "gold_answer": "attention-based sequence-to-sequence model  CVAE"
+    },
+    {
+        "paper_id": "2003.12738",
+        "title": "Variational Transformers for Diverse Response Generation",
+        "query": "What three conversational datasets are used for evaluation?",
+        "gold_answer": "MojiTalk  PersonaChat  Empathetic-Dialogues"
+    },
+    {
+        "paper_id": "1910.12354",
+        "title": "Task-Oriented Language Grounding for Language Input with Multiple Sub-Goals of Non-Linear Order",
+        "query": "Why they conclude that the usage of Gated-Attention provides no competitive advantage against concatenation in this setting?",
+        "gold_answer": "concatenation consistently outperforms the gated-attention mechanism for both training and testing instructions"
+    },
+    {
+        "paper_id": "1709.00387",
+        "title": "MIT-QCRI Arabic Dialect Identification System for the 2017 Multi-Genre Broadcast Challenge",
+        "query": "What is the architecture of the siamese neural network?",
+        "gold_answer": "two parallel convolutional networks, INLINEFORM0 , that share the same set of weights"
+    },
+    {
+        "paper_id": "1709.00387",
+        "title": "MIT-QCRI Arabic Dialect Identification System for the 2017 Multi-Genre Broadcast Challenge",
+        "query": "Which are the four Arabic dialects?",
+        "gold_answer": "Egyptian (EGY) Levantine (LEV) Gulf (GLF) North African (NOR)"
+    },
+    {
+        "paper_id": "2001.05493",
+        "title": "A Unified System for Aggression Identification in English Code-Mixed and Uni-Lingual Texts",
+        "query": "What is English mixed with in the TRAC dataset?",
+        "gold_answer": "Hindi"
+    },
+    {
+        "paper_id": "2001.05493",
+        "title": "A Unified System for Aggression Identification in English Code-Mixed and Uni-Lingual Texts",
+        "query": "Which psycholinguistic and basic linguistic features are used?",
+        "gold_answer": "Emotion Sensor Feature, Part of Speech, Punctuation, Sentiment Analysis, Empath, TF-IDF Emoticon features"
+    },
+    {
+        "paper_id": "2001.05493",
+        "title": "A Unified System for Aggression Identification in English Code-Mixed and Uni-Lingual Texts",
+        "query": "How have the differences in communication styles between Twitter and Facebook increase the complexity of the problem?",
+        "gold_answer": "Systems do not perform well both in Facebook and Twitter texts"
+    },
+    {
+        "paper_id": "2001.05493",
+        "title": "A Unified System for Aggression Identification in English Code-Mixed and Uni-Lingual Texts",
+        "query": "What data/studies do the authors provide to support the assertion that the majority of aggressive conversations contain code-mixed languages?",
+        "gold_answer": "None"
+    },
+    {
+        "paper_id": "1910.06748",
+        "title": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "query": "What languages are represented in the dataset?",
+        "gold_answer": "EN, JA, ES, AR, PT, KO, TH, FR, TR, RU, IT, DE, PL, NL, EL, SV, FA, VI, FI, CS, UK, HI, DA, HU, NO, RO, SR, LV, BG, UR, TA, MR, BN, IN, KN, ET, SL, GU, CY, ZH, CKB, IS, LT, ML, SI, IW, NE, KM, MY, TL, KA, BO"
+    },
+    {
+        "paper_id": "1910.06748",
+        "title": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "query": "Which existing language ID systems are tested?",
+        "gold_answer": "langid.py library encoder-decoder EquiLID system GRU neural network LanideNN system CLD2 CLD3"
+    },
+    {
+        "paper_id": "1904.02815",
+        "title": "Topic Spotting using Hierarchical Networks with Self Attention",
+        "query": "Do the authors do manual evaluation?",
+        "gold_answer": "False"
+    },
+    {
+        "paper_id": "1909.05890",
+        "title": "Determining the Scale of Impact from Denial-of-Service Attacks in Real Time Using Twitter",
+        "query": "Do twitter users tend to tweet about the DOS attack when it occurs? How much data supports this assumption?",
+        "gold_answer": "The dataset contains about 590 tweets about DDos attacks."
+    },
+    {
+        "paper_id": "1909.05890",
+        "title": "Determining the Scale of Impact from Denial-of-Service Attacks in Real Time Using Twitter",
+        "query": "What is the training and test data used?",
+        "gold_answer": "Tweets related to a Bank of America DDos attack were used as training data. The test datasets contain tweets related to attacks to Bank of America, PNC and Wells Fargo."
+    },
+    {
+        "paper_id": "1909.05890",
+        "title": "Determining the Scale of Impact from Denial-of-Service Attacks in Real Time Using Twitter",
+        "query": "Was performance of the weakly-supervised model compared to the performance of a supervised model?",
+        "gold_answer": "True"
+    },
+    {
+        "paper_id": "1607.01759",
+        "title": "Bag of Tricks for Efficient Text Classification",
+        "query": "What are their baseline methods?",
+        "gold_answer": "simple linear model with rank constraint Hierarchical softmax N-gram features"
+    },
+    {
+        "paper_id": "1911.08915",
+        "title": "Universal and non-universal text statistics: Clustering coefficient for language identification",
+        "query": "How do Zipf and Herdan-Heap's laws differ?",
+        "gold_answer": "Zipf's law describes change of word frequency rate, while Heaps-Herdan describes different word number in large texts (assumed that Hepas-Herdan is consequence of Zipf's)"
+    },
+    {
+        "paper_id": "1907.10738",
+        "title": "Careful Selection of Knowledge to solve Open Book Question Answering",
+        "query": "How is OpenBookQA different from other natural language QA?",
+        "gold_answer": "in the OpenBookQA setup the open book part is much larger the open book part is much larger (than a small paragraph) and is not complete as additional common knowledge may be required"
+    },
+    {
+        "paper_id": "1909.00338",
+        "title": "Monitoring stance towards vaccination in twitter messages",
+        "query": "What is the agreement score of their annotated dataset?",
+        "gold_answer": " Relevance and Subject categorizations are annotated at a percent agreement of $0.71$ and $0.70$, their agreement scores are only fair, at $\\alpha =0.27$ and $\\alpha =0.29$ Stance and Sentiment, which carry more categories than the former two, is $0.54$ for both. Their agreement scores are also fair, at $\\alpha =0.35$ and $\\alpha =0.34$ This holds for the Relevant category ($0.81$), the Vaccine category ($0.79$) and the Positive category ($0.64$)  The Negative category yields a mutual F-score of $0.42$, which is higher than the more frequently annotated categories Neutral ($0.23$) and Not clear ($0.31$)."
+    },
+    {
+        "paper_id": "1909.00338",
+        "title": "Monitoring stance towards vaccination in twitter messages",
+        "query": "What is the size of the labelled dataset?",
+        "gold_answer": "27,534 messages "
+    },
+    {
+        "paper_id": "1909.00338",
+        "title": "Monitoring stance towards vaccination in twitter messages",
+        "query": "Which features do they use to model Twitter messages?",
+        "gold_answer": "word unigrams, bigrams, and trigrams"
+    },
+    {
+        "paper_id": "1909.00338",
+        "title": "Monitoring stance towards vaccination in twitter messages",
+        "query": "Do they allow for messages with vaccination-related key terms to be of neutral stance?",
+        "gold_answer": "True"
+    },
+    {
+        "paper_id": "1909.01492",
+        "title": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "query": "Which dataset do they use?",
+        "gold_answer": "Stanford Sentiment Treebank (SST) BIBREF15 and AG News BIBREF16"
+    },
+    {
+        "paper_id": "1910.13215",
+        "title": "Transformer-based Cascaded Multimodal Speech Translation",
+        "query": "Was evaluation metrics and criteria were used to evaluate the output of the cascaded multimodal speech translation?",
+        "gold_answer": "BLEU scores"
+    },
+    {
+        "paper_id": "1910.13215",
+        "title": "Transformer-based Cascaded Multimodal Speech Translation",
+        "query": "What dataset was used in this work?",
+        "gold_answer": "How2"
+    },
+    {
+        "paper_id": "1911.03310",
+        "title": "How Language-Neutral is Multilingual BERT?",
+        "query": "How they demonstrate that language-neutral component is sufficiently general in terms of modeling semantics to allow high-accuracy word-alignment?",
+        "gold_answer": "Table TABREF15 shows that word-alignment based on mBERT representations surpasses the outputs of the standard FastAlign tool even if it was provided large parallel corpus. This suggests that word-level semantics are well captured by mBERT contextual embeddings. For this task, learning an explicit projection had a negligible effect on the performance."
+    },
+    {
+        "paper_id": "1911.03310",
+        "title": "How Language-Neutral is Multilingual BERT?",
+        "query": "Are language-specific and language-neutral components disjunctive?",
+        "gold_answer": "False"
+    },
+    {
+        "paper_id": "1911.03310",
+        "title": "How Language-Neutral is Multilingual BERT?",
+        "query": "How they show that mBERT representations can be split into a language-specific component and a language-neutral component?",
+        "gold_answer": "We thus try to remove the language-specific information from the representations by centering the representations of sentences in each language so that their average lies at the origin of the vector space."
+    },
+    {
+        "paper_id": "1911.03310",
+        "title": "How Language-Neutral is Multilingual BERT?",
+        "query": "What challenges this work presents that must be solved to build better language-neutral representations?",
+        "gold_answer": "contextual embeddings do not represent similar semantic phenomena similarly and therefore they are not directly usable for zero-shot cross-lingual tasks"
+    }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6817
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:45:31.666957"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "score": 0.15
+      }
+    ],
+    "selected": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "timestamp": "2026-04-25T17:45:34.076676"
+  },
+  {
+    "step": 3,
+    "current_node": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "candidates": [
+      {
+        "heading": "Petra Baran\u010dikov\u00e1, Ondrej Bojar\nCharles University\nFaculty of Mathematics and Physics\nInstitute of Applied Linguistics\n{baranckova,bojar}@ufal.mff.cuni.cz",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0333
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0333
+      },
+      {
+        "heading": "2. Background",
+        "score": 0.0167
+      },
+      {
+        "heading": "3. Annotation",
+        "score": 0.0333
+      },
+      {
+        "heading": "4. Dataset Description",
+        "score": 0.7983
+      },
+      {
+        "heading": "5. Conclusion and Future Work",
+        "score": 0.0417
+      },
+      {
+        "heading": "6. Acknowledgment",
+        "score": 0.0
+      },
+      {
+        "heading": "7. Bibliographical References",
+        "score": 0.0167
+      }
+    ],
+    "selected": "4. Dataset Description",
+    "timestamp": "2026-04-25T17:45:38.251066"
+  },
+  {
+    "step": 4,
+    "current_node": "4. Dataset Description",
+    "candidates": [
+      {
+        "heading": "In the second round, we collected 293 transformations from 12 annotators. After Korectore, there are 426 unique sentences (including 150 seed sentences) that form the COSTRA 1.0 dataset. Statistics of individual annotators are available in Table 3.",
+        "score": 0.15
+      },
+      {
+        "heading": "The time needed to carry out one piece of annotation (i.e., to provide one seed sentence with all 15 transformations) was on average almost 20 minutes but some annotators easily",
+        "score": 0.1417
+      },
+      {
+        "heading": "Table 4: The number of people annotating the same sentence. This table shows the distribution of how many annotators worked on the same sentence, with the total being 126.",
+        "score": 0.1417
+      },
+      {
+        "heading": "needed even half an hour. Out of the 4262 distinct sentence sentences, only 188 were recorded more than once. In other words, the chance of two annotators proposing the same sentence output string is quite low. The most repeated transformation is \"by far, faster, further and lot\". The least repeated is \"paraphrased\" only one, though some sentence repeats occur. Table 4 documents this in another way. The 293 annotations are split into groups depending on how many annotators saw the same input sentence: 30 annotations were annotated by one person only, 30 annotations by two annotators and so on. In common terms this shows the number of unique outputs obtained in that group. A raw error rate of 4.3% of produced strings were unique.",
+        "score": 0.5583
+      },
+      {
+        "heading": "In line with instructions, the annotators were using the Pho-POSSIBLE option sparingly (95 times, i.e., only 25%). It was also a case of 7 annotators, only one: the remaining 5 annotators totally ignored the option of requesting all reasonable transformations. The top three transformations considered undesirable were different meaning (using the same set of words), past (esp. for sentences already in the past tense) and simple sentence.",
+        "score": 0.125
+      },
+      {
+        "heading": "First Observations",
+        "score": 0.0167
+      }
+    ],
+    "selected": "needed even half an hour. Out of the 4262 distinct sentence sentences, only 188 were recorded more than once. In other words, the chance of two annotators proposing the same sentence output string is quite low. The most repeated transformation is \"by far, faster, further and lot\". The least repeated is \"paraphrased\" only one, though some sentence repeats occur. Table 4 documents this in another way. The 293 annotations are split into groups depending on how many annotators saw the same input sentence: 30 annotations were annotated by one person only, 30 annotations by two annotators and so on. In common terms this shows the number of unique outputs obtained in that group. A raw error rate of 4.3% of produced strings were unique.",
+    "timestamp": "2026-04-25T17:45:41.502293"
+  }
+]

@@ -1,0 +1,378 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:56:01.044320"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "A Unified System for Aggregation Identification in English Code-Mixed and Uni-lingual Texts",
+        "score": 0.04
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.01
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.03
+      },
+      {
+        "heading": "3 METHODOLOGY",
+        "score": 0.03
+      },
+      {
+        "heading": "4 EXPERIMENT AND EVALUATION",
+        "score": 0.02
+      },
+      {
+        "heading": "5 CONCLUSION AND FUTURE WORK",
+        "score": 0.0
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.01
+      }
+    ],
+    "selected": "A Unified System for Aggregation Identification in English Code-Mixed and Uni-lingual Texts",
+    "timestamp": "2026-04-25T17:56:05.234783"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.0
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.02
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.01
+      }
+    ],
+    "selected": "A Experimental Setup",
+    "timestamp": "2026-04-25T17:56:07.927637"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.12
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.01
+      },
+      {
+        "heading": "References",
+        "score": 0.01
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T17:56:10.546608"
+  },
+  {
+    "step": 5,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.02
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.02
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.12
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.02
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.04
+      }
+    ],
+    "selected": "2 Model architecture",
+    "timestamp": "2026-04-25T17:56:19.060892"
+  },
+  {
+    "step": 6,
+    "current_node": "A Unified System for Aggregation Identification in English Code-Mixed and Uni-lingual Texts",
+    "candidates": [
+      {
+        "heading": "Anant Khandelwal\nanant.iid.2085@gmail.com\nM.Tech, IIT Delhi\nBangalore, India\n\nNiraj Kumar\nnirajkumar@gmail.com\nCondiunt Labs, PhD, IIIT-Hyderabad\nBangalore, India",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.01
+      },
+      {
+        "heading": "KEYWORDS",
+        "score": 0.03
+      },
+      {
+        "heading": "ACM Reference Format",
+        "score": 0.0
+      }
+    ],
+    "selected": "KEYWORDS",
+    "timestamp": "2026-04-25T17:56:21.760845"
+  },
+  {
+    "step": 7,
+    "current_node": "2 RELATED WORK",
+    "candidates": [
+      {
+        "heading": "There are several works for aggression identification submitted at TRAC 2018 among them some approaches use the ensemble of multiple statistical models[2, 6, 34, 42]. Similarly, some of the",
+        "score": 0.11
+      },
+      {
+        "heading": "1https://www.kaggle.com/willdoit/willdoit-emotions-sensor-data-set\n2http://english.stanford.edu/nlp\n3http://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html",
+        "score": 0.01
+      },
+      {
+        "heading": "Figure 1: Block diagram of the proposed system. The figure illustrates the system architecture showing the flow from Input Text through Data Preprocessing Tokenization and converting words to indices, then to Pretrained Embeddings, which feed into three parallel models: Pooled Bi-LSTM, Deep Pyramid CNN, and Disconnected RNN, all of which converge into Model Averaging for final output (OAG, CAG, NAG). It also shows NLP Features including #Emotion Sensor, #POS, and #emoji etc. contributing to the process.",
+        "score": 0.14
+      },
+      {
+        "heading": "models like[40, 41, 48] have used ensemble of statistical and deep learning models. In these models the statistical part of the model uses additional features from text analysis like parts-of-speech tags, punctuation, emotion etc. Model like: [29] has used the ensemble of deep learning models based on majority voting. Some other models like [30, 39, 40] have used ensemble models for Facebook and twitter. While approaches like [7, 8, 32, 33, 39] have proposed unified architecture based on deep learning. Systems like[1, 6, 41] have used data augmentation other than cross-language translation or labeling external data to make the model generalize across domains. While [6] has proposed a unified statistical model. Another approach like [32] extends the model by using the range of character n-grams while [30] uses LSTM with pre-trained embeddings from FastText [8] have used the BiLSTM based model and the SVM meta-classifier model for the Facebook and Twitter text sets, respectively [29] used ensemble of CNN, LSTM, and RNN. We present some approaches where only use sentiment extreme frequency as one of the others, while some use sentiment extension term based on polarity. Also,[7, 39] have converted emotions to their description. [34] have used TF-IDF of emotions per-class as one of the features. Compared to all the previous approaches, we have used a combination of multiple linguistic pattern based relations, key-terms and key phrases (with their association to text) through a combination of deep learning architecture with models averaging. We have also used NLP features as additional features with our deep learning architecture, obtained from psycho-linguistic and basic linguistic features.",
+        "score": 0.23
+      },
+      {
+        "heading": "architectures discussed above. (see Figure 1. for block diagram of system architecture).",
+        "score": 0.11
+      },
+      {
+        "heading": "3.1 Data Preprocessing",
+        "score": 0.0
+      },
+      {
+        "heading": "3.2 NLP Features",
+        "score": 0.01
+      }
+    ],
+    "selected": "models like[40, 41, 48] have used ensemble of statistical and deep learning models. In these models the statistical part of the model uses additional features from text analysis like parts-of-speech tags, punctuation, emotion etc. Model like: [29] has used the ensemble of deep learning models based on majority voting. Some other models like [30, 39, 40] have used ensemble models for Facebook and twitter. While approaches like [7, 8, 32, 33, 39] have proposed unified architecture based on deep learning. Systems like[1, 6, 41] have used data augmentation other than cross-language translation or labeling external data to make the model generalize across domains. While [6] has proposed a unified statistical model. Another approach like [32] extends the model by using the range of character n-grams while [30] uses LSTM with pre-trained embeddings from FastText [8] have used the BiLSTM based model and the SVM meta-classifier model for the Facebook and Twitter text sets, respectively [29] used ensemble of CNN, LSTM, and RNN. We present some approaches where only use sentiment extreme frequency as one of the others, while some use sentiment extension term based on polarity. Also,[7, 39] have converted emotions to their description. [34] have used TF-IDF of emotions per-class as one of the features. Compared to all the previous approaches, we have used a combination of multiple linguistic pattern based relations, key-terms and key phrases (with their association to text) through a combination of deep learning architecture with models averaging. We have also used NLP features as additional features with our deep learning architecture, obtained from psycho-linguistic and basic linguistic features.",
+    "timestamp": "2026-04-25T17:56:25.778188"
+  },
+  {
+    "step": 8,
+    "current_node": "3 METHODOLOGY",
+    "candidates": [
+      {
+        "heading": "In this section, we describe our system architecture for aggressive classification. In section 3.1 we describe the data preprocessing applied on the input text before feeding it to each of the classification network. In section 3.2 describes the computation of NLP features. In Sections 3.3, 3.4 and 3.5 we have described the architecture of different deep learning models like Deep Pyramid CNN, Disconnected RNN and Pooled BiLSTM respectively. Finally, in Section 3.6, we describe model averaging based classification model which combines the prediction probabilities from three deep learning",
+        "score": 0.14
+      },
+      {
+        "heading": "2https://pypi.org/project/googletranslate\n3https://www.kaggle.com/datasets/emotion-detectors-pos-tagging\n3https://www.kaggle.com/willdroid/emotions-sensor-data-set\n4http://empath.stanford.edu/",
+        "score": 0.01
+      },
+      {
+        "heading": "Table 1: Details of NLP Features showing the count of features for Emotion Sensor Feature, Parts-of-Speech(POS), Punctuation, Sentiment analysis, Topic Signals from text, and TF-IDF Emotion Feature.",
+        "score": 0.12
+      },
+      {
+        "heading": "features, tools to obtain them and the number of features resulted from each type.",
+        "score": 0.12
+      },
+      {
+        "heading": "3.3 Deep Pyramidal CNN (DPCNN)",
+        "score": 0.12
+      },
+      {
+        "heading": "3.4 Disconnected RNN(DRNN)",
+        "score": 0.13
+      },
+      {
+        "heading": "3.5 Pooled BILSTM",
+        "score": 0.01
+      },
+      {
+        "heading": "3.6 Classification Model",
+        "score": 0.11
+      }
+    ],
+    "selected": "In this section, we describe our system architecture for aggressive classification. In section 3.1 we describe the data preprocessing applied on the input text before feeding it to each of the classification network. In section 3.2 describes the computation of NLP features. In Sections 3.3, 3.4 and 3.5 we have described the architecture of different deep learning models like Deep Pyramid CNN, Disconnected RNN and Pooled BiLSTM respectively. Finally, in Section 3.6, we describe model averaging based classification model which combines the prediction probabilities from three deep learning",
+    "timestamp": "2026-04-25T17:56:29.711434"
+  },
+  {
+    "step": 9,
+    "current_node": "A Experimental Setup",
+    "candidates": [
+      {
+        "heading": "A.1 Dataset Statistics",
+        "score": 0.01
+      },
+      {
+        "heading": "A.2 Detailed Setup",
+        "score": 0.02
+      },
+      {
+        "heading": "B.2 SST Word Embeddings Comparison",
+        "score": 0.01
+      },
+      {
+        "heading": "B.3 AG News",
+        "score": 0.0
+      }
+    ],
+    "selected": "A.2 Detailed Setup",
+    "timestamp": "2026-04-25T17:56:33.227472"
+  },
+  {
+    "step": 10,
+    "current_node": "B Additional Experimental Results and Discussion",
+    "candidates": [
+      {
+        "heading": "B.1 Ease of Verification (Computation of True Robustness)",
+        "score": 0.11
+      }
+    ],
+    "selected": "B.1 Ease of Verification (Computation of True Robustness)",
+    "timestamp": "2026-04-25T17:56:36.529800"
+  },
+  {
+    "step": 11,
+    "current_node": "2 Model architecture",
+    "candidates": [
+      {
+        "heading": "A simple and efficient baseline for sentence classification is to represent sentences as bag of words (BoW) and train a linear classifier, e.g., a logistic regression or an SVM (Joachims, 1998; Fan et al., 2008). However, linear classifiers do not share parameters among features and classes. This possibly limits their generalization in the context of large output space where some classes have very few examples. Common solutions to this problem are to linearize the classifier so that the weight matrix A is a low-rank matrix (Schutze, 1992; Mikolov et al., 2013) or to use multilayer neural networks (Collobert and Weston, 2008; Zhang et al., 2015).",
+        "score": 0.13
+      },
+      {
+        "heading": "Figure 1 shows a simple linear model with rank constraint. The first weight matrix A is a look-up table over the words. The word representations are then averaged into a text representation, which is in turn fed to a linear classifier. The text representa-",
+        "score": 0.11
+      },
+      {
+        "heading": "1https://github.com/facebookresearch/fastText",
+        "score": 0.01
+      },
+      {
+        "heading": "Figure 1: Model architecture of FastText for a sentence with N ngram features x1, ..., xN. The features are embedded and averaged to form the hidden variable. The figure shows the flow from input features (x1, x2, ..., xN-1, xN) to a hidden layer, and then to the output.",
+        "score": 0.12
+      },
+      {
+        "heading": "tion is an hidden variable which can be potentially be reused. This architecture is similar to the chow model of Mikolov et al. (2013), where the middle word is replaced by a label. We use the softmax function f to compute the probability distribution over the predefined classes. For a set of N documents, this leads to minimizing the negative log-likelihood over the classes:",
+        "score": 0.12
+      },
+      {
+        "heading": "$$ \\sum_{n=1}^{N} y_n \\log(f(B A x_n)), $$",
+        "score": 0.01
+      },
+      {
+        "heading": "where x_n is the normalized bag of features of the n-th document, y_n the label, and A and B the weight matrices. This model is trained asynchronously on multiple CPUs using stochastic gradient descent and on a linearly decaying learning rate.",
+        "score": 0.12
+      },
+      {
+        "heading": "2.1 Hierarchical softmax",
+        "score": 0.01
+      },
+      {
+        "heading": "2.2 N-gram features",
+        "score": 0.01
+      }
+    ],
+    "selected": "A simple and efficient baseline for sentence classification is to represent sentences as bag of words (BoW) and train a linear classifier, e.g., a logistic regression or an SVM (Joachims, 1998; Fan et al., 2008). However, linear classifiers do not share parameters among features and classes. This possibly limits their generalization in the context of large output space where some classes have very few examples. Common solutions to this problem are to linearize the classifier so that the weight matrix A is a low-rank matrix (Schutze, 1992; Mikolov et al., 2013) or to use multilayer neural networks (Collobert and Weston, 2008; Zhang et al., 2015).",
+    "timestamp": "2026-04-25T17:56:40.027682"
+  }
+]

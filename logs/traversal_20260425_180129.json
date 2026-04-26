@@ -1,0 +1,482 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:00:49.544578"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "A Unified System for Aggregation Identification in English Code-Mixed and Uni-lingual Texts",
+        "score": 0.125
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0375
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0125
+      },
+      {
+        "heading": "3 METHODOLOGY",
+        "score": 0.0125
+      },
+      {
+        "heading": "4 EXPERIMENT AND EVALUATION",
+        "score": 0.15
+      },
+      {
+        "heading": "5 CONCLUSION AND FUTURE WORK",
+        "score": 0.0125
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0125
+      }
+    ],
+    "selected": "4 EXPERIMENT AND EVALUATION",
+    "timestamp": "2026-04-25T18:00:54.074905"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.125
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.0125
+      },
+      {
+        "heading": "References",
+        "score": 0.025
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T18:00:56.576105"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "III. METHODS",
+        "score": 0.64
+      },
+      {
+        "heading": "IV. EXPERIMENT",
+        "score": 0.56
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.48
+      }
+    ],
+    "selected": "III. METHODS",
+    "timestamp": "2026-04-25T18:01:02.140611"
+  },
+  {
+    "step": 5,
+    "current_node": "III. METHODS",
+    "candidates": [
+      {
+        "heading": "In this work, we propose three separate enhancements to improve the performance of PIT-ASR.",
+        "score": 0.1125
+      },
+      {
+        "heading": "First, the structure and accuracy of the model is improved through modularization and pretraining. Frame-wise interpreting, speaker tracing, and speech recognition modules replace the monolithic structures used in previous work. These modules are progressively pretrained and jointly fine-tuned.",
+        "score": 0.125
+      },
+      {
+        "heading": "Second, we demonstrate a natural way to incorporate a form of transfer learning. Clean speech features are used to generate soft label targets which are interpolated with the reference label during pretraining.",
+        "score": 0.125
+      },
+      {
+        "heading": "Third, multi-output discriminative training is applied to the system. With a single-stream speech recognition module, system discriminative training can help with model generalization. Additionally, the objective function is augmented to reduce cross-speaker word assignment errors.",
+        "score": 0.0
+      },
+      {
+        "heading": "A. Modularization",
+        "score": 0.025
+      },
+      {
+        "heading": "B. Transfer Learning Based Joint Training",
+        "score": 0.0
+      },
+      {
+        "heading": "C. Multi-output Sequence Discriminative Training",
+        "score": 0.0125
+      }
+    ],
+    "selected": "First, the structure and accuracy of the model is improved through modularization and pretraining. Frame-wise interpreting, speaker tracing, and speech recognition modules replace the monolithic structures used in previous work. These modules are progressively pretrained and jointly fine-tuned.",
+    "timestamp": "2026-04-25T18:01:04.924050"
+  },
+  {
+    "step": 6,
+    "current_node": "IV. EXPERIMENT",
+    "candidates": [
+      {
+        "heading": "The experimental results are reported in artificial overlapped Switchboard corpus and Eval2000 hub5e-swb test set. Although the methods presented here are valid for any number of overlapped speakers, we focus on the two-talker scenario.",
+        "score": 0.125
+      },
+      {
+        "heading": "A. Experimental Setup",
+        "score": 0.665
+      },
+      {
+        "heading": "B. Separate Optimization v.s. Joint Modeling",
+        "score": 0.0
+      },
+      {
+        "heading": "C. Self-transfer Learning Based Joint Modeling",
+        "score": 0.0
+      },
+      {
+        "heading": "D. Sequence Discriminative Training",
+        "score": 0.0125
+      },
+      {
+        "heading": "E. Combination and Extension to Larger Corpus",
+        "score": 0.4925
+      }
+    ],
+    "selected": "A. Experimental Setup",
+    "timestamp": "2026-04-25T18:01:09.274825"
+  },
+  {
+    "step": 7,
+    "current_node": "REFERENCES",
+    "candidates": [
+      {
+        "heading": "[1] E. C. Hershey, \"Some experiments on decompositions of speech, with one and two ears\", The Journal of the acoustical society of America, vol. 25, no. 5, pp. 975-979, 1953.",
+        "score": 0.0
+      },
+      {
+        "heading": "[2] A. S. Bregman, Auditory scene analysis: The perceptual organization of sound, 1990.",
+        "score": 0.0
+      },
+      {
+        "heading": "[3] D. Wang and G. J. Brown, Computational auditory scene analysis: Principles, algorithms, and applications. Wiley-IEEE press, 2006.",
+        "score": 0.0
+      },
+      {
+        "heading": "[4] M. S. G. G. S. A. S. B. S. I. Bromele et al, \"Deep learning for speech and recognition competition\", Computer Speech & Language, vol. 24, no. 1, pp. 1-15, 2014.",
+        "score": 0.1125
+      },
+      {
+        "heading": "[5] S. Watanabe, S. Yanagisawa, D. Lai, and C.-H. Lee, \"Super-separation of a target speaker based on deep neural networks, in Signal Processing (ICASSP), 2014 2014 International Conference on IEEE, pp. 471-475, 2014.",
+        "score": 0.0125
+      },
+      {
+        "heading": "[6] C. G. G. S. Watanabe, S. Selter, and J. D. \"Deep neural network for single-channel multi-speaker talk recognition\", IEEE/ACM Transactions on Audio, Speech and Language Processing (TASLP), vol. 25, no. 12, pp. 2079-2091, 2017.",
+        "score": 0.1125
+      },
+      {
+        "heading": "[7] M. Werterlein, \"Laws of organization in perceptual forms\", 1938.",
+        "score": 0.0
+      },
+      {
+        "heading": "[8] M. N. Schmidt and R. K. Olson, \"Single-channel speech separation using a deep neural network matrix factorization\", IEEE Signal Processing Letters, vol. 21, no. 8, pp. 1142-1146, 2006.",
+        "score": 0.0125
+      },
+      {
+        "heading": "[9] H. Hershey, J. Chen, J. R. Loux, Z. Sen, and R. S. Watanabe, \"Deep clustering: Discriminative embeddings for segmentation and separation, in Acoustics, Speech and Signal Processing (ICASSP), 2016 IEEE International Conference on, pp. 2521-2525, 2016.",
+        "score": 0.1125
+      },
+      {
+        "heading": "[10] C. Y. Xie, J. Loux, and N. Y. Maas, \"Integrating dacoustics network for single-microphone speaker separation\", in Acoustics, Speech and Signal Processing (ICASSP), 2017 IEEE International Conference on, pp. 240-245, 2017.",
+        "score": 0.1125
+      },
+      {
+        "heading": "[11] Y. Isik, J. R. Loux, Z. Sen, C. Watanabe, and J. R. Hershey, \"Single-channel multi-speaker separation using deep clustering\", arXiv preprint arXiv:1607.02373, 2016.",
+        "score": 0.0125
+      },
+      {
+        "heading": "12) Yang Z, Das L-R, Dai X, and Chi C, \"A denser mixture detection approach to unsupervised single-channel speech separation based on deep neural networks,\" IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 25, no. 7, pp. 1355-1369, 2017.",
+        "score": 0.0125
+      },
+      {
+        "heading": "13) Dy M, Koltrast M, Zen H, and Jensen J, \"Permutation invariant training, speech separation, for speaker-independent multi-talker speech separation,\" in Acoustics, Speech and Signal Processing (ICASSP), 2017 IEEE International Conference on, 2017, pp. 1311-1315.",
+        "score": 0.1125
+      },
+      {
+        "heading": "14) Dy U, Xu X, Chang Y, and Yun Q, \"Recognizing multi-talker speech with permutation invariant training,\" corr abs/1704.09835, 2017.",
+        "score": 0.0
+      },
+      {
+        "heading": "15) C P Oostveen, J D Voeldi, Y Letellier, and S J Young, \"Large vocabulary continuous speech recognition using LVs,\" in Acoustics, Speech and Signal Processing, 1992 IEEE International Conference on, vol. 2, 1992, pp. 1141-1145.",
+        "score": 0.0125
+      },
+      {
+        "heading": "16) Bengio Y, Lourdeaux R, Collobert J, and Weston J, \"Curriculum learning,\" in Proceedings of the 2009 IEEE International Conference on machine learning. ACM, 2009, pp. 41-48.",
+        "score": 0.0
+      },
+      {
+        "heading": "17) S J Pan and Y Gang, \"A survey on transfer learning,\" IEEE Transactions on knowledge and data engineering, vol. 22, no. 10, pp. 1345-1359, 2010.",
+        "score": 0.0
+      },
+      {
+        "heading": "18) M J Li, M Selzter, X Wang, R Zhao, and Y Gong, \"Large-scale domain adaptation for speech recognition,\" in INTERSPEECH 2017.",
+        "score": 0.1125
+      },
+      {
+        "heading": "19) S Watanabe, T Heri J, Le Roux J, and R Hershey, \"Sidetrack-based learning with enhanced features,\" in Acoustics, Speech and Signal Processing (ICASSP), 2017 IEEE International Conference on, 2017, pp. 5275-5279.",
+        "score": 0.0
+      },
+      {
+        "heading": "20) S Watanabe, Y Zhang, and A-V Mohamed, \"Hybrid speech recognition with deep bidirectional lstms,\" in Automatic Speech Recognition and Understanding (ASRU), 2013 IEEE Workshop on, 2013, pp. 2-7.",
+        "score": 0.0
+      },
+      {
+        "heading": "21) Dy U, Kao H, Su Y, and G Fei, \"A k-d tree based reorganization of deep neural networks for faster speech recognition,\" in Acoustics, Speech and Signal Processing (ICASSP), 2013 IEEE International Conference on, 2013, pp. 7893-7897.",
+        "score": 0.1125
+      },
+      {
+        "heading": "22) T Hitachi, S Watanabe, and Y Gong, \"An approach to multi-talker speech recognition under adverse acoustic environments,\" in INTERSPEECH 2000, pp. 809-812.",
+        "score": 0.0125
+      },
+      {
+        "heading": "23) S Watanabe, T Heri J, and R Hershey, \"Robust speech recognition using generalized distillation framework,\" in INTERSPEECH, 2016, pp. 2664-2668.",
+        "score": 0.0
+      },
+      {
+        "heading": "24) S Wang, K Li, Z Huang, S M Siminczuk, and C-L Hsu, \"Better speech recognition with deep neural networks: an investigation of model sizes with an application to speech enhancement,\" in Acoustics, Speech and Signal Processing (ICASSP), 2017 IEEE International Conference on, 2017, pp. 5280-5284.",
+        "score": 0.0125
+      },
+      {
+        "heading": "25) R Bednarek, P Sermanet, J Ben, A Erkan, M Soiffer, K Kavukcuoglu, U Muller, and Y LeCun, \"Learning long-range extensions for automotive off-road driving,\" Journal of Robotics, vol. 20, no. 2, pp. 120-144, 2009.",
+        "score": 0.1125
+      },
+      {
+        "heading": "26) J Ba and R Caruana, \"Do deep nets really need to be deep?\" in Advances in neural information processing systems, 2014, pp. 264-2662.",
+        "score": 0.0
+      },
+      {
+        "heading": "27) K Vesely, A Ghoshal, L Burget, and D Poyey, \"Sequence-discriminative training of deep neural networks,\" in Interspeech, 2013, pp. 2345-2349.",
+        "score": 0.0
+      },
+      {
+        "heading": "28) P Doyle, \"Discriminative training for large vocabulary speech recognition,\" Ph.D. dissertation, University of Cambridge, 2005.",
+        "score": 0.1125
+      },
+      {
+        "heading": "29) P Sen, C Bishering, K Lamy, D Burget, G Soon, H Soltau, and G Zweig, \"Advances in speech transcription at bing,\" in Data Mining and Knowledge Discovery, vol. 25, no. 5, pp. 1596-1608, 2008.",
+        "score": 0.0125
+      },
+      {
+        "heading": "30) R S a-Samaniego, I Gdaniel, P G-Samaniego, V Manohar, N Xu, Y Wang, and S Krishnan, \"Property-segue sequentially-trained neural networks for asr based on lattice-free beams,\" in INTERSPEECH, 2016, pp. 2751-2755.",
+        "score": 0.1125
+      },
+      {
+        "heading": "31) W Xiong, J Droppo, X Huang, F Steide, M Selzter, A Stolke, D Yu, and G Zweig, \"Achieving human parity in conversational speech recognition,\" preprint arXiv:1603.02566, 2016.",
+        "score": 0.1125
+      },
+      {
+        "heading": "32) P Doyle, N Danevsky, B Kingsbury, B Ramadhanam, G Soon, and K Visveshwara, \"Boosted mmi for seed and feature-space discriminative training,\" in Acoustics, Speech and Signal Processing, 2008. ICASSP 2008. IEEE International Conference on. IEEE, 2008, pp. 4057-4060.",
+        "score": 0.1125
+      },
+      {
+        "heading": "33) J J Godfrey, E C Holliman, and J McDaniel, \"Switchboard, Telephone speech corpus for research and development,\" in Acoustics, Speech and Signal Processing, 1992. ICASSP-92., 1992. IEEE International Conference on, vol. 1. IEEE, 1992, pp. 517-520.",
+        "score": 0.1375
+      },
+      {
+        "heading": "34) F Saide and A Agar, \"Critic: Microsoft's open-source deep learning toolkit,\" in Proceedings of the 2nd ACM SIGKDD International Conference on Data Mining and Knowledge Discovery. ACM, 2016, pp. 2135-2139.",
+        "score": 0.0
+      },
+      {
+        "heading": "35) Y Qun, X Chang, and D Yu, \"Single-channel multi-talker speech recognition using permutation invariant training,\" arXiv preprint arXiv:1707.05271, 2017.",
+        "score": 0.0125
+      },
+      {
+        "heading": "36) T Hahn, L Burget, J SPune, P N Gunner, F Geste, E Al Hammani, M & Others, \"The use of Lirsou-based-V model for speech recognition with the ammi studia Transitions,\" in Acoustics on Audio, Speech, and Language Processing, vol. 20, no. 2, pp. 486-498, 2012.",
+        "score": 0.1125
+      },
+      {
+        "heading": "37) G Zweig, S Watanabe, Y Zhang, A-V Mohamed, and G Zweig, \"Deep convolutional neural networks with layer-wise connection and attention,\" in INTERSPEECH, 2016, pp. 22-27.",
+        "score": 0.0
+      },
+      {
+        "heading": "38) A-V Mohamed, S Watanabe, G Gong, H Shimada, X Yao, and L Kong, \"Permutation long-term recognition using wide tidally-net,\" Transactions on acoustics and speech, vol. 37, no. 3, pp. 201-212, 2013.",
+        "score": 0.0
+      },
+      {
+        "heading": "39) T N Sainath, O Vinyula, A Semyan, and S Han, \"Convolutional, long short-term memory and deep neural networks,\" in Acoustics and Speech and Signal Processing (ICASSP), 2015 IEEE International Conference on, 2015, pp. 4850-4854.",
+        "score": 0.0
+      },
+      {
+        "heading": "40) J  Hsu,  Y  Gong,  Y  Zhang,  and  Y  Gong, \"Learning small-size dns with output-distribution-based criteria,\" in Fifteenth Annual Conference of the International Speech Communication Association, 2014.",
+        "score": 0.0
+      },
+      {
+        "heading": "41) J  Hsu,  Y  Gong,  and  Y  Zhang, \"Deep convolutional deep neural networks for speech recognition,\" IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 25, no. 7, pp. 1502-1511, 2017.",
+        "score": 0.1125
+      },
+      {
+        "heading": "42) Y  Zhang,  Y  Gong,  and  Y  Zhang, \"Deep neural networks based on deep neural networks: Root-mean-square error,\" in INTERSPEECH 2017, pp. 2018-2022, 2017.",
+        "score": 0.0125
+      },
+      {
+        "heading": "43) M L Selzter, D Yu, and Y Wang, \"An investigation of deep neural networks for large vocabulary speech recognition,\" in Acoustics, Speech and Signal Processing (ICASSP), 2013 IEEE International Conference on, 2013, pp. 5342-5346.",
+        "score": 0.1125
+      },
+      {
+        "heading": "44) L Drude and R H Hab-Uneb, \"Tight integration of spatial and spectral features for bas la deep clustering,\" in Proc. Interspeech 2014, pp. 2448-2452, 2014.",
+        "score": 0.1125
+      },
+      {
+        "heading": "45) A Graves, S Fernandez, F Gomez, and J Schmidhuber, \"Connectionist temporal classification: learning alignment and segmentation unsupervisedly,\" in Proceedings of the 2006 International Conference on Machine Learning. ACM, 2006, pp. 369-376.",
+        "score": 0.0125
+      },
+      {
+        "heading": "46) T Hori, S Watanabe, Y Zhang, and W Chan, \"Advances in joint ctx-attention end-to-end speech recognition with a deep CNN encoder and RNN-LSTM,\" arXiv preprint arXiv:1706.02757, 2017.",
+        "score": 0.0
+      },
+      {
+        "heading": "Zhehua Chen received his B.S. degree in the Department of Education and Informatics Engineering from Huazhong University of Science and Technology, China, in 2012. He is currently a Ph.D. candidate at Tsinghua University. His research interests are focusing on speech recognition. His current research interests include speech recognition, speech synthesis and speech layering.",
+        "score": 0.1125
+      },
+      {
+        "heading": "14",
+        "score": 0.0
+      },
+      {
+        "heading": "Jacka Doppo (M'03-SM'07) received the B.S. degree in electrical engineering (with honors) from Gonzaga University, Spokane, WA, in 1994, and the M.S. and Ph.D. degrees in electrical engineering from the University of Washington, Seattle, in 1996 and 2000, respectively. At the University of Washington, he helped to develop and promote a discrete theory for time-frequency representations of audio signals, with a focus on speech recognition. He is best known for his research in robust speech recognition, including algorithms for speech enhancement, model-based speech feature enhancement, robust speech features, model-based adaptation, and noise tracking. His current interests include the use of neural networks in acoustic modeling and the application of large data and general machine learning algorithms to previously hand-authored speech recognition components.",
+        "score": 0.1125
+      },
+      {
+        "heading": "Portrait photograph of Jacka Doppo",
+        "score": 0.0
+      },
+      {
+        "heading": "Jinyu Li (M'08) received the bachelor and master degree of China, in 1997 and 2000, with the highest honor, and the Ph.D. degree from Georgia Institute of Technology, Atlanta, in 2008. From 2000 to 2003, he was a researcher in the Intel China Research Center and Research Manager in iFlytek Speech, China. Currently, he is a principal applied scientist and technical lead in Microsoft Corporation, Redmond, WA. He leads a team to design and improve speech modeling algorithms and technologies that ensure speech recognition accuracy for Microsoft products such as Cortana and eBook Kinect. His major research interests cover several topics in speech recognition, including deep learning, noise robustness, discriminative training, feature extraction, and machine learning methods. He authored more than 70 refereed publications and around 20 patents. He is the leading author of the Robust Automatic Speech Recognition A Bridge to Practical Applications-Academic Press, Oct, 2015. Currently, he serves as the associate editor of IEEE/ACM Transactions on Audio, Speech and Language Processing.",
+        "score": 0.1125
+      },
+      {
+        "heading": "Portrait photograph of Jinyu Li",
+        "score": 0.0
+      },
+      {
+        "heading": "Wayne Xiong (M'07) received the Bachelor degree in electrical engineering from Tsinghua University, Beijing, P. R. China, in 2005, and the Master degree in a computer science and engineering from the Chinese University of Hong Kong, Hong Kong, in 2007. He joined Microsoft Corporation in 2007. He is currently working as a Senior Researcher in the Speech and Dialog Research Group. His research interests include speech recognition and next generation of dialog systems.",
+        "score": 0.0
+      },
+      {
+        "heading": "Portrait photograph of Wayne Xiong",
+        "score": 0.0
+      }
+    ],
+    "selected": "33) J J Godfrey, E C Holliman, and J McDaniel, \"Switchboard, Telephone speech corpus for research and development,\" in Acoustics, Speech and Signal Processing, 1992. ICASSP-92., 1992. IEEE International Conference on, vol. 1. IEEE, 1992, pp. 517-520.",
+    "timestamp": "2026-04-25T18:01:19.097217"
+  },
+  {
+    "step": 8,
+    "current_node": "A. Experimental Setup",
+    "candidates": [
+      {
+        "heading": "For training, the Switchboard corpus [33] is used, which contains about 300 hours of speech. Evaluation is carried out on the Switchboard (SWB) subset of the NIST 2000 CTS (hub5e-swb) test set. We waveforms alignment (EM) phase. Following the NIST standardization pipeline evaluated, we generate two-talker overlapped speech, is artificially generated by mixing two-talker overlapped speech. To summarize the speech overlap, we developed a procedure to maximize the overlapped segments at around 0dB. First, we sort the speech segments by length. Then, we take segments in pairs, zero-padding the shorter segment so both have the same length. These pairs are then mixed together to create the overlapped speech data. The overlapping procedure is similar to [14] except that we maximize the overlapped part of the signal to simulate real-world. After overlapping, there's 150 hours data in the training, called 150 hours dataset, and 915 utterances in the test set. After decoding, there are 1830 utterances for evaluation, and, the shortest utterance in the hub5e-swb dataset is discarded. Additionally, we define a small training set, the 50 hours dataset, as a random 500 hour of the 150 hours dataset. Results of the proposed method on both datasets are reported. In the training stage, 80-dimension log-filterbank features were extracted to 10y milliseconds, using a 25-ms windowed analysis window. The convolutional neural network (CNN) models use 41 context frames (20 in both left and right) and the long short term memory networks (LSTM) processed one frame of input at a time. All neural networks were trained with the Microsoft Cognitive Toolkit (CNTK). The acoustic model setup of CNN is listed in Section IV-B. The acoustic model is based on three state left-to-right transition phone models with 9000 tid states (senones). The individual senone alignments for the two-talkers in each mixed speech utterance are from the single-speaker ASR alignment [31]. For compatibility, the alignment of the shorter utterance within the mixed speech is padded",
+        "score": 0.175
+      },
+      {
+        "heading": "*We try to realize this process that the training data in the future.",
+        "score": 0.0
+      },
+      {
+        "heading": "with the silence state at the front and the end. The clean speech recognition performance in the corpus can be referred to [31], [30]. Using clean speech model to decoding in the overlapped speech isn't as it be as as in that [14]. The baseline model of joint training is a PIT-ASR model with a setup similar to [14]. The PIT-ASR model is composed of 10 bidirectional LSTM layers with 768 memory cells in each layer 3, and 80-dimensional feature baseline. The baseline model of separately optimized system is a PIT system for speech separation (PIT-SS) model combined with a clean speech ASR model. As PIT-SS model has shown competitive performance compared with joint training model, we use the PIT-SS model as the system that is taken as the baseline. The PIT-SS model has a setup similar to [13] but with 6 bidirectional LSTM layers with 768 memory cells in each layer, it directly outputs multiple channels of the 80 dimensional log-fbank features the speech recognition model outputs the speech recognition module. The speech recognition model, presented as a clean speech model, is composed of 4 bidirectional LSTM layers with 768 memory cells in each layer. It is trained from the corpus of source speech separated by the PIT-SS model the overlapped corpus. After initialization, the WER performance of the ASR model in the clean speech test set is 17.0%. Although it would be reasonable to incorporate a stronger acoustic model [31] in the conjunction proposed with the method, we chose a structure that allows for a fair comparison, in terms of the number of model parameters, among the baseline and the proposed models. However, as discussed in Section III-A, the modular system needs fewer parameters and training iterations to achieve good performance. Notably, the use of enhanced signals after speech separation as training data of the speech recognition module tends to degrade the ASR performance and isn't included. The reason can be explained from the sporadic distortions that signal processing inevitably adds, similar to what has been observed in [19].",
+        "score": 0.125
+      },
+      {
+        "heading": "In the evaluation stage, a 30k-vocabulary language model derived from the most common words in the Switchboard and Fisher corpus is used. The decoder uses a computationally simple unidirectional graph, and dynamically applies the language model score. The unison graph approximates about 300k states and 500k arcs [21]. Two outputs of the PIT-ASR model are both used in decoding by taking the hypothesis with the lowest score. For scoring, we evaluated the hypotheses on the pairwise score model against the two references, and used the assignment with better word error rate (WER) for each utterance [14]. Only the average WER of two output streams is reported, as the task is to correctly recognize all words from both speakers.",
+        "score": 0.79
+      }
+    ],
+    "selected": "In the evaluation stage, a 30k-vocabulary language model derived from the most common words in the Switchboard and Fisher corpus is used. The decoder uses a computationally simple unidirectional graph, and dynamically applies the language model score. The unison graph approximates about 300k states and 500k arcs [21]. Two outputs of the PIT-ASR model are both used in decoding by taking the hypothesis with the lowest score. For scoring, we evaluated the hypotheses on the pairwise score model against the two references, and used the assignment with better word error rate (WER) for each utterance [14]. Only the average WER of two output streams is reported, as the task is to correctly recognize all words from both speakers.",
+    "timestamp": "2026-04-25T18:01:29.407379"
+  }
+]

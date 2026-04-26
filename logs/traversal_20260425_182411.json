@@ -1,0 +1,274 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0381
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0238
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0238
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0095
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0238
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0238
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.019
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6686
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0238
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0238
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.019
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:23:42.686294"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "How Language-Neutral is Multilingual BERT?",
+        "score": 0.1333
+      }
+    ],
+    "selected": "How Language-Neutral is Multilingual BERT?",
+    "timestamp": "2026-04-25T18:23:47.567254"
+  },
+  {
+    "step": 3,
+    "current_node": "How Language-Neutral is Multilingual BERT?",
+    "candidates": [
+      {
+        "heading": "Jind\u0159ich Libovick\u00fd 1 and Rudolf Rosa 2 and Alexander Fraser 1\n\n1 Center for Information and Language Processing, LMU Munich, Germany\n2 Faculty of Mathematics and Physics, Charles University, Prague, Czech Republic\n{libovicky, fraser}@cis.lmu.de Rosa_ufal.mff.cuni.cz",
+        "score": 0.1895
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.6829
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.259
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.3438
+      },
+      {
+        "heading": "3 Centering mBERT Representations",
+        "score": 0.499
+      },
+      {
+        "heading": "4 Probing Tasks",
+        "score": 0.7486
+      },
+      {
+        "heading": "5 Experimental Setup",
+        "score": 0.5838
+      },
+      {
+        "heading": "6 Results",
+        "score": 0.7581
+      },
+      {
+        "heading": "7 Fine-tuning mBERT",
+        "score": 0.179
+      },
+      {
+        "heading": "8 Conclusions",
+        "score": 0.419
+      },
+      {
+        "heading": "References",
+        "score": 0.0238
+      }
+    ],
+    "selected": "6 Results",
+    "timestamp": "2026-04-25T18:23:50.933902"
+  },
+  {
+    "step": 4,
+    "current_node": "6 Results",
+    "candidates": [
+      {
+        "heading": "Language Identification.",
+        "score": 0.119
+      },
+      {
+        "heading": "Language Similarity.",
+        "score": 0.1286
+      },
+      {
+        "heading": "Parallel Sentence Retrieval.",
+        "score": 0.419
+      },
+      {
+        "heading": "Word Alignment.",
+        "score": 0.7686
+      }
+    ],
+    "selected": "Word Alignment.",
+    "timestamp": "2026-04-25T18:23:53.767686"
+  },
+  {
+    "step": 5,
+    "current_node": "4 Probing Tasks",
+    "candidates": [
+      {
+        "heading": "We employ five probing tasks to evaluate the language neutrality of the representations.",
+        "score": 0.119
+      },
+      {
+        "heading": "Language Identification.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Language Similarity.",
+        "score": 0.1143
+      },
+      {
+        "heading": "Parallel Sentence Retrieval.",
+        "score": 0.0095
+      },
+      {
+        "heading": "Word Alignment.",
+        "score": 0.8486
+      },
+      {
+        "heading": "MT Quality Estimation.",
+        "score": 0.0143
+      }
+    ],
+    "selected": "Word Alignment.",
+    "timestamp": "2026-04-25T18:23:57.650388"
+  },
+  {
+    "step": 6,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "Multilingual BERT (mBERT) provides sentence representations for 104 languages, which are useful for many multi-lingual tasks. Previous work probed the cross-linguality of mBERT using zero-shot transfer learning in stead of morphological and syntactic tasks. We instead focus on the semantic properties of mBERT. We show that mBERT representations are split between a language-specific component and a language-neutral component, and that the language-neutral component is sufficiently general in terms of modeling semantic similarities to allow high-accuracy zero-shot transfer. However, the experience retribution but is not yet good enough for the more difficult task of MT quality estimation. Our work presents interesting challenges which must be solved to build better language-neutral representations, particularly for tasks requiring linguistic transfer of semantics.",
+        "score": 0.8162
+      },
+      {
+        "heading": "methodological issues with zero-shot transfer (possible language overfitting, hyper-parameter tuning), we selected tasks that only involve a direct comparison of the representations: cross-lingual sentence retrieval, word alignment, and machine translation quality estimation (MT QE). Additionally, we explore how the language is represented in the embeddings by training language identification classifiers and assessing how the representation similarity corresponds to phylogenetic language distance.",
+        "score": 0.3029
+      },
+      {
+        "heading": "Our results show that the mBERT representations, even after language-agnostic fine-tuning, are not very language-neutral. However, the identity of the language can be approximated as a constant shift in the representation space. An even higher language-neutrality can still be achieved by a linear projection filtered on a small amount of parallel data.",
+        "score": 0.1286
+      },
+      {
+        "heading": "Finally, we present attempts to strengthen the language-neutral component via non-tuning: first, for multi-lingual syntactic and morphological analysis; second, towards language identity removal via a adversarial classifier.",
+        "score": 0.1238
+      }
+    ],
+    "selected": "Multilingual BERT (mBERT) provides sentence representations for 104 languages, which are useful for many multi-lingual tasks. Previous work probed the cross-linguality of mBERT using zero-shot transfer learning in stead of morphological and syntactic tasks. We instead focus on the semantic properties of mBERT. We show that mBERT representations are split between a language-specific component and a language-neutral component, and that the language-neutral component is sufficiently general in terms of modeling semantic similarities to allow high-accuracy zero-shot transfer. However, the experience retribution but is not yet good enough for the more difficult task of MT quality estimation. Our work presents interesting challenges which must be solved to build better language-neutral representations, particularly for tasks requiring linguistic transfer of semantics.",
+    "timestamp": "2026-04-25T18:24:00.633678"
+  },
+  {
+    "step": 7,
+    "current_node": "Word Alignment.",
+    "candidates": [
+      {
+        "heading": "While sentence retrieval could be done with keyword spotting, computing bilingual alignment requires resolving detailed correspondence on the word level.",
+        "score": 0.119
+      },
+      {
+        "heading": "We find the word alignment as a minimum weighted edge over a bipartite graph. The graph connects the tokens of the sentences in the two languages and edges between them are weighted with the cosine distance of the token representation. Tokens that get split into multiple subwords are represented using the average of the embeddings of the subwords. Note that this algorithm is invariant to representation centering which would only change the edge weights by a constant offset.",
+        "score": 0.1333
+      },
+      {
+        "heading": "We evaluate the alignment using the F1 score over both sure and possible alignment links in a manually aligned gold standard.",
+        "score": 0.119
+      }
+    ],
+    "selected": "We find the word alignment as a minimum weighted edge over a bipartite graph. The graph connects the tokens of the sentences in the two languages and edges between them are weighted with the cosine distance of the token representation. Tokens that get split into multiple subwords are represented using the average of the embeddings of the subwords. Note that this algorithm is invariant to representation centering which would only change the edge weights by a constant offset.",
+    "timestamp": "2026-04-25T18:24:09.069360"
+  },
+  {
+    "step": 8,
+    "current_node": "Word Alignment.",
+    "candidates": [
+      {
+        "heading": "Table 4 shows that word- alignment alignment based on mBERT representations sur- passes the outputs of the standard FastAlign tool even if it was trained on a large parallel corpus. This suggests that word-level semantics are well cap- tured by mBERT contextual embeddings. For this task, learning an explicit projection had a negligible effect on the performance.",
+        "score": 0.7686
+      },
+      {
+        "heading": "Table 4: Maximum F1 score for word alignment across layers compared with FastAlign baseline.",
+        "score": 0.4486
+      },
+      {
+        "heading": "between sentences. Measuring the distance of the non-centered sentence vectors does not correlate with translation quality at all. Centering or explicit projection only leads to a mild correlation, much lower than a supervisely trained regression,3 and even better performance is possible (Fonseca et al., 2019). The results show that the linear projection between the representations only captures a low square semantic correspondence, which does not seem to be sufficient for QE, where the most indicative fea- ture appears to be sentence complexity.",
+        "score": 0.279
+      }
+    ],
+    "selected": "Table 4 shows that word- alignment alignment based on mBERT representations sur- passes the outputs of the standard FastAlign tool even if it was trained on a large parallel corpus. This suggests that word-level semantics are well cap- tured by mBERT contextual embeddings. For this task, learning an explicit projection had a negligible effect on the performance.",
+    "timestamp": "2026-04-25T18:24:11.883540"
+  }
+]

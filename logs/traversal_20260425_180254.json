@@ -1,0 +1,490 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0278
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0278
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0278
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0278
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0278
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:01:44.050551"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.1278
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.0222
+      },
+      {
+        "heading": "References",
+        "score": 0.0167
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T18:01:46.905116"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "A Byte-sized Approach to Name Entity Recognition",
+        "score": 0.0278
+      }
+    ],
+    "selected": "A Byte-sized Approach to Name Entity Recognition",
+    "timestamp": "2026-04-25T18:01:49.423214"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Topic Spotting using Hierarchical Networks with Self Attention",
+        "score": 0.1333
+      }
+    ],
+    "selected": "Topic Spotting using Hierarchical Networks with Self Attention",
+    "timestamp": "2026-04-25T18:01:52.856443"
+  },
+  {
+    "step": 5,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0222
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0222
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.0167
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.0222
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.0222
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T18:01:55.539737"
+  },
+  {
+    "step": 6,
+    "current_node": "Topic Spotting using Hierarchical Networks with Self Attention",
+    "candidates": [
+      {
+        "heading": "Pooja Chitkara1, Ashutosh Modi1, Pravalika Avvaru1, Sepehr Janghorbani1,2, Mubbasir Kapadia1,2\n1Disney Research, 2Rutgers University\npchitkar@andrew.cmu.edu\nashutosh.modi@disneyresearch.com\npavvaru@andrew.cmu.edu\nsepehr.janghorbani@rutgers.edu\nmubbasir.kapadia@rutgers.edu",
+        "score": 0.0056
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0333
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0056
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0333
+      },
+      {
+        "heading": "3 Hierarchical Model with Self Attention",
+        "score": 0.1167
+      },
+      {
+        "heading": "4 Experimental Setup",
+        "score": 0.0111
+      },
+      {
+        "heading": "5 Experiments and Results",
+        "score": 0.0167
+      },
+      {
+        "heading": "6 Conclusion and Future Work",
+        "score": 0.0278
+      },
+      {
+        "heading": "Acknowledgments",
+        "score": 0.0
+      },
+      {
+        "heading": "References",
+        "score": 0.0167
+      }
+    ],
+    "selected": "3 Hierarchical Model with Self Attention",
+    "timestamp": "2026-04-25T18:01:58.806448"
+  },
+  {
+    "step": 7,
+    "current_node": "A Byte-sized Approach to Name Entity Recognition",
+    "candidates": [
+      {
+        "heading": "Emily Sheng\nUSC Information Sciences Institute\nMarina del Rey, CA\newsheng@isi.edu",
+        "score": 0.0056
+      },
+      {
+        "heading": "Prem Natarajan\nUSC Information Sciences Institute\nMarina del Rey, CA\npnataraj@isi.edu",
+        "score": 0.0167
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0333
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0222
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0167
+      },
+      {
+        "heading": "3 Datasets",
+        "score": 0.0111
+      },
+      {
+        "heading": "4 Methods",
+        "score": 0.0167
+      },
+      {
+        "heading": "5 Results",
+        "score": 0.6622
+      },
+      {
+        "heading": "6 Conclusion",
+        "score": 0.0222
+      }
+    ],
+    "selected": "5 Results",
+    "timestamp": "2026-04-25T18:02:03.373587"
+  },
+  {
+    "step": 8,
+    "current_node": "4 Discussion and conclusion",
+    "candidates": [
+      {
+        "heading": "In this work, we propose a simple baseline method for text classification. Unlike unsupervisedly trained word vectors from word2vec, our word features can",
+        "score": 0.1167
+      },
+      {
+        "heading": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+        "score": 0.1222
+      },
+      {
+        "heading": "Acknowledgement.",
+        "score": 0.0056
+      }
+    ],
+    "selected": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+    "timestamp": "2026-04-25T18:02:06.689711"
+  },
+  {
+    "step": 9,
+    "current_node": "References",
+    "candidates": [
+      {
+        "heading": "[Agarwal et al.2014] Alekh Agarwal, Olivier Chapelle, Miroslav Dudik, and John Langford. 2014. A reliable effective terascale linear ranking system. JMLR.",
+        "score": 0.0056
+      },
+      {
+        "heading": "[Collobortt and Weston2008] Ronan Collobort and Jason Weston. 2008. A unified architecture for natural language processing: Deep neural networks with multi-task learning. In ICML.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Conneau et al.2016] Alexis Conneau, Holger Schwenk, Loic Barrault, and Xuan LeCan. 2016. Very deep convolutional networks for language representation. arXiv preprint arXiv:1606.01781.",
+        "score": 0.0111
+      },
+      {
+        "heading": "[DeWerter et al.1990] Scott DeWerter, Susanan T Dy, Ma-gia, Moore W Furns, Thomas K Lounder, and Richard Harmanse. 1990. Indexing by latent semantic analysis. Journal of the american society for information science.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[Fan et al.2008] Rong-En Fan, Kai-Wei Chang, Cho-Ji Hsieh, Xiang-Rui Wang, and Chin-Jen Lin. 2008. Libraryfm: A library for large linear classification. JMLR.",
+        "score": 0.0111
+      },
+      {
+        "heading": "[Goodman2001] Joshua Goodman. 2001. Classes for fast maximum entropy training. In ICASSP.",
+        "score": 0.1111
+      },
+      {
+        "heading": "[Joachims1998] Thorsten Joachims. 1998. Text categorization with support vector machines: Learning with many relevant features. Springer.",
+        "score": 0.0167
+      },
+      {
+        "heading": "[Kim2014] Yoon Kim. 2014. Convolutional neural networks for sentence classification. In EMNLP.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[Levy et al.2015] Omer Levy, Yoav Goldberg, and Ido Dagan. 2015. Improving distributional similarity with lessons learned from word embeddings. TACL.",
+        "score": 0.0222
+      },
+      {
+        "heading": "[McCallum and Nigam1998] Andrew McCallum and Kamal Nigam. 1998. A comparison of the conventional models for naive bayes text classification. In AAAI workshop on learning for text categorization.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[Mikolov et al.2011] Tom\u00e1\u0161 Mikolov, Anoop Deras, Daniel Povey, Lukas Burget, and Jan Cernocky. 2011. Strategies for training large scale neural network language models. In Workshop on Automatic Speech Recognition and Understanding, IEEE.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Mikolov et al.2013] Tomas Mikolov, Kai Chen, Greg Corradine, and Jeffrey Dean. 2013. Efficient estimation of word representations in vector space. arXiv preprint arXiv:1301.3781.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Pan and Lee2008] Bo Pang and Lillian Lee. 2008. Opinion mining and sentiment analysis. Foundations and trends in information retrieval.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[Schutze1992] Hinrich Schutze. 1992. Dimensions of meaning: Word aware-corporating.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[Tang et al.2015] Duyu Tang, Bing Jin, and Ting Liu. 2015. Document modeling with gated lconcurrence neural network for sentiment classification. In EMNLP.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[Thome et al.2016] Bart Thome, David A Shamma, Gerald Friedland, Benjamin Elizalde, Karl Ni, Douglas Plan, Domain Birth, and Li-Jia Li. 2016. Ycic100n: The new name in multimedia discovery. volume one: pages 59 72. ACM.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Wang and Manning2012] Sida Wang and Christopher D Manning. 2012. Baselines and bigrams: Simple, good sentiment and topic classification. In ACL.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Weinberger et al.2009] Kilian Weinberger, Anirban Dasgupta, John Langford, Alex Smola, and Josh Attenberg. 2009. Feature hashing for large scale multitask learning. In CCMC.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Weston et al.2011] Jason Weston, Samy Bengio, and Nicholas Julianne. 2011. Wsabie: Scaling up to large vocabulary image annotation. In IJCAI.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Weston et al.2014] Jason Weston, Sumit Chopra, and Keith Adams. 2014. #tagspace: Semantic embedding dashes from hashtags. In EMNLP.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[Xiao and Coope2016] Ziyuan Xu and Kyunghyun Cho. 2016. Efficient character-level document classification by combining convolution and recurrent layers. arXiv preprint arXiv:1603.00392.",
+        "score": 0.0111
+      },
+      {
+        "heading": "[Zhang and LeCun2015] Xiang Zhang and Yann LeCun. 2015. Text understanding from scratch. arXiv preprint arXiv:1502.01710.",
+        "score": 0.0111
+      },
+      {
+        "heading": "[Zhang et al.2015] Xiang Zhang, Junbo Zhao, and Yann LeCun. 2015. Character-level convolutional networks for text classification. In NIPS.",
+        "score": 0.1222
+      }
+    ],
+    "selected": "[DeWerter et al.1990] Scott DeWerter, Susanan T Dy, Ma-gia, Moore W Furns, Thomas K Lounder, and Richard Harmanse. 1990. Indexing by latent semantic analysis. Journal of the american society for information science.",
+    "timestamp": "2026-04-25T18:02:40.305842"
+  },
+  {
+    "step": 10,
+    "current_node": "5 Results",
+    "candidates": [
+      {
+        "heading": "Table 2 compares the F1 scores of entities in the Bio-ID dataset tagged by our models. The byte NN model is better at finding cell type or lines, organisms or species, or protein or genes than",
+        "score": 0.1167
+      },
+      {
+        "heading": "Table 2: F1 scores across Bio-ID categories. It compares Entity type (cell type or line, cellular component, organisms or species, protein or gene, small molecules or tissues, and Total) across Word CRF, Word NN, Byte CRF, and Best @ BioCreative VI.",
+        "score": 0.0167
+      },
+      {
+        "heading": "Table 3: F1 scores across JNLPBA categories. It compares Entity type (cell line, dna, protein, rusa, and Total) across Word CRF, Word NN, Byte CRF, and (Gridach, 2017).",
+        "score": 0.0111
+      },
+      {
+        "heading": "Table 4: F1 scores across GENETAT proteins/genes. It compares protein/gene across Word CRF, Word NN, Byte CRF, and (Gridach, 2017).",
+        "score": 0.0111
+      },
+      {
+        "heading": "the word NN model. We examine the fact that the word NN model has an F1 score 10% higher than that of other models for small molecules. Although a large number (55%) of the entities in the Bio-ID dataset are protein and genes, we find that the proportion of small molecules mistaken for protein or genes is higher than that of other entities mistaken for protein or genes. Looking at overall sequences of words may be necessary for more accurate identification of small molecules.",
+        "score": 0.1278
+      },
+      {
+        "heading": "The best model submitted to BioCreative VI Tracks 1 used a word-level CRF-based approach, along with preprocessing and heuristics (Kaw-phan et al., 2017). The byte NN model outperforms the previous works for protein or genes categories; importantly, the byte NN model is the only fully learned model that does not rely on heuristics for tokenization and other preprocessing.",
+        "score": 0.1167
+      },
+      {
+        "heading": "Tables 3 and 4 show that the byte-level model does not beat the word-level model on the JNLPBA and GENETAT datasets. Because the annotation of JNLPBA and GENETAT were ex-",
+        "score": 0.1278
+      },
+      {
+        "heading": "plictly constrain s, codewords, to believe they do not serve as useful bases for our exploration of byte-level models. Our initial results on these datasets indicate that they could fully end-to-end byte-level models may be more suitable for entities whose spans do not align with a word spans.",
+        "score": 0.1222
+      },
+      {
+        "heading": "Table 5: F1 scores across Bio-ID categories for byte NN model. Columns are features's used. Best entity results are bolded. The table contains F1 scores for various categories (cell type or line, cellular component, organisms or species, protein or gene, small molecule, tissues or organs) and a total score, comparing Bypes, BPE, Pre-trained BPE, and Bytes + Pre-trained BPE.",
+        "score": 0.1222
+      },
+      {
+        "heading": "We also look at the effect of bytes, BPE, and word features in Table 5. Previous works have shown that pre-trained word embeddings are important for features word-level NER models; we find that they are less useful for byte-level models. Els. for a consistent feature set across byte lines, contiguous bytes belonging to the same word have the same word feature. This repetition of information may diminish the effectiveness of word embeddings in the byte-level NER models. However, even though we repeat BPE features in the same way, table 5 shows that BPE features are beneficial. Because the Bio-ID dataset is dominated by protein or gene, the byte NN model trained on bytes and pre-trained BPE NN models both obtain a high overall micro-F1 score that the byte NN model that only uses pre-trained BPE embeddings. With these results, we emphasize that BPE features are useful subword information for NER at the byte-level.",
+        "score": 0.1333
+      }
+    ],
+    "selected": "We also look at the effect of bytes, BPE, and word features in Table 5. Previous works have shown that pre-trained word embeddings are important for features word-level NER models; we find that they are less useful for byte-level models. Els. for a consistent feature set across byte lines, contiguous bytes belonging to the same word have the same word feature. This repetition of information may diminish the effectiveness of word embeddings in the byte-level NER models. However, even though we repeat BPE features in the same way, table 5 shows that BPE features are beneficial. Because the Bio-ID dataset is dominated by protein or gene, the byte NN model trained on bytes and pre-trained BPE NN models both obtain a high overall micro-F1 score that the byte NN model that only uses pre-trained BPE embeddings. With these results, we emphasize that BPE features are useful subword information for NER at the byte-level.",
+    "timestamp": "2026-04-25T18:02:44.591168"
+  },
+  {
+    "step": 11,
+    "current_node": "3 Hierarchical Model with Self Attention",
+    "candidates": [
+      {
+        "heading": "We propose a hierarchical model with self attention (HN-SA) for topic spotting. We given a topic label for each dialog and we want to learn a model mapping from space of dialogues to the space of topic labels. We learn a prediction model by minimizing Negative Log Likelihood (NLL) of the data.",
+        "score": 0.1222
+      },
+      {
+        "heading": "3.1 Model Architecture",
+        "score": 0.0222
+      }
+    ],
+    "selected": "We propose a hierarchical model with self attention (HN-SA) for topic spotting. We given a topic label for each dialog and we want to learn a model mapping from space of dialogues to the space of topic labels. We learn a prediction model by minimizing Negative Log Likelihood (NLL) of the data.",
+    "timestamp": "2026-04-25T18:02:47.288589"
+  },
+  {
+    "step": 12,
+    "current_node": "2 Related Work",
+    "candidates": [
+      {
+        "heading": "Topic spotting is the task of detecting the topic of a dialog (Hazen et al., 2007). Topic spotting has been an active area of research over the past few decades both in the NLP community as well as in the speech community. In this section we briefly outline some of the main works in this area. For a detailed survey of prior research in this area, the reader is referred to Hazen (2011).\nMost of the methods proposed for topic spotting use features extracted from transcribed text as in-",
+        "score": 0.1278
+      },
+      {
+        "heading": "Figure 1. Model Architecture. A diagram showing the architecture of a Hierarchical Network with Self-Attention, featuring components like BLSTM layers, Embedding layers, attention weights, and softmax functions, organized by Dialog Encoder and Utterance Encoder.",
+        "score": 0.1167
+      },
+      {
+        "heading": "put to a classifier (typically Naive Bayes or SVM). Extracted features include: Bag of Words (BoW), TF-IDF (Spark Jones, 1972; Sch\u00fctze et al., 2008), n-grams, and word co-occurrences (Hanson, 2011; Myers et al., 2000). Some approaches (in addition to word co-occurrences features) incorporate background world knowledge using Wikipedia (Gupa and Ratinon, 2007). In our work, we do not explicitly extract the features but learn them during training. Moreover, unlike previous approaches, we explicitly model the dependencies between utterances via self attention mechanism and hierarchical structure.",
+        "score": 0.1222
+      },
+      {
+        "heading": "Topic spotting has been explored in depth in the speech processing community (see for example, Wright et al. (1996); Kuhn et al. (1997); North et al. (1997); Theuneissen (2002)). Researchers in this community have attempted to predict the topic directly from the audio signals using phone based baselines. However, the performance of word based model surpasses those of audio models (Hazen et al., 2007).",
+        "score": 0.1222
+      },
+      {
+        "heading": "Recently, there has been lot of work in deep learning community for text classification (Kalchbrenner et al., 2014; Zhang et al., 2015; Lai et al., 2015; Lin et al., 2015; Tang et al., 2015). These deep learning models use either RNN-LSTM based neural networks (Hochreiter and Schmidhuber, 1997) or CNN based neural networks (Kim, 2014) for learning representation of words/sentences. We follow similar approach for topic spotting. Our model is related to the Hierarchical Attention Network (HN-ATT) model proposed by Yang et al. (2016) for document classification. HN-ATT models the document hierarchically by composing words (with weights determined by first level of attention mechanism) to sentence representations and then combines the sentence representations with help of second level attention to get document representation which is then used for classification.",
+        "score": 0.1222
+      },
+      {
+        "heading": "The aim of this paper is not to improve text classification but to improve topic spotting. Topic spotting and text classification differ in various aspects. We are among the first to show the use of hierarchical self attention (HN-SA) model for topic spotting. It is natural to consider applying text classification techniques for topic spotting. However, as we empirically show in this paper, text classification techniques do not perform well in this setting. Moreover, for the dialog corpus studied, BoW approaches perform better than most recently proposed HN-ATT model (Yang et al., 2016).",
+        "score": 0.7733
+      }
+    ],
+    "selected": "The aim of this paper is not to improve text classification but to improve topic spotting. Topic spotting and text classification differ in various aspects. We are among the first to show the use of hierarchical self attention (HN-SA) model for topic spotting. It is natural to consider applying text classification techniques for topic spotting. However, as we empirically show in this paper, text classification techniques do not perform well in this setting. Moreover, for the dialog corpus studied, BoW approaches perform better than most recently proposed HN-ATT model (Yang et al., 2016).",
+    "timestamp": "2026-04-25T18:02:50.822310"
+  },
+  {
+    "step": 13,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "Success of deep learning techniques have renewed the interest in the development of dialogue systems. However, current systems struggle to have consistent long term conversations with the users and the fail to build rapport. Topic spotting, the task of automatically inferring the topic of a conversation, has been shown to be helpful in making a dialogue system more engaging and efficient. We propose a hierarchical model with self attention for topic spotting. Experiments on the Switchboard corpus show the superior performance of our model over previously proposed techniques for topic spotting and deep models for text classification. Additionally, in contrast to offline processing of dialogue, we also analyze the performance of our model in an online realistic setting, i.e., in an online setting where the topic is identified in real time as the dialogue progresses. Results show that our model is able to generalize even with limited information in the online setting.",
+        "score": 0.1333
+      },
+      {
+        "heading": "in commercial dialog systems (Bost et al., 2013; Jokinen et al., 2002) directly dealing with the customers. Topical information is useful for speech recognition systems (Iyer and Ostendorf, 1999) as well as in audio document retrieval systems (Hazen et al., 2007; Hazen, 2011). Importance of topic spotting can be gauged from the work of Alexa team (Guo et al., 2018), who have proposed topic based metrics for evaluating the quality of conversational bots. The authors empirically show that topic based metrics correlate with human judgments.\nGiven the importance of topical information in a dialog system, this paper proposes self attention based hierarchical model for predicting topics in a dialog. We evaluate our model on Switchboard (SWBD) Corpus (Godfrey et al., 1992) and show that our model supercedes previously applied techniques for topic spotting. We address the evaluative limitations of the current SWBD corpus by creating a new version of the corpus where speakers are briefed. We propose that SWBD corpus would provide a new standard for evaluating topic spotting models. We also experiment with an online setting where we examine the performance of our topic classifier as the length of the dialog is varied and show that our model can be used in a real time dialog system as well.",
+        "score": 0.1389
+      }
+    ],
+    "selected": "in commercial dialog systems (Bost et al., 2013; Jokinen et al., 2002) directly dealing with the customers. Topical information is useful for speech recognition systems (Iyer and Ostendorf, 1999) as well as in audio document retrieval systems (Hazen et al., 2007; Hazen, 2011). Importance of topic spotting can be gauged from the work of Alexa team (Guo et al., 2018), who have proposed topic based metrics for evaluating the quality of conversational bots. The authors empirically show that topic based metrics correlate with human judgments.\nGiven the importance of topical information in a dialog system, this paper proposes self attention based hierarchical model for predicting topics in a dialog. We evaluate our model on Switchboard (SWBD) Corpus (Godfrey et al., 1992) and show that our model supercedes previously applied techniques for topic spotting. We address the evaluative limitations of the current SWBD corpus by creating a new version of the corpus where speakers are briefed. We propose that SWBD corpus would provide a new standard for evaluating topic spotting models. We also experiment with an online setting where we examine the performance of our topic classifier as the length of the dialog is varied and show that our model can be used in a real time dialog system as well.",
+    "timestamp": "2026-04-25T18:02:54.291103"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:14:57.344795"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "score": 0.04
+      },
+      {
+        "heading": "I. INTRODUCTION",
+        "score": 0.04
+      },
+      {
+        "heading": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+        "score": 0.0
+      },
+      {
+        "heading": "III. METHODS",
+        "score": 0.76
+      },
+      {
+        "heading": "IV. EXPERIMENT",
+        "score": 0.64
+      },
+      {
+        "heading": "ACKNOWLEDGEMENT",
+        "score": 0.0
+      },
+      {
+        "heading": "V. CONCLUSION",
+        "score": 0.64
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.04
+      }
+    ],
+    "selected": "III. METHODS",
+    "timestamp": "2026-04-25T18:15:00.361041"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.0
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.02
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.02
+      }
+    ],
+    "selected": "A Experimental Setup",
+    "timestamp": "2026-04-25T18:15:02.977679"
+  },
+  {
+    "step": 4,
+    "current_node": "III. METHODS",
+    "candidates": [
+      {
+        "heading": "In this work, we propose three separate enhancements to improve the performance of PIT-ASR.",
+        "score": 0.0
+      },
+      {
+        "heading": "First, the structure and accuracy of the model is improved through modularization and pretraining. Frame-wise interpreting, speaker tracing, and speech recognition modules replace the monolithic structures used in previous work. These modules are progressively pretrained and jointly fine-tuned.",
+        "score": 0.12
+      },
+      {
+        "heading": "Second, we demonstrate a natural way to incorporate a form of transfer learning. Clean speech features are used to generate soft label targets which are interpolated with the reference label during pretraining.",
+        "score": 0.12
+      },
+      {
+        "heading": "Third, multi-output discriminative training is applied to the system. With a single-stream speech recognition module, system discriminative training can help with model generalization. Additionally, the objective function is augmented to reduce cross-speaker word assignment errors.",
+        "score": 0.0
+      },
+      {
+        "heading": "A. Modularization",
+        "score": 0.02
+      },
+      {
+        "heading": "B. Transfer Learning Based Joint Training",
+        "score": 0.0
+      },
+      {
+        "heading": "C. Multi-output Sequence Discriminative Training",
+        "score": 0.0
+      }
+    ],
+    "selected": "First, the structure and accuracy of the model is improved through modularization and pretraining. Frame-wise interpreting, speaker tracing, and speech recognition modules replace the monolithic structures used in previous work. These modules are progressively pretrained and jointly fine-tuned.",
+    "timestamp": "2026-04-25T18:15:06.945575"
+  },
+  {
+    "step": 5,
+    "current_node": "V. CONCLUSION",
+    "candidates": [
+      {
+        "heading": "In this work, we proposed to divide the single channel overlapped speech recognition problem into three subproblems: frame-wise super-interesting, speaker training and speech recognition. Each module is firstly optimized separately with singled speech recognition data, which significantly improves the system and reduces the computation complexity. After the initialization, modules are jointly trained with two new strategies: self-transfers learning and multi-output sequence discriminative training. Specifically, in the joint training stage, the clean speech model fine-tunes its parameters with other modules in overlapped speech to fit its own distribution in the simultaneous clean speech. Then a sequence discriminative training designed for multiple outputs is applied to integrate information from sequence information. The proposed framework achieves 30% relative improvement over both a strongly tuned stream system, PIT-ASX and a separately optimized system, PIT-SS+ASR.",
+        "score": 0.12
+      },
+      {
+        "heading": "The proposed framework shows promising perspectives of future improvements, which are: i) Integrating state-of-the-art technologies in each module in the initialization stage, e.g., DPCL [9]. ii) Applying other sequence learning strategy to improve the speaker training and speech recognition modules, i.e. contextual transformer elapsed classification (CTC) [45]. iii) Explicit integration of language model in the joint training module, e.g. joint decoding [6] and end-to-end modeling [46].",
+        "score": 0.12
+      }
+    ],
+    "selected": "In this work, we proposed to divide the single channel overlapped speech recognition problem into three subproblems: frame-wise super-interesting, speaker training and speech recognition. Each module is firstly optimized separately with singled speech recognition data, which significantly improves the system and reduces the computation complexity. After the initialization, modules are jointly trained with two new strategies: self-transfers learning and multi-output sequence discriminative training. Specifically, in the joint training stage, the clean speech model fine-tunes its parameters with other modules in overlapped speech to fit its own distribution in the simultaneous clean speech. Then a sequence discriminative training designed for multiple outputs is applied to integrate information from sequence information. The proposed framework achieves 30% relative improvement over both a strongly tuned stream system, PIT-ASX and a separately optimized system, PIT-SS+ASR.",
+    "timestamp": "2026-04-25T18:15:09.661392"
+  },
+  {
+    "step": 6,
+    "current_node": "IV. EXPERIMENT",
+    "candidates": [
+      {
+        "heading": "The experimental results are reported in artificial overlapped Switchboard corpus and Eval2000 hub5e-swb test set. Although the methods presented here are valid for any number of overlapped speakers, we focus on the two-talker scenario.",
+        "score": 0.14
+      },
+      {
+        "heading": "A. Experimental Setup",
+        "score": 0.0
+      },
+      {
+        "heading": "B. Separate Optimization v.s. Joint Modeling",
+        "score": 0.02
+      },
+      {
+        "heading": "C. Self-transfer Learning Based Joint Modeling",
+        "score": 0.0
+      },
+      {
+        "heading": "D. Sequence Discriminative Training",
+        "score": 0.04
+      },
+      {
+        "heading": "E. Combination and Extension to Larger Corpus",
+        "score": 0.02
+      }
+    ],
+    "selected": "The experimental results are reported in artificial overlapped Switchboard corpus and Eval2000 hub5e-swb test set. Although the methods presented here are valid for any number of overlapped speakers, we focus on the two-talker scenario.",
+    "timestamp": "2026-04-25T18:15:12.494304"
+  },
+  {
+    "step": 7,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.66
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.18
+      },
+      {
+        "heading": "References",
+        "score": 0.02
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T18:15:17.944030"
+  },
+  {
+    "step": 8,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.66
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.34
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.16
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.0
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.04
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T18:15:21.646201"
+  },
+  {
+    "step": 9,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "This paper explores a simple and efficient baseline for text classification. Our experiments show that our fast text classifierText is often on par with deep learning classifiers, in terms of accuracy, and many orders of magnitude faster for training and evaluation. We can train fastText on more than one billion words in less than ten minutes using a standard multicore CPU, and classify half a million sentences among 312K classes in less than a minute.",
+        "score": 0.86
+      },
+      {
+        "heading": "In which, we explore ways to scale these baselines to very large corpus with a large output space, in the context of text classification. Inspired by the recent work in efficient word representation learning (Mikolov et al., 2013; Levy et al., 2015), we show that linear models with a rank constraint and a fast loss approximation can train on a billion words within ten minutes, while achieving performance on par with the state-of-the-art. We evaluate the quality of our approach fastText on two different tasks, namely tag prediction and sentiment analysis.",
+        "score": 0.64
+      }
+    ],
+    "selected": "This paper explores a simple and efficient baseline for text classification. Our experiments show that our fast text classifierText is often on par with deep learning classifiers, in terms of accuracy, and many orders of magnitude faster for training and evaluation. We can train fastText on more than one billion words in less than ten minutes using a standard multicore CPU, and classify half a million sentences among 312K classes in less than a minute.",
+    "timestamp": "2026-04-25T18:15:24.877771"
+  }
+]

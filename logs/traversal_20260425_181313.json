@@ -1,0 +1,318 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0105
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6716
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0263
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0211
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0105
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0211
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0211
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0158
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0105
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:12:49.064426"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Determining the Scale of Impact from Denial-of-Service Attacks in Real Time Using Twitter",
+        "score": 0.7716
+      }
+    ],
+    "selected": "Determining the Scale of Impact from Denial-of-Service Attacks in Real Time Using Twitter",
+    "timestamp": "2026-04-25T18:12:54.747395"
+  },
+  {
+    "step": 3,
+    "current_node": "Determining the Scale of Impact from Denial-of-Service Attacks in Real Time Using Twitter",
+    "candidates": [
+      {
+        "heading": "Chi Zhang\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\nchzhang1@umbc.edu",
+        "score": 0.0105
+      },
+      {
+        "heading": "Bryan Wilkinson\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\nbwikl1@umbc.edu",
+        "score": 0.0053
+      },
+      {
+        "heading": "Ashwinkumar Ganesan\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\ngashwni1@umbc.edu",
+        "score": 0.0105
+      },
+      {
+        "heading": "Tim Oates\nUniversity of Maryland, Baltimore County\nDepartment of Computer Science and Electrical Engineering\nBaltimore, MD\noates@umbc.edu",
+        "score": 0.0053
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.0263
+      },
+      {
+        "heading": "CCS Concepts",
+        "score": 0.0158
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.6716
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.5863
+      },
+      {
+        "heading": "3 APPROACH",
+        "score": 0.7674
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.6663
+      },
+      {
+        "heading": "5 DISCUSSION",
+        "score": 0.7516
+      },
+      {
+        "heading": "A ADDITIONAL RESULT FOR PARAMETER TUNING",
+        "score": 0.5011
+      },
+      {
+        "heading": "6 CONCLUSION",
+        "score": 0.6716
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0263
+      }
+    ],
+    "selected": "3 APPROACH",
+    "timestamp": "2026-04-25T18:12:58.896248"
+  },
+  {
+    "step": 4,
+    "current_node": "3 APPROACH",
+    "candidates": [
+      {
+        "heading": "Figure 1 outlines the entire pipeline of the model from preprocessing, tweets to modeling them and finally detecting / ranking further tweets that are related to a DDoS issue and measuring its severity.",
+        "score": 0.1158
+      },
+      {
+        "heading": "3.1 Data Collection",
+        "score": 0.7663
+      },
+      {
+        "heading": "3.2 Preprocessing",
+        "score": 0.0105
+      },
+      {
+        "heading": "3.3 Create LDA Models",
+        "score": 0.0263
+      },
+      {
+        "heading": "3.4 The attack topics",
+        "score": 0.4411
+      },
+      {
+        "heading": "3.5 The attack tweets",
+        "score": 0.6063
+      },
+      {
+        "heading": "3.6 Optional Classifier Layer",
+        "score": 0.1968
+      }
+    ],
+    "selected": "3.1 Data Collection",
+    "timestamp": "2026-04-25T18:13:02.096118"
+  },
+  {
+    "step": 5,
+    "current_node": "5 DISCUSSION",
+    "candidates": [
+      {
+        "heading": "In this section, we will discuss two questions.",
+        "score": 0.1105
+      },
+      {
+        "heading": "Firstly, we want to briefly discuss how good humans do on this task. What we find out is that humans perform well on most of the tweets, some tweets however have to be challenging with additional information. In this experiment, we asked 18 members of our lab to classify 34 tweets picked in the form of human annotated ones. There are only two tweets which all the in the form of human annotated ones. Other and there are two tweets that got exactly the same number of votes on both sides. Two the tweets are \"if these shoes get sold out before i can purchase them, i'm so bad that i might just tweet bunk! @bankofamerica fix your resell?!\" and \"nothing's for sure, but i bet i are a pce account holder! @ im my online banking business done today: http://t.co/umsv3/yLq\",",
+        "score": 0.1316
+      },
+      {
+        "heading": "The second question we want to talk about is how to find out the optimal number of topics in each one of the two LDA models. As shown in the parameter tuning section, the number of topics has a significant impact greatly affects the performance of the model. We tried several ways to figure out the number of topics. First we set a number of topics for different corpora. We tried 30 different number of topics on the Bank of America dataset and chose the best one, and then tested it on the other corpora. For the result shows that this method does not perform well on different datasets. We think it is because the number of topics should be a function of the number of documents or number of words in the corpus. Then we tried to let the model itself determine the parameters. There are some LDA variations that can automatically determine the topic inference. In the next section, we introduce the Hierarchical Dirichlet Process (HDP) mixture model, which is a nonparametric Bayesian approach to clustering grouping data and a natural nonparametric generalization of Latent Dirichlet Allocation [29]. However it does not perform very well. Its precision is shown in figure 11 and recall is shown in figure 12. We think the reason for this kind of performance might be that tweets, with the restriction of",
+        "score": 0.1368
+      },
+      {
+        "heading": "Figure 7: Recall, true positive rate, of the model when the labeling the first x ranked tweets as attack tweet. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. Line graph showing recall increasing as the number of tweets labeled as attack increases.",
+        "score": 0.1263
+      },
+      {
+        "heading": "Figure 8: Detection error rate-off graph when labeling the different number of ranked tweets as attack tweet. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. Line graph showing a decrease in detection error rate as the false positive rate increases.",
+        "score": 0.1263
+      },
+      {
+        "heading": "than a threshold. The PNC and Wells Fargo bank have 308, 50K followers as compared by July 2018. According to equation (5) from section 3.6, the severity level K can be computed.",
+        "score": 0.1158
+      },
+      {
+        "heading": "SeverityLevel = beta * (1 - beta) * 40 / 590 (6)",
+        "score": 0.0
+      },
+      {
+        "heading": "The score you would have a range from 6.78 * 10-2 to 1.30 * 10-3, depending on the value of beta. This means that it could be a fairly important event because more than six percent of tweets mention ing the banks are talking about the DDoS attack. However it could",
+        "score": 0.5368
+      },
+      {
+        "heading": "Figure 9: Selected precision, positive predictive value, of the models with different parameter combinations. \u03b1 is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The image shows a line graph plotting precision (true positive / (true positive + false positive)) against the number of tweets labeled as attack tweets, with multiple colored lines representing different \u03b1 values.",
+        "score": 0.1211
+      },
+      {
+        "heading": "Figure 10: Selected recall, true positive rate, of the models with different parameter combinations. \u03b1 is a parameter used to find out number of topics in the corpus. The model was trained on Bank of America data and tested on PNC and Wells Fargo data. The image shows a line graph plotting recall (True positive / (true positive + false negative)) against the number of tweets labeled as attack tweets, with multiple colored lines representing different \u03b1 values.",
+        "score": 0.1263
+      },
+      {
+        "heading": "computes an anomaly score based on the distribution of new topics and their KL divergence to the distribution of historic topics. Then we tested the model on same and different entities to check the model's performance and how well it generalize. Our experiment result showed that the model achieved decent result on finding out tweets related to a DDoS attack even comparable to a supervised model baseline. And it could generalize to different entities within the same domain. Using the attack tweets, we could get an estimation of the impact of the attack with a proposed formula.",
+        "score": 0.7663
+      },
+      {
+        "heading": "There remain some interesting open questions for future research. For example, it is important to figure out a way to find out the optimal number of topics in the dataset. We would be interested to see how well this model will perform on other kind of event detection task if the optional classifier layer changes accordingly.",
+        "score": 0.1263
+      }
+    ],
+    "selected": "computes an anomaly score based on the distribution of new topics and their KL divergence to the distribution of historic topics. Then we tested the model on same and different entities to check the model's performance and how well it generalize. Our experiment result showed that the model achieved decent result on finding out tweets related to a DDoS attack even comparable to a supervised model baseline. And it could generalize to different entities within the same domain. Using the attack tweets, we could get an estimation of the impact of the attack with a proposed formula.",
+    "timestamp": "2026-04-25T18:13:06.331498"
+  },
+  {
+    "step": 6,
+    "current_node": "1 INTRODUCTION",
+    "candidates": [
+      {
+        "heading": "Denial of Service attacks are explicit attempts to stop legitimate users from accessing specific network systems [10]. Attackers try to exhaust network resources like bandwidth, or server resources like CPU and memory. As a result, the targeted system becomes slow or becomes unreachable [21]. The site service providers like Bank of America, Facebook and Reddit are often the target of such attacks and the frequency and scale of those attacks has increased rapidly in recent years [32].",
+        "score": 0.1158
+      },
+      {
+        "heading": "To address this problem, there is ample previous work on methods and handle Denial of Service attacks, especially Distributed Denial of Service attacks. D-WARD [20] is a scheme that tries to locate a DDoS attacks at the source by monitoring inbound and outbound traffic of a network computing and with provide friends-based filtering. In IP Traceback [1], IP Traceback is a scheme where device to trace back the attack to the source victim's end. Still other methods try to deploy a defensive scheme in an entire network to detect and respond to an attack at an intermediate subnetworks. Watchdogs [5] is an example of this approach.",
+        "score": 0.1211
+      },
+      {
+        "heading": "Denial of Service attacks and technical challenges or handle cyber attacks, DDoS keep evolving. Services are still being attacked frequently and brought down from time to time. After a service is disruption, it is crucial for the provider to assess the scale of the outage impact.",
+        "score": 0.1158
+      },
+      {
+        "heading": "In this paper, we present a novel approach to solve this problem. No matter how complex the network becomes or what methods the attackers use, a denial of service attack always results in legitimate users being unable to access the network or system slowing down there results in complaints, usually writing to report the outage on a social media platform. This leverages legitimate user feedback can be a reliable indicator about the severity level of the service outage. Thus we split this problem into two parts namely by first isolating the tweet stream that is likely related to a DoS attack and then measuring the impact of attack by analyzing the extracted tweets.",
+        "score": 0.7926
+      },
+      {
+        "heading": "A central challenge to measure the impact is how to determine the scale of the effect on users as soon as possible so that appropriate action can be taken. Another difficulty is given the huge",
+        "score": 0.1211
+      },
+      {
+        "heading": "Permission to make digital or hard copies of all or part of this work for personal or classroom use is granted without fee provided that copies are not made for distributed or commercial use. Copyright \u00a9 2018 Association for Computing Machinery. All rights reserved. Address on the first page. For copyrights comments on this work owned by others acm must be contacted. Abstracts can be reprinted in permitted. To copy other, republications, or posts to listservs, use the ACM copyright form on http://www.acm.org/publications/copyrights.pdf or fee. Request permissions from permissions@acm.org. ACM ISBN 978-1-4503-4218-X, ACM ISBN 978-1-4503-4218-2, $15.99. \u00a9 2018 Association for Computing Machinery. ACM ISBN 978-1-4503-4218-X, 4218-2, $15.99. doi: https://doi.org/10.1145/3306195.3306199",
+        "score": 0.1158
+      },
+      {
+        "heading": "number of services, a service to effectively get and process the user feedback. With the development of Social Networks, especially micro blogs like Twitter, users post many life events in real time which can help with generating a fast response. Another advantage of social networks is that they are widely used. Twitter claims that they had 315 million monthly active users in the second quarter of 2016 [30]. This characteristic will enlarge the scope of detection and is extremely helpful when dealing with cross domain attacks from multiple countries and different languages. The large number of users of social networks will also guarantee the sensitivity of the model. However, because of the large number of users, a huge quantity of tweets will be generated in a short time, making it difficult to manually analyze the tweets, which makes unsupervised or semi-supervised learning necessary.",
+        "score": 0.6168
+      },
+      {
+        "heading": "In the Twitter data that we collected there are three kinds of tweets. Firstly there are tweets that are actually about a cyberattack. For example, someone tweeted \"Can I sign into my account from Bank of America after unfiltered incident some hours ago\" on September 19, 2012 when the attack on the bank was happening. Secondly there are tweets about some random complaints an entity like \"Death to Bank of America!!! RIP my Hello Kitty Card...\" which also appeared on that day. Lastly there are tweets about other things related to the bank. For example, someone tweeted on Twitter that \"Is Should I get an account with bank of america or wellsfargo?\".",
+        "score": 0.7768
+      },
+      {
+        "heading": "To find out the scale of impact from an attack, we first must filter out the tweets that are about the attack. Then using the ratio and the number of attack tweets, an estimation of severity can be generated. To solve the problem of detecting the attack tweets from the set of tweets, we constructed a weakly-supervised Natural Language Processing (NLP) based model to process the tweets. More formally, this new is a detection event detection model. We hypothesize that new tweets are attack topics. The hypothesis would hold if and only if this issue is discussed by a layer named The Model. The goal of the model is to detect in time one window of the tweets using The Latest Dirichlet Allocation [4]. Then, in order to get a score for each of the topics, in the topics the current time window is compared with the topics of the previous time window using the symmetric Kullback Leibler Divergence (KL Divergence) [16]. After that, for a score of each tweet in the time window is computing using the distribution of topics for the tweet and the score of the topics. We's looking for tweets on new topics through time. While the experiments shown promising results, precision can be further increased by adding a layer of a supervised classifier trained with attack data at the expense of recall.",
+        "score": 0.8621
+      },
+      {
+        "heading": "Following are the contributions in this paper:",
+        "score": 0.1158
+      },
+      {
+        "heading": "(1) A dataset of annotated tweets extracted from Twitter during DDoS attacks on a variety organizations from differing domains such as banking (like Bank of America) and technology.",
+        "score": 0.7611
+      },
+      {
+        "heading": "(2) A weakly-supervised approach to identifying detect likely DDoS service related events on twitter in real-time.",
+        "score": 0.7558
+      },
+      {
+        "heading": "(3) A score to measure the impact of the DDoS attack based on the frequency of user complaints about the event.",
+        "score": 0.8621
+      }
+    ],
+    "selected": "To find out the scale of impact from an attack, we first must filter out the tweets that are about the attack. Then using the ratio and the number of attack tweets, an estimation of severity can be generated. To solve the problem of detecting the attack tweets from the set of tweets, we constructed a weakly-supervised Natural Language Processing (NLP) based model to process the tweets. More formally, this new is a detection event detection model. We hypothesize that new tweets are attack topics. The hypothesis would hold if and only if this issue is discussed by a layer named The Model. The goal of the model is to detect in time one window of the tweets using The Latest Dirichlet Allocation [4]. Then, in order to get a score for each of the topics, in the topics the current time window is compared with the topics of the previous time window using the symmetric Kullback Leibler Divergence (KL Divergence) [16]. After that, for a score of each tweet in the time window is computing using the distribution of topics for the tweet and the score of the topics. We's looking for tweets on new topics through time. While the experiments shown promising results, precision can be further increased by adding a layer of a supervised classifier trained with attack data at the expense of recall.",
+    "timestamp": "2026-04-25T18:13:11.079397"
+  },
+  {
+    "step": 7,
+    "current_node": "3.1 Data Collection",
+    "candidates": [
+      {
+        "heading": "To collect the tweets, we first gathered a list of big DDoS Attacks happened from 2012 to 2014. Then for each attack on the list, we collected all the tweets from one week before the attack to the late of the attack day that contains the name of the entity attacks.",
+        "score": 0.7558
+      }
+    ],
+    "selected": "To collect the tweets, we first gathered a list of big DDoS Attacks happened from 2012 to 2014. Then for each attack on the list, we collected all the tweets from one week before the attack to the late of the attack day that contains the name of the entity attacks.",
+    "timestamp": "2026-04-25T18:13:13.608420"
+  }
+]

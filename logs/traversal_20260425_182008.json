@@ -1,0 +1,242 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6733
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:19:39.722338"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Kunneman et al.",
+        "score": 0.0111
+      },
+      {
+        "heading": "RESEARCH",
+        "score": 0.6733
+      },
+      {
+        "heading": "Abbreviations",
+        "score": 0.0111
+      }
+    ],
+    "selected": "RESEARCH",
+    "timestamp": "2026-04-25T18:19:42.255718"
+  },
+  {
+    "step": 3,
+    "current_node": "RESEARCH",
+    "candidates": [
+      {
+        "heading": "Monitoring stance towards vaccination in Twitter messages",
+        "score": 0.1333
+      }
+    ],
+    "selected": "Monitoring stance towards vaccination in Twitter messages",
+    "timestamp": "2026-04-25T18:19:48.239071"
+  },
+  {
+    "step": 4,
+    "current_node": "Monitoring stance towards vaccination in Twitter messages",
+    "candidates": [
+      {
+        "heading": "Florian Kunneman1*, Mattijs Lambooij2, Albert Wong2, Antal dan den Bosch1,3 and Liesbeth Mollema2",
+        "score": 0.0
+      },
+      {
+        "heading": "*Correspondence: f.kunneman@ru.nl\n1Radboud Universiteit, Erasmuskammer 1, 6525 HT Nijmegen, The Netherlands\nFull list of author information is available at the end of the article",
+        "score": 0.0111
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.6733
+      },
+      {
+        "heading": "Background",
+        "score": 0.0333
+      },
+      {
+        "heading": "Implementation",
+        "score": 0.4911
+      },
+      {
+        "heading": "Experimental Set-up",
+        "score": 0.6622
+      },
+      {
+        "heading": "Results",
+        "score": 0.3533
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T18:19:53.807867"
+  },
+  {
+    "step": 5,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "Background: We developed a system to automatically classify stance towards vaccination in Twitter messages, with a focus on messages with a negative stance. Such a system makes it possible to monitor the ongoing stream of messages on social media, offering actionable insights into public behavior with respect to vaccination. For Data: Twitter messages that mention vaccination-related key terms, we annotated their stance and feeling in relation to vaccination (provided that they referred to this topic). Subsequently, we used these coded data to train and test different machine learning set-ups. With the aim to best identify messages with a negative stance towards vaccination, we compared set-ups at an increasing dataset size and decreasing reliability, at an increasing number of categories to distinguish, and with different classification algorithms.",
+        "score": 0.7844
+      },
+      {
+        "heading": "Results: We found that Support Vector Machines trained on a combination of strictly and laxly labeled data with a more fine-grained labeling yielded the best result, at an F1-score of 0.36 and an Area under the ROC curve of 0.66, outperforming a rule-based sentiment analysis baseline that yielded an F1-score of 0.25 and an Area under the ROC curve of 0.57.",
+        "score": 0.0111
+      },
+      {
+        "heading": "Conclusion: The outcomes of our study indicate that stance prediction by a computerized system only is a challenging task. Our analysis of the data and the behavior of our system suggests that an approach is needed in which the use of a larger training dataset is combined with a setting in which a human-in-the-loop provides the system with feedback on its predictions.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Keywords: Vaccination; Social media; Sentiment analysis",
+        "score": 0.0111
+      }
+    ],
+    "selected": "Background: We developed a system to automatically classify stance towards vaccination in Twitter messages, with a focus on messages with a negative stance. Such a system makes it possible to monitor the ongoing stream of messages on social media, offering actionable insights into public behavior with respect to vaccination. For Data: Twitter messages that mention vaccination-related key terms, we annotated their stance and feeling in relation to vaccination (provided that they referred to this topic). Subsequently, we used these coded data to train and test different machine learning set-ups. With the aim to best identify messages with a negative stance towards vaccination, we compared set-ups at an increasing dataset size and decreasing reliability, at an increasing number of categories to distinguish, and with different classification algorithms.",
+    "timestamp": "2026-04-25T18:19:57.872948"
+  },
+  {
+    "step": 6,
+    "current_node": "Experimental Set-up",
+    "candidates": [
+      {
+        "heading": "For each combination of labeling (four types of labeling) and training data (four combinations of training data) we train a machine learning classifier to best distinguish the given labels. Two different classifiers are compared: Multinomial Naive Bayes and Support Vector Machines (SVM). In total, this makes for 32 variants (4 labelings x 4 combinations of training data x 2 classifiers). All settings are tested through ten-fold cross-validation on the strict data and are compared against two rate-rule based sentiment analysis baselines and two random baseline baselines. All components of the experimental set-up are described in more detail below.",
+        "score": 0.1111
+      },
+      {
+        "heading": "Preprocessing",
+        "score": 0.6733
+      },
+      {
+        "heading": "Machine Learning",
+        "score": 0.16
+      },
+      {
+        "heading": "Baselines",
+        "score": 0.0333
+      },
+      {
+        "heading": "Evaluation",
+        "score": 0.0
+      }
+    ],
+    "selected": "Preprocessing",
+    "timestamp": "2026-04-25T18:20:01.655516"
+  },
+  {
+    "step": 7,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+        "score": 0.0333
+      }
+    ],
+    "selected": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "timestamp": "2026-04-25T18:20:04.388876"
+  },
+  {
+    "step": 8,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.1111
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.0111
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.0
+      }
+    ],
+    "selected": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+    "timestamp": "2026-04-25T18:20:08.471682"
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:52:21.963060"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "A Byte-sized Approach to Name Entity Recognition",
+        "score": 0.1222
+      }
+    ],
+    "selected": "A Byte-sized Approach to Name Entity Recognition",
+    "timestamp": "2026-04-25T17:52:24.365093"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.1111
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.16
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.0
+      }
+    ],
+    "selected": "A Experimental Setup",
+    "timestamp": "2026-04-25T17:52:26.981561"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Global Greedy Dependency Parsing",
+        "score": 0.0222
+      }
+    ],
+    "selected": "Global Greedy Dependency Parsing",
+    "timestamp": "2026-04-25T17:52:29.697916"
+  },
+  {
+    "step": 5,
+    "current_node": "A Experimental Setup",
+    "candidates": [
+      {
+        "heading": "A.1 Dataset Statistics",
+        "score": 0.0
+      },
+      {
+        "heading": "A.2 Detailed Setup",
+        "score": 0.0
+      },
+      {
+        "heading": "B.2 SST Word Embeddings Comparison",
+        "score": 0.0
+      },
+      {
+        "heading": "B.3 AG News",
+        "score": 0.4
+      }
+    ],
+    "selected": "B.3 AG News",
+    "timestamp": "2026-04-25T17:52:32.413638"
+  },
+  {
+    "step": 6,
+    "current_node": "A Byte-sized Approach to Name Entity Recognition",
+    "candidates": [
+      {
+        "heading": "Emily Sheng\nUSC Information Sciences Institute\nMarina del Rey, CA\newsheng@isi.edu",
+        "score": 0.0111
+      },
+      {
+        "heading": "Prem Natarajan\nUSC Information Sciences Institute\nMarina del Rey, CA\npnataraj@isi.edu",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0111
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0111
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0111
+      },
+      {
+        "heading": "3 Datasets",
+        "score": 0.0111
+      },
+      {
+        "heading": "4 Methods",
+        "score": 0.0
+      },
+      {
+        "heading": "5 Results",
+        "score": 0.4111
+      },
+      {
+        "heading": "6 Conclusion",
+        "score": 0.0222
+      }
+    ],
+    "selected": "5 Results",
+    "timestamp": "2026-04-25T17:52:35.865815"
+  },
+  {
+    "step": 7,
+    "current_node": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+    "candidates": [
+      {
+        "heading": "Po-Sen Huang\u2021 Robert Stanforth\u2021 Johannes Welbl\u2021 Chris Dyer\u2021 Dani Yogatama\u2021 Sven Gowal\u2021 Krishnamurthy Dvijotham\u2021 Pushmeet Kohli\u2021",
+        "score": 0.0
+      },
+      {
+        "heading": "\u2021DeepMind \u2021University College London",
+        "score": 0.0
+      },
+      {
+        "heading": "{posenhuang, stanforth, cdyer, dyogatama, sgowal, dvij, pushmeet}@google.com {j.welbl}@cs.ucl.ac.uk",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0111
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0111
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0111
+      },
+      {
+        "heading": "3 Methodology",
+        "score": 0.0333
+      },
+      {
+        "heading": "4 Experiments",
+        "score": 0.0111
+      },
+      {
+        "heading": "4.6 Counter-Fitted Embeddings",
+        "score": 0.0111
+      },
+      {
+        "heading": "6 Conclusion",
+        "score": 0.0
+      },
+      {
+        "heading": "References",
+        "score": 0.0111
+      }
+    ],
+    "selected": "3 Methodology",
+    "timestamp": "2026-04-25T17:52:39.265869"
+  },
+  {
+    "step": 8,
+    "current_node": "B.3 AG News",
+    "candidates": [
+      {
+        "heading": "In Figure 7, we compare normal training, adversarial training, data augmentation, and verifiable training models with four tests metrics under various perturbation budgets on the AG News dataset at the character level. In Figure 7d, our verifiable trained model achieves not only the strongest adversarial and oracle accuracy, but achieves very tight bounds with respect to the oracle results. Note IBP verification only requires 2 forward passes to verify any examples, whereas oracle evaluation (exhaustive search) uses up to 260,282 forward passes for examining a single example at \u03b4 = 2.",
+        "score": 0.1111
+      }
+    ],
+    "selected": "In Figure 7, we compare normal training, adversarial training, data augmentation, and verifiable training models with four tests metrics under various perturbation budgets on the AG News dataset at the character level. In Figure 7d, our verifiable trained model achieves not only the strongest adversarial and oracle accuracy, but achieves very tight bounds with respect to the oracle results. Note IBP verification only requires 2 forward passes to verify any examples, whereas oracle evaluation (exhaustive search) uses up to 260,282 forward passes for examining a single example at \u03b4 = 2.",
+    "timestamp": "2026-04-25T17:52:41.781793"
+  },
+  {
+    "step": 9,
+    "current_node": "5 Results",
+    "candidates": [
+      {
+        "heading": "Table 2 compares the F1 scores of entities in the Bio-ID dataset tagged by our models. The byte NN model is better at finding cell type or lines, organisms or species, or protein or genes than",
+        "score": 0.0111
+      },
+      {
+        "heading": "Table 2: F1 scores across Bio-ID categories. It compares Entity type (cell type or line, cellular component, organisms or species, protein or gene, small molecules or tissues, and Total) across Word CRF, Word NN, Byte CRF, and Best @ BioCreative VI.",
+        "score": 0.0111
+      },
+      {
+        "heading": "Table 3: F1 scores across JNLPBA categories. It compares Entity type (cell line, dna, protein, rusa, and Total) across Word CRF, Word NN, Byte CRF, and (Gridach, 2017).",
+        "score": 0.0
+      },
+      {
+        "heading": "Table 4: F1 scores across GENETAT proteins/genes. It compares protein/gene across Word CRF, Word NN, Byte CRF, and (Gridach, 2017).",
+        "score": 0.0111
+      },
+      {
+        "heading": "the word NN model. We examine the fact that the word NN model has an F1 score 10% higher than that of other models for small molecules. Although a large number (55%) of the entities in the Bio-ID dataset are protein and genes, we find that the proportion of small molecules mistaken for protein or genes is higher than that of other entities mistaken for protein or genes. Looking at overall sequences of words may be necessary for more accurate identification of small molecules.",
+        "score": 0.0111
+      },
+      {
+        "heading": "The best model submitted to BioCreative VI Tracks 1 used a word-level CRF-based approach, along with preprocessing and heuristics (Kaw-phan et al., 2017). The byte NN model outperforms the previous works for protein or genes categories; importantly, the byte NN model is the only fully learned model that does not rely on heuristics for tokenization and other preprocessing.",
+        "score": 0.1111
+      },
+      {
+        "heading": "Tables 3 and 4 show that the byte-level model does not beat the word-level model on the JNLPBA and GENETAT datasets. Because the annotation of JNLPBA and GENETAT were ex-",
+        "score": 0.0111
+      },
+      {
+        "heading": "plictly constrain s, codewords, to believe they do not serve as useful bases for our exploration of byte-level models. Our initial results on these datasets indicate that they could fully end-to-end byte-level models may be more suitable for entities whose spans do not align with a word spans.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Table 5: F1 scores across Bio-ID categories for byte NN model. Columns are features's used. Best entity results are bolded. The table contains F1 scores for various categories (cell type or line, cellular component, organisms or species, protein or gene, small molecule, tissues or organs) and a total score, comparing Bypes, BPE, Pre-trained BPE, and Bytes + Pre-trained BPE.",
+        "score": 0.0111
+      },
+      {
+        "heading": "We also look at the effect of bytes, BPE, and word features in Table 5. Previous works have shown that pre-trained word embeddings are important for features word-level NER models; we find that they are less useful for byte-level models. Els. for a consistent feature set across byte lines, contiguous bytes belonging to the same word have the same word feature. This repetition of information may diminish the effectiveness of word embeddings in the byte-level NER models. However, even though we repeat BPE features in the same way, table 5 shows that BPE features are beneficial. Because the Bio-ID dataset is dominated by protein or gene, the byte NN model trained on bytes and pre-trained BPE NN models both obtain a high overall micro-F1 score that the byte NN model that only uses pre-trained BPE embeddings. With these results, we emphasize that BPE features are useful subword information for NER at the byte-level.",
+        "score": 0.1222
+      }
+    ],
+    "selected": "plictly constrain s, codewords, to believe they do not serve as useful bases for our exploration of byte-level models. Our initial results on these datasets indicate that they could fully end-to-end byte-level models may be more suitable for entities whose spans do not align with a word spans.",
+    "timestamp": "2026-04-25T17:52:46.329530"
+  },
+  {
+    "step": 10,
+    "current_node": "Global Greedy Dependency Parsing",
+    "candidates": [
+      {
+        "heading": "Zuchao Li1,2,3, Hai Zhao1,2,3,*, Kevin Parnow1,2,3\n1Department of Computer Science and Engineering, Shanghai Jiao Tong University\n2Key Laboratory of Shanghai Education Commission for Intelligent Interaction and Cognitive Engineering, Shanghai Jiao Tong University, Shanghai, China\n3MoE Key Lab of Artificial Intelligence, AI Institute, Shanghai Jiao Tong University\ncharlee@sjtu.edu.cn, zhaohai@cs.sjtu.edu.cn, parnow@sjtu.edu.cn",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0111
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0111
+      },
+      {
+        "heading": "2 The General Greedy Parsing",
+        "score": 0.0111
+      },
+      {
+        "heading": "3 Global Greedy Parsing Model",
+        "score": 0.0222
+      },
+      {
+        "heading": "4 Experiments",
+        "score": 0.0111
+      },
+      {
+        "heading": "References",
+        "score": 0.0
+      },
+      {
+        "heading": "5 Conclusion",
+        "score": 0.0111
+      }
+    ],
+    "selected": "3 Global Greedy Parsing Model",
+    "timestamp": "2026-04-25T17:52:50.846443"
+  }
+]

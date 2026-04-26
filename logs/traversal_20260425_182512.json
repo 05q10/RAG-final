@@ -1,0 +1,174 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0063
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0188
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0188
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0312
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6775
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0188
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0188
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0188
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0063
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:25:03.149071"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "How Language-Neutral is Multilingual BERT?",
+        "score": 0.1438
+      }
+    ],
+    "selected": "How Language-Neutral is Multilingual BERT?",
+    "timestamp": "2026-04-25T18:25:05.666177"
+  },
+  {
+    "step": 3,
+    "current_node": "How Language-Neutral is Multilingual BERT?",
+    "candidates": [
+      {
+        "heading": "Jind\u0159ich Libovick\u00fd 1 and Rudolf Rosa 2 and Alexander Fraser 1\n\n1 Center for Information and Language Processing, LMU Munich, Germany\n2 Faculty of Mathematics and Physics, Charles University, Prague, Czech Republic\n{libovicky, fraser}@cis.lmu.de Rosa_ufal.mff.cuni.cz",
+        "score": 0.1125
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.05
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0188
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0188
+      },
+      {
+        "heading": "3 Centering mBERT Representations",
+        "score": 0.7775
+      },
+      {
+        "heading": "4 Probing Tasks",
+        "score": 0.025
+      },
+      {
+        "heading": "5 Experimental Setup",
+        "score": 0.025
+      },
+      {
+        "heading": "6 Results",
+        "score": 0.0312
+      },
+      {
+        "heading": "7 Fine-tuning mBERT",
+        "score": 0.125
+      },
+      {
+        "heading": "8 Conclusions",
+        "score": 0.0438
+      },
+      {
+        "heading": "References",
+        "score": 0.0188
+      }
+    ],
+    "selected": "3 Centering mBERT Representations",
+    "timestamp": "2026-04-25T18:25:09.417711"
+  },
+  {
+    "step": 4,
+    "current_node": "3 Centering mBERT Representations",
+    "candidates": [
+      {
+        "heading": "Following Pires et al. (2019), we hypothesize that a sentence representation in mBERT is composed of a language-specific component, which identifies the language of the sentence, and a language-neutral component, which captures the meaning of the sentence in a language-independent way. We assume that the language-specific component is similar across all sentences in the language.",
+        "score": 0.87
+      },
+      {
+        "heading": "We thus try to remove the language-specific information from the representations by centering the representations of sentences in each language so that their average lies at the origin of the vector space. We do this by estimating the language centroid as the mean of the mBERT representations for a set of sentences in that language and subtracting this language centroid from the contextual embeddings.",
+        "score": 0.7838
+      },
+      {
+        "heading": "We then analyze the semantic properties of both the original and the centered representations using a range of probing tasks. For all tasks, we test all layers of the model. For tasks utilizing a single-vector sentence representation, we test both the vector corresponding to the [cls] token and their mean-pooled states.",
+        "score": 0.2788
+      }
+    ],
+    "selected": "Following Pires et al. (2019), we hypothesize that a sentence representation in mBERT is composed of a language-specific component, which identifies the language of the sentence, and a language-neutral component, which captures the meaning of the sentence in a language-independent way. We assume that the language-specific component is similar across all sentences in the language.",
+    "timestamp": "2026-04-25T18:25:12.882349"
+  }
+]

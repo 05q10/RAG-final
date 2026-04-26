@@ -1,0 +1,218 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6829
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0143
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0286
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:59:14.192197"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "score": 0.1286
+      },
+      {
+        "heading": "I. INTRODUCTION",
+        "score": 0.0429
+      },
+      {
+        "heading": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+        "score": 0.1286
+      },
+      {
+        "heading": "III. METHODS",
+        "score": 0.0286
+      },
+      {
+        "heading": "IV. EXPERIMENT",
+        "score": 0.0286
+      },
+      {
+        "heading": "ACKNOWLEDGEMENT",
+        "score": 0.0143
+      },
+      {
+        "heading": "V. CONCLUSION",
+        "score": 0.0286
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0143
+      }
+    ],
+    "selected": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+    "timestamp": "2026-04-25T17:59:21.192992"
+  },
+  {
+    "step": 3,
+    "current_node": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+    "candidates": [
+      {
+        "heading": "Zhehuai Chen, Student Member, IEEE,, Jasha Droppo, Senior Member, IEEE,, Jinyu Li, Member, IEEE,, Wayne Xiong, Member, IEEE,,",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract\u2014Unsupervised single-channel overlapped speech recognition (OSR) is one of the hardest problems in automatic speech recognition (ASR). Formation intersection training (FIT) is one of the art of the model-based approach, which applies a single neural network to solve this single-input, multiple-output modeling problem. We propose to advance the current state of the art by imposing a modular structure on the neural network, applying a joint training regime prioritizing recognition and discriminative training criterion. The modular structure splits the problem into three sub-tasks: frame-wise interpreting, utterance-level speaker tying, and recognition. We recognize that the current FIT-based methods use to solve progressively harder tasks. Transfer learning leverages parallel clean speech to improve the training regime of target overlapped speech. We propose a progressive joint modeling, is a modification of standardization formats that selanjutnya also penalizes competing outputs of the system. Experiments are conducted on the artificial overlapped Switchboard and hub55-swb dataset. The proposed method outperforms the baseline FIT and the state-of-the-art WER over both a strong jointly trained system, PIT for ASR, and a separately optimized system, PIT for speech separation with clean target. The improvement comes from better model form, training dramatization, training efficiency and the science level of linguistic knowledge interpretation.",
+        "score": 0.7829
+      },
+      {
+        "heading": "Index Terms\u2014unsupervised single channel overlapped speech recognition, speech separation, permutation invariant training, progressive joint training, transfer learning, sequence discriminative training",
+        "score": 0.4486
+      }
+    ],
+    "selected": "Abstract\u2014Unsupervised single-channel overlapped speech recognition (OSR) is one of the hardest problems in automatic speech recognition (ASR). Formation intersection training (FIT) is one of the art of the model-based approach, which applies a single neural network to solve this single-input, multiple-output modeling problem. We propose to advance the current state of the art by imposing a modular structure on the neural network, applying a joint training regime prioritizing recognition and discriminative training criterion. The modular structure splits the problem into three sub-tasks: frame-wise interpreting, utterance-level speaker tying, and recognition. We recognize that the current FIT-based methods use to solve progressively harder tasks. Transfer learning leverages parallel clean speech to improve the training regime of target overlapped speech. We propose a progressive joint modeling, is a modification of standardization formats that selanjutnya also penalizes competing outputs of the system. Experiments are conducted on the artificial overlapped Switchboard and hub55-swb dataset. The proposed method outperforms the baseline FIT and the state-of-the-art WER over both a strong jointly trained system, PIT for ASR, and a separately optimized system, PIT for speech separation with clean target. The improvement comes from better model form, training dramatization, training efficiency and the science level of linguistic knowledge interpretation.",
+    "timestamp": "2026-04-25T17:59:23.904712"
+  },
+  {
+    "step": 4,
+    "current_node": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+    "candidates": [
+      {
+        "heading": "Unsupervised single-channel overlapped speech recognition refers to the speech recognition problem when multiple users speak at the same time and only a single channel of overlapped speech is available. Different from supervised mode, there's not any prior knowledge of speakers in the evaluation stage.",
+        "score": 0.1286
+      },
+      {
+        "heading": "In the problem, only the linearly overlapped single-channel signal is known, which is defined as,",
+        "score": 0.1286
+      },
+      {
+        "heading": "O^(n) = sum_{n=1}^N O_n^(n) (1)",
+        "score": 0.0143
+      },
+      {
+        "heading": "where O_n^(n) is the clean signal stream of speaker n at utterance u and O^(n) is the overlapped speech stream of utterance u. N is the number of streams. Single channel ASR is always formulated as a supervised sequence learning problem where P(L_n|O^(n)) is the posterior probability of transcription sequence L_n given the feature sequence O^(n) in the utterance u. Nevertheless, the multi-speaker problem is no to the joint distribution of N streams of transcriptions given the overlapped speech signal, P(L_1, ..., L_N|O^(n)). Due to the symmetric labels given the mixture signal, it is no longer a supervised optimization problem. One branch of methods assumes the inference streams are conditionally independent, and tries to assign the correct transcription stream L_n to the corresponding output stream n,",
+        "score": 0.1429
+      },
+      {
+        "heading": "P(L_1, ..., L_N|O^(n)) approx sum_{n=1}^N P(L_n|O_n^(n)) (2)",
+        "score": 0.0143
+      },
+      {
+        "heading": "Another branch of methods assumes the overlapped signal can be separated to O_n^(n) or O_n^(n) approx O_n^(n). Because the original streams O_n^(n) are conditionally independent with each other, the separated signal streams O_n^(n) are also assumed to be conditionally independent. Thus Equation (2) can be derived to Equation (3),",
+        "score": 0.1429
+      },
+      {
+        "heading": "P(L_1, ..., L_N|O^(n)) approx sum_{n=1}^N P(L_n|O_n^(n)) (3)",
+        "score": 0.0143
+      },
+      {
+        "heading": "However, neither assumption is precise. For the first assumption, there is no pre-determined motion to obtain the ideal label, which is called the speaker tracing problem. The second assumption is that the speech separation and recognition are independent processes, which introduces an artificial bottleneck information turbulence.",
+        "score": 0.1429
+      },
+      {
+        "heading": "In [13], the reference streams are treated as an unordered set. PIT framework is proposed to address the speech separation by firstly determining the assignment of the reference stream and inference stream that minimizes the error at the utterance level based on the forward-pass result. This is followed by minimizing the error given the utterance level best assignment. [14] extends this by integrating the speech recognition into the neural network with a unified cross entropy (CE) training criterion.",
+        "score": 0.1286
+      },
+      {
+        "heading": "J_{CE, PIT} = sum_{u=1}^U sum_{n=1}^N CE(t_u^(n), y_u^(n)) (4)",
+        "score": 0.0143
+      },
+      {
+        "heading": "Here, S is the permutation set of the reference representation and the inference representation. t_u^(n) is the n-th reference label of permutation s at frame t in utterance u and y_u^(n) is the corresponding transcription label obtained by clean speech postcard-aligned [15].",
+        "score": 0.1143
+      },
+      {
+        "heading": "The aforementioned criterion [14] elegantly integrates speech separation, separating trace and speech recognition together as Figure 2a). Its joint modeling approach eliminates the artificial bottleneck between the speech separation and speech recognition tasks. But the method suffers from several disadvantages which deteriorate the performance:",
+        "score": 0.1143
+      },
+      {
+        "heading": "Previous PIT-ASR work attempts to solve three of the most difficult problems in speech processing with one large neural network. An over-sized model can lead to poor generalization and slow training.",
+        "score": 0.1143
+      },
+      {
+        "heading": "Speaker tracing and speech recognition are both sequence modeling problems. PIT-ASR concatenates frame level CE as the criteria of the sequence level problem, which limits the modeling effect of the neural network.",
+        "score": 0.1286
+      },
+      {
+        "heading": "PIT-ASR with a monolithic model is difficult to integrate with other speech separation and segmentation technologies. For instance, although linguistic information can be valuable for solving the speaker tracing problem [6], there is no natural way to incorporate it into a joint PIT-ASR.",
+        "score": 0.1143
+      }
+    ],
+    "selected": "where O_n^(n) is the clean signal stream of speaker n at utterance u and O^(n) is the overlapped speech stream of utterance u. N is the number of streams. Single channel ASR is always formulated as a supervised sequence learning problem where P(L_n|O^(n)) is the posterior probability of transcription sequence L_n given the feature sequence O^(n) in the utterance u. Nevertheless, the multi-speaker problem is no to the joint distribution of N streams of transcriptions given the overlapped speech signal, P(L_1, ..., L_N|O^(n)). Due to the symmetric labels given the mixture signal, it is no longer a supervised optimization problem. One branch of methods assumes the inference streams are conditionally independent, and tries to assign the correct transcription stream L_n to the corresponding output stream n,",
+    "timestamp": "2026-04-25T17:59:29.637334"
+  }
+]

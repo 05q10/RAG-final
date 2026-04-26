@@ -1,0 +1,162 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.06
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:58:26.209687"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.37
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.78
+      },
+      {
+        "heading": "References",
+        "score": 0.03
+      }
+    ],
+    "selected": "4 Discussion and conclusion",
+    "timestamp": "2026-04-25T17:58:28.893006"
+  },
+  {
+    "step": 3,
+    "current_node": "4 Discussion and conclusion",
+    "candidates": [
+      {
+        "heading": "In this work, we propose a simple baseline method for text classification. Unlike unsupervisedly trained word vectors from word2vec, our word features can",
+        "score": 0.0
+      },
+      {
+        "heading": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+        "score": 0.79
+      },
+      {
+        "heading": "Acknowledgement.",
+        "score": 0.02
+      }
+    ],
+    "selected": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+    "timestamp": "2026-04-25T17:58:31.777824"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.14
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.03
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.13
+      }
+    ],
+    "selected": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+    "timestamp": "2026-04-25T17:58:35.027829"
+  },
+  {
+    "step": 5,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "score": 0.04
+      }
+    ],
+    "selected": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "timestamp": "2026-04-25T17:58:37.459495"
+  }
+]

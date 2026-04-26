@@ -1,0 +1,202 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6838
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0188
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0312
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0312
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0188
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0312
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:22:26.696753"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Transformer-based Cascaded Multimodal Speech Translation",
+        "score": 0.79
+      }
+    ],
+    "selected": "Transformer-based Cascaded Multimodal Speech Translation",
+    "timestamp": "2026-04-25T18:22:29.085581"
+  },
+  {
+    "step": 3,
+    "current_node": "Transformer-based Cascaded Multimodal Speech Translation",
+    "candidates": [
+      {
+        "heading": "Zixiu Wu1, Ozan Caglayan1, Julia Ive2, Josiah Wang1, Lucia Specia1",
+        "score": 0.0312
+      },
+      {
+        "heading": "1Department of Computing, Imperial College London, UK\n2Department of Computer Science, University of Sheffield, UK\n{zixiu.wul8, o.caglayan, josiah.wang, 1.specia}@imperial.ac.uk\nj.ive@sheffield.ac.uk",
+        "score": 0.1125
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.6838
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.21
+      },
+      {
+        "heading": "2. Methods",
+        "score": 0.5237
+      },
+      {
+        "heading": "3. Experiments",
+        "score": 0.6775
+      },
+      {
+        "heading": "4. Results & Analysis",
+        "score": 0.7638
+      },
+      {
+        "heading": "5. Conclusions",
+        "score": 0.69
+      },
+      {
+        "heading": "6. Acknowledgements",
+        "score": 0.0125
+      },
+      {
+        "heading": "7. References",
+        "score": 0.05
+      }
+    ],
+    "selected": "4. Results & Analysis",
+    "timestamp": "2026-04-25T18:22:33.154239"
+  },
+  {
+    "step": 4,
+    "current_node": "4. Results & Analysis",
+    "candidates": [
+      {
+        "heading": "4.1. Quantitative Results",
+        "score": 0.0312
+      },
+      {
+        "heading": "4.2. Incongruence Analysis",
+        "score": 0.0375
+      }
+    ],
+    "selected": "4.2. Incongruence Analysis",
+    "timestamp": "2026-04-25T18:22:40.585327"
+  },
+  {
+    "step": 5,
+    "current_node": "5. Conclusions",
+    "candidates": [
+      {
+        "heading": "We employ a series of transformers and deliberation based models to approach a cascaded multimodal speech translation based as our participation in the How2-based speech translation task of IWSLT 2019. We submitted the Trans-Attn-Conv system, which is a canonical transformer with visual attention over the convolutional features, as our primary system with the remaining ones marked as contrastive ones. The primary system obtained a BLEU of 39.63 on the public IWSLT19 test set, whereas Trans-Baseline, the top contrastive system on the same set, achieved 38.95. Our main conclusions are as follows: (i) the visual modality causes varying levels of translation quality damage to the transformers and additive deliberation, but boosts cascade deliberation therefore, some performance degradation due to incongruence, but additive deliberation is not as affected, (ii) there is no strict correlation between incongruence sensitivity and translation performance.",
+        "score": 0.1562
+      }
+    ],
+    "selected": "We employ a series of transformers and deliberation based models to approach a cascaded multimodal speech translation based as our participation in the How2-based speech translation task of IWSLT 2019. We submitted the Trans-Attn-Conv system, which is a canonical transformer with visual attention over the convolutional features, as our primary system with the remaining ones marked as contrastive ones. The primary system obtained a BLEU of 39.63 on the public IWSLT19 test set, whereas Trans-Baseline, the top contrastive system on the same set, achieved 38.95. Our main conclusions are as follows: (i) the visual modality causes varying levels of translation quality damage to the transformers and additive deliberation, but boosts cascade deliberation therefore, some performance degradation due to incongruence, but additive deliberation is not as affected, (ii) there is no strict correlation between incongruence sensitivity and translation performance.",
+    "timestamp": "2026-04-25T18:22:49.987249"
+  },
+  {
+    "step": 6,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "This paper describes the cascaded multimodal speech translation systems developed by Imperial College London for the IWSLT 2019 evaluation campaign. The architecture consists of an automatic speech recognition (ASR) system followed by a Transformer-based multimodal machine translation (MMT) system. While the ASR component is identical across the systems, the MMT model varies in terms of the way of integrating the visual context (simple concatenation vs. attention), the type of visual features exploited (pooled contextual vs. frame-level) and the visual architecture. For the latter, we explore both the canonical transformer [1] and its deliberation version [2] with additive and cascade variants which differ in how they integrate the textual attention. Upon considering extending experiments, we observe that the [2] extended to the observed visual context of often ten the transformer preamble for the transformer and the additive deliberation, but considerably improve the cascade deliberation (ii) the transformer and the cascade deliberation integrating the visual modality better than the additive deliberation. In conclusion, as shown by the incongruence analysis.",
+        "score": 0.1562
+      },
+      {
+        "heading": "(i) an English ASR system trained on the How2 dataset and (ii) a transformer-based [1] visually grounded MMT system.",
+        "score": 0.1125
+      },
+      {
+        "heading": "MMT is a relatively new research topic which is interested in leveraging auxiliary modalities such as audio or vision in order to improve translation performance [7]. MMT has proven promising in scenarios such as for discussion [8] or when the source sentences are corrupted [9]. So far, MMT has mostly focused on integrating visual features into neural MT (NMT) systems using visual attention through convolutional feature maps [10, 11] or visual conditioning of encoder/decoder blocks through fully-connected features [12, 13, 14, 15].",
+        "score": 0.1313
+      },
+      {
+        "heading": "Inspired by previous research in MMT, we explore several multimodal integration schemes using attention-video feature maps. Specifically, we experiment with visually conditioning the encoder output and adding visual attention to the decoder. We further extend the proposed schemes to the deliberation variant [2] of the canonical transformer in two ways: additive deliberation, where the additional deliberation is integrated in their textual attention regions. Overall, the results demonstrate that multimodality in general leads to performance degradation for the canonical transformer and the additive deliberation variant, but can result in substantial improvements for the cascade deliberation. Our investigation also reveals that the transformer and cascade deliberation are more sensitive to and therefore more reliant on visual features for translation, whereas the additive deliberation is much less impacted. We also observe that incongruence sensitivity and translation performance are not necessarily correlated.",
+        "score": 0.3038
+      }
+    ],
+    "selected": "Inspired by previous research in MMT, we explore several multimodal integration schemes using attention-video feature maps. Specifically, we experiment with visually conditioning the encoder output and adding visual attention to the decoder. We further extend the proposed schemes to the deliberation variant [2] of the canonical transformer in two ways: additive deliberation, where the additional deliberation is integrated in their textual attention regions. Overall, the results demonstrate that multimodality in general leads to performance degradation for the canonical transformer and the additive deliberation variant, but can result in substantial improvements for the cascade deliberation. Our investigation also reveals that the transformer and cascade deliberation are more sensitive to and therefore more reliant on visual features for translation, whereas the additive deliberation is much less impacted. We also observe that incongruence sensitivity and translation performance are not necessarily correlated.",
+    "timestamp": "2026-04-25T18:22:54.418342"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.8333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:03:42.204878"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+        "score": 0.1333
+      }
+    ],
+    "selected": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "timestamp": "2026-04-25T18:03:48.521272"
+  },
+  {
+    "step": 3,
+    "current_node": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "candidates": [
+      {
+        "heading": "Suwon Son\u00b9, Ahmed Ali\u00b2, James Glass\u00b9",
+        "score": 0.0
+      },
+      {
+        "heading": "MIT Computer Science and Artificial Intelligence Laboratory (CSAIL), Cambridge, MA, USA\u00b9\nQatar Computing Research Institute, HBKU, Doha, Qatar\u00b2",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.0333
+      },
+      {
+        "heading": "1. INTRODUCTION",
+        "score": 0.05
+      },
+      {
+        "heading": "2. MGB-3 ARABIC DIALECT IDENTIFICATION",
+        "score": 0.8067
+      },
+      {
+        "heading": "3. DIALECT IDENTIFICATION TASK & SYSTEM",
+        "score": 0.0667
+      },
+      {
+        "heading": "4. ADI EXPERIMENTS",
+        "score": 0.0167
+      },
+      {
+        "heading": "5. CONCLUSION",
+        "score": 0.0167
+      },
+      {
+        "heading": "6. REFERENCES",
+        "score": 0.0333
+      }
+    ],
+    "selected": "2. MGB-3 ARABIC DIALECT IDENTIFICATION",
+    "timestamp": "2026-04-25T18:03:52.571421"
+  },
+  {
+    "step": 4,
+    "current_node": "2. MGB-3 ARABIC DIALECT IDENTIFICATION",
+    "candidates": [
+      {
+        "heading": "For the MGB-3 ADI task, the challenge organizers provided 13,825 utterances (53.6 hours) for the training (TRN) set, 1,524 utterances (10 hours) for a development (DEV) set, and 1,492 utterances (10.1 hours) for a test (TST) set. Each dataset consisted of five Arabic dialects: Egyptian (EGY), Levantine (LEV), Gulf (GLF), North African (NOR), and Modern Standard Arabic (MSA). Detailed statistics of the ADI dataset can be found in [24]. Table 1 shows some facts about the evaluation conditions and data proportions. Note that the development set is relatively small compared to the",
+        "score": 0.8067
+      },
+      {
+        "heading": "2 Cor, the word error rate might be higher due to the acoustic mismatch, which could indirectly affect the performance for the linguistic features.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Table 1. MGB-3 ADI Properties. The table lists the size of the training (TRN), development (DEV), and test (TST) sets in hours, and describes the nature of the data (News Broadcasts) and the recording conditions (carried out at 16kHz and downloaded from a high-quality video server), as well as availability for system development.",
+        "score": 0.1333
+      },
+      {
+        "heading": "training set. However, this is matched with the test channel domain. Thus, the development set provides valuable information to adapt or compensate the channel (channel) domain mismatch between the train and test sets.",
+        "score": 0.1167
+      }
+    ],
+    "selected": "For the MGB-3 ADI task, the challenge organizers provided 13,825 utterances (53.6 hours) for the training (TRN) set, 1,524 utterances (10 hours) for a development (DEV) set, and 1,492 utterances (10.1 hours) for a test (TST) set. Each dataset consisted of five Arabic dialects: Egyptian (EGY), Levantine (LEV), Gulf (GLF), North African (NOR), and Modern Standard Arabic (MSA). Detailed statistics of the ADI dataset can be found in [24]. Table 1 shows some facts about the evaluation conditions and data proportions. Note that the development set is relatively small compared to the",
+    "timestamp": "2026-04-25T18:03:57.871313"
+  }
+]

@@ -1,0 +1,566 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0222
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0556
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0111
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0444
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0556
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0444
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0444
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:04:09.071326"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "score": 0.0556
+      }
+    ],
+    "selected": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "timestamp": "2026-04-25T18:04:11.520603"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "score": 0.1556
+      }
+    ],
+    "selected": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "timestamp": "2026-04-25T18:04:13.920970"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+        "score": 0.0222
+      },
+      {
+        "heading": "Appendices",
+        "score": 0.0333
+      },
+      {
+        "heading": "B Texts used",
+        "score": 0.0222
+      },
+      {
+        "heading": "References",
+        "score": 0.0333
+      }
+    ],
+    "selected": "Appendices",
+    "timestamp": "2026-04-25T18:04:21.920785"
+  },
+  {
+    "step": 5,
+    "current_node": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "candidates": [
+      {
+        "heading": "Petra Baran\u010dikov\u00e1, Ondrej Bojar\nCharles University\nFaculty of Mathematics and Physics\nInstitute of Applied Linguistics\n{baranckova,bojar}@ufal.mff.cuni.cz",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0222
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0444
+      },
+      {
+        "heading": "2. Background",
+        "score": 0.0222
+      },
+      {
+        "heading": "3. Annotation",
+        "score": 0.0333
+      },
+      {
+        "heading": "4. Dataset Description",
+        "score": 0.1444
+      },
+      {
+        "heading": "5. Conclusion and Future Work",
+        "score": 0.0444
+      },
+      {
+        "heading": "6. Acknowledgment",
+        "score": 0.0222
+      },
+      {
+        "heading": "7. Bibliographical References",
+        "score": 0.0333
+      }
+    ],
+    "selected": "4. Dataset Description",
+    "timestamp": "2026-04-25T18:04:25.629564"
+  },
+  {
+    "step": 6,
+    "current_node": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "candidates": [
+      {
+        "heading": "Duy Tin Vo * 1 Richard Khoury * 2",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0556
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0444
+      },
+      {
+        "heading": "2. Related Work",
+        "score": 0.0333
+      },
+      {
+        "heading": "3. Our Twitter LID Datasets and Language Labeling",
+        "score": 0.0556
+      },
+      {
+        "heading": "4. Proposed Model",
+        "score": 0.0444
+      },
+      {
+        "heading": "5. Experimental Results",
+        "score": 0.0444
+      },
+      {
+        "heading": "6. Conclusion",
+        "score": 0.0333
+      },
+      {
+        "heading": "References",
+        "score": 0.0111
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T18:04:30.037394"
+  },
+  {
+    "step": 7,
+    "current_node": "Appendices",
+    "candidates": [
+      {
+        "heading": "A Tables and Results",
+        "score": 0.0444
+      }
+    ],
+    "selected": "A Tables and Results",
+    "timestamp": "2026-04-25T18:04:32.489513"
+  },
+  {
+    "step": 8,
+    "current_node": "References",
+    "candidates": [
+      {
+        "heading": "[1] George Zipt. Human behavior and the principle of least effort: an introduction to human ecology. Addison-Wesley Press, Cambridge, MA, 1st edition, 1949.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[2] Murray Gell Mann and Merritt Ruhlen. The origin and evolution of word order. Proceedings of the National Academy of Sciences of the United States of America, 108:17290-5, 10 2011.",
+        "score": 0.1444
+      },
+      {
+        "heading": "[3] I. Kontoyiannis, P. H. Aloget, Y. M. Subov, and A. J. Wyner. Nonparametric entropy estimation for stationarity and resources random field, with applications to english text. IEEE Transactions on Information Theory, 44(3):1319-1327, May 1998.",
+        "score": 0.1444
+      },
+      {
+        "heading": "[4] Reinhard K\u00f6bler. Syntactic structures: Properties and interrelations. Journal of Quantitative Linguistics, 6(1):46-57, 1999.",
+        "score": 0.0333
+      },
+      {
+        "heading": "[5] D. H. Zamette. Statistical patterns in written language. arXiv:1412.3336, 2014.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[6] Eduardo Altmann and Martin Gerlach. Statistical laws in linguistics. arXiv: 1502.03296, 2015.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[7] Kevin Strygan Lawrena Reddy. What we know about the voicing of nouns in pymetric music. Proceedings of the 5th ACL-HLT Workshop on Language Technology for Cultural Heritage, Social Sciences, and Humanities, page 78-86, 2011.",
+        "score": 0.1444
+      },
+      {
+        "heading": "[8] Diego R. ownesco, Eduardo G. Altmann, Diego Rybski, Osvaldo N. Oliveira, Jr, and Luciano da P. Costa. Probing the statistical properties of unknown lexicons: Application to the voicing myn phonetic laws. PLOS ONE, 8(1):1-10, 07 2013.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[9] Marcelo A. Montenegro and Damian H. Zante. Keywords and co-occurrence patterns in the voicing myn manuscript: An information-theoretic analysis. PLOS ONE, 8(6):1-9, 06 2013.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[10] Kevin Knight, Beata Megyesi, and Christiansen Schaefer. The secrets of the copiala cipher. Journal for Research into Freemasonry and Fraternalsim, 05 2012.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[11] Kevin Knight, Beata Megyesi, and Christiansen Schaefer. The copiale cipher. In Proceedings of the 4th Workshop on Building and Using Comparable Corpora: Comparable Corpora and the Web, pages 2-9, Portland, Oregon, June 2011. Association for Computational Linguistics.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[12] Steven T. Pianistici. Zipf's word frequency law in natural language: A critical review and future directions. Psychonomic Bulletin & Review, 21(5):1112-1130, Oct 2014.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[13] Jake Ryan Williams, Paul R. Lessard, Suma Des, Eric M. Clark, James P. Bagrow, Christopher M. Danforth, and Peter Sheridan Dodds. Zipf's law for phrases, not words. Scientific Reports, 5:12209 EP - Aug 2015. arXiv: 1505.01133.",
+        "score": 0.0222
+      },
+      {
+        "heading": "[14] Isabel Moreno-S\u00e1nchez, Frances Conti-Flos, and \u00c1lvaro Corral. Large-scale analysis of zipf's law in english texts. PLOS ONE, 11(1):1-19, 01 2016.",
+        "score": 0.1444
+      },
+      {
+        "heading": "[15] Mark Newman. The power of design. Nature, 405(6785):412-413, 2000.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[16] R. Ferreri I Cancho. The variation of zipf's law in human language. The European Physical Journal B - Condensed Matter and Complex Systems, 4(2):249-257, Mar 2005.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[17] Peter Z\u00f6rig. Zipf's law for randomly generated frequencies: explicit tests for the goodness-of-fit. Journal of Statistical Computation and Simulation, 85(11):2002-2213, 2015.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[18] W. Li. Random texts exhibit zipf's law-like word frequency distribution. IEEE Transactions on Information Theory, 38(6):1842-1845, Nov 1992.",
+        "score": 0.0333
+      },
+      {
+        "heading": "[19] Gustav Herdan. Type-token mathematics. The Hague: Mouton, 1960.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[20] Harold Stanley Heaps. Information Retrieval: Computational and Theoretical Aspects. Academic Press, 1977.",
+        "score": 0.0333
+      },
+      {
+        "heading": "[21] Ricardo Bueno-Yates and Gonzalo Navarro. Block addressing indexes for approximate text retrieval. Proceedings of the sixth international conference on Information and knowledge management - CIKM 97, pages 69-82, 2000.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[22] Leo Egge. Untangling herding laws and heaps law: Mathematical and informetric arguments. Journal of the American Society for Information Science and Technology, 58(5):702-709, 2007.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[23] Ramon Ferrer I Cancho, Ricard V. Sole, and Reinhard Kohler. Patterns in syntactic dependency networks. Phys. Rev. E, 69:051915, May 2004.",
+        "score": 0.1444
+      },
+      {
+        "heading": "[24] Camilo Akimushkin, Diego Raphael Amanda, and Osvaldo Novaes Oliveira, Jr. Text authorship identifying using the dynamics of word with co-occurrence networks. PLOS ONE, 12(1):1-15, 01 2017.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[25] HaiTao Liu and Jin Cong. Language clustering with word co-occurrence networks based on parallel texts. Chi-nese Science Bulletin, 58(10):1139-1144, Apr 2013.",
+        "score": 0.1333
+      },
+      {
+        "heading": "A PREPRINT - DECEMBER 10, 2019",
+        "score": 0.0222
+      },
+      {
+        "heading": "[26] Y. Matsuo and M. Ishizuka. Keyword extraction from a single document using word co-occurrence statistical information. International Journal on Artificial Intelligence Tools, 13(01):157-169, 2004.",
+        "score": 0.0222
+      },
+      {
+        "heading": "[27] Albert-L\u00e1szl\u00f3 Barab\u00e1si. Network Science. Cambridge University Press, 1st edition, 2016.",
+        "score": 0.0222
+      },
+      {
+        "heading": "[28] Pablo Gamello, Jos\u00e9 Ramon Pichel, and Inaki Alegra. From language identification to language distance. Physica A: Statistical Mechanics and its Applications, 484:152 - 162, 2017.",
+        "score": 0.0111
+      },
+      {
+        "heading": "[29] Barry R. Chiswick and Paul W. Miller. Linguistic distance: A quantitative measure of the distance between english and other languages. Journal of Multilingual and Multicultural Development, 26(1):1-11, 2005.",
+        "score": 0.1222
+      },
+      {
+        "heading": "[30] Filippo Petroni and Maurizio Serva. Measures of lexical distance between languages. Physica A: Statistical Mechanics and its Applications, 389(11):2280 - 2283, 2010.",
+        "score": 0.0222
+      },
+      {
+        "heading": "[31] Agata Fronczak, Piotr Fronczak, and Janusz A. Holyst. Mean-field theory for clustering coefficients in barabasi-albert networks. Phys. Rev. E, 68:046126, Oct 2003.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[32] George A. Miller. Some effects of intermittent silence. The American Journal of Psychology, 70(2):311-314, 1959.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[33] Ramon Ferrer-i Cancho and Brita Elvev\u00e4 g. Random texts do not exhibit the real zipf's law-like rank distribution. PLOS ONE, 5(3):1-10, 03 2010.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[34] Ramon Ferrer i Cancho and Ricard V. Sol\u00e9. Two regimes in the frequency of words and the origins of complex lexicons: Zipf's law revisited. Journal of Quantitative Linguistics, 8(3):165-173, 2001.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[35] G.G. Naumnis and G. Cocho. Tail universalities in rank distributions as an algebraic problem: The beta-like function. Physica A: Statistical Mechanics and its Applications, 387(1):84 - 96, 2008.",
+        "score": 0.1333
+      },
+      {
+        "heading": "[36] Haspelmath Martin Hammarstr\u00f6m Harald, Forkel Robert. Glottolog 4.0. Available at https://glottolog.org/resource/languoid/id/roma1334 (2019/08/15).",
+        "score": 0.0333
+      },
+      {
+        "heading": "[37] Aaron Clauset, Cosma Rohilla Shalizi, and M. E. J. Newman. Power-law distributions in empirical data. SIAM Review, 51(4):661-703, 2009.",
+        "score": 0.1333
+      },
+      {
+        "heading": "17",
+        "score": 0.0222
+      }
+    ],
+    "selected": "[2] Murray Gell Mann and Merritt Ruhlen. The origin and evolution of word order. Proceedings of the National Academy of Sciences of the United States of America, 108:17290-5, 10 2011.",
+    "timestamp": "2026-04-25T18:04:56.713711"
+  },
+  {
+    "step": 9,
+    "current_node": "4. Dataset Description",
+    "candidates": [
+      {
+        "heading": "In the second round, we collected 293 transformations from 12 annotators. After Korectore, there are 426 unique sentences (including 150 seed sentences) that form the COSTRA 1.0 dataset. Statistics of individual annotators are available in Table 3.",
+        "score": 0.1444
+      },
+      {
+        "heading": "The time needed to carry out one piece of annotation (i.e., to provide one seed sentence with all 15 transformations) was on average almost 20 minutes but some annotators easily",
+        "score": 0.1222
+      },
+      {
+        "heading": "Table 4: The number of people annotating the same sentence. This table shows the distribution of how many annotators worked on the same sentence, with the total being 126.",
+        "score": 0.1333
+      },
+      {
+        "heading": "needed even half an hour. Out of the 4262 distinct sentence sentences, only 188 were recorded more than once. In other words, the chance of two annotators proposing the same sentence output string is quite low. The most repeated transformation is \"by far, faster, further and lot\". The least repeated is \"paraphrased\" only one, though some sentence repeats occur. Table 4 documents this in another way. The 293 annotations are split into groups depending on how many annotators saw the same input sentence: 30 annotations were annotated by one person only, 30 annotations by two annotators and so on. In common terms this shows the number of unique outputs obtained in that group. A raw error rate of 4.3% of produced strings were unique.",
+        "score": 0.1444
+      },
+      {
+        "heading": "In line with instructions, the annotators were using the Pho-POSSIBLE option sparingly (95 times, i.e., only 25%). It was also a case of 7 annotators, only one: the remaining 5 annotators totally ignored the option of requesting all reasonable transformations. The top three transformations considered undesirable were different meaning (using the same set of words), past (esp. for sentences already in the past tense) and simple sentence.",
+        "score": 0.1333
+      },
+      {
+        "heading": "First Observations",
+        "score": 0.0333
+      }
+    ],
+    "selected": "In the second round, we collected 293 transformations from 12 annotators. After Korectore, there are 426 unique sentences (including 150 seed sentences) that form the COSTRA 1.0 dataset. Statistics of individual annotators are available in Table 3.",
+    "timestamp": "2026-04-25T18:04:59.903648"
+  },
+  {
+    "step": 10,
+    "current_node": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+    "candidates": [
+      {
+        "heading": "A PREPRINT",
+        "score": 0.0333
+      },
+      {
+        "heading": "Diego Espitia\nCentro de Investigaciones en Ciencias,\nUniversidad Aut\u00f3noma del Estado de Morelos, and\nInstituto de Ciencias Fisicas\nUniversidad Nacional Aut\u00f3noma de M\u00e9xico\ndespitia@icf.unam.mx",
+        "score": 0.0333
+      },
+      {
+        "heading": "Hern\u00e1n Larralde Ridaura\nInstituto de Ciencias Fisicas\nUniversidad Nacional Aut\u00f3noma de M\u00e9xico\nhernan@icf.unam.mx",
+        "score": 0.0111
+      },
+      {
+        "heading": "December 10, 2019",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.0222
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0222
+      },
+      {
+        "heading": "2 Texts and Universal laws in texts",
+        "score": 0.7733
+      },
+      {
+        "heading": "3 Clustering coefficient",
+        "score": 0.0333
+      },
+      {
+        "heading": "4 Language differentiation",
+        "score": 0.0111
+      },
+      {
+        "heading": "5 Conclusions",
+        "score": 0.0333
+      },
+      {
+        "heading": "6 Acknowledgments",
+        "score": 0.0333
+      }
+    ],
+    "selected": "2 Texts and Universal laws in texts",
+    "timestamp": "2026-04-25T18:05:08.537435"
+  },
+  {
+    "step": 11,
+    "current_node": "2 Texts and Universal laws in texts",
+    "candidates": [
+      {
+        "heading": "We analyzed 91 texts written in 7 languages: Spanish, English, German, French, Turkish, Russian and Icelandic. We also considered as null texts, 12 realizations of a randomized version the Portrait of Dorian Gray book, twice for each language analyzed here (except Icelandic). As mentioned above, the process for randomizing the text is as follows: first we remove the spaces in the original text. Then, we take the first letter, and with a probability of 1/2 we add a next letter in the next line, then we add a space, then a letter in the sequence and a space. We advance to the last symbol added, and repeat the process until we reach the end of the text. This way we destroy the grammar of the original language, keeping the letter frequencies as well as most of the correlations between consecutive letters. The set of documents we used in this work are shown in Appendix B.",
+        "score": 0.1556
+      },
+      {
+        "heading": "All texts were interned to remove punctuation marks, numbers, parentheses and other uncommon symbols, and all the letters were turned into lower case, so a word appearing with different case letters would not be counted as two different words. Also, we do not transliterate the texts, instead, we use the original symbols of the texts (Cyrillic alphabet for Russian texts or the special characters in Icelandic) using the UTF-8 encoding.",
+        "score": 0.1444
+      },
+      {
+        "heading": "Also, since clustering coefficients depend non trivially on the size of the networks, we cut the texts so they all have essentially the same vocabulary size (n \u2248 11200).",
+        "score": 0.1111
+      },
+      {
+        "heading": "In table 1 we summarize for each language, the averages of the lengths, the vocabulary size, maximum frequency and number of hapax legomena (i.e. words that appear only once in a document or of the corpus) texts here studied. It is important to note that for different languages, very different text lengths are required to achieve the same vocabulary size. We also note that in all cases, hapax legomena represent approximately half of the vocabulary in each text.",
+        "score": 0.1333
+      },
+      {
+        "heading": "In figure (1) we show Zipf plots for some of the texts, including the random texts constructed as described previously. It is clear that all the texts reproduce convincingly Zipf's law: f(n) \u2248 1/ n\u00b2 with n = 1, 2, ..., N\u2018Not the word rank, N\u2018Not is the size of the vocabulary and f(n) is its frequency. This is in contrast to the previous work in which it is argued that there are differences between the Zipf plots of texts and random sequences[33], this might be due to the fact that our random text constructions preserve partially the correlations between letters, whereas the letters in [33] were placed independently. Our findings are summarized in Appendix (A).1",
+        "score": 0.1444
+      },
+      {
+        "heading": "1We are aware that it has been argued that Zipf's law -namely a pure power law relation between rank and frequency- is not valid throughout the complete distribution, [34, 35]. In this work we refer to Zipf's law as the power law behavior of the \"tail\" of",
+        "score": 0.1444
+      },
+      {
+        "heading": "Table 1: Averages for each language of the length, vocabulary size, maximum word frequency and number of hapax legomena of the texts studied in this work. The table lists values for Spanish, English, French, German, Turkish, Russian, Icelandic, and Random.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Figure 1: Word frequency f(n) versus rank n illustrating Zipf's Law f(n) ~ 1/n^alpha for single randomly chosen texts in each language: English, Russian, Turkish, French, German, Spanish and Icelandic, using Log-binned data (colored symbols). Black dots represent the random texts constructed as described in the sect. The dashed line corresponds to alpha = 1.",
+        "score": 0.5556
+      },
+      {
+        "heading": "Figure (1) is the typical rank vs frequency plot for a randomly chosen text in each language. From the figure, we see that alpha approx 1, obtained by least squares fits to the plot, describes very well all the texts. Therefore, given that n/Ntot is the fraction of the words with frequencies greater or equal to f(n), then",
+        "score": 0.1444
+      },
+      {
+        "heading": "n/Ntot sum_{f(n)} f(n) df, (1)",
+        "score": 0.0222
+      },
+      {
+        "heading": "where p(f) approx 1/f^alpha is the frequency distribution of the vocabulary. Now, if f(n) approx 1/n^alpha, then p(f) approx 1/f^{1+1/alpha}, i.e., alpha_z = 1 + 1/alpha. Substituting alpha = 1, we have alpha_z = 2, which is close in agreement with what we observe. See figure (2) and the tables in Appendix (A)",
+        "score": 0.1556
+      },
+      {
+        "heading": "Figure (3) shows the size of the vocabulary V(L), as a function of the length L of the text considered. Once again, all the texts, including the random texts, follow the Heaps-Herdan law V(L) ~ L^beta reasonably well. Again, the parameters describing the various texts are given in Appendix(A)",
+        "score": 0.1333
+      },
+      {
+        "heading": "Continuing with the universal laws describing texts, in figure (4) we show an example of the degree distribution for the adjacency network of the texts studied in this work. It is clear that except for the low odd degrees (k = 1, 3, 5, 7, see",
+        "score": 0.1444
+      },
+      {
+        "heading": "the distribution (which comprises over 99% of the vocabulary), and is also the region for which the Maximum Likelihood Estimator (MLE) method described in Appendix A is best suited for bur.",
+        "score": 0.1333
+      },
+      {
+        "heading": "A PREPRINT - DECEMBER 10, 2019",
+        "score": 0.0222
+      },
+      {
+        "heading": "Figure 2: Cumulative of the frequency distribution P(f) \u2248 f\u2212\u03b1 p(\u03be)\u03b4c for single randomly chosen texts in each language: Spanish, English, French, German, Turkish, Russian, and Icelandic (colored symbols). Black dots represent a random text, and the dashed line corresponds to the expectation behavior when the exponent in Zipf's law is \u03b1 = 1. The figure shows a log-log plot of cumulative frequency versus frequency for various languages.",
+        "score": 0.5556
+      },
+      {
+        "heading": "Figure 3: The Herdan-Heap's Law V(L) \u2243 L\u03b2 for single randomly chosen texts in each language: English, Russian, French, German, Spanish, Icelandic and Turkish. Black dots represent random texts. The dashed line corresponds to a power law with exponent \u03b2 = 0.8, while the average over all the texts we studied. The figure shows a log-log plot of vocabulary size versus text length for various languages.",
+        "score": 0.5556
+      },
+      {
+        "heading": "inset in fig.(4), the distribution is well described by a power law. The parameters corresponding to the texts are given in Appendix(A). As mentioned previously, this asymptotic behavior is a consequence of Zipf's law. If we assume that each time a word appears, the input degree k\u2089(alternatively, the output degree k\u2081\u2084) of the corresponding node increases proportionately by one, then the input degree could be expected to grow proportionally to the frequency of each word. Further, in general we can expect that the total degree of a node to be k \u2248 k\u2089 + k\u2081\u2084 \u2248 2k\u2089 (clearly this is not always true): for example, a word can appear twice, being pointed back three times by the same word and the value by different words each time, leading to a degree k = 3). Then, up to multiplicative factors, we can employ the same argument as in Equation 1 for p(k), the degree distribution of the network, instead of p(f) From this equation it again follows that if p(f\u2248 1/n\u03b1, then p(k) \u2248 1/k\u2212\u03b1\u2081\u2089, which is again in close agreement with what we observe.",
+        "score": 0.1556
+      }
+    ],
+    "selected": "Figure 1: Word frequency f(n) versus rank n illustrating Zipf's Law f(n) ~ 1/n^alpha for single randomly chosen texts in each language: English, Russian, Turkish, French, German, Spanish and Icelandic, using Log-binned data (colored symbols). Black dots represent the random texts constructed as described in the sect. The dashed line corresponds to alpha = 1.",
+    "timestamp": "2026-04-25T18:05:29.653126"
+  }
+]

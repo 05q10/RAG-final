@@ -1,0 +1,574 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:10:26.066277"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Careful Selection of Knowledge to solve Open Book Question Answering",
+        "score": 0.04
+      },
+      {
+        "heading": "5 Analysis & Discussion",
+        "score": 0.02
+      },
+      {
+        "heading": "6 Conclusion",
+        "score": 0.02
+      },
+      {
+        "heading": "7 Acknowledgement",
+        "score": 0.02
+      },
+      {
+        "heading": "References",
+        "score": 0.04
+      }
+    ],
+    "selected": "Careful Selection of Knowledge to solve Open Book Question Answering",
+    "timestamp": "2026-04-25T18:10:29.165496"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "score": 0.04
+      }
+    ],
+    "selected": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "timestamp": "2026-04-25T18:10:34.466841"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.02
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.04
+      },
+      {
+        "heading": "References",
+        "score": 0.02
+      }
+    ],
+    "selected": "4 Discussion and conclusion",
+    "timestamp": "2026-04-25T18:10:37.531374"
+  },
+  {
+    "step": 5,
+    "current_node": "Careful Selection of Knowledge to solve Open Book Question Answering",
+    "candidates": [
+      {
+        "heading": "Pratay Banerjee* and Kuntal Kumar Pal* and Arindam Mitra* and Chitta Baral\nDepartment of Computer Science, Arizona State University\nbanerj6, kkpal, amitra7, chitta@asu.edu",
+        "score": 0.04
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.02
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.04
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.02
+      },
+      {
+        "heading": "3 Approach",
+        "score": 0.02
+      },
+      {
+        "heading": "4 Experiments",
+        "score": 0.02
+      }
+    ],
+    "selected": "Pratay Banerjee* and Kuntal Kumar Pal* and Arindam Mitra* and Chitta Baral\nDepartment of Computer Science, Arizona State University\nbanerj6, kkpal, amitra7, chitta@asu.edu",
+    "timestamp": "2026-04-25T18:10:40.497031"
+  },
+  {
+    "step": 6,
+    "current_node": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "candidates": [
+      {
+        "heading": "Petra Baran\u010dikov\u00e1, Ondrej Bojar\nCharles University\nFaculty of Mathematics and Physics\nInstitute of Applied Linguistics\n{baranckova,bojar}@ufal.mff.cuni.cz",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.02
+      },
+      {
+        "heading": "2. Background",
+        "score": 0.02
+      },
+      {
+        "heading": "3. Annotation",
+        "score": 0.68
+      },
+      {
+        "heading": "4. Dataset Description",
+        "score": 0.02
+      },
+      {
+        "heading": "5. Conclusion and Future Work",
+        "score": 0.04
+      },
+      {
+        "heading": "6. Acknowledgment",
+        "score": 0.02
+      },
+      {
+        "heading": "7. Bibliographical References",
+        "score": 0.02
+      }
+    ],
+    "selected": "3. Annotation",
+    "timestamp": "2026-04-25T18:10:43.832859"
+  },
+  {
+    "step": 7,
+    "current_node": "References",
+    "candidates": [
+      {
+        "heading": "Eugene Charniak and Robert Goldman. 1988. A logic for semantic interpretation. In Proceedings of the 26th annual meeting on Association for Computational Linguistics, Pages 87-94. Association for Computational Linguistics.",
+        "score": 0.12
+      },
+      {
+        "heading": "Eugene Charniak and Robert P Goldman. 1989. A semantics for probabilistic quantitative first-order derivations, with language application to particular story. In ICAI, volume 89, pages 1074-1079. Citeseer.",
+        "score": 0.0
+      },
+      {
+        "heading": "Eunsol Choi, He He, Mohit Iyyer, Mark Yatsen, Wan- tsu Yah, Yejin Choi, Percy Liang, and Luke Zettlemeyer. 2018. Quac: Question answering in context. arXiv preprint arXiv:1808.07036.",
+        "score": 0.02
+      },
+      {
+        "heading": "Peter Clark, Oren Etzioni, Tushar Koth, Ashish Sab harwal, Oyvind Tafjord, Peter Turney, and Daniel Khashabi. 2016. Combining retrieval, statistics, and inference, to answer elementary science questions. In Thirteenth AAI Conference on Artificial Intelligence.",
+        "score": 0.02
+      },
+      {
+        "heading": "Dorotya Demszky, Kelvin Guo, and Percy Liang. 2018. Transformation question answering datasets into natural language inference answer datasets. arXiv preprint arXiv:1809.02922.",
+        "score": 0.02
+      },
+      {
+        "heading": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, and K. Toutanova. 2018. Bert: Pre-training of deep bidirectional transformers for language understanding. arXiv preprint arXiv:1810.04805.",
+        "score": 0.02
+      },
+      {
+        "heading": "Jiatao Gu, Zhengdong Lu, Hang Li, and Victor O.K. Li. 2016. Incorporating copying mechanism in sequence-to-sequence learning. In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1631-1640. Association for Computational Linguistics.",
+        "score": 0.12
+      },
+      {
+        "heading": "Jerry R Hobbs. 2004. Abduction in natural language understanding. Handbook of pragmatics, pages 724-741.",
+        "score": 0.02
+      },
+      {
+        "heading": "Jerry R Hobbs, Mark E Stickel, Douglas E Appelt, and Paul Martin. 1993. Interpretation as abduction. Artificial intelligence, 63(1-2):69-142.",
+        "score": 0.02
+      },
+      {
+        "heading": "Matthew Honnbali and Ines Montani. 2017. spacy 2: Natural language understanding with bloom embedded- dings, convolutional neural networks and incremen- tal parsing. To appear.",
+        "score": 0.02
+      },
+      {
+        "heading": "Tony Jenkins. 1995. Open Book Assessment in Computing Degree Programmes. Citeseer.",
+        "score": 0.02
+      },
+      {
+        "heading": "Mandar Joshi, Eunsol Choi, Daniel Weld, and Luke Zetzloremyer. 2017. Triviaqa: A large scale dataset for supervised question answering challenge for reading comprehension. In Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1601-1611. Association for Computational Linguistics.",
+        "score": 0.12
+      },
+      {
+        "heading": "Daniel Khashabi, Singbhuba Chaturvedi, Michael Roth, Shyam Upadhay, and Dan Roth. 2018. Looking beyond the surface: A challenge set for reading comprehension over multiple sentences. In Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers), volume 1, pages 252-262.",
+        "score": 0.12
+      },
+      {
+        "heading": "Daniel Khashabi, Tushar Kot, Ashish Sabharwal, and Dan Roth. 2018. Learning what is essential in a question. In Proceedings of the 21st Conference on Empirical Methods in Natural Language Processing (EMNLP 2017), pages 80-89.",
+        "score": 0.12
+      },
+      {
+        "heading": "Guokun Lai, Zhide Xie, Hanxiao Liu, Yiming Yang, and Edward Hoy. 2017. Race: Large-scale reading comprehension dataset from examinations. In Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, pages 785-794. Association for Computational Linguistics.",
+        "score": 0.12
+      },
+      {
+        "heading": "J Landersberger. 1996. Study guides and strategies.",
+        "score": 0.02
+      },
+      {
+        "heading": "Toder Mihalcea, Peter Clark, Tushar Kot, and Ashish Sabharwal. 2018. Can a sun of automl encoder be criticity? a new dataset for open book question answering. In EMNLP.",
+        "score": 0.02
+      },
+      {
+        "heading": "Arindam Mitra, Peter Clark, Oyvind Tafjord, and Chitta Baral. 2019. Declarative question answering over knowledge bases containing natural language text with answer set programming baseline.",
+        "score": 0.02
+      },
+      {
+        "heading": "Ryan Musa, Xiaoyan Wang, Achille Fokine, Nicholas Matt\u00e9, Maria Chang, Gagan Papanikoulapiu, Bassem own, Mohammed Hamdoulapoula, and Michael Witbrock. 2018. Answering science exam questions using query rewriting with background knowledge, arXiv preprint arXiv:1809.05726.",
+        "score": 0.02
+      },
+      {
+        "heading": "Jianmo Ni, Chenguang Zhu, Weizhu Chen, and Julian McAuley. 2018. Learning to attend on essential terms: An enhanced retriever-reader model for scientific question answering. arXiv preprint arXiv:1808.04952.",
+        "score": 0.02
+      },
+      {
+        "heading": "Peter Norvig. 1983. Frame activated inferences in a story understanding program. In IJCAI, pages 624-626.",
+        "score": 0.02
+      },
+      {
+        "heading": "Peter Norvig. 1987. Inference in text understanding. In AAAI, pages 561-565.",
+        "score": 0.0
+      },
+      {
+        "heading": "Pranav Rajpurkar, JianZhang, Konstantin Lopyrey, and Percy Liang. 2016. Squad: 100,000+ questions for machine comprehension of text. In Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing, pages 2383-2392. Association for Computational Linguistics.",
+        "score": 0.12
+      },
+      {
+        "heading": "Siva Reddy, Danji Chen, and Christopher D Manning. 2018. Cosqa: A conversational question answering challenge. arXiv preprint arXiv:1806.07042.",
+        "score": 0.04
+      },
+      {
+        "heading": "Matthew Richardson, Christopher IC Burges, and Erin Renshaw. 2013. Mestet: A challenge dataset for the open-domain machine comprehension of text. In Proceedings of the 2013 Conference on Empirical Methods in Natural Language Processing, pages 1935-1944.",
+        "score": 0.12
+      },
+      {
+        "heading": "Minjoon Seo, Aniruddha Kembhavi, Ali Farhadi, and Hannaneh Hajishirzi. 2016. Bidirectional attention flow for machine comprehension. arXiv preprint arXiv:1611.01603.",
+        "score": 0.02
+      },
+      {
+        "heading": "Kai Sun, Dian Yu, Dong Yu, and Claire Cardie. 2018. Improving machine reading comprehension with general reading strategies. CoRR, abs/1810.13441.",
+        "score": 0.02
+      },
+      {
+        "heading": "Oyvind Tafjord, Peter Clark, Matt Gardner, Wen-tau Yih, and Ashish Sabharwal. 2018. Quarel: A dataset and models for answering questions about qualitative relationships. arXiv preprint arXiv:1811.08048.",
+        "score": 0.02
+      },
+      {
+        "heading": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Lukasz Kaiser, and Illia Polosukhin. 2017. Attention is all you need. In Advances in Neural Information Processing Systems, pages 5998-6008.",
+        "score": 0.02
+      },
+      {
+        "heading": "Alex Wang, Ampreet Singh, Julian Michael, Felix Hill, Omer Levy, and Samuel R Bowman. 2018. Glue: A multi-task benchmark and analysis platform for natural language understanding. arXiv preprint arXiv:1804.07461.",
+        "score": 0.04
+      },
+      {
+        "heading": "Robert Winensky. 1983. Planning and understanding: A computational approach to human reasoning.",
+        "score": 0.02
+      },
+      {
+        "heading": "Robert Winensky, David N Chin, Marc Lucia, James Martin, James Mayfield, and Dekai Wu. 2000. The berkeley unix consultant project. In Intelligent Help Systems for UNIX, pages 49-94. Springer.",
+        "score": 0.12
+      },
+      {
+        "heading": "Rowan Zellers, Yontan Basik, Roy Schwartz, and Yejin Choi. 2018. Swag: a large-scale adversarial dataset for grounded commonsense inference. arXiv preprint arXiv:1808.05326.",
+        "score": 0.02
+      },
+      {
+        "heading": "Yuyu Zhang, Hanjun Dai, Kamil Toraman, and Le Song. 2018. Kg 2: Learning to reason science exam questions with contextual knowledge graph embeddings. arXiv preprint arXiv:1805.12593.",
+        "score": 0.02
+      }
+    ],
+    "selected": "Eugene Charniak and Robert Goldman. 1988. A logic for semantic interpretation. In Proceedings of the 26th annual meeting on Association for Computational Linguistics, Pages 87-94. Association for Computational Linguistics.",
+    "timestamp": "2026-04-25T18:11:02.733011"
+  },
+  {
+    "step": 8,
+    "current_node": "3. Annotation",
+    "candidates": [
+      {
+        "heading": "We acquired the data in two rounds of annotation. In the first one, we were looking for original and uncommon sentence change suggestions. In the second one, we collected sentence alterations using ideas from the first round. The first two rounds of annotation for COSTRA could be broadly called as collecting ideas and collecting data, respectively.",
+        "score": 0.12
+      },
+      {
+        "heading": "3.1. First Round: Collecting Ideas",
+        "score": 0.02
+      },
+      {
+        "heading": "3.2. Second Round: Collecting Data",
+        "score": 0.68
+      }
+    ],
+    "selected": "3.2. Second Round: Collecting Data",
+    "timestamp": "2026-04-25T18:11:05.465706"
+  },
+  {
+    "step": 9,
+    "current_node": "4 Discussion and conclusion",
+    "candidates": [
+      {
+        "heading": "In this work, we propose a simple baseline method for text classification. Unlike unsupervisedly trained word vectors from word2vec, our word features can",
+        "score": 0.0
+      },
+      {
+        "heading": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+        "score": 0.12
+      },
+      {
+        "heading": "Acknowledgement.",
+        "score": 0.04
+      }
+    ],
+    "selected": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+    "timestamp": "2026-04-25T18:11:08.580895"
+  },
+  {
+    "step": 10,
+    "current_node": "5 Analysis & Discussion",
+    "candidates": [
+      {
+        "heading": "5.1 Model Analysis",
+        "score": 0.02
+      }
+    ],
+    "selected": "5.1 Model Analysis",
+    "timestamp": "2026-04-25T18:11:11.004404"
+  },
+  {
+    "step": 11,
+    "current_node": "3.2. Second Round: Collecting Data",
+    "candidates": [
+      {
+        "heading": "Sentence Transformations",
+        "score": 0.02
+      },
+      {
+        "heading": "Seed Data",
+        "score": 0.02
+      },
+      {
+        "heading": "Spell-Checking",
+        "score": 0.04
+      }
+    ],
+    "selected": "Spell-Checking",
+    "timestamp": "2026-04-25T18:11:13.499732"
+  },
+  {
+    "step": 12,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.04
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.02
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.02
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.02
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.04
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T18:11:17.497484"
+  },
+  {
+    "step": 13,
+    "current_node": "References",
+    "candidates": [
+      {
+        "heading": "[Agarwal et al.2014] Alekh Agarwal, Olivier Chapelle, Miroslav Dudik, and John Langford. 2014. A reliable effective terascale linear ranking system. JMLR.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Collobortt and Weston2008] Ronan Collobort and Jason Weston. 2008. A unified architecture for natural language processing: Deep neural networks with multi-task learning. In ICML.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Conneau et al.2016] Alexis Conneau, Holger Schwenk, Loic Barrault, and Xuan LeCan. 2016. Very deep convolutional networks for language representation. arXiv preprint arXiv:1606.01781.",
+        "score": 0.02
+      },
+      {
+        "heading": "[DeWerter et al.1990] Scott DeWerter, Susanan T Dy, Ma-gia, Moore W Furns, Thomas K Lounder, and Richard Harmanse. 1990. Indexing by latent semantic analysis. Journal of the american society for information science.",
+        "score": 0.12
+      },
+      {
+        "heading": "[Fan et al.2008] Rong-En Fan, Kai-Wei Chang, Cho-Ji Hsieh, Xiang-Rui Wang, and Chin-Jen Lin. 2008. Libraryfm: A library for large linear classification. JMLR.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Goodman2001] Joshua Goodman. 2001. Classes for fast maximum entropy training. In ICASSP.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Joachims1998] Thorsten Joachims. 1998. Text categorization with support vector machines: Learning with many relevant features. Springer.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Kim2014] Yoon Kim. 2014. Convolutional neural networks for sentence classification. In EMNLP.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Levy et al.2015] Omer Levy, Yoav Goldberg, and Ido Dagan. 2015. Improving distributional similarity with lessons learned from word embeddings. TACL.",
+        "score": 0.02
+      },
+      {
+        "heading": "[McCallum and Nigam1998] Andrew McCallum and Kamal Nigam. 1998. A comparison of the conventional models for naive bayes text classification. In AAAI workshop on learning for text categorization.",
+        "score": 0.12
+      },
+      {
+        "heading": "[Mikolov et al.2011] Tom\u00e1\u0161 Mikolov, Anoop Deras, Daniel Povey, Lukas Burget, and Jan Cernocky. 2011. Strategies for training large scale neural network language models. In Workshop on Automatic Speech Recognition and Understanding, IEEE.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Mikolov et al.2013] Tomas Mikolov, Kai Chen, Greg Corradine, and Jeffrey Dean. 2013. Efficient estimation of word representations in vector space. arXiv preprint arXiv:1301.3781.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Pan and Lee2008] Bo Pang and Lillian Lee. 2008. Opinion mining and sentiment analysis. Foundations and trends in information retrieval.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Schutze1992] Hinrich Schutze. 1992. Dimensions of meaning: Word aware-corporating.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Tang et al.2015] Duyu Tang, Bing Jin, and Ting Liu. 2015. Document modeling with gated lconcurrence neural network for sentiment classification. In EMNLP.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Thome et al.2016] Bart Thome, David A Shamma, Gerald Friedland, Benjamin Elizalde, Karl Ni, Douglas Plan, Domain Birth, and Li-Jia Li. 2016. Ycic100n: The new name in multimedia discovery. volume one: pages 59 72. ACM.",
+        "score": 0.12
+      },
+      {
+        "heading": "[Wang and Manning2012] Sida Wang and Christopher D Manning. 2012. Baselines and bigrams: Simple, good sentiment and topic classification. In ACL.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Weinberger et al.2009] Kilian Weinberger, Anirban Dasgupta, John Langford, Alex Smola, and Josh Attenberg. 2009. Feature hashing for large scale multitask learning. In CCMC.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Weston et al.2011] Jason Weston, Samy Bengio, and Nicholas Julianne. 2011. Wsabie: Scaling up to large vocabulary image annotation. In IJCAI.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Weston et al.2014] Jason Weston, Sumit Chopra, and Keith Adams. 2014. #tagspace: Semantic embedding dashes from hashtags. In EMNLP.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Xiao and Coope2016] Ziyuan Xu and Kyunghyun Cho. 2016. Efficient character-level document classification by combining convolution and recurrent layers. arXiv preprint arXiv:1603.00392.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Zhang and LeCun2015] Xiang Zhang and Yann LeCun. 2015. Text understanding from scratch. arXiv preprint arXiv:1502.01710.",
+        "score": 0.02
+      },
+      {
+        "heading": "[Zhang et al.2015] Xiang Zhang, Junbo Zhao, and Yann LeCun. 2015. Character-level convolutional networks for text classification. In NIPS.",
+        "score": 0.02
+      }
+    ],
+    "selected": "[DeWerter et al.1990] Scott DeWerter, Susanan T Dy, Ma-gia, Moore W Furns, Thomas K Lounder, and Richard Harmanse. 1990. Indexing by latent semantic analysis. Journal of the american society for information science.",
+    "timestamp": "2026-04-25T18:12:01.307710"
+  }
+]

@@ -1,0 +1,378 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.7533
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0133
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0133
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0133
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0133
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0267
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:20:30.871065"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Kunneman et al.",
+        "score": 0.0267
+      },
+      {
+        "heading": "RESEARCH",
+        "score": 0.68
+      },
+      {
+        "heading": "Abbreviations",
+        "score": 0.5067
+      }
+    ],
+    "selected": "RESEARCH",
+    "timestamp": "2026-04-25T18:20:33.473468"
+  },
+  {
+    "step": 3,
+    "current_node": "RESEARCH",
+    "candidates": [
+      {
+        "heading": "Monitoring stance towards vaccination in Twitter messages",
+        "score": 0.1467
+      }
+    ],
+    "selected": "Monitoring stance towards vaccination in Twitter messages",
+    "timestamp": "2026-04-25T18:20:36.038590"
+  },
+  {
+    "step": 4,
+    "current_node": "Abbreviations",
+    "candidates": [
+      {
+        "heading": "EMM: Europe Media Monitor MMR: Mumps, Measles, Rubella LDA: Latent Dirichlet Allocation ML: Machine learning SVM: Support Vector Machines AUC: Area under the ROC Curve Clf: Classifier NB: Naive Bayes Pr: Precision Re: Recall",
+        "score": 0.0133
+      },
+      {
+        "heading": "Declarations",
+        "score": 0.6667
+      },
+      {
+        "heading": "Author details",
+        "score": 0.0067
+      },
+      {
+        "heading": "References",
+        "score": 0.76
+      },
+      {
+        "heading": "Figure legends",
+        "score": 0.0133
+      }
+    ],
+    "selected": "References",
+    "timestamp": "2026-04-25T18:20:39.204383"
+  },
+  {
+    "step": 5,
+    "current_node": "References",
+    "candidates": [
+      {
+        "heading": "1. Chen, E., Eygenbach, D. Pangentesque in the de age of twitter content analysis of tweets during the 2009 h1n1 outbreak. PLoS one 5(11), 14118 (2010)",
+        "score": 0.12
+      },
+      {
+        "heading": "2. Salath\u00e9, M., K anadashvili, S. Assessing vaccination sentiments with online social media: implications for infectious disease dynamics and control. PLoS computational biology 7(10), 1002199 (2011)",
+        "score": 0.1333
+      },
+      {
+        "heading": "3. Du, J., Yao, S., Hong, L., Xu, Y., C. J. et al.: Comparison on machine learning based approaches for sentiment analysis on hv vaccines related tweets. Journal of biomedical semantics 8(1) (2017)",
+        "score": 0.1333
+      },
+      {
+        "heading": "4. Masey, P.M., Leader, A., Yon-Tom, E., Budde, A., Fisher, K., Klasen, A., Applying: multiple data collection tools to quantify the public's perception of the HPV vaccination or communication on twitter. Journal of medical Internet research 18(2), 318 (2016)",
+        "score": 0.1267
+      },
+      {
+        "heading": "5. Lanas, H., Smit, D.M., Platzerup, P., Cumming, M., Eckersberger, E., Freidfeld, C.C., Ghinai, I., Jarretts, C., Paulsohn, L., BrowserRouter, J. et al.: Measuring vaccine confidence: analysis of data from a website by a medicine surveillance system used to analyze public concerns about vaccines. The lancet infectious diseases 13(7), 606-613 (2013)",
+        "score": 0.1267
+      },
+      {
+        "heading": "6. Linge, J.P., Steinbringer, R., Weber, T.P., Tangbarban, R., van der Geest, E., Ol Koudairy, H. Dhiliani, S. Nilanists, I. InterNET surveys for alerting early health of threats. Eurosurveillance 14(13) (2009)",
+        "score": 0.1333
+      },
+      {
+        "heading": "7. Rotella, A., Velama, J., Gems, M.,  Bovet, G.,  S.  R.  S.  S.  P.  A.  V.  P.  R.  S.  C.  P.  S.  Medry, An ear-sensing system for the detection of (re-) emerging food-and-feed borne hazards. Food Research International 43(5), 1553-1556 (2010)",
+        "score": 0.1267
+      },
+      {
+        "heading": "8. Becker, B.F.H., Larson, H.J., Bonhoeffer, J., van Mullem, E.M., Kern, J.S., Kourganjian, B.M.C., J.M.: Evaluation of a monitoring, mobilization and response system for vaccine hesitancy. Vaccine 38(2), 156-161 (2017)",
+        "score": 0.1133
+      },
+      {
+        "heading": "9. Huang, X. M., Smith, C. M., Paul, M. J., Rybhook, D., Quinn, S. C., Drezne, M.: Examining a pattern of influence and vaccination in social media. In: Proceedings of the AAAI Joint Workshop on Health Informatics (WUI), Page 54 (2014)",
+        "score": 0.1267
+      },
+      {
+        "heading": "10. Aquino, F., Donetzeli, G. de Franco, E. PrintWriter, G., Logapolu, P.I., Carducci, A. The web and the public confidence in vaccination: an analysis of the european situation. Vaccine 35(4), 448-457 (2017)",
+        "score": 0.1267
+      },
+      {
+        "heading": "11. Wagner, M., Lamos, V. P., Bes, R. The added value of online user-generated content in traditional methods for influenza surveillance. Scientific reports 8(1), 13963 (2018)",
+        "score": 0.1267
+      },
+      {
+        "heading": "12. Lamos, V., de Boer, T., Cristianini, N. Flu detector-tracking epidemics on twitter. In: Joint European Conference on Machine Learning and Knowledge Discovery in Databases, pp. 599-602 (2010). Springer",
+        "score": 0.0267
+      },
+      {
+        "heading": "13. Nagar, Y., Quan, F., Freifeld, C., Santillana, M., Nojima, A., Chumsra, R., Brownstein, J.S.: A case study of the new way: 2012-2013 influenza season: the daily geo-coded twitter data from temporal and spatiotemporal perspective. Journal of medical internet research 16(10) (2014)",
+        "score": 0.12
+      },
+      {
+        "heading": "14. Kim, E.K., Seok, J.H., OS, J.S., Lee, H.W., Kim, K.H.: Use of hashtag twitter to track and predict human influenza infection. PloS one 8(7), 69305 (2013)",
+        "score": 0.1267
+      },
+      {
+        "heading": "15. Signore, A., S. M. I., Dingers, L.: The use of twitter to track levels of disease activity and public concern in the consul in the during a h1n1 pandemic. PloS one 5(6), 19467 (2011)",
+        "score": 0.1267
+      },
+      {
+        "heading": "16. Wasserman, P.L., Ruigrok, N.: Pandemic alarm in the Dutch media: Media coverage of the 2009 influenza a (h1n1) pandemic and the role of the expert sources. European Journal of Communication 28(4), 436-453 (2013)",
+        "score": 0.1133
+      },
+      {
+        "heading": "17. Mollema, L., Harmsen, I.A., Broekman, E., Cijnk, R., De Melker, H., Pasdonen, J., Tobi, C., Roemer, R., Das, E.: Disease detection and public health surveillance: an analysis of tweets, other social media, and online newspapers during the outbreaks in the Netherlands 2013. Journal of medical internet research 18(7) (2015)",
+        "score": 0.12
+      },
+      {
+        "heading": "18. Bello-Oye, G., Hernandez-Casto, J., Camacha, D.: Detecting discussions community on vaccinations in twitter. Future Generation Computer Systems 66, 125-136 (2017)",
+        "score": 0.0267
+      },
+      {
+        "heading": "19. Kang, G. J., Reyzin-S.R., Mackey, S., Schilit, J. T., Marieau, A., Abbas, M.K., Sawrop, S.: Sentiment network social analysis of vaccination sentiment on twitter. Vaccine 35(29), 3621-3638 (2017)",
+        "score": 0.1267
+      },
+      {
+        "heading": "20. Tangheliru, T.R., Roychowdhury, V., Gliem, B., Crespi, C.M., Bandari, R., Wadia, A., Falahi, M., Ebrahimzadeh, E., Bastani, R.: \"mommy blog\" and the vaccination experience narrative results from a machine-learning approach for story aggregation in parenting social media sites. JMR public health and surveillance 2(2) (2016)",
+        "score": 0.1333
+      },
+      {
+        "heading": "21. Blei, D.M., Ng, A. Y., Jordan, M. I.: Latent dirichlet allocation. Journal of machine learning Research 3, 993-1023 (2003)",
+        "score": 0.1133
+      },
+      {
+        "heading": "22. Surian, D., Nguyen, D.Q., Kennedy, G., Johnson, M., Coiera, E., Dum, A.G.: Characterizing twitter discussions about hcv vaccines using topic modeling and community detection. Journal of medical internet research 18(8) (2016)",
+        "score": 0.12
+      },
+      {
+        "heading": "23. Jipong Kung, Ding-E., van den Bos, G.: Dealing with big data: The case of twitter. Computational Linguistics in the Netherlands Journal 1, 121-134 (2013)",
+        "score": 0.1333
+      },
+      {
+        "heading": "24. Hayes, A.F., Krippendorff, K.: Answering the call for a standard reliability measure for coding data. Communication methods and measurements 1(1), 77-89 (2007)",
+        "score": 0.12
+      },
+      {
+        "heading": "25. Krouv, V., Reynih, P., Jablonski, K.: Inter-coder agreement-an ill-defined problem? In: Proceedings of Recent Advances in Slown Natural Language Processing, pp. 57-62 (2005)",
+        "score": 0.12
+      },
+      {
+        "heading": "26. Krippendorff, K.: Content Analysis: An Introduction to Its Methodology. Sage Thousand Oaks, CA, ??? (2004)",
+        "score": 0.1333
+      },
+      {
+        "heading": "27. Hand, D. J., N. K.: Idiot's guide to sampling: an introduction to observational statistical review 60(3), 385-398 (2001)",
+        "score": 0.1133
+      },
+      {
+        "heading": "28. Hearst, M.A., Dumais, S.T., Osuna, E., Platt, J., Scholkopf, B.: Support vector machines Intelligent Systems and their applications 12(3), 211-223 (1998)",
+        "score": 0.02
+      },
+      {
+        "heading": "29. Pedregosa, F., Vanrongue, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V. et al.: Scikit-learn: Machine learning in python. Journal of machine learning research 12, 2825-2830 (2011)",
+        "score": 0.1267
+      },
+      {
+        "heading": "30. Smelt, T.D., Daelemans, W.: Pattern for python. Journal of Machine Learning Research 13, 2063-2067 (2012)",
+        "score": 0.1267
+      },
+      {
+        "heading": "31. Tong, S., Koller, D.: Support vector machine active learning with applications to text classification. Journal of machine learning research 2, 45-66 (2001)",
+        "score": 0.1333
+      }
+    ],
+    "selected": "2. Salath\u00e9, M., K anadashvili, S. Assessing vaccination sentiments with online social media: implications for infectious disease dynamics and control. PLoS computational biology 7(10), 1002199 (2011)",
+    "timestamp": "2026-04-25T18:21:04.370535"
+  },
+  {
+    "step": 6,
+    "current_node": "Declarations",
+    "candidates": [
+      {
+        "heading": "Ethics approval and consent to participate",
+        "score": 0.1067
+      },
+      {
+        "heading": "Consent for publication",
+        "score": 0.1133
+      },
+      {
+        "heading": "Availability of data and materials",
+        "score": 0.1333
+      },
+      {
+        "heading": "Competing interests",
+        "score": 0.0067
+      },
+      {
+        "heading": "Funding",
+        "score": 0.0067
+      },
+      {
+        "heading": "Author's contributions",
+        "score": 0.0133
+      },
+      {
+        "heading": "Acknowledgements",
+        "score": 0.02
+      }
+    ],
+    "selected": "Availability of data and materials",
+    "timestamp": "2026-04-25T18:21:08.392451"
+  },
+  {
+    "step": 7,
+    "current_node": "Monitoring stance towards vaccination in Twitter messages",
+    "candidates": [
+      {
+        "heading": "Florian Kunneman1*, Mattijs Lambooij2, Albert Wong2, Antal dan den Bosch1,3 and Liesbeth Mollema2",
+        "score": 0.0
+      },
+      {
+        "heading": "*Correspondence: f.kunneman@ru.nl\n1Radboud Universiteit, Erasmuskammer 1, 6525 HT Nijmegen, The Netherlands\nFull list of author information is available at the end of the article",
+        "score": 0.1267
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.04
+      },
+      {
+        "heading": "Background",
+        "score": 0.0333
+      },
+      {
+        "heading": "Implementation",
+        "score": 0.7
+      },
+      {
+        "heading": "Experimental Set-up",
+        "score": 0.5133
+      },
+      {
+        "heading": "Results",
+        "score": 0.3667
+      }
+    ],
+    "selected": "Implementation",
+    "timestamp": "2026-04-25T18:21:13.486961"
+  },
+  {
+    "step": 8,
+    "current_node": "Implementation",
+    "candidates": [
+      {
+        "heading": "We set out to curate a corpus of tweets annotated for their stance towards vaccination, and to employ this corpus to train a machine learning classifier to distinguish tweets with a negative stance towards vaccination from other tweets. In the following, we will describe the stages of data acquisition, from collection to labeling.",
+        "score": 0.14
+      },
+      {
+        "heading": "Data collection",
+        "score": 0.0533
+      },
+      {
+        "heading": "Data annotation",
+        "score": 0.0333
+      },
+      {
+        "heading": "Data categorization",
+        "score": 0.04
+      }
+    ],
+    "selected": "We set out to curate a corpus of tweets annotated for their stance towards vaccination, and to employ this corpus to train a machine learning classifier to distinguish tweets with a negative stance towards vaccination from other tweets. In the following, we will describe the stages of data acquisition, from collection to labeling.",
+    "timestamp": "2026-04-25T18:21:16.207350"
+  }
+]

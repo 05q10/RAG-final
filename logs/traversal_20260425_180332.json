@@ -1,0 +1,222 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.69
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0625
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:03:15.938629"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+        "score": 0.8025
+      }
+    ],
+    "selected": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "timestamp": "2026-04-25T18:03:20.505163"
+  },
+  {
+    "step": 3,
+    "current_node": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "candidates": [
+      {
+        "heading": "Suwon Son\u00b9, Ahmed Ali\u00b2, James Glass\u00b9",
+        "score": 0.0
+      },
+      {
+        "heading": "MIT Computer Science and Artificial Intelligence Laboratory (CSAIL), Cambridge, MA, USA\u00b9\nQatar Computing Research Institute, HBKU, Doha, Qatar\u00b2",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.05
+      },
+      {
+        "heading": "1. INTRODUCTION",
+        "score": 0.0625
+      },
+      {
+        "heading": "2. MGB-3 ARABIC DIALECT IDENTIFICATION",
+        "score": 0.0125
+      },
+      {
+        "heading": "3. DIALECT IDENTIFICATION TASK & SYSTEM",
+        "score": 0.025
+      },
+      {
+        "heading": "4. ADI EXPERIMENTS",
+        "score": 0.0375
+      },
+      {
+        "heading": "5. CONCLUSION",
+        "score": 0.0375
+      },
+      {
+        "heading": "6. REFERENCES",
+        "score": 0.0375
+      }
+    ],
+    "selected": "1. INTRODUCTION",
+    "timestamp": "2026-04-25T18:03:23.405140"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Global Greedy Dependency Parsing",
+        "score": 0.075
+      }
+    ],
+    "selected": "Global Greedy Dependency Parsing",
+    "timestamp": "2026-04-25T18:03:25.922202"
+  },
+  {
+    "step": 5,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.15
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.0375
+      },
+      {
+        "heading": "References",
+        "score": 0.05
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T18:03:29.173182"
+  },
+  {
+    "step": 6,
+    "current_node": "1. INTRODUCTION",
+    "candidates": [
+      {
+        "heading": "One of the challenges of processing real-world spoken content, such as media broadcasts, is the potential presence of different dialects of a language in the material. Dialect identification can be a useful capability to identify which dialect is being spoken during a recording. Dialect identification can be regarded as a special case of language recognition, requiring an ability to determine difference between members within the same language family, as opposed to across language family lines (i.e., for language recognition). The dominating approach, based on i-vector extraction, has been proven to be very effective for both language and speaker recognition [1]. Recently, phonetically aware deep neural models have also been found to be in effective in combination with i-vectors [2, 3, 4]. Phonetically aware models could be beneficial for dialect identification, since they provide a mechanism to focus attention on small phonetic differences between dialects with predominant common phonetic inventories.",
+        "score": 0.15
+      },
+      {
+        "heading": "Since 2015, the Arabic Multi-Genre Broadcast (MGB) Challenge tasks have provided a valuable resource for researchers interested in processing multi-dialectal Arabic speech. For the ASU 2017 MGB-3 Challenge, there were two possible tasks. The first task was aimed at developing an automatic speech recognition system for Arabic dialect speech based on a multi-genre broadcast audio dataset. The second task was aimed at developing an Arabic Dialect Identification (ADI) capability for five major Arabic dialects. This paper reports our experimenting efforts for the ADI task.",
+        "score": 0.1125
+      },
+      {
+        "heading": "While the MGB-3 Arabic task ASK included training data, it focused solely on broadcast news. Our approach to the ADI focused on high-quality Al Jazeera news broadcasts as well as transcriptions generated by a multi-dialect ASR system created from the MGB-2 dataset [5]. The biggest difference from previous MGB challenges is that only a relatively small development set of in-domain data is provided for adaptation to the test set (for the ADI task) to minimize the risk of overfitting. For the ADI baseline, participants were also provided with i-vectors from the audio dataset, and lexical features from the transcriptions. Evaluation software was shared with all participants using baseline features available via GitHub\u00b9.",
+        "score": 0.1375
+      },
+      {
+        "heading": "The evaluation scenario for the MGB-3 ADI task can be viewed as domain and channel mismatch because the recording environment and the training data is different from the development and test data. In general, channel or domain mismatch between the training and test data can be a significant factor affecting system performance. Differences in channel, genre, language, topic etc. produce shifts in low-dimensional projections of the corresponding samples and ultimately cause performance degradations on evaluation data.",
+        "score": 0.1375
+      },
+      {
+        "heading": "In order to address performance degradation of speaker and language recognition systems due to domain mismatches, researchers have explored various approaches to compensate for, and to adapt to the mismatch [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]. For the MGB-3 ADI task, we utilized the development data to adapt to the test data recording domain, and investigated approaches to improve ADI performance both on the domain mismatched scenario, and the matching scenario,",
+        "score": 0.1375
+      },
+      {
+        "heading": "\u00b9https://github.com/qetridialectid",
+        "score": 0.0375
+      },
+      {
+        "heading": "by using a recursive whitening transformation, a weighted dialect i-vector model, and a Siamese Neural Network.",
+        "score": 0.8025
+      },
+      {
+        "heading": "In contrast to the language recognition scenario, where there are different linguistic units across languages, language dialects typically share a common phonetic inventory and written language. Thus, we can potentially use ASR outputs such as phonemes, characters and lexicons. N-gram histograms of phonemes, characters and lexicons can be used as feature vectors directly and, indeed, a lexicon-based n-gram feature vector was provided for the MGB-3 ADI baseline. The linguistic feature space is naturally, completely different to the audio feature space, so a fusion of the results from both feature representations has been previously shown to be beneficial [19, 20, 21, 22, 23]. Moreover, for the linguistic features an advantage is that in many mismatched situations because the transcription itself does not reflect the recording environment, and only contains linguistic information. 2",
+        "score": 0.1375
+      },
+      {
+        "heading": "In this paper, we describe our work for the MGB-3 ADI challenge. The MIT-QCRI submitted system is a combination of audio and linguistic feature-based systems, and includes multiple approaches to address the challenging mismatched conditions. From the official results, this system achieved the best performance among all participants. The following sections describe our research in greater detail.",
+        "score": 0.1375
+      }
+    ],
+    "selected": "by using a recursive whitening transformation, a weighted dialect i-vector model, and a Siamese Neural Network.",
+    "timestamp": "2026-04-25T18:03:32.721647"
+  }
+]

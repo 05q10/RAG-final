@@ -1,0 +1,202 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.06
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:47:49.950493"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "score": 0.06
+      }
+    ],
+    "selected": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "timestamp": "2026-04-25T17:47:53.182493"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.04
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.04
+      },
+      {
+        "heading": "References",
+        "score": 0.02
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T17:47:56.101449"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNIVERSAL AND NON-UNIVERSAL TEXT STATISTICS: CLUSTERING COEFFICIENT FOR LANGUAGE IDENTIFICATION",
+        "score": 0.02
+      },
+      {
+        "heading": "Appendices",
+        "score": 0.04
+      },
+      {
+        "heading": "B Texts used",
+        "score": 0.02
+      },
+      {
+        "heading": "References",
+        "score": 0.02
+      }
+    ],
+    "selected": "Appendices",
+    "timestamp": "2026-04-25T17:47:58.882771"
+  },
+  {
+    "step": 5,
+    "current_node": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "candidates": [
+      {
+        "heading": "Duy Tin Vo * 1 Richard Khoury * 2",
+        "score": 0.02
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.06
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.04
+      },
+      {
+        "heading": "2. Related Work",
+        "score": 0.0
+      },
+      {
+        "heading": "3. Our Twitter LID Datasets and Language Labeling",
+        "score": 0.68
+      },
+      {
+        "heading": "4. Proposed Model",
+        "score": 0.0
+      },
+      {
+        "heading": "5. Experimental Results",
+        "score": 0.04
+      },
+      {
+        "heading": "6. Conclusion",
+        "score": 0.72
+      },
+      {
+        "heading": "References",
+        "score": 0.02
+      }
+    ],
+    "selected": "6. Conclusion",
+    "timestamp": "2026-04-25T17:48:02.832191"
+  },
+  {
+    "step": 6,
+    "current_node": "6. Conclusion",
+    "candidates": [
+      {
+        "heading": "In this paper, we first demonstrated how to build balanced, automatically-labelled, and massive LID datasets. These datasets are taken from Twitter, and are thus composed of real-world and noisy messages. We applied our technique to build these datasets ranging from hundreds of thousands to tens of millions of short texts. Next, we proposed our new neural LID system, a CNN-based network with an attention mechanism to mitigate the performance bottleneck issue while maintaining a state-of-the-art performance. The results obtained by our system surpassed five benchmark LID systems by 5% to 10%. Moreover, our analysis revealed that the attention mechanism shed light on inner workings of the typically-black-box neural network, and demonstrated how it helps pick out the most important linguistic features while ignoring noise. All of our datasets and source code are publicly available at https://github.com/duytinvo/LID_NN.",
+        "score": 0.96
+      }
+    ],
+    "selected": "In this paper, we first demonstrated how to build balanced, automatically-labelled, and massive LID datasets. These datasets are taken from Twitter, and are thus composed of real-world and noisy messages. We applied our technique to build these datasets ranging from hundreds of thousands to tens of millions of short texts. Next, we proposed our new neural LID system, a CNN-based network with an attention mechanism to mitigate the performance bottleneck issue while maintaining a state-of-the-art performance. The results obtained by our system surpassed five benchmark LID systems by 5% to 10%. Moreover, our analysis revealed that the attention mechanism shed light on inner workings of the typically-black-box neural network, and demonstrated how it helps pick out the most important linguistic features while ignoring noise. All of our datasets and source code are publicly available at https://github.com/duytinvo/LID_NN.",
+    "timestamp": "2026-04-25T17:48:05.326818"
+  }
+]

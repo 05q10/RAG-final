@@ -1,0 +1,302 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0375
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0125
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:48:16.166775"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+        "score": 0.15
+      }
+    ],
+    "selected": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "timestamp": "2026-04-25T17:48:18.849184"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "BERTQA - Attention on Steroids",
+        "score": 0.1375
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.05
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.05
+      },
+      {
+        "heading": "3 Methods",
+        "score": 0.05
+      },
+      {
+        "heading": "4 Results and Analysis",
+        "score": 0.025
+      },
+      {
+        "heading": "5 Conclusion",
+        "score": 0.0125
+      },
+      {
+        "heading": "References",
+        "score": 0.0375
+      }
+    ],
+    "selected": "BERTQA - Attention on Steroids",
+    "timestamp": "2026-04-25T17:48:22.531976"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+        "score": 0.05
+      }
+    ],
+    "selected": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+    "timestamp": "2026-04-25T17:48:24.951038"
+  },
+  {
+    "step": 5,
+    "current_node": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+    "candidates": [
+      {
+        "heading": "Duy Tin Vo * 1 Richard Khoury * 2",
+        "score": 0.0125
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0375
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.025
+      },
+      {
+        "heading": "2. Related Work",
+        "score": 0.0375
+      },
+      {
+        "heading": "3. Our Twitter LID Datasets and Language Labeling",
+        "score": 0.0125
+      },
+      {
+        "heading": "4. Proposed Model",
+        "score": 0.025
+      },
+      {
+        "heading": "5. Experimental Results",
+        "score": 0.0375
+      },
+      {
+        "heading": "6. Conclusion",
+        "score": 0.025
+      },
+      {
+        "heading": "References",
+        "score": 0.0375
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T17:48:29.083900"
+  },
+  {
+    "step": 6,
+    "current_node": "BERTQA - Attention on Steroids",
+    "candidates": [
+      {
+        "heading": "Ankit Chadha\nankitrc@stanford.edu\nRewa Sood\nrssood@stanford.edu",
+        "score": 0.0125
+      },
+      {
+        "heading": "March 17, 2019",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.7575
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T17:48:31.651207"
+  },
+  {
+    "step": 7,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "In this work, we extend the Bidirectional Encoder Representations from Transformers (BERT) with an emphasis on directed correction to attention to obtain an improved F1 performance on the SQUAD2.0 dataset. The Transformer architecture on which BERT is based places hierarchical global attention on the concatenation of the context and the query. Our additions to the BERT architecture augment this attention with a more focused query to context (Q2C) and query to context (Q2C) attention via a set of modified Transformer encoder units. In addition, we apply doctrine convolution based feature extraction within the correction attention architecture to add localized information to self-attention. We found that correction attention significantly improves the no answer F1 by 4 points in the base and 1 point in the large architecture. After adding skip connections the no answer F1 improved further without causing an additional loss in has answer F1. The addition of localized feature extraction added to attention further improved the model F1 by 47.01 in the base architecture. We applied our findings to the large BERT model which contained wins twice as many layers and further used our own augmented version of the SQUAD 2.0 dataset created by back translation, which we have named SQUAD 2.0. Finally, we performed hyperparameter tuning and enumerated the best models for a final F1/EM of 82.317/79.442 (Attention on Steroids, PCE Test Leaderboard).",
+        "score": 0.15
+      }
+    ],
+    "selected": "In this work, we extend the Bidirectional Encoder Representations from Transformers (BERT) with an emphasis on directed correction to attention to obtain an improved F1 performance on the SQUAD2.0 dataset. The Transformer architecture on which BERT is based places hierarchical global attention on the concatenation of the context and the query. Our additions to the BERT architecture augment this attention with a more focused query to context (Q2C) and query to context (Q2C) attention via a set of modified Transformer encoder units. In addition, we apply doctrine convolution based feature extraction within the correction attention architecture to add localized information to self-attention. We found that correction attention significantly improves the no answer F1 by 4 points in the base and 1 point in the large architecture. After adding skip connections the no answer F1 improved further without causing an additional loss in has answer F1. The addition of localized feature extraction added to attention further improved the model F1 by 47.01 in the base architecture. We applied our findings to the large BERT model which contained wins twice as many layers and further used our own augmented version of the SQUAD 2.0 dataset created by back translation, which we have named SQUAD 2.0. Finally, we performed hyperparameter tuning and enumerated the best models for a final F1/EM of 82.317/79.442 (Attention on Steroids, PCE Test Leaderboard).",
+    "timestamp": "2026-04-25T17:48:34.065128"
+  },
+  {
+    "step": 8,
+    "current_node": "Few-shot Natural Language Generation for Task-Oriented Dialog",
+    "candidates": [
+      {
+        "heading": "Baolin Peng, Chenguang Zhu, Chunyuan Li\nXiujun Li, Jinchao Li, Michael Zeng, Jianfang Gao\nMicrosoft Research, Redmond\n{bapeng, chezhu, chunyl, xiul, jincli, nzeng, jfgao}@microsoft.com",
+        "score": 0.0125
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0125
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.025
+      },
+      {
+        "heading": "2 Background",
+        "score": 0.0375
+      },
+      {
+        "heading": "3 Semantically Conditioned GPT",
+        "score": 0.05
+      },
+      {
+        "heading": "4 Dataset: FEWSHOTWOZ",
+        "score": 0.125
+      },
+      {
+        "heading": "5 Related Work",
+        "score": 0.025
+      },
+      {
+        "heading": "6 Experiments",
+        "score": 0.0375
+      },
+      {
+        "heading": "7 Conclusion and Future Work",
+        "score": 0.025
+      },
+      {
+        "heading": "References",
+        "score": 0.025
+      }
+    ],
+    "selected": "4 Dataset: FEWSHOTWOZ",
+    "timestamp": "2026-04-25T17:48:40.414693"
+  },
+  {
+    "step": 9,
+    "current_node": "1 Introduction",
+    "candidates": [
+      {
+        "heading": "Through this CS224N Pre-trained Contextual Embeddings (PCE) project, we tackle the question answering problem which is one of the most popular in NLP and has been brought to the forefront by datasets such as SQUAD 2.0. This problem's success stems from both the challenge it presents by datasets such as approaching human level attention. As most, if not all, of the problems humans solve every day are based on a compression, creating an deep learning basing solution that has access to the entire internet is a critical milestone for NLP. Through our project, our group has tested the limits of applying attention in BERT (4) to improving the network's performance on the SQUAD2.0 dataset (3). BERT's primary contribution is the concatenation of the query and the context within this attention vector in a global fashion. We propose BERTQA (9) which adds Context to Query (C2Q) and Query-to-Context (Q2C) attention in addition to localized feature extraction via 1D convolutions. We implemented the additions ourselves, while the PyTorch baseline BERT code was obtained from (6). The SQUAD2.0 answers span from a length of zero to multiple words and this additional attention provides a way to further optimize this, allow the network to better learn to detect answer spans varying of size. We empirical the findings from this part of our project to the large BERT model, which has twice as many layers as the base BERT model. We also augmented the SQUAD2.0 dataset with additional backtranslated examples. This augmented dataset will be publicly available on our github (8) on the completion of this course. After performing hyperparameter tuning, we ensembled our two best networks to get F1 and EM scores of 82.317 and 79.442 respectively. The experiments took around 300 GPU hours to train.",
+        "score": 0.175
+      }
+    ],
+    "selected": "Through this CS224N Pre-trained Contextual Embeddings (PCE) project, we tackle the question answering problem which is one of the most popular in NLP and has been brought to the forefront by datasets such as SQUAD 2.0. This problem's success stems from both the challenge it presents by datasets such as approaching human level attention. As most, if not all, of the problems humans solve every day are based on a compression, creating an deep learning basing solution that has access to the entire internet is a critical milestone for NLP. Through our project, our group has tested the limits of applying attention in BERT (4) to improving the network's performance on the SQUAD2.0 dataset (3). BERT's primary contribution is the concatenation of the query and the context within this attention vector in a global fashion. We propose BERTQA (9) which adds Context to Query (C2Q) and Query-to-Context (Q2C) attention in addition to localized feature extraction via 1D convolutions. We implemented the additions ourselves, while the PyTorch baseline BERT code was obtained from (6). The SQUAD2.0 answers span from a length of zero to multiple words and this additional attention provides a way to further optimize this, allow the network to better learn to detect answer spans varying of size. We empirical the findings from this part of our project to the large BERT model, which has twice as many layers as the base BERT model. We also augmented the SQUAD2.0 dataset with additional backtranslated examples. This augmented dataset will be publicly available on our github (8) on the completion of this course. After performing hyperparameter tuning, we ensembled our two best networks to get F1 and EM scores of 82.317 and 79.442 respectively. The experiments took around 300 GPU hours to train.",
+    "timestamp": "2026-04-25T17:48:42.982313"
+  },
+  {
+    "step": 10,
+    "current_node": "2 Related Work",
+    "candidates": [
+      {
+        "heading": "The SQUAD2.0 creators proposed this dataset as a means for networks to actually understand the text they were being interrogated about rather than simply being extractive parsers. Many networks stepped up to the challenge including BERT, BIDAF, and QANET. BERT is a fully feed forward network that is based on the transformer architecture (5). The base BERT model has 12 transformer encoder layers that terminate in an interchangeable final layer which can be finetuned to the specific task. We chose this network as our baseline because of its use of contextual embeddings and global attention and because of the speed of training. We believe that the base BERT model is a free architecture. Our inspiration for our modifications from the BIDAF and QANET models. BIDAF is an LSTM based network that uses char, word, and contextual embeddings as well as feed through Context-to-Query (C2Q) and Query-to-Context (Q2C) layers. The final logits are derived from separate Start and End output layers, as opposed to BERT which derives these logits together. Our C2Q2C architecture is opposed to BERT which derives these logits together. As for the QANET model, which is also a fully feed forward network that emphasizes the use of convolutions to capture the local structure of text. Based on this paper, we created a convolutional layer within the C2Q2C architecture to add localized information to BERT's global attention and the C2Q2C question attention.",
+        "score": 0.815
+      },
+      {
+        "heading": "In addition to referencing these papers that helped us build a successful model, we also explored many other papers which either addressed the same problem or used a similar model based only on BERT in combination with our additions to BERT. The three main papers from which we tried to gain ideas are U-Net: Machine Reading Comprehension with Unanswerable Questions (10), Attention-over-Attention Neural Networks for Reading Comprehension (11), and FlowQA: Grasping Flow in History for Conversational Machine Comprehension (13). We tried implementing the multitask learning methodology presented in (13) but found that it taken through a series of substitutions \uadf8\ub7ec\ub098 to create a problem of whether the question has an answer. We combined this prediction with the prediction of Start and End logits by combining the logits' crossproducty loss and the [CLS] binary crossentropy loss. Unfortunately, this additional loss seemed to be hindering the network's learning ability. We conjecture that this type of multitask learning would benefit from full training instead of the finetuning we were using. Moreover, because of resources on time, line. We looked to Attention-over-Attention as a source of additional ways of injecting attention into our network. Attention-over-Attention has a dot-product based attention mechanism that attends to attention vector instead of embeddings vector. We believe this method did not help in our case because BERT works with the Context and the Query as part of the same vector while the Attention-over-Attention model requires an understanding of the Context and the Query vector separately. As a side note, we do separate the Context and Query vector derived from BERT before the concatenation layers of our model, but these layers are not negatively affected by the fact that these separated vectors contain 'mixed' information between the Context and Query. Finally, we explored the FlowQA paper which proposed combining embeddings from multiple layers as an input to the final prediction layer. We implemented this idea by concatenating embeddings from multiple BERT layers as an input to our final prediction layer. This final layer was simply an additional transformer encoder and we think that the encoder does not have the LSTM's ability of being able to aggregate information from multiple sources.",
+        "score": 0.2975
+      }
+    ],
+    "selected": "The SQUAD2.0 creators proposed this dataset as a means for networks to actually understand the text they were being interrogated about rather than simply being extractive parsers. Many networks stepped up to the challenge including BERT, BIDAF, and QANET. BERT is a fully feed forward network that is based on the transformer architecture (5). The base BERT model has 12 transformer encoder layers that terminate in an interchangeable final layer which can be finetuned to the specific task. We chose this network as our baseline because of its use of contextual embeddings and global attention and because of the speed of training. We believe that the base BERT model is a free architecture. Our inspiration for our modifications from the BIDAF and QANET models. BIDAF is an LSTM based network that uses char, word, and contextual embeddings as well as feed through Context-to-Query (C2Q) and Query-to-Context (Q2C) layers. The final logits are derived from separate Start and End output layers, as opposed to BERT which derives these logits together. Our C2Q2C architecture is opposed to BERT which derives these logits together. As for the QANET model, which is also a fully feed forward network that emphasizes the use of convolutions to capture the local structure of text. Based on this paper, we created a convolutional layer within the C2Q2C architecture to add localized information to BERT's global attention and the C2Q2C question attention.",
+    "timestamp": "2026-04-25T17:48:45.668336"
+  }
+]

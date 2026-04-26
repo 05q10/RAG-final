@@ -1,0 +1,202 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.6945
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0364
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0273
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:47:12.049177"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+        "score": 0.9636
+      }
+    ],
+    "selected": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "timestamp": "2026-04-25T17:47:14.566445"
+  },
+  {
+    "step": 3,
+    "current_node": "COSTRA 1.0: A Dataset of Complex Sentence Transformations",
+    "candidates": [
+      {
+        "heading": "Petra Baran\u010dikov\u00e1, Ondrej Bojar\nCharles University\nFaculty of Mathematics and Physics\nInstitute of Applied Linguistics\n{baranckova,bojar}@ufal.mff.cuni.cz",
+        "score": 0.1091
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.6855
+      },
+      {
+        "heading": "1. Introduction",
+        "score": 0.0455
+      },
+      {
+        "heading": "2. Background",
+        "score": 0.0182
+      },
+      {
+        "heading": "3. Annotation",
+        "score": 0.7745
+      },
+      {
+        "heading": "4. Dataset Description",
+        "score": 0.1364
+      },
+      {
+        "heading": "5. Conclusion and Future Work",
+        "score": 0.0273
+      },
+      {
+        "heading": "6. Acknowledgment",
+        "score": 0.0182
+      },
+      {
+        "heading": "7. Bibliographical References",
+        "score": 0.0273
+      }
+    ],
+    "selected": "3. Annotation",
+    "timestamp": "2026-04-25T17:47:18.799254"
+  },
+  {
+    "step": 4,
+    "current_node": "3. Annotation",
+    "candidates": [
+      {
+        "heading": "We acquired the data in two rounds of annotation. In the first one, we were looking for original and uncommon sentence change suggestions. In the second one, we collected sentence alterations using ideas from the first round. The first two rounds of annotation for COSTRA could be broadly called as collecting ideas and collecting data, respectively.",
+        "score": 0.1273
+      },
+      {
+        "heading": "3.1. First Round: Collecting Ideas",
+        "score": 0.0273
+      },
+      {
+        "heading": "3.2. Second Round: Collecting Data",
+        "score": 0.8545
+      }
+    ],
+    "selected": "3.2. Second Round: Collecting Data",
+    "timestamp": "2026-04-25T17:47:21.634499"
+  },
+  {
+    "step": 5,
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "heading": "We present COSTRA 1.0, a dataset of complex sentence transformations. The dataset is intended for the study of sentence-level embeddings beyond simple word alternations or standard paraphrasing. This first version of the dataset is limited to sentences in Czech but the construction method is universal and we plan to use it also for other languages, wherever available.\nThe dataset consists of 4,262 unique sentences with an average length of 10 words, illustrating 15 types of modifications, such as simplification, generalization, or formal and informal language variation. The hope is that with this dataset, we should be able to test semantic properties of sentence embeddings and perhaps even to some extent topologically \"skeleton\" in the sentence embeddings. A preliminary analysis using LASER, multi-purpose multi-lingual sentence embeddings suggests that the LASER space does not exhibit the desired structural properties.",
+        "score": 0.8036
+      },
+      {
+        "heading": "Keywords: sentence embeddings, sentence transformations, paraphrasing, semantic relations",
+        "score": 0.1691
+      }
+    ],
+    "selected": "We present COSTRA 1.0, a dataset of complex sentence transformations. The dataset is intended for the study of sentence-level embeddings beyond simple word alternations or standard paraphrasing. This first version of the dataset is limited to sentences in Czech but the construction method is universal and we plan to use it also for other languages, wherever available.\nThe dataset consists of 4,262 unique sentences with an average length of 10 words, illustrating 15 types of modifications, such as simplification, generalization, or formal and informal language variation. The hope is that with this dataset, we should be able to test semantic properties of sentence embeddings and perhaps even to some extent topologically \"skeleton\" in the sentence embeddings. A preliminary analysis using LASER, multi-purpose multi-lingual sentence embeddings suggests that the LASER space does not exhibit the desired structural properties.",
+    "timestamp": "2026-04-25T17:47:24.499507"
+  },
+  {
+    "step": 6,
+    "current_node": "3.2. Second Round: Collecting Data",
+    "candidates": [
+      {
+        "heading": "Sentence Transformations",
+        "score": 0.6945
+      },
+      {
+        "heading": "Seed Data",
+        "score": 0.1873
+      },
+      {
+        "heading": "Spell-Checking",
+        "score": 0.0182
+      }
+    ],
+    "selected": "Sentence Transformations",
+    "timestamp": "2026-04-25T17:47:28.284486"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.01
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:00:19.669826"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.65
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.01
+      },
+      {
+        "heading": "References",
+        "score": 0.16
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T18:00:22.357908"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+        "score": 0.11
+      },
+      {
+        "heading": "I. INTRODUCTION",
+        "score": 0.01
+      },
+      {
+        "heading": "II. UNSUPERVISED SINGLE-CHANNEL OVERLAPPED SPEECH RECOGNITION",
+        "score": 0.01
+      },
+      {
+        "heading": "III. METHODS",
+        "score": 0.01
+      },
+      {
+        "heading": "IV. EXPERIMENT",
+        "score": 0.01
+      },
+      {
+        "heading": "ACKNOWLEDGEMENT",
+        "score": 0.0
+      },
+      {
+        "heading": "V. CONCLUSION",
+        "score": 0.0
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.01
+      }
+    ],
+    "selected": "Progressive Joint Modeling in Unsupervised Single-channel Overlapped Speech Recognition",
+    "timestamp": "2026-04-25T18:00:26.857791"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.02
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.0
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.01
+      }
+    ],
+    "selected": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+    "timestamp": "2026-04-25T18:00:29.991225"
+  },
+  {
+    "step": 5,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.65
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.49
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.28
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.33
+      }
+    ],
+    "selected": "1 Introduction",
+    "timestamp": "2026-04-25T18:00:34.507613"
+  },
+  {
+    "step": 6,
+    "current_node": "1 Introduction",
+    "candidates": [
+      {
+        "heading": "Text classification is an important task in Natural Language Processing with many applications, such as web search, information retrieval, ranking and document classification (Deerwester et al., 1990; Pang and Lee, 2008). Recently, models based on neural networks have become increasingly popular (Kim, 2014; Zhang and LeCun, 2015; Conneau et al., 2016). While these models achieve very good performance in practice, they tend to be relatively slow both at train and test time, limiting their use on very large datasets.",
+        "score": 0.12
+      },
+      {
+        "heading": "Meanwhile, linear classifiers are often considered as strong baselines for text classification problems (Joachims, 1998; McCallum and Nigam, 1998; Fan et al., 2008). Despite their simplicity, they often obtain state-of-the-art performances if the right features are used (Wang and Manning, 2012). They also have the potential to scale to very large corpus (Agarwal et al., 2014).",
+        "score": 0.77
+      }
+    ],
+    "selected": "Meanwhile, linear classifiers are often considered as strong baselines for text classification problems (Joachims, 1998; McCallum and Nigam, 1998; Fan et al., 2008). Despite their simplicity, they often obtain state-of-the-art performances if the right features are used (Wang and Manning, 2012). They also have the potential to scale to very large corpus (Agarwal et al., 2014).",
+    "timestamp": "2026-04-25T18:00:38.418414"
+  }
+]

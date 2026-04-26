@@ -1,0 +1,446 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0333
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0083
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.025
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0167
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T17:48:59.582167"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Careful Selection of Knowledge to solve Open Book Question Answering",
+        "score": 0.125
+      },
+      {
+        "heading": "5 Analysis & Discussion",
+        "score": 0.125
+      },
+      {
+        "heading": "6 Conclusion",
+        "score": 0.0167
+      },
+      {
+        "heading": "7 Acknowledgement",
+        "score": 0.0083
+      },
+      {
+        "heading": "References",
+        "score": 0.0167
+      }
+    ],
+    "selected": "Careful Selection of Knowledge to solve Open Book Question Answering",
+    "timestamp": "2026-04-25T17:49:02.465540"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Achieving Verified Robustness to Symbol Substitutions via Interval Bound Propagation",
+        "score": 0.0
+      },
+      {
+        "heading": "A Experimental Setup",
+        "score": 0.025
+      },
+      {
+        "heading": "B Additional Experimental Results and Discussion",
+        "score": 0.0167
+      }
+    ],
+    "selected": "A Experimental Setup",
+    "timestamp": "2026-04-25T17:49:05.048191"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.125
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.0333
+      },
+      {
+        "heading": "References",
+        "score": 0.025
+      }
+    ],
+    "selected": "Bag of Tricks for Efficient Text Classification",
+    "timestamp": "2026-04-25T17:49:08.714872"
+  },
+  {
+    "step": 5,
+    "current_node": "Careful Selection of Knowledge to solve Open Book Question Answering",
+    "candidates": [
+      {
+        "heading": "Pratay Banerjee* and Kuntal Kumar Pal* and Arindam Mitra* and Chitta Baral\nDepartment of Computer Science, Arizona State University\nbanerj6, kkpal, amitra7, chitta@asu.edu",
+        "score": 0.1167
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.0167
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0167
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0167
+      },
+      {
+        "heading": "3 Approach",
+        "score": 0.0167
+      },
+      {
+        "heading": "4 Experiments",
+        "score": 0.0167
+      }
+    ],
+    "selected": "Pratay Banerjee* and Kuntal Kumar Pal* and Arindam Mitra* and Chitta Baral\nDepartment of Computer Science, Arizona State University\nbanerj6, kkpal, amitra7, chitta@asu.edu",
+    "timestamp": "2026-04-25T17:49:11.648938"
+  },
+  {
+    "step": 6,
+    "current_node": "5 Analysis & Discussion",
+    "candidates": [
+      {
+        "heading": "5.1 Model Analysis",
+        "score": 0.125
+      }
+    ],
+    "selected": "5.1 Model Analysis",
+    "timestamp": "2026-04-25T17:49:14.164930"
+  },
+  {
+    "step": 7,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.025
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.025
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.0167
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.025
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.0167
+      }
+    ],
+    "selected": "Abstract",
+    "timestamp": "2026-04-25T17:49:17.516790"
+  },
+  {
+    "step": 8,
+    "current_node": "A Experimental Setup",
+    "candidates": [
+      {
+        "heading": "A.1 Dataset Statistics",
+        "score": 0.025
+      },
+      {
+        "heading": "A.2 Detailed Setup",
+        "score": 0.025
+      },
+      {
+        "heading": "B.2 SST Word Embeddings Comparison",
+        "score": 0.0167
+      },
+      {
+        "heading": "B.3 AG News",
+        "score": 0.0083
+      }
+    ],
+    "selected": "A.1 Dataset Statistics",
+    "timestamp": "2026-04-25T17:49:20.765158"
+  },
+  {
+    "step": 9,
+    "current_node": "4 Discussion and conclusion",
+    "candidates": [
+      {
+        "heading": "In this work, we propose a simple baseline method for text classification. Unlike unsupervisedly trained word vectors from word2vec, our word features can",
+        "score": 0.0
+      },
+      {
+        "heading": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+        "score": 0.125
+      },
+      {
+        "heading": "Acknowledgement.",
+        "score": 0.0083
+      }
+    ],
+    "selected": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+    "timestamp": "2026-04-25T17:49:27.631394"
+  },
+  {
+    "step": 10,
+    "current_node": "References",
+    "candidates": [
+      {
+        "heading": "[Agarwal et al.2014] Alekh Agarwal, Olivier Chapelle, Miroslav Dudik, and John Langford. 2014. A reliable effective terascale linear ranking system. JMLR.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Collobortt and Weston2008] Ronan Collobort and Jason Weston. 2008. A unified architecture for natural language processing: Deep neural networks with multi-task learning. In ICML.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Conneau et al.2016] Alexis Conneau, Holger Schwenk, Loic Barrault, and Xuan LeCan. 2016. Very deep convolutional networks for language representation. arXiv preprint arXiv:1606.01781.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[DeWerter et al.1990] Scott DeWerter, Susanan T Dy, Ma-gia, Moore W Furns, Thomas K Lounder, and Richard Harmanse. 1990. Indexing by latent semantic analysis. Journal of the american society for information science.",
+        "score": 0.125
+      },
+      {
+        "heading": "[Fan et al.2008] Rong-En Fan, Kai-Wei Chang, Cho-Ji Hsieh, Xiang-Rui Wang, and Chin-Jen Lin. 2008. Libraryfm: A library for large linear classification. JMLR.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Goodman2001] Joshua Goodman. 2001. Classes for fast maximum entropy training. In ICASSP.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Joachims1998] Thorsten Joachims. 1998. Text categorization with support vector machines: Learning with many relevant features. Springer.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Kim2014] Yoon Kim. 2014. Convolutional neural networks for sentence classification. In EMNLP.",
+        "score": 0.025
+      },
+      {
+        "heading": "[Levy et al.2015] Omer Levy, Yoav Goldberg, and Ido Dagan. 2015. Improving distributional similarity with lessons learned from word embeddings. TACL.",
+        "score": 0.0167
+      },
+      {
+        "heading": "[McCallum and Nigam1998] Andrew McCallum and Kamal Nigam. 1998. A comparison of the conventional models for naive bayes text classification. In AAAI workshop on learning for text categorization.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Mikolov et al.2011] Tom\u00e1\u0161 Mikolov, Anoop Deras, Daniel Povey, Lukas Burget, and Jan Cernocky. 2011. Strategies for training large scale neural network language models. In Workshop on Automatic Speech Recognition and Understanding, IEEE.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Mikolov et al.2013] Tomas Mikolov, Kai Chen, Greg Corradine, and Jeffrey Dean. 2013. Efficient estimation of word representations in vector space. arXiv preprint arXiv:1301.3781.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Pan and Lee2008] Bo Pang and Lillian Lee. 2008. Opinion mining and sentiment analysis. Foundations and trends in information retrieval.",
+        "score": 0.125
+      },
+      {
+        "heading": "[Schutze1992] Hinrich Schutze. 1992. Dimensions of meaning: Word aware-corporating.",
+        "score": 0.125
+      },
+      {
+        "heading": "[Tang et al.2015] Duyu Tang, Bing Jin, and Ting Liu. 2015. Document modeling with gated lconcurrence neural network for sentiment classification. In EMNLP.",
+        "score": 0.0167
+      },
+      {
+        "heading": "[Thome et al.2016] Bart Thome, David A Shamma, Gerald Friedland, Benjamin Elizalde, Karl Ni, Douglas Plan, Domain Birth, and Li-Jia Li. 2016. Ycic100n: The new name in multimedia discovery. volume one: pages 59 72. ACM.",
+        "score": 0.1167
+      },
+      {
+        "heading": "[Wang and Manning2012] Sida Wang and Christopher D Manning. 2012. Baselines and bigrams: Simple, good sentiment and topic classification. In ACL.",
+        "score": 0.025
+      },
+      {
+        "heading": "[Weinberger et al.2009] Kilian Weinberger, Anirban Dasgupta, John Langford, Alex Smola, and Josh Attenberg. 2009. Feature hashing for large scale multitask learning. In CCMC.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Weston et al.2011] Jason Weston, Samy Bengio, and Nicholas Julianne. 2011. Wsabie: Scaling up to large vocabulary image annotation. In IJCAI.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Weston et al.2014] Jason Weston, Sumit Chopra, and Keith Adams. 2014. #tagspace: Semantic embedding dashes from hashtags. In EMNLP.",
+        "score": 0.0167
+      },
+      {
+        "heading": "[Xiao and Coope2016] Ziyuan Xu and Kyunghyun Cho. 2016. Efficient character-level document classification by combining convolution and recurrent layers. arXiv preprint arXiv:1603.00392.",
+        "score": 0.0083
+      },
+      {
+        "heading": "[Zhang and LeCun2015] Xiang Zhang and Yann LeCun. 2015. Text understanding from scratch. arXiv preprint arXiv:1502.01710.",
+        "score": 0.0167
+      },
+      {
+        "heading": "[Zhang et al.2015] Xiang Zhang, Junbo Zhao, and Yann LeCun. 2015. Character-level convolutional networks for text classification. In NIPS.",
+        "score": 0.0083
+      }
+    ],
+    "selected": "[DeWerter et al.1990] Scott DeWerter, Susanan T Dy, Ma-gia, Moore W Furns, Thomas K Lounder, and Richard Harmanse. 1990. Indexing by latent semantic analysis. Journal of the american society for information science.",
+    "timestamp": "2026-04-25T17:49:51.242267"
+  },
+  {
+    "step": 11,
+    "current_node": "B Additional Experimental Results and Discussion",
+    "candidates": [
+      {
+        "heading": "B.1 Ease of Verification (Computation of True Robustness)",
+        "score": 0.1167
+      }
+    ],
+    "selected": "B.1 Ease of Verification (Computation of True Robustness)",
+    "timestamp": "2026-04-25T17:49:53.848328"
+  },
+  {
+    "step": 12,
+    "current_node": "6 Conclusion",
+    "candidates": [
+      {
+        "heading": "In this work, we have pushed the current state of the art for the OpenBookQA task using sim- ple techniques and careful selection of knowledge. We have provided two new ways of performing knowledge extraction over a knowledge base for QA and evaluated three ways to produce additive inference over natural language. All techniques are subject to improve on the performance of the final task of QA, but, for hire is still a long way to reach human performance.",
+        "score": 0.1167
+      },
+      {
+        "heading": "We analyzed the performance of various com- ponents of our QA system. For the natural lan- guage abduction, the heuristic technique performs",
+        "score": 0.1167
+      },
+      {
+        "heading": "5.2 Error Analysis",
+        "score": 0.125
+      }
+    ],
+    "selected": "5.2 Error Analysis",
+    "timestamp": "2026-04-25T17:50:00.680050"
+  },
+  {
+    "step": 13,
+    "current_node": "5.1 Model Analysis",
+    "candidates": [
+      {
+        "heading": "BERT Question Answering model:",
+        "score": 0.0
+      },
+      {
+        "heading": "Symmetric Difference Model This Model is im-",
+        "score": 0.0167
+      },
+      {
+        "heading": "Supervised word model:",
+        "score": 0.0
+      },
+      {
+        "heading": "Question: Owls are likely to hunt at?",
+        "score": 0.0
+      },
+      {
+        "heading": "Question: Which of the following is not an in- put in photosynthesis?) (A) sunlight (B) oxygen (C) water (D) carbon dioxide",
+        "score": 0.125
+      },
+      {
+        "heading": "Question: Some berries may be eaten by (A) one a bear person (B) a bear or shark (C) a bear or lion (D) a bear or wolf",
+        "score": 0.0083
+      },
+      {
+        "heading": "Question: Which of these would stop a car quicker? (A) a wheel with wet brake pads (B) a wheel without brake pads (C) a wheel with worn brake pads (D) a wheel with dry brake pads",
+        "score": 0.1083
+      }
+    ],
+    "selected": "Question: Which of the following is not an in- put in photosynthesis?) (A) sunlight (B) oxygen (C) water (D) carbon dioxide",
+    "timestamp": "2026-04-25T17:50:03.603453"
+  }
+]

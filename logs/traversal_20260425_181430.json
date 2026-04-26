@@ -1,0 +1,270 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.07
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.06
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.06
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.02
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.05
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.04
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.06
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.06
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.03
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-25T18:14:00.578634"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Bag of Tricks for Efficient Text Classification",
+        "score": 0.17
+      },
+      {
+        "heading": "4 Discussion and conclusion",
+        "score": 0.69
+      },
+      {
+        "heading": "References",
+        "score": 0.03
+      }
+    ],
+    "selected": "4 Discussion and conclusion",
+    "timestamp": "2026-04-25T18:14:03.161937"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+        "score": 0.17
+      }
+    ],
+    "selected": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "timestamp": "2026-04-25T18:14:06.428856"
+  },
+  {
+    "step": 4,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Task-Oriented Language Grounding for Language Input with Multiple Sub-Goals of Non-Linear Order",
+        "score": 0.16
+      }
+    ],
+    "selected": "Task-Oriented Language Grounding for Language Input with Multiple Sub-Goals of Non-Linear Order",
+    "timestamp": "2026-04-25T18:14:12.161756"
+  },
+  {
+    "step": 5,
+    "current_node": "4 Discussion and conclusion",
+    "candidates": [
+      {
+        "heading": "In this work, we propose a simple baseline method for text classification. Unlike unsupervisedly trained word vectors from word2vec, our word features can",
+        "score": 0.11
+      },
+      {
+        "heading": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+        "score": 0.15
+      },
+      {
+        "heading": "Acknowledgement.",
+        "score": 0.02
+      }
+    ],
+    "selected": "be averaged together to form good sentence representations. In several tasks, fastText obtains performance on par with recently proposed methods in-spired by deep learning, while being much faster. Although deep neural networks have in theory a much higher representational power than shallow models, it is not clear if simple text classification problems such as sentiment analysis are the right ones to evaluate them. We will publish our code so that the research community can easily build on top of our work.",
+    "timestamp": "2026-04-25T18:14:14.828321"
+  },
+  {
+    "step": 6,
+    "current_node": "Bag of Tricks for Efficient Text Classification",
+    "candidates": [
+      {
+        "heading": "Armand Joulin Edouard Grave Piotr Bojanowski Tomas Mikolov\nFacebook AI Research\n{ajoulin, egrave, bojanowski, tmikolov}@fb.com",
+        "score": 0.0
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.06
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.04
+      },
+      {
+        "heading": "2 Model architecture",
+        "score": 0.15
+      },
+      {
+        "heading": "3 Experiments",
+        "score": 0.03
+      },
+      {
+        "heading": "3.2 Tag prediction",
+        "score": 0.06
+      }
+    ],
+    "selected": "2 Model architecture",
+    "timestamp": "2026-04-25T18:14:19.430502"
+  },
+  {
+    "step": 7,
+    "current_node": "MIT-QCRI ARABIC DIALECT IDENTIFICATION SYSTEM FOR THE 2017 MULTI-GENRE BROADCAST CHALLENGE",
+    "candidates": [
+      {
+        "heading": "Suwon Son\u00b9, Ahmed Ali\u00b2, James Glass\u00b9",
+        "score": 0.0
+      },
+      {
+        "heading": "MIT Computer Science and Artificial Intelligence Laboratory (CSAIL), Cambridge, MA, USA\u00b9\nQatar Computing Research Institute, HBKU, Doha, Qatar\u00b2",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.03
+      },
+      {
+        "heading": "1. INTRODUCTION",
+        "score": 0.06
+      },
+      {
+        "heading": "2. MGB-3 ARABIC DIALECT IDENTIFICATION",
+        "score": 0.03
+      },
+      {
+        "heading": "3. DIALECT IDENTIFICATION TASK & SYSTEM",
+        "score": 0.04
+      },
+      {
+        "heading": "4. ADI EXPERIMENTS",
+        "score": 0.04
+      },
+      {
+        "heading": "5. CONCLUSION",
+        "score": 0.03
+      },
+      {
+        "heading": "6. REFERENCES",
+        "score": 0.04
+      }
+    ],
+    "selected": "1. INTRODUCTION",
+    "timestamp": "2026-04-25T18:14:26.211503"
+  },
+  {
+    "step": 8,
+    "current_node": "Task-Oriented Language Grounding for Language Input with Multiple Sub-Goals of Non-Linear Order",
+    "candidates": [
+      {
+        "heading": "Vladislav Kurenkov Innopolis University {v.kurenkov, b.maksudov, a.khan}@innopolis.ru Bulat Maksudov Innopolis University Adil Khan Innopolis University",
+        "score": 0.14
+      },
+      {
+        "heading": "Abstract",
+        "score": 0.06
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.04
+      },
+      {
+        "heading": "2 Problem Formulation",
+        "score": 0.04
+      },
+      {
+        "heading": "3 Methods",
+        "score": 0.04
+      },
+      {
+        "heading": "4 Results and Discussion",
+        "score": 0.75
+      },
+      {
+        "heading": "5 Conclusion",
+        "score": 0.68
+      },
+      {
+        "heading": "References",
+        "score": 0.03
+      }
+    ],
+    "selected": "4 Results and Discussion",
+    "timestamp": "2026-04-25T18:14:30.945580"
+  }
+]
