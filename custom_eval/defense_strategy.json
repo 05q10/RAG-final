@@ -1,0 +1,255 @@
+[
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "single_section",
+    "query": "What are the four Lines of Effort in the 2026 NDS Strategic Approach?",
+    "source_chunks": [
+      {
+        "text": "The Department's strategic approach rests on the following key lines of effort (LOEs): 1. Defend the U.S. Homeland 2. Deter China in the Indo-Pacific Through Strength, Not Confrontation 3. Increase Burden-Sharing with U.S. Allies and Partners 4. Supercharge the U.S. Defense Industrial Base"
+      }
+    ],
+    "llm_answer": "The four Lines of Effort are: (1) Defend the U.S. Homeland; (2) Deter China in the Indo-Pacific Through Strength, Not Confrontation; (3) Increase Burden-Sharing with U.S. Allies and Partners; (4) Supercharge the U.S. Defense Industrial Base."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "single_section",
+    "query": "What defense spending standard did President Trump set at NATO's Hague Summit?",
+    "source_chunks": [
+      {
+        "text": "Already, President Trump has set a new global standard for defense spending at NATO's Hague Summit—3.5% of gross domestic product (GDP) on core military spending and an additional 1.5% on security-related spending, for a total of 5% of GDP."
+      }
+    ],
+    "llm_answer": "President Trump set a new global standard of 3.5% of GDP on core military spending and an additional 1.5% on security-related spending, for a total of 5% of GDP."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "single_section",
+    "query": "What is the Department of War's stated priority in Africa?",
+    "source_chunks": [
+      {
+        "text": "The Department's priority in Africa is to prevent Islamic terrorists from using regional safe havens to strike the U.S. Homeland. Consistent with this Strategy's resource-sustainable approach to counterterrorism, we will stand ready to take direct action against Islamic terrorists who are both capable of and intent on striking the U.S. Homeland, including in close coordination with interagency and foreign partners."
+      }
+    ],
+    "llm_answer": "The Department's priority in Africa is to prevent Islamic terrorists from using regional safe havens to strike the U.S. Homeland, through direct action against those capable of and intent on striking the Homeland, in coordination with interagency and foreign partners."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "single_section",
+    "query": "How does the 2026 NDS characterize Russia's threat to Europe relative to NATO's capabilities?",
+    "source_chunks": [
+      {
+        "text": "Fortunately, our NATO allies are substantially more powerful than Russia—it is not even close. Germany's economy alone dwarfs that of Russia. At the same time, under President Trump's leadership, NATO allies have committed to raise defense spending to the new global standard of 5% of GDP in total, with 3.5% of GDP invested in hard military capabilities. Our NATO allies are therefore strongly positioned to take primary responsibility for Europe's conventional defense, with critical but more limited U.S. support."
+      }
+    ],
+    "llm_answer": "The document states that NATO allies are substantially more powerful than Russia — Germany's economy alone dwarfs Russia's — and that NATO allies are strongly positioned to take primary responsibility for Europe's conventional defense, with critical but more limited U.S. support."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "single_section",
+    "query": "What is the 'Trump Corollary to the Monroe Doctrine' as described in the NDS?",
+    "source_chunks": [
+      {
+        "text": "After years of neglect, the Department of War will restore American military dominance in the Western Hemisphere. We will use it to protect our Homeland and our access to key terrain throughout the region. We will also deny adversaries' ability to position forces or other threatening capabilities in our hemisphere. This is the Trump Corollary to the Monroe Doctrine—a commonsense and potent restoration of American power and prerogatives in this hemisphere, consistent with Americans' interests."
+      }
+    ],
+    "llm_answer": "The Trump Corollary to the Monroe Doctrine is the restoration of American military dominance in the Western Hemisphere — protecting the Homeland and access to key terrain, and denying adversaries the ability to position forces or threatening capabilities in the hemisphere."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "single_section",
+    "query": "What did Operation MIDNIGHT HAMMER accomplish according to the NDS?",
+    "source_chunks": [
+      {
+        "text": "And with Operation MIDNIGHT HAMMER, he showed that he follows through on his word—decisively. No other military in the world could have executed an operation of such scale, complexity, and consequence as Operation MIDNIGHT HAMMER. Yet the Joint Force did so flawlessly and obliterated Iran's nuclear program. U.S. forces also provided critical support to Israel's defense throughout the 12-Day War, enabling Israel's historic operational and strategic successes."
+      }
+    ],
+    "llm_answer": "Operation MIDNIGHT HAMMER obliterated Iran's nuclear program. U.S. forces also provided critical support to Israel's defense throughout the 12-Day War, enabling Israel's historic operational and strategic successes."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "cross_section",
+    "query": "What is the NDS's approach to China, and how does the strategy's deterrence posture in the Indo-Pacific support that approach?",
+    "source_chunks": [
+      {
+        "text": "By any measure, China is already the second most powerful country in the world—behind only the United States—and the most powerful state relative to us since the 19th century. And, while China faces very significant internal economic, demographic, and societal challenges, the fact is that its power is growing."
+      },
+      {
+        "text": "President Trump seeks a stable peace, fair trade, and respectful relations with China, and he has shown that he is willing to engage President Xi Jinping directly to achieve those goals. But President Trump has also shown how important it is to negotiate from a position of strength—and he has tasked DoW accordingly."
+      },
+      {
+        "text": "Recognizing this, it is our essential responsibility at DoW to ensure that President Trump is always able to negotiate from a position of strength in order to sustain peace in the Indo-Pacific. To that end, as the NSS directs, we will build, posture, and sustain a strong denial defense along the FIC. We will also work closely with our allies and partners in the region to incentivize and enable them to do more for our collective defense, especially in ways that are relevant to an effective denial defense."
+      }
+    ],
+    "llm_answer": "The NDS recognizes China as the second most powerful country in the world with a growing military. The strategy seeks a stable peace and fair trade with China, pursued through negotiation from a position of strength. DoW supports this by building a strong denial defense along the First Island Chain and working with regional allies and partners, thereby reinforcing deterrence by denial."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "cross_section",
+    "query": "What security threats to the U.S. Homeland are identified in the NDS, and what specific measures does the strategy prescribe to address them?",
+    "source_chunks": [
+      {
+        "text": "More direct military threats to the American Homeland have also grown in recent years, including nuclear threats as well as a variety of conventional strike and space, cyber, electromagnetic warfare capabilities. At the same time, although the United States has severely degraded Islamic terrorist organizations like al Qaeda and ISIS in recent decades, these actors continue to adapt and pose a credible threat."
+      },
+      {
+        "text": "Defend America's Skies with President Trump's Golden Dome for America and Other, Drone-Specific Measures. The Department will prioritize efforts to develop President Trump's Golden Dome for America, with a specific focus on options to cost-effectively defeat large missile barrages and other advanced aerial attacks. In addition, DoW will develop and deploy capabilities and systems to counter unmanned aerial systems."
+      },
+      {
+        "text": "Modernize and Adapt U.S. Nuclear Forces. The United States requires a strong, secure, and effective nuclear arsenal adapted to the nation's overall and defense strategies. We will modernize and adapt our nuclear forces accordingly with focused attention on deterrence and escalation management amidst the changing global nuclear landscape."
+      },
+      {
+        "text": "Deter and Defend Against Cyber Threats. The Department will prioritize bolstering cyber defenses for U.S. military and certain civilian targets. DoW will also develop other options to deter or degrade cyber threats to the U.S. Homeland."
+      },
+      {
+        "text": "Counter Islamic Terrorists. The Department will maintain a resource-sustainable approach to countering Islamic terrorists, focused on organizations that possess the capability and intent to strike the U.S. Homeland."
+      }
+    ],
+    "llm_answer": "Homeland threats identified include nuclear threats, conventional strike, space, cyber, and electromagnetic warfare capabilities, as well as Islamic terrorism. The strategy prescribes: developing Golden Dome for America to defeat missile barrages and counter drones; modernizing nuclear forces for deterrence and escalation management; bolstering cyber defenses; and maintaining a resource-sustainable counterterrorism approach against groups capable of striking the Homeland."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "cross_section",
+    "query": "How does the NDS describe the problem of allied burden-sharing, and what does it say allies have committed to doing?",
+    "source_chunks": [
+      {
+        "text": "It is only prudent for the United States and its allies to be prepared for the possibility that one or more potential opponents might act together in a coordinated or opportunistic fashion across multiple theaters. Such a scenario would be less of a concern if our allies and partners had spent recent decades investing adequately in their defenses. But they did not. Instead, with rare exceptions, they were too often content to allow the United States to defend them, while they cut defense spending and invested instead in things like public welfare and other domestic programs."
+      },
+      {
+        "text": "Fortunately, that is over now. As President Trump has made clear, our allies and partners must shoulder their fair share of the burden of our collective defense. This is the right thing for them to do, especially after decades of the United States subsidizing their defense. But it is also vital from a strategic perspective—both for us and for them. And thanks to President Trump's leadership, since January 2025, we have seen our allies beginning to step up, especially in Europe and South Korea."
+      },
+      {
+        "text": "Already, President Trump has set a new global standard for defense spending at NATO's Hague Summit—3.5% of gross domestic product (GDP) on core military spending and an additional 1.5% on security-related spending, for a total of 5% of GDP. We will advocate that our allies and partners meet this standard around the world, not just in Europe."
+      }
+    ],
+    "llm_answer": "The NDS describes allied burden-sharing as a persistent problem — allies cut defense spending for decades while relying on the U.S. to defend them. Since January 2025, allies have begun stepping up, particularly in Europe and South Korea. At the NATO Hague Summit, allies committed to a new global standard of 5% of GDP total (3.5% on core military capabilities plus 1.5% on security-related spending)."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "cross_section",
+    "query": "What is the NDS's assessment of the DPRK threat, and what role does South Korea play in addressing it?",
+    "source_chunks": [
+      {
+        "text": "The DPRK poses a direct military threat to the Republic of Korea (ROK) as well as to Japan, both of which are U.S. treaty allies. Although many of North Korea's large conventional forces are aged or poorly maintained, South Korea must stay vigilant against the threat of a North Korean invasion. North Korea's missile forces are also capable of striking targets in the ROK and Japan with conventional and nuclear weapons as well as other weapons of mass destruction. At the same time, the DPRK's nuclear forces are increasingly capable of threatening the U.S. Homeland. These forces are growing in size and sophistication, and they present a clear and present danger of nuclear attack on the American Homeland."
+      },
+      {
+        "text": "With its powerful military, supported by high defense spending, a robust defense industry, and mandatory conscription, South Korea is capable of taking primary responsibility for deterring North Korea with critical but more limited U.S. support. South Korea also has the will to do so, given that it faces a direct and clear threat from North Korea. This shift in the balance of responsibility is consistent with America's interest in updating U.S. force posture on the Korean Peninsula."
+      }
+    ],
+    "llm_answer": "The DPRK poses direct threats to South Korea and Japan via conventional, nuclear, and WMD-capable missile forces, and its nuclear forces present a growing danger of attack on the U.S. Homeland. South Korea is assessed as capable of taking primary responsibility for deterring North Korea — backed by its powerful military, high defense spending, robust defense industry, and mandatory conscription — with critical but more limited U.S. support."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "cross_section",
+    "query": "How does the NDS justify why the Indo-Pacific matters to American economic interests, and what military posture does it prescribe for the region?",
+    "source_chunks": [
+      {
+        "text": "This matters for America's interests because, as the NSS recognizes, the Indo-Pacific will soon make up more than half of the global economy. The American people's security, freedom, and prosperity are therefore directly linked to our ability to trade and engage from a position of strength in the Indo-Pacific. Were China—or anyone else, for that matter—to dominate this broad and crucial region, it would be able to effectively veto Americans' access to the world's economic center of gravity, with enduring implications for our nation's economic prospects, including our ability to reindustrialize."
+      },
+      {
+        "text": "To that end, as the NSS directs, we will build, posture, and sustain a strong denial defense along the FIC. We will also work closely with our allies and partners in the region to incentivize and enable them to do more for our collective defense, especially in ways that are relevant to an effective denial defense. Through these efforts, we will make clear that any attempt at aggression against U.S. interests will fail and is therefore not worth attempting in the first place. That is the essence of deterrence by denial."
+      }
+    ],
+    "llm_answer": "The Indo-Pacific will soon make up more than half of the global economy, and U.S. security and prosperity depend on access to it. Dominance by China or another power would effectively veto American access to the world's economic center of gravity. To prevent this, DoW will build a strong denial defense along the First Island Chain and work with regional allies and partners toward effective deterrence by denial."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "table_figure",
+    "query": "According to the chart in the NDS, what are the nominal GDP figures (2024) for Non-U.S. NATO and Russia?",
+    "source_chunks": [
+      {
+        "text": "Non-US NATO $26 Trillion. Russia $2 Trillion. SOURCE: World Bank (2024). Nominal GDP in Trillions of U.S. Dollars (2024). Non-U.S. NATO Economic Capacity Far Outpaces Russia."
+      }
+    ],
+    "llm_answer": "According to the chart (sourced from World Bank, 2024), Non-U.S. NATO has a nominal GDP of $26 trillion, while Russia has a nominal GDP of $2 trillion."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "table_figure",
+    "query": "What is the title of the bar chart comparing NATO and Russian economic capacity in the NDS, and what data source does it cite?",
+    "source_chunks": [
+      {
+        "text": "Non-U.S. NATO Economic Capacity Far Outpaces Russia. SOURCE: World Bank (2024). Nominal GDP in Trillions of U.S. Dollars (2024)."
+      }
+    ],
+    "llm_answer": "The chart is titled 'Non-U.S. NATO Economic Capacity Far Outpaces Russia' and cites the World Bank (2024) as its data source, measuring Nominal GDP in Trillions of U.S. Dollars."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "table_figure",
+    "query": "What does the GDP comparison chart in the NDS suggest about the feasibility of Europe taking primary responsibility for its own conventional defense?",
+    "source_chunks": [
+      {
+        "text": "Non-US NATO $26 Trillion. Russia $2 Trillion. SOURCE: World Bank (2024). Nominal GDP in Trillions of U.S. Dollars (2024). Non-U.S. NATO Economic Capacity Far Outpaces Russia."
+      },
+      {
+        "text": "Fortunately, our NATO allies are substantially more powerful than Russia—it is not even close. Germany's economy alone dwarfs that of Russia. At the same time, under President Trump's leadership, NATO allies have committed to raise defense spending to the new global standard of 5% of GDP in total, with 3.5% of GDP invested in hard military capabilities. Our NATO allies are therefore strongly positioned to take primary responsibility for Europe's conventional defense, with critical but more limited U.S. support."
+      }
+    ],
+    "llm_answer": "The chart shows Non-U.S. NATO with a nominal GDP of $26 trillion versus Russia's $2 trillion — a 13-to-1 advantage. Combined with the text, this supports the NDS conclusion that NATO allies are strongly positioned to take primary responsibility for Europe's conventional defense, with only critical but more limited U.S. support."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "table_figure",
+    "query": "What operation is depicted in the briefing photograph in the Iran section of the NDS, and who is shown briefing its results?",
+    "source_chunks": [
+      {
+        "text": "Secretary of War Pete Hegseth and Chairman of the Joint Chiefs of Staff General Dan Caine brief the success of Operation MIDNIGHT HAMMER."
+      }
+    ],
+    "llm_answer": "The photograph depicts the briefing of Operation MIDNIGHT HAMMER's success. Secretary of War Pete Hegseth and Chairman of the Joint Chiefs of Staff General Dan Caine are shown briefing its results."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "negative",
+    "query": "What is the total size of the U.S. defense budget requested for fiscal year 2026?",
+    "source_chunks": [],
+    "llm_answer": "Not answerable from the document."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "negative",
+    "query": "How many U.S. troops are currently stationed on the Korean Peninsula?",
+    "source_chunks": [],
+    "llm_answer": "Not answerable from the document."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "negative",
+    "query": "What specific weapons systems are included in the Golden Dome for America missile defense program?",
+    "source_chunks": [],
+    "llm_answer": "Not answerable from the document."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "negative",
+    "query": "What are the specific rules of engagement for U.S. forces operating against narco-terrorist organizations in the Western Hemisphere?",
+    "source_chunks": [],
+    "llm_answer": "Not answerable from the document."
+  },
+  {
+    "paper_id": "2026-NDS",
+    "title": "2026 National Defense Strategy",
+    "question_type": "negative",
+    "query": "Which specific NATO member countries have already met the 5% GDP defense spending standard set at the Hague Summit?",
+    "source_chunks": [],
+    "llm_answer": "Not answerable from the document."
+  }
+]
