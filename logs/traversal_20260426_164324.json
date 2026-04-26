@@ -1,0 +1,118 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "BERTQA - Attention on Steroids",
+        "score": 0.0222
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.0222
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.0
+      },
+      {
+        "heading": "3 Methods",
+        "score": 0.6622
+      },
+      {
+        "heading": "4 Results and Analysis",
+        "score": 0.6733
+      },
+      {
+        "heading": "5 Conclusion",
+        "score": 0.0
+      },
+      {
+        "heading": "References",
+        "score": 0.0
+      }
+    ],
+    "selected": "4 Results and Analysis",
+    "timestamp": "2026-04-26T16:43:18.233844"
+  },
+  {
+    "step": 2,
+    "current_node": "4 Results and Analysis",
+    "candidates": [
+      {
+        "heading": "Table 2 reports the F1 and EM scores obtained for the experiments on the base model. The first column reports the base BERT baseline scores, while the second reports the results for the C2Q/Q2C attention addition. The two skip connections report scores for the skip connection connecting the BERT embedding layer to the coattention output (Simple Skip) and for the scores for the same skip connection containing a Transformer block (Transformer Skip). The final column presents the results of the localized feature extraction added to the C2Q/Q2C architecture (Inside Conv - Figure 2).",
+        "score": 0.1333
+      },
+      {
+        "heading": "Table 2: Performance results for experiments relative to BERT base. The table compares BERT Large with Model 1, Model 2, Model 3, and Ensemble across metrics F1, Has Ans F1, No Ans F1, and EM.",
+        "score": 0.1111
+      },
+      {
+        "heading": "The results presented above verify our hypothesis that adding layers of directed attention to BERT improves its performance. The C2Q/Q2C network produced a significant improvement in the No Ans F1 score while causing a symmetric drop in the Has Answer F1 score. The C2Q/Q2C network now attends the context relative to the query and vice versa instead of a concatenated one whole. This method of attention provides more information regarding whether the answer is there in the question in the context than the original BERT attention. The skip connections improved the scores further by adding the BERT embeddings back in to the coattention vectors and providing information that may have been lost by the C2Q/Q2C network or in adding a convenient path for backpropagation to the BERT embedding layers. The skip connection containing the Transformer provides minimal gains while adding a significant overhead to runtime. Therefore, we built the final convolutional experiments on the Simple Skip architecture. The localized feature extraction within the coattention network produced the best results in the base model, but presented an improvement in our modified BERT large model.",
+        "score": 0.7956
+      },
+      {
+        "heading": "Table 3 shows the F1 and EM scores obtained for the experiments on the large model. The models labeled 1, 2, and 3 are described in detail in Section 3.6.",
+        "score": 0.1111
+      },
+      {
+        "heading": "Table 3: Performance results for experiments relative to BERT large. The table compares BERT Large with Model 1, Model 2, Model 3, and Ensemble across metrics F1, Has Ans F1, No Ans F1, and EM.",
+        "score": 0.1111
+      },
+      {
+        "heading": "Each of the models built on BERT Large used our augmented dataset in addition to the coattention architecture, simple skip connection, and separate start and end logit tonic. The Model 1 results show that a moderately augmented (35%) data set helps the training since both unaugmented and highly",
+        "score": 0.1333
+      },
+      {
+        "heading": "augmented (50%) models did not perform as well. It seems that adding too much augmented data reduces the f1 because the augmented data is noisy relative to the original data. The performance difference between Model 1 and 2 support the use of the LSTM in creating the End logit predictions. The LSTM is successfully combining the information from the Start logit and the End embeddings to provide a good input to the End logit linear layer. The ensemble model performed the best by far due to a significant increase in the no answer f1 Which can be attributed to the ensemble method which is biased towards models that predict no answer.",
+        "score": 0.1444
+      },
+      {
+        "heading": "Figure 4: Visualization of attention produced by our model. The figure shows two examples of question-answer pairs: (a) Question with answer and (b) Question without answer, illustrating the attention weights across tokens.",
+        "score": 0.0
+      },
+      {
+        "heading": "Percent Improvement",
+        "score": 0.0222
+      }
+    ],
+    "selected": "The results presented above verify our hypothesis that adding layers of directed attention to BERT improves its performance. The C2Q/Q2C network produced a significant improvement in the No Ans F1 score while causing a symmetric drop in the Has Answer F1 score. The C2Q/Q2C network now attends the context relative to the query and vice versa instead of a concatenated one whole. This method of attention provides more information regarding whether the answer is there in the question in the context than the original BERT attention. The skip connections improved the scores further by adding the BERT embeddings back in to the coattention vectors and providing information that may have been lost by the C2Q/Q2C network or in adding a convenient path for backpropagation to the BERT embedding layers. The skip connection containing the Transformer provides minimal gains while adding a significant overhead to runtime. Therefore, we built the final convolutional experiments on the Simple Skip architecture. The localized feature extraction within the coattention network produced the best results in the base model, but presented an improvement in our modified BERT large model.",
+    "timestamp": "2026-04-26T16:43:21.542719"
+  },
+  {
+    "step": 3,
+    "current_node": "3 Methods",
+    "candidates": [
+      {
+        "heading": "We first focused on direct connection via context to query and query to context attention as discussed in BIDAF (1). We then implemented localized feature extraction by 1D convolutions to add local information to connection based on the QANET architecture (2). Subsequently, we experimented with different types of skip connections to inject BERT embedding information back into our modified network. We then applied what we learned using the base BERT model to the large BERT model. Finally, we performed hyperparameter tuning by adjusting the number of concatenation blocks, the batch size, and the number of epochs trained and ensemble our three best networks. Each part of the project is discussed further in the subsections below.",
+        "score": 0.1222
+      },
+      {
+        "heading": "3.1 BERTQA - Directed Coattention",
+        "score": 0.0222
+      },
+      {
+        "heading": "3.2 Localized Feature Extraction",
+        "score": 0.0111
+      },
+      {
+        "heading": "3.3 Skip Connections",
+        "score": 0.7622
+      },
+      {
+        "heading": "3.4 Data Augmentation - SQuAD 2.Q",
+        "score": 0.0
+      },
+      {
+        "heading": "3.5 Hyperparameter Tuning",
+        "score": 0.0
+      },
+      {
+        "heading": "3.6 BERT Lange and Ensembleing",
+        "score": 0.0111
+      }
+    ],
+    "selected": "3.3 Skip Connections",
+    "timestamp": "2026-04-26T16:43:24.514605"
+  }
+]

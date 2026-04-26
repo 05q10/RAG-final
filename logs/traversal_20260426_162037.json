@@ -1,0 +1,94 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "BERTQA - Attention on Steroids",
+        "score": 0.025
+      },
+      {
+        "heading": "1 Introduction",
+        "score": 0.025
+      },
+      {
+        "heading": "2 Related Work",
+        "score": 0.025
+      },
+      {
+        "heading": "3 Methods",
+        "score": 0.7775
+      },
+      {
+        "heading": "4 Results and Analysis",
+        "score": 0.6775
+      },
+      {
+        "heading": "5 Conclusion",
+        "score": 0.025
+      },
+      {
+        "heading": "References",
+        "score": 0.0
+      }
+    ],
+    "selected": "3 Methods",
+    "timestamp": "2026-04-26T16:20:31.579420"
+  },
+  {
+    "step": 2,
+    "current_node": "3 Methods",
+    "candidates": [
+      {
+        "heading": "We first focused on direct connection via context to query and query to context attention as discussed in BIDAF (1). We then implemented localized feature extraction by 1D convolutions to add local information to connection based on the QANET architecture (2). Subsequently, we experimented with different types of skip connections to inject BERT embedding information back into our modified network. We then applied what we learned using the base BERT model to the large BERT model. Finally, we performed hyperparameter tuning by adjusting the number of concatenation blocks, the batch size, and the number of epochs trained and ensemble our three best networks. Each part of the project is discussed further in the subsections below.",
+        "score": 0.15
+      },
+      {
+        "heading": "3.1 BERTQA - Directed Coattention",
+        "score": 0.025
+      },
+      {
+        "heading": "3.2 Localized Feature Extraction",
+        "score": 0.0125
+      },
+      {
+        "heading": "3.3 Skip Connections",
+        "score": 0.025
+      },
+      {
+        "heading": "3.4 Data Augmentation - SQuAD 2.Q",
+        "score": 0.0125
+      },
+      {
+        "heading": "3.5 Hyperparameter Tuning",
+        "score": 0.025
+      },
+      {
+        "heading": "3.6 BERT Lange and Ensembleing",
+        "score": 0.69
+      }
+    ],
+    "selected": "3.6 BERT Lange and Ensembleing",
+    "timestamp": "2026-04-26T16:20:34.633669"
+  },
+  {
+    "step": 3,
+    "current_node": "4 Results and Analysis",
+    "candidates": [
+      {
+        "heading": "Table 2: Performance results for experiments relative to BERT base. The table compares BERT Large with Model 1, Model 2, Model 3, and Ensemble across metrics F1, Has Ans F1, No Ans F1, and EM.",
+        "score": 0.79
+      },
+      {
+        "heading": "Table 3: Performance results for experiments relative to BERT large. The table compares BERT Large with Model 1, Model 2, Model 3, and Ensemble across metrics F1, Has Ans F1, No Ans F1, and EM.",
+        "score": 0.8575
+      },
+      {
+        "heading": "augmented (50%) models did not perform as well. It seems that adding too much augmented data reduces the f1 because the augmented data is noisy relative to the original data. The performance difference between Model 1 and 2 support the use of the LSTM in creating the End logit predictions. The LSTM is successfully combining the information from the Start logit and the End embeddings to provide a good input to the End logit linear layer. The ensemble model performed the best by far due to a significant increase in the no answer f1 Which can be attributed to the ensemble method which is biased towards models that predict no answer.",
+        "score": 0.6975
+      }
+    ],
+    "selected": "Table 3: Performance results for experiments relative to BERT large. The table compares BERT Large with Model 1, Model 2, Model 3, and Ensemble across metrics F1, Has Ans F1, No Ans F1, and EM.",
+    "timestamp": "2026-04-26T16:20:37.393836"
+  }
+]
