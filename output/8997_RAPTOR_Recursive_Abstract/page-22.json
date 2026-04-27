@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Published as a conference paper at ICLR 2024",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 15: Performance of RAPTOR when querying different layers of the tree for Story 4, comparing 1 layer and 2 layers across Layer 0 (Leaf Nodes) and Layer 1."
+    },
+    {
+      "type": "table",
+      "text": "Table 16: Performance of RAPTOR when querying different layers of the tree for Story 5, comparing 1 layer and 2 layers across Layer 0 (Leaf Nodes) and Layer 1."
+    },
+    {
+      "type": "paragraph",
+      "text": "origine. We observe that between 18.5% to 57% of the retrieved nodes come from non-leaf nodes. As illustrated in Figure 7, the retrieval pattern across layers reveals the importance of RAPTOR's multi-layered tree structure. Notably, a significant percentage of the nodes retrieved by RAPTOR using the DPR retriever for the NarrativeQA dataset come from the first and second layers of the tree, as opposed to the leaf nodes. This pattern is consistent across the other datasets and retrievers, albeit with varying percentages.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 17: Percentage of nodes from non-leaf nodes across different datasets and retrievers, listing values for NarrativeQA, Quality, and Qasper across DPR, SBERT, and BM25 retrievers."
+    },
+    {
+      "type": "table",
+      "text": "Table 18: Percentage of nodes from different layers with DPR as the retriever, showing distribution across layers 0-4 for NarrativeQA, Quality, and Qasper."
+    },
+    {
+      "type": "table",
+      "text": "Table 19: Percentage of nodes from different layers with SBERT as the retriever, showing distribution across layers 0-3 for NarrativeQA, Quality, and Qasper."
+    },
+    {
+      "type": "table",
+      "text": "Table 20: Percentage of nodes from different layers with BM25 as the retriever, showing distribution across layers 0-3 for NarrativeQA, Quality, and Qasper."
+    },
+    {
+      "type": "paragraph",
+      "text": "22",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

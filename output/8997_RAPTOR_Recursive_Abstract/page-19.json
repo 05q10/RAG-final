@@ -7,12 +7,30 @@
       "indexing_type": null
     },
     {
-      "type": "figure",
-      "text": "Algorithm 2 Collapsed Tree Algorithm. The figure displays pseudo-code for a function called COLLAPSEDTREE which processes a tree structure based on a size threshold (max_tokens) and flattens nodes that are too small."
+      "type": "heading",
+      "text": "Algorithm 2 Collapsed Tree Algorithm",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "function COLLAPSEDTREE(tree, query, k, max.tokens)\n tree <- flatten(tree)\n top_nodes <- [ ]\n for node in tree do\n top_nodes.append((node, dot_product(query, node)))\n end for\n top_nodes <- sorted(top_nodes)\n result <- [ ]\n total_tokens <- 0\n for node in top_nodes do\n if total_tokens + node.token_size < max.tokens then\n result.append(node)\n end if\n if\n total_tokens <- total_tokens + node.token_size\n end for\n return result\n end function",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "table",
-      "text": "Table 12: Relevant excerpts from text retrieved by RAPTOR and DPR for the question on the fairytale Cinderella."
+      "text": "A table showing a question, 'What is the central theme of the story?', and the corresponding answers from two different models, RAPTOR and DPR."
+    },
+    {
+      "type": "table",
+      "text": "A table showing a question, 'How does Cinderella find a happy ending?', and the corresponding answers from RAPTOR and DPR."
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 12: Relevant excerpts from text retrieved by RAPTOR and DPR for the questions on the fairytale Cinderella.",
+      "level": null,
+      "indexing_type": null
     },
     {
       "type": "paragraph",
@@ -22,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "\"The first question we examine is \"How does Cinderella find a happy ending?\". a multi-hop question best answered by synthesizing information from various text segments. To control for the language model's potential familiarity with the Cinderella story, we instructed it to rely solely on the retrieved information for its answers. Table 12 shows the text retrieved by both RAPTOR and DPR for this question. RAPTOR's context succinctly describes Cinderella's journey to happiness, while DPR's is a leaf node primarily focus on her initial transformation. The difference in retrieved information",
+      "text": "\"The first question we examine is \"How does Cinderella find a happy ending?\", a multi-hop question best answered by synthesizing information from various text segments. To control for the language model's potential familiarity with the Cinderella story, we instructed it to rely solely on the retrieved information for its answers. Table 12 shows the text retrieved by both RAPTOR and DPR for this question. RAPTOR's context succinctly describes Cinderella's journey to happiness, while DPR's for leaf nodes primarily focus on her initial transformation. The difference in retrieved information",
       "level": null,
       "indexing_type": null
     },
