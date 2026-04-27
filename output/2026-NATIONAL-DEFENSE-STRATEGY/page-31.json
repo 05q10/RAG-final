@@ -1,0 +1,26 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "UNCLASSIFIED",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "CONCLUSION",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "An artistic painting depicting George Washington crossing the Delaware River with soldiers in a boat amidst ice floes."
+    },
+    {
+      "type": "paragraph",
+      "text": "23 UNCLASSIFIED",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

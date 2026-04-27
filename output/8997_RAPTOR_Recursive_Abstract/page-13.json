@@ -1,0 +1,94 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Published as a conference paper at ICLR 2024",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Patrick Lewis, Erhan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heyin Keithitt Küller, Mike Lewis, Wen-tau Yih, Tim Rocktaschel, et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. Advances in Neural Information Processing Systems, 33-94599-9474, 2020. URL https://doi.org/10.48550/arXiv.2005.11401.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Jerry Liu. LlamaIndex, 2022. URL https://github.com/jerryliu/llama_index.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Nelson F Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, and Percy Liang. Lost in the middle: How language models use long contexts. arXiv preprint arXiv:2307.03172, 2023. URL https://arxiv.org/abs/2307.03172.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Ye Xu, Kazuhima Matsumoto, Yingbo Zhou, Shenyu Wu, Yayun Casing, Ximing Yao, and Philip Yu. Dense hierarchical retrieval for open-domain question answering. In Marie-Francine Moens, Xuanting Huang, Lucia Specia, and Scott Wen-tau Yih (eds.), Findings of the Association for Computational Linguistics: EMNLP-2021, pp. 2112-2124, Association Computational Linguistics, December Republic, November 2021. Association for Computational Linguistics, doi: 10.18653/v1/2021.findings-emnlp.19. URL https://aclanthology.org/2021.findings-emnlp.19.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": " Leland Mcnehmens, John Healy, and James Melville. UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction, 2018. URL https://arxiv.org/abs/1802.03426. arxiv preprint arXiv:1802.03426.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Sewon Min, Kenton Lee, Ming-Wei Chang, Cristina Tomaioita, and Hannaneh Hajishirzi, July 2022. passage ranking for diverse multi-asn retrieval. In Marie-Francine Moens, Xuanting Huang, Lucia Specia, and Scott Wen-tau Yih (eds.), Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing, pp. 6997-7008, Online and Punta Cana, Dominican Republic, November 2021. Association for Computational Linguistics, doi: 10.18653/v1/2021.emnlp-main.549. URL https://aclanthology.org/2021.emnlp-main.549.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Sewon Min, Weizia Shi, Mike Lewis, Xilun Chen, Wen-tau Yih, Hannaneh Hajishirzi, and Luke Zettlemoyer. Nonparametric masked language modeling. In Findings of the Association for Computational Linguistics: ACL 2023, pp. 2097-2118, Toronto, Canada, July 2023. Association for Computational Linguistics, doi: 10.18653/v1/2023.findings-acl.132. URL https://aclanthology.org/2023.findings-acl.132.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D Manning, and Chelsea Finn. Memory-based model editing at scale. In International Conference on Machine Learning, September 2022. URL https://proceedings.mlr.press/v162/mitchell2022a/mitchell2022a.pdf.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Xiangyang Mou, Mo Yu, Bingwen Sheng, Yao Chenguang, Yang Zhao, Xiaotiao Guo, Saloni Potdar, and Hui Su. Frustratingly hard evidence retrieval for QA over books. In Proceedings of the First Joint Workshop on Narrative Understanding, Understanding, Stories, and Events, pp. 108-113, Online, July 2020. Association for Computational Linguistics, doi: 10.18653/v1/2020.nuse-1.13. URL https://aclanthology.org/2020.nuse-1.13.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Inderjeet Nair, Apurna Garimella, Balaji Vasan Srinivasan, Natwar aModani, Niyati Chhatua, Srikrishna Karunam, and Summit Shekhar. A new CRL-based hierarchical approach for linear text segmentation. In Findings of the Association for Computational Linguistics: EACL 2023, pp. 883-893, Dubrovnik, Croatia, May 2023. Association for Computational Linguistics, doi: 10.18653/v1/2023.findings-eacl.65. URL https://aclanthology.org/2023.findings-eacl.65.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Benjamin Newman, Luca Soldaini, Raymond Fok, Arman Cohan, and Kyle Lo. A controllable qa-based framework for decontextualization. arXiv preprint arXiv:2305.14772, 2023. URL https://arxiv.org/pdf/2305.14772.pdf.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "OpenAI. GPT-4 Technical Report. ArXiv, abs/2303.08774, 2023. URL https://arxiv.org/abs/2303.08774.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Richard Yuanchang Pang, Alicia Parrish, Nitish Joshi, Nikita Nangia, Jason Phang, Angelica Chen, Vishakh Padmakumar, Johnny Ma, Jana Thompson, He He, and Samuel Bowen. QuALITY:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "13",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

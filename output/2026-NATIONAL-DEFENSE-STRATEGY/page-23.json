@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "UNCLASSIFIED",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "STRATEGIC APPROACH",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A photograph showing two sailors in white uniforms saluting the American flag flying on a ship's mast against a sunset sky."
+    },
+    {
+      "type": "paragraph",
+      "text": "15",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "UNCLASSIFIED",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

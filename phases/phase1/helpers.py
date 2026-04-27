@@ -284,6 +284,33 @@ def process_pages(input_folder, output_folder):
     for page in pages:
         page_path = os.path.join(input_folder, page)
 
+        page_num = re.search(r"page-(\d+)", page).group(1)
+        output_path = os.path.join(output_folder, f"page-{page_num}.json")
+
+        print(f"Processing {page}...")
+
+        # ------------------ ✅ SKIP IF EXISTS ------------------ #
+        if os.path.exists(output_path):
+            print("⏩ JSON already exists → skipping API call")
+
+            try:
+                with open(output_path, "r", encoding="utf-8") as f:
+                    parsed = json.load(f)
+
+                # Extract headings from existing JSON
+                new_headings = extract_headings(parsed)
+
+                if new_headings:
+                    last_headings = new_headings
+
+                print(f"Loaded headings: {last_headings}\n")
+
+            except Exception as e:
+                print(f"⚠️ Failed to load existing JSON: {e}")
+
+            continue  # 🚀 skip API call completely
+
+        # ------------------ NORMAL FLOW ------------------ #
         prev_context = (
             "None"
             if not last_headings
@@ -291,17 +318,14 @@ def process_pages(input_folder, output_folder):
         )
 
         user_prompt = f"""
-Previous context for headings:
-{prev_context}
+    Previous context for headings:
+    {prev_context}
 
-Analyze this page and extract structured blocks in JSON.
-"""
-
-        print(f"Processing {page}...")
+    Analyze this page and extract structured blocks in JSON.
+    """
 
         # ---- CALL WITH RETRY ---- #
         raw_output = call_with_retry(SYSTEM_PROMPT, user_prompt, page_path)
-        
 
         if raw_output is None:
             print(f"Skipping {page} due to repeated failure\n")
@@ -317,9 +341,6 @@ Analyze this page and extract structured blocks in JSON.
             continue
 
         # ---- Save JSON ---- #
-        page_num = re.search(r"page-(\d+)", page).group(1)
-        output_path = os.path.join(output_folder, f"page-{page_num}.json")
-
         with open(output_path, "w", encoding="utf-8") as f:
             json.dump(parsed, f, indent=2, ensure_ascii=False)
 
@@ -331,5 +352,4 @@ Analyze this page and extract structured blocks in JSON.
 
         print(f"Updated headings: {last_headings}\n")
 
-        # ---- small delay (important) ---- #
         time.sleep(1)

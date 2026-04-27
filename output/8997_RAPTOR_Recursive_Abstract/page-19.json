@@ -1,0 +1,36 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Published as a conference paper at ICLR 2024",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Algorithm 2 Collapsed Tree Algorithm. The figure displays pseudo-code for a function called COLLAPSEDTREE which processes a tree structure based on a size threshold (max_tokens) and flattens nodes that are too small."
+    },
+    {
+      "type": "table",
+      "text": "Table 12: Relevant excerpts from text retrieved by RAPTOR and DPR for the question on the fairytale Cinderella."
+    },
+    {
+      "type": "paragraph",
+      "text": "question at hand. Further, the information that would be retrieved by DPR is more often than not included in the context retrieved by RAPTOR, either directly as a leaf node or indirectly as part of a summary from a higher layer.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "\"The first question we examine is \"How does Cinderella find a happy ending?\". a multi-hop question best answered by synthesizing information from various text segments. To control for the language model's potential familiarity with the Cinderella story, we instructed it to rely solely on the retrieved information for its answers. Table 12 shows the text retrieved by both RAPTOR and DPR for this question. RAPTOR's context succinctly describes Cinderella's journey to happiness, while DPR's is a leaf node primarily focus on her initial transformation. The difference in retrieved information",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "19",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

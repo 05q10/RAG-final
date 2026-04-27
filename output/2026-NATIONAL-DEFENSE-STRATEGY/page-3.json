@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "UNCLASSIFIED",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Seal of the Department of War featuring an eagle and shield with the text 'DEPARTMENT OF WAR' and 'UNITED STATES OF AMERICA'."
+    },
+    {
+      "type": "heading",
+      "text": "DEPARTMENT of WAR",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "2026NDS",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "NATIONAL DEFENSE STRATEGY",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "UNCLASSIFIED",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

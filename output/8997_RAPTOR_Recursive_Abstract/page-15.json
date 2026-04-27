@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Published as a conference paper at ICLR 2024",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Alon Talmor, Yanai Elazar, Yoav Goldberg, and Jonathan Berant. oLMpics— on what language model pre-training captures. Transactions of the Association for Computational Linguistics, 8: 743–758, 2020. URL https://arxiv.org/abs/1912.13283.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Boxin Wang, Wei Ping, Peng Xu, Lawrence McAfee, Zihan Liu, Muhammad Shoebiy, Yi Dong, Oleksii Kuchairev, Bo Li, Chaoxue Xiao et al. Shell we present tutoregressive language models with retrieval? a comprehensive study. arXiv preprint arXiv:2004.06762, 2020. URL https://arxiv.org/abs/2004.06762.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Jeff Wu, Long Ouyang, Daniel M. Ziegler, Nisan Sionnon, Ryan Lowe, Jan Leike, and Paul Christiano. Recursively Summarizing Reasonings Books with Human Feedback, 2021. URL https://arxiv.org/abs/2109.10862.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Adams Wei, Yu David Dohan, Minh-Thang Luong, Rui Zhao, Kai Chen, Mohammad Norouzi, and Quoc V. Le. QANet: Combining Local Convolution with Global Self-Attention for Reading Comprehension, 2018. URL https://arxiv.org/abs/1804.09541. arXiv preprint arXiv:1804.09541.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Wenhao Yu, Dan In a, Shouren Wang, Yichong Xu, Mingxuan Ju, Soumya Baneryl, Chenguang Zhu, Michael Zeng, and Meng Jian. Generative rather than retrieve: Large Language Models are strong context generators, 2022. URL https://arxiv.org/abs/2209.10063.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Shiyue Zhang, David Wan, and Mohit Bansal. Extractive is not half bad: An investigation of broad unfaithfulness problems in extractive summarization. In Anna Rogers, Jordan Boyd-Graber, and Noaki Okazaki (eds.), Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 2153–2174, Toronto, Canada, July 2023. Association for Computational Linguistics. doi: 10.18653/v1/2023.acl-long.120. URL https://aclanthology.org/2023.acl-long.120.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+      "level": 1,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "To assess the computational efficiency and cost-effectiveness of RAPTOR’s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 5: Token cost as a function of document length for QASPER, NarrativeQA, and QuaLITY. The figure contains three line charts showing the relationship between Document Length (Tokens) and Token Expenditure (Tokens) for the three datasets."
+    },
+    {
+      "type": "paragraph",
+      "text": "Token Expenditure We empirically investigated the relationship between the initial document length and the total number of tokens expended during the tree-building process, which includes both the prompt and completion tokens. The document lengths varied significantly across the three",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "15",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

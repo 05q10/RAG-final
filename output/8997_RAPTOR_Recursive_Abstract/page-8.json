@@ -1,0 +1,62 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Published as a conference paper at ICLR 2024",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 2: QUALITY and QASPER Performance With + Without RAPTOR. The table compares the performance of SBERT, BM25, and DPR retrieval methods on the QualiTY and QASPER datasets, with and without the use of RAPTOR, showing improvements in accuracy and F1 scores."
+    },
+    {
+      "type": "table",
+      "text": "Table 3: Controlled comparison of F-1 scores on the QASPER dataset. It compares the F-1 scores of GPT-3, GPT-4, and UniCQA 3B across different retrieval methods including BM25, DPR, and RAPTOR, highlighting the performance boost provided by RAPTOR."
+    },
+    {
+      "type": "heading",
+      "text": "Comparison to State-of-the-art systems",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Building upon our controlled comparisons, we examine RAPTOR's performance relative to other state-of-the-art models. As shown in Table 5, RAPTOR with GPT-4 sets a new benchmark on QASPER, with a 55.7% F-1 score, surpassing the ColT5 XL's score of 53.9%.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In the QualiTY dataset, as shown in Table 7, RAPTOR paired with GPT-4 sets a new state-of-the-art with an accuracy of 82.6%, surpassing the previous best result of 62.3%. In particular, it outperforms ColT5a by 21.5% on QUALITY-HARD, which represents questions that humans took unusually long to correctly answer, requiring reading parts of the text, difficult reasoning, or both.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "For the NarrativeQA dataset, as represented in Table 6, RAPTOR paired with UniCQA sets a new state-of-the-art NATMETEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UniCQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 4: Comparison of accuracies on the QualiTY dataset for two different language models (GPT-3 and UniCQA 3B) using various retrieval methods (BM25, DPR, RAPTOR)."
+    },
+    {
+      "type": "table",
+      "text": "Table 5: Results on F-1 Match scores of various models (LongT5 XL, ColT5 XL, and RAPTOR + GPT-4) on the QASPER dataset."
+    },
+    {
+      "type": "heading",
+      "text": "4.1 CONTRIBUTION OF THE TREE STRUCTURE",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We examine the contribution of each layer of nodes to RAPTOR's retrieval capabilities. We hypothesize that upper nodes play a crucial role in handling thematic or multi-hop queries requiring a broader understanding of the text.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

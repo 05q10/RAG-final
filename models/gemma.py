@@ -89,7 +89,7 @@ if __name__ == "__main__":
     output = call_gemma(
         system_prompt="You are a helpful assistant.",
         user_prompt="Describe this image.",
-        image_path="test.jpg"  # or None if no image
+        # image_path="test.jpg"  # or None if no image
     )
 
     print(output)

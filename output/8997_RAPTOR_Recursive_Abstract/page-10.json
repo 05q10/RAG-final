@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Published as a conference paper at ICLR 2024",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "6 REPRODUCIBILITY STATEMENT",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Language Models for QA and Summarization Four language models are used in our RAPTOR experiments: GPT-3 and GPT-4 for QA tasks, and GPT-3.5-turbo for summarization. The gpt-3, gpt-4, and gpt-3.5-turbo models can be accessed via API calls (OpenAI API). UnifiedQA, which is used for QA tasks, is publicly available at Hugging Face.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Evaluation Datasets The three evaluation datasets used in our experiments—QuaLITY, QASPER, and NarrativeQA—are all publicly accessible. These datasets ensure that the retrieval and QA tests conducted in this study can be replicated.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Source Code We have released the code of RAPTOR at https://github.com/parthsarthi30/raptor.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "REFERENCES",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ch culminated, Alexander Hienemann, and Daniel A. Klein. On the surprising Behavior of Diversance Metrics in High Dimensional Space. In Dubaise Theory–ICDT 2001; 8th International Conference London, UK, January 4–6, 2001 Proceedings 8, pp. 420–434. Springer, 2001. URL https://link.springer.com/chapter/10.1007/3-540-44503-x_27.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Joshua Ainslie, Tao Lei, Michael de Jong, Santiago Omtaña Sofia, Siddhartha Brahma, Yury Zenelyan-skiy, David Uthus, Mandy Guo, James Lee-Thorp, Yi Tay, et al. ColT5: Faster long-range transformers with conditional computation. arXiv preprint arXiv:2303.09752, 2023. URL https://arxiv.org/abs/2303.09752.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Ekin Aykery, Tolga Bolukbasi, Fredericker Liu, Binbin Xiong, Ion Tansey, Jacob Andreas, and Kelvin Gouw. Towards tracing knowledge in language models back to the training data. In Findings of the Association for Computational Linguistics: EMNLP 2022, pp. 2429–2446, Abu Dhabi, United Arab Emirates, December 2022. Association for Computational Linguistics. doi: 10.18653/v1/2022.findings-emnlp.180. URL https://aclanthology.org/2022.findings-emnlp.180.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Stefanos Angelidou and Mirela Lapautra. Summarizing opinions: Aspect extraction meets sentiment prediction and they are both weakly supervised. arXiv preprint arXiv:1808.08858, 2018. URL https://arxiv.org/abs/1808.08858.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Monoj Bhanu Arvivaharan, Lan Liu, Peng Yi, Qinxu Chen, William Yang Wang, and Zhiheng Huang. Hybrid hierarchical retrieval for open-domain question answering. In Anna Rogers, Jordan Boyd-Graber, and Naoki Okazawa (eds.), Findings of the Association for Computational Linguistics: ACL 2023, pp. 10680–10689, Toronto, Canada, July 2023. Association for Computational Linguistics. doi: 10.18653/v1/2023.findings-acl.679. URL https://aclanthology.org/2023.findings-acl.679.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Iz Bellamy, Matthew E. Peters, and Oman Cohun. Longformer: The Long-document Transformer, 2020. URL https://arxiv.org/abs/2004.05150. arXiv preprint arXiv:2004.05150.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebastian Bourgae, Arthur Mensh, Jordan Hoffmann, Trevor reuni, Cia Eulize, Rutherford Carter, Katie Mill-can, George Bin Vm Dan Den Driessen, Jean-Baptiste Lespy, Bogdan Damev, Aidan Clark, et al. Improving language models with retrieving by memory from trillions of tokens. In International conference on machine learning, pp. 2206–2240. PMLR 2022. URL https://arxiv.org/abs/2112.04426.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Tom Brown, Benjamin Mann, Nick Ryder, Melanie subspace, Sahand J Dared Kaplann, Prafullya Dhari-wal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, and others. Language Models are Few-Shot Learners. In H. Larochelle, M. Ranzato, R. Hadsell, M.F. Balcan, and H. Lin (eds.), Advances in Neural Information Processing Systems, volume 33, pp. 1877–1901. Curran Associates, Inc.,",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}
