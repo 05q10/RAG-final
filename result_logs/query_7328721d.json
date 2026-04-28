@@ -1,0 +1,43 @@
+{
+  "query": "How does RAPTOR build its tree and what embedding model is used to represent leaf nodes?",
+  "final_answer": "RAPTOR builds its tree by recursively encoding and summarizing contiguous text chunks. SBERT embeddings are used to represent the nodes.",
+  "confidence": 0.8,
+  "limitations": "Need more detailed explanation of the tree construction process beyond recursive encoding and summarization.",
+  "attempts": 4,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-17.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "The results of the ablation study are presented in table 9. The results from this ablation study clearly indicate an improvement in accuracy when employing RAPTOR's clustering mechanism over the recency-based tree approach. This finding substantiates our hypothesis that the clustering strategy in RAPTOR is more effective in capturing homogeneous content for summarization, thereby enhancing the overall retrieval performance."
+    },
+    {
+      "paper_name": null,
+      "node_type": "table",
+      "page_start": 17,
+      "page_end": 17,
+      "text": "Table 9: Ablation study results comparing RAPTOR with a recency-based tree approach. The table compares the accuracy of RAPTOR + SBERT embeddings + UnifiedQA (56.6%) against Recency-based tree + SBERT embeddings + UnifiedQA (55.8%)."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 21,
+      "page_end": 21,
+      "text": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "To assess the computational efficiency and cost-effectiveness of RAPTOR’s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node."
+    }
+  ],
+  "status": "partial_success"
+}
