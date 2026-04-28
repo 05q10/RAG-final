@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "The RAPTOR tree-building process was conducted on an Apple M1 Mac with 16GB of RAM.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "8494d876-c36e-44ee-8b42-51124e187706",
+  "page_start": 15,
+  "page_end": 15,
+  "attempts": 1,
+  "log_path": "result_logs\\query_61479834.json"
+}

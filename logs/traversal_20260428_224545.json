@@ -1,0 +1,162 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0176
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.1235
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0412
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0235
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.0294
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0471
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.0294
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0294
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0118
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.1412
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.8906
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.0059
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0118
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0353
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.0176
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.6012
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.7694
+      }
+    ],
+    "selected": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+    "timestamp": "2026-04-28T22:45:34.088564"
+  },
+  {
+    "step": 2,
+    "current_node": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+    "candidates": [
+      {
+        "heading": "To assess the effectiveness of the clustering mechanism in our RAPTOR approach, we conducted an ablation study on the QuALITY dataset. This study compares RAPTOR's performance with a balanced tree-style encoding and summarization of contiguous chunks, in contrast to our clustering method.",
+        "score": 0.1588
+      },
+      {
+        "heading": "B.1 METHODOLOGY",
+        "score": 0.0176
+      },
+      {
+        "heading": "B.2 RESULTS & DISCUSSION",
+        "score": 0.7047
+      }
+    ],
+    "selected": "B.2 RESULTS & DISCUSSION",
+    "timestamp": "2026-04-28T22:45:36.835059"
+  },
+  {
+    "step": 3,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.0294
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.0412
+      }
+    ],
+    "selected": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+    "timestamp": "2026-04-28T22:45:39.490227"
+  },
+  {
+    "step": 4,
+    "current_node": "B.2 RESULTS & DISCUSSION",
+    "candidates": [
+      {
+        "heading": "The results of the ablation study are presented in table 9. The results from this ablation study clearly indicate an improvement in accuracy when employing RAPTOR's clustering mechanism over the recency-based tree approach. This finding substantiates our hypothesis that the clustering strategy in RAPTOR is more effective in capturing homogeneous content for summarization, thereby enhancing the overall retrieval performance.",
+        "score": 0.8847
+      },
+      {
+        "heading": "16",
+        "score": 0.0059
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0235
+      },
+      {
+        "heading": "Table 9: Ablation study results comparing RAPTOR with a recency-based tree approach. The table compares the accuracy of RAPTOR + SBERT embeddings + UnifiedQA (56.6%) against Recency-based tree + SBERT embeddings + UnifiedQA (55.8%).",
+        "score": 0.7988
+      }
+    ],
+    "selected": "The results of the ablation study are presented in table 9. The results from this ablation study clearly indicate an improvement in accuracy when employing RAPTOR's clustering mechanism over the recency-based tree approach. This finding substantiates our hypothesis that the clustering strategy in RAPTOR is more effective in capturing homogeneous content for summarization, thereby enhancing the overall retrieval performance.",
+    "timestamp": "2026-04-28T22:45:42.403083"
+  },
+  {
+    "step": 5,
+    "current_node": "G QUALITATIVE ANALYSIS",
+    "candidates": [
+      {
+        "heading": "To qualitatively examine RAPTOR's retrieval process, we test it on thematic, multi-hop questions about a 1500-word version of the fairytale Cinderella. We compare the context retrieved by RAPTOR with the context retrieved by Dense Passage Retrieval (DPR). Figure 4 in the main paper presents the retrieval process within RAPTOR's tree structure for two questions. The nodes that RAPTOR selects for each question are highlighted, while the leaf nodes that DPR selects for the same question are indicated with arrows. This comparison illustrates the advantage of RAPTOR's tree structure. RAPTOR selects nodes from different layers depending on the level of granularity required by the",
+        "score": 0.1412
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0118
+      },
+      {
+        "heading": "Algorithm 2 Collapsed Tree Algorithm",
+        "score": 0.1235
+      },
+      {
+        "heading": "H NARRATIVEQA EVALUATION SCRIPT",
+        "score": 0.0235
+      }
+    ],
+    "selected": "To qualitatively examine RAPTOR's retrieval process, we test it on thematic, multi-hop questions about a 1500-word version of the fairytale Cinderella. We compare the context retrieved by RAPTOR with the context retrieved by Dense Passage Retrieval (DPR). Figure 4 in the main paper presents the retrieval process within RAPTOR's tree structure for two questions. The nodes that RAPTOR selects for each question are highlighted, while the leaf nodes that DPR selects for the same question are indicated with arrows. This comparison illustrates the advantage of RAPTOR's tree structure. RAPTOR selects nodes from different layers depending on the level of granularity required by the",
+    "timestamp": "2026-04-28T22:45:45.282517"
+  }
+]

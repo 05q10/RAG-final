@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "answer": "RAPTOR with UnifiedQA achieves a new state-of-the-art METEOR score on NarrativeQA and outperforms the recursive summarization model by Wu et al. (2021), which also employed UnifiedQA, on all metrics.",
+  "confidence": 0.8,
+  "limitations": "The specific numerical METEOR score for RAPTOR with UnifiedQA is missing; it is mentioned as being in Table 6, which was not provided.",
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "0245cdf5-bbfb-4c3b-9f96-ca6f0c3c5f14",
+  "page_start": 16,
+  "page_end": 17,
+  "attempts": 4,
+  "log_path": "result_logs\\query_fe2f2293.json"
+}

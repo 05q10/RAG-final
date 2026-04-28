@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "answer": "The provided text discusses the computational efficiency and token expenditure of the RAPTOR tree-building process, but it does not state the exact dollar cost per document for using GPT-3.5-turbo.",
+  "confidence": 1.0,
+  "limitations": "Need specific cost data or a table detailing the dollar cost per document for GPT-3.5-turbo.",
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "b47c5387-019d-4320-9f39-64d3cb115e71",
+  "page_start": 3,
+  "page_end": 3,
+  "attempts": 5,
+  "log_path": "result_logs\\query_2c739af7.json"
+}

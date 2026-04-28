@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "On the QuALITY dataset, RAPTOR (using SBERT embeddings + UnifiedQA) achieves an accuracy of 56.6%, compared to 55.8% for the recency-based tree approach (using SBERT embeddings + UnifiedQA).",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "816040bf-a8a2-450c-b8ec-338931f98f16",
+  "page_start": 17,
+  "page_end": 17,
+  "attempts": 2,
+  "log_path": "result_logs\\query_42390c64.json"
+}

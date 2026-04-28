@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "answer": "The provided text describes the construction process of the RAPTOR retrieval tree, including how it recursively clusters chunks and generates summaries to create a tree structure. However, it does not explicitly state whether the system supports real-time document updates to the tree after the initial construction.",
+  "confidence": 0.6,
+  "limitations": "Need information regarding dynamic updates or incremental indexing of the retrieval tree.",
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "8494d876-c36e-44ee-8b42-51124e187706",
+  "page_start": 15,
+  "page_end": 15,
+  "attempts": 4,
+  "log_path": "result_logs\\query_05d99021.json"
+}

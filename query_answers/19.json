@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "On the NarrativeQA dataset, 47.1% of nodes retrieved by RAPTOR with DPR come from non-leaf layers (specifically, 47.1% from Layer 1 and 41.1% from Layer 2).",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "0abb92ea-c44b-4a7e-9b22-fe75a37c83d6",
+  "page_start": 21,
+  "page_end": 21,
+  "attempts": 1,
+  "log_path": "result_logs\\query_63b22e34.json"
+}

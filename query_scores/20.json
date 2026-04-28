@@ -1,0 +1,4 @@
+{
+  "score": 1,
+  "reason": "The generated answer is mostly incorrect as it does not provide the METEOR score achieved by RAPTOR with UnifiedQA on NarrativeQA, nor does it compare it to the recursive summarization model by Wu et al. (2021)."
+}

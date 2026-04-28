@@ -1,0 +1,114 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0111
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.1278
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0278
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0167
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.0222
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0333
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.0167
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0222
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0167
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.2878
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.1222
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0167
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0389
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.0222
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.3589
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.8011
+      }
+    ],
+    "selected": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "timestamp": "2026-04-28T22:46:07.628644"
+  },
+  {
+    "step": 2,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.8867
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.7378
+      }
+    ],
+    "selected": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+    "timestamp": "2026-04-28T22:46:10.401373"
+  },
+  {
+    "step": 3,
+    "current_node": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+    "candidates": [
+      {
+        "heading": "In this section, we present a detailed breakdown of RAPTOR's retrieval performance when querying different layers of the hierarchical tree structure for various stories. These tables validate the utility of RAPTOR's multi-layered structure for diverse query requirements.",
+        "score": 0.1222
+      },
+      {
+        "heading": "Figure 7: Histogram showing the percentage of nodes retrieved from different layers of the RAPTOR tree across three datasets (NarrativeQA, Quality, and Qasper) using three retrievers (SBERT, BM25, and DPR). The data indicate that a substantial portion of the nodes contributing to the final retrieval comes from non-leaf layers, with a notable percentage from the first and second layers, highlighting the importance of RAPTOR's hierarchical summarization in the retrieval process.",
+        "score": 0.8922
+      },
+      {
+        "heading": "Table 13: Performance of RAPTOR when querying different layers of the tree for Story 2, showing the number of layers queried/start layer and the percentage of nodes retrieved for Layer 0 (Leaf Nodes), Layer 1, and Layer 2 across three datasets.",
+        "score": 0.1611
+      },
+      {
+        "heading": "Table 14: Performance of RAPTOR when querying different layers of the tree for Story 3, showing the number of layers queried/start layer and the percentage of nodes retrieved for Layer 0 (Leaf Nodes), Layer 1, and Layer 2 across three datasets.",
+        "score": 0.1556
+      }
+    ],
+    "selected": "Figure 7: Histogram showing the percentage of nodes retrieved from different layers of the RAPTOR tree across three datasets (NarrativeQA, Quality, and Qasper) using three retrievers (SBERT, BM25, and DPR). The data indicate that a substantial portion of the nodes contributing to the final retrieval comes from non-leaf layers, with a notable percentage from the first and second layers, highlighting the importance of RAPTOR's hierarchical summarization in the retrieval process.",
+    "timestamp": "2026-04-28T22:46:13.280384"
+  }
+]

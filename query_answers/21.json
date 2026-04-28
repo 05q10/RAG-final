@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "answer": "The provided text discusses the computational efficiency of RAPTOR's tree-building process and the use of a collapsed tree approach for retrieval, but it does not provide specific numerical values for the average inference latency of collapsed tree retrieval compared to tree traversal at query time.",
+  "confidence": 1.0,
+  "limitations": "Need the specific section or table containing inference latency measurements for collapsed tree retrieval vs. tree traversal.",
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "9cdea152-84e5-4558-b284-8ca61a802e92",
+  "page_start": 18,
+  "page_end": 18,
+  "attempts": 5,
+  "log_path": "result_logs\\query_a1cc3a0f.json"
+}

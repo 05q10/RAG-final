@@ -1,0 +1,162 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.1278
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.1333
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0389
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0222
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.0444
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0389
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.0333
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0222
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0222
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.7789
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.1333
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.0111
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0167
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0278
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.1278
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.6844
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.79
+      }
+    ],
+    "selected": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "timestamp": "2026-04-28T22:47:27.769420"
+  },
+  {
+    "step": 2,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.0444
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.0222
+      }
+    ],
+    "selected": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+    "timestamp": "2026-04-28T22:47:30.408570"
+  },
+  {
+    "step": 3,
+    "current_node": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+    "candidates": [
+      {
+        "heading": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+        "score": 0.1444
+      },
+      {
+        "heading": "Figure 5: Token cost as a function of document length for QASPER, NarrativeQA, and QuaLITY. The figure contains three line charts showing the relationship between Document Length (Tokens) and Token Expenditure (Tokens) for the three datasets.",
+        "score": 0.1222
+      },
+      {
+        "heading": "Token Expenditure We empirically investigated the relationship between the initial document length and the total number of tokens expended during the tree-building process, which includes both the prompt and completion tokens. The document lengths varied significantly across the three",
+        "score": 0.1222
+      },
+      {
+        "heading": "15",
+        "score": 0.0167
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.1278
+      },
+      {
+        "heading": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length.",
+        "score": 0.1278
+      },
+      {
+        "heading": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Build Time",
+        "score": 0.1167
+      },
+      {
+        "heading": "Conclusion",
+        "score": 0.0056
+      }
+    ],
+    "selected": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+    "timestamp": "2026-04-28T22:47:33.712590"
+  },
+  {
+    "step": 4,
+    "current_node": "G QUALITATIVE ANALYSIS",
+    "candidates": [
+      {
+        "heading": "To qualitatively examine RAPTOR's retrieval process, we test it on thematic, multi-hop questions about a 1500-word version of the fairytale Cinderella. We compare the context retrieved by RAPTOR with the context retrieved by Dense Passage Retrieval (DPR). Figure 4 in the main paper presents the retrieval process within RAPTOR's tree structure for two questions. The nodes that RAPTOR selects for each question are highlighted, while the leaf nodes that DPR selects for the same question are indicated with arrows. This comparison illustrates the advantage of RAPTOR's tree structure. RAPTOR selects nodes from different layers depending on the level of granularity required by the",
+        "score": 0.1444
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.1278
+      },
+      {
+        "heading": "Algorithm 2 Collapsed Tree Algorithm",
+        "score": 0.1444
+      },
+      {
+        "heading": "H NARRATIVEQA EVALUATION SCRIPT",
+        "score": 0.0167
+      }
+    ],
+    "selected": "To qualitatively examine RAPTOR's retrieval process, we test it on thematic, multi-hop questions about a 1500-word version of the fairytale Cinderella. We compare the context retrieved by RAPTOR with the context retrieved by Dense Passage Retrieval (DPR). Figure 4 in the main paper presents the retrieval process within RAPTOR's tree structure for two questions. The nodes that RAPTOR selects for each question are highlighted, while the leaf nodes that DPR selects for the same question are indicated with arrows. This comparison illustrates the advantage of RAPTOR's tree structure. RAPTOR selects nodes from different layers depending on the level of granularity required by the",
+    "timestamp": "2026-04-28T22:47:36.640484"
+  }
+]

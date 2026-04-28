@@ -1,0 +1,170 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0143
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.7757
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.7557
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0214
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.0357
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0286
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.0357
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0214
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0214
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.6229
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.1286
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.0
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0143
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0214
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.1286
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.0357
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.1286
+      }
+    ],
+    "selected": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+    "timestamp": "2026-04-28T22:50:04.168236"
+  },
+  {
+    "step": 2,
+    "current_node": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+    "candidates": [
+      {
+        "heading": "Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning\nStanford University\npsarthi@cs.stanford.edu",
+        "score": 0.0071
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.6686
+      }
+    ],
+    "selected": "ABSTRACT",
+    "timestamp": "2026-04-28T22:50:06.910479"
+  },
+  {
+    "step": 3,
+    "current_node": "1 INTRODUCTION",
+    "candidates": [
+      {
+        "heading": "Large Language Models (LLMs) have emerged as transformative tools showing impressive performance on many tasks. With the growing size of LLMs, they can serve standalone as a very effective knowledge store, facts within their embeddings (Petroni et al., 2019; Jiang et al., 2020; Talmor et al., 2020; Rae et al., 2021; Hoffmann et al., 2022; Chowdhery et al., 2022; Bubek et al., 2023; Kandpal et al., 2023) and models can be further improved with fine-tuning on downstream tasks (Roberts et al., 2020). However, even with this, there is still no certain sufficient domain-specific knowledge for particular tasks and the world continues to change, invalidating facts in the LLM. Updating the knowledge of these models through additional fine-tuning or editing is difficult, particularly when dealing with vast text corpora (Lewis et al., 2020; Mitchell et al., 2022). An alternative, noticeably, in proven domain open question answering systems (Chen et al., 2017; Yu et al., 2018), is to index large quantities of text, often splitting it into chunks (paragraphs), in a separate information retrieval system. Retrieval-augmented generation is thus preferred to the LLM alone by adding on the question as context (\"retrieval augmentation\", Lewis et al., 2020; Izacard et al., 2022; Min et al., 2023; Ram et al., 2023), making it easy to provide a system with current knowledge particular to some domain and enabling easy interpretability and provenance tracking, whereas the parametric knowledge of LLMs is opaque and difficult to track back to its source (Ayukue et al., 2022).",
+        "score": 0.1214
+      },
+      {
+        "heading": "Nevertheless, existing retrieval-augmented approaches also have flaws. One the weakness is that we note is most existing methods retrieve only a few short, contiguous text chunks, which limits their ability to represent and leverage large-scale disco-summaries structures. This is particularly relevant for the thematic questions that require integrating knowledge from multiple parts of a text, such as understanding an entire book, as in the NarrativeQA dataset (KoCinsky et al., 2018). Consider the fairy tale of Cinderella, and the question \"How did Cinderella reach her happy ending?\". The top-k retrieved short contiguous texts will not contain enough context to answer the question.",
+        "score": 0.1214
+      },
+      {
+        "heading": "To address this, we design an indexing and retrieval system that uses a tree structure to capture both high-level and low-level details about a text. As shown in Figure 1, our system, RAPTOR, clusters chunks of text, generates text summaries of the clusters, and their repeats, generating a tree from the bottom up. This structure enables RAPTOR to load into an LLM s context chunks representing the text at different levels so that it can effectively and efficiently answer questions at different levels.",
+        "score": 0.7757
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0143
+      },
+      {
+        "heading": "Figure 1: Tree construction process: RAPTOR recursively clusters chunks of text based on their vector embeddings and generates text summaries of those clusters, constructing a tree from the bottom up. Nodes clustered together are siblings; a parent node contains the text summary of that cluster.",
+        "score": 0.1357
+      },
+      {
+        "heading": "Our main contribution is the idea of using text summarization to allow retrieval augmentation of context at different scales, and to show its effectiveness in experiments on collections of long documents. Controlled experiments with three language models (UnifiedQA (Khashabi et al., 2020), GPT-3 (Brown et al., 2020) and GPT-4 (OpenAI, 2023) show that RAPTOR outperforms current retrieval augmentation. Moreover, RAPTOR coupled with GPT-4, and sometimes even with UnifiedQA, gives new state-of-the-art results on three QA tasks: free text response questions on books and movies (NarrativeQA, Ko\u010dick\u00fd et al 2018), full-text NLP papers (QASPER, Dasigi et al, 2021), and multiple-choice questions based on medium-length passages (QuaLity, Pang et al, 2022).1",
+        "score": 0.1286
+      }
+    ],
+    "selected": "To address this, we design an indexing and retrieval system that uses a tree structure to capture both high-level and low-level details about a text. As shown in Figure 1, our system, RAPTOR, clusters chunks of text, generates text summaries of the clusters, and their repeats, generating a tree from the bottom up. This structure enables RAPTOR to load into an LLM s context chunks representing the text at different levels so that it can effectively and efficiently answer questions at different levels.",
+    "timestamp": "2026-04-28T22:50:10.066586"
+  },
+  {
+    "step": 4,
+    "current_node": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+    "candidates": [
+      {
+        "heading": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+        "score": 0.15
+      },
+      {
+        "heading": "Figure 5: Token cost as a function of document length for QASPER, NarrativeQA, and QuaLITY. The figure contains three line charts showing the relationship between Document Length (Tokens) and Token Expenditure (Tokens) for the three datasets.",
+        "score": 0.1214
+      },
+      {
+        "heading": "Token Expenditure We empirically investigated the relationship between the initial document length and the total number of tokens expended during the tree-building process, which includes both the prompt and completion tokens. The document lengths varied significantly across the three",
+        "score": 0.1357
+      },
+      {
+        "heading": "15",
+        "score": 0.0143
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0214
+      },
+      {
+        "heading": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length.",
+        "score": 0.1286
+      },
+      {
+        "heading": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase.",
+        "score": 0.1429
+      },
+      {
+        "heading": "Build Time",
+        "score": 0.1214
+      },
+      {
+        "heading": "Conclusion",
+        "score": 0.0071
+      }
+    ],
+    "selected": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+    "timestamp": "2026-04-28T22:50:13.289388"
+  }
+]

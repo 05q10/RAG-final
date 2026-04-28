@@ -1,0 +1,51 @@
+{
+  "query": "What is the exact dollar cost per document for building the RAPTOR tree using GPT-3.5-turbo?",
+  "final_answer": "The provided text discusses the computational efficiency and token expenditure of the RAPTOR tree-building process, but it does not state the exact dollar cost per document for using GPT-3.5-turbo.",
+  "confidence": 1.0,
+  "limitations": "Need specific cost data or a table detailing the dollar cost per document for GPT-3.5-turbo.",
+  "attempts": 5,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-15.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "To assess the computational efficiency and cost-effectiveness of RAPTOR’s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node."
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Overview of RAPTOR. Building on the idea that long texts often present subtopics and hierarchical structures (Cao & Wang, 2022; Dong et al., 2023B), RAPTOR addresses the issue of semantic depth and connection in reading by building a recursive tree structure that balances broader thematic comprehension with granular details and which allows nodes to be grouped based on semantic similarity not just order in the text."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 9,
+      "page_end": 9,
+      "text": "In this paper, we have presented RAPTOR, a novel tree-based retrieval system that augments the parametric knowledge of large language models with contextual information at various levels of abstraction. By employing recursive clustering and summarization techniques, RAPTOR creates a hierarchical tree structure that is capable of synthesizing information across various sections of the retrieval corpora. During the query phase, RAPTOR leverages this tree structure for more effective retrieval. Our controlled experiments demonstrated that RAPTOR not only outperforms traditional retrieval methods but also sets new performance benchmarks on several question-answering tasks."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 10,
+      "page_end": 10,
+      "text": "Published as a conference paper at ICLR 2024"
+    }
+  ],
+  "status": "partial_success"
+}

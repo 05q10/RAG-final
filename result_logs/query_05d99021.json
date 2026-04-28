@@ -1,0 +1,44 @@
+{
+  "query": "Does RAPTOR support real-time document updates to the retrieval tree after initial construction?",
+  "final_answer": "The provided text describes the construction process of the RAPTOR retrieval tree, including how it recursively clusters chunks and generates summaries to create a tree structure. However, it does not explicitly state whether the system supports real-time document updates to the tree after the initial construction.",
+  "confidence": 0.6,
+  "limitations": "Need information regarding dynamic updates or incremental indexing of the retrieval tree.",
+  "attempts": 4,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-1.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-2.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-15.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "To address this, we design an indexing and retrieval system that uses a tree structure to capture both high-level and low-level details about a text. As shown in Figure 1, our system, RAPTOR, clusters chunks of text, generates text summaries of the clusters, and their repeats, generating a tree from the bottom up. This structure enables RAPTOR to load into an LLM s context chunks representing the text at different levels so that it can effectively and efficiently answer questions at different levels."
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Figure 1: Tree construction process: RAPTOR recursively clusters chunks of text based on their vector embeddings and generates text summaries of those clusters, constructing a tree from the bottom up. Nodes clustered together are siblings; a parent node contains the text summary of that cluster."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "To assess the computational efficiency and cost-effectiveness of RAPTOR’s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node."
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase."
+    }
+  ],
+  "status": "partial_success"
+}

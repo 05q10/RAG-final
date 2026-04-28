@@ -1,0 +1,51 @@
+{
+  "query": "What is the average inference latency of RAPTOR's collapsed tree retrieval compared to tree traversal at query time?",
+  "final_answer": "The provided text discusses the computational efficiency of RAPTOR's tree-building process and the use of a collapsed tree approach for retrieval, but it does not provide specific numerical values for the average inference latency of collapsed tree retrieval compared to tree traversal at query time.",
+  "confidence": 1.0,
+  "limitations": "Need the specific section or table containing inference latency measurements for collapsed tree retrieval vs. tree traversal.",
+  "attempts": 5,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-15.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-18.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "To assess the computational efficiency and cost-effectiveness of RAPTOR’s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node."
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 18,
+      "page_end": 18,
+      "text": "To qualitatively examine RAPTOR's retrieval process, we test it on thematic, multi-hop questions about a 1500-word version of the fairytale Cinderella. We compare the context retrieved by RAPTOR with the context retrieved by Dense Passage Retrieval (DPR). Figure 4 in the main paper presents the retrieval process within RAPTOR's tree structure for two questions. The nodes that RAPTOR selects for each question are highlighted, while the leaf nodes that DPR selects for the same question are indicated with arrows. This comparison illustrates the advantage of RAPTOR's tree structure. RAPTOR selects nodes from different layers depending on the level of granularity required by the"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 19,
+      "page_end": 20,
+      "text": "Algorithm 2 Collapsed Tree Algorithm"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 21,
+      "page_end": 21,
+      "text": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?"
+    }
+  ],
+  "status": "partial_success"
+}

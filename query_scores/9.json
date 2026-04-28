@@ -1,0 +1,4 @@
+{
+  "score": 9,
+  "reason": "The generated answer is mostly correct, with minor issues in wording and sentence structure. It correctly identifies the segmentation process, the use of SBERT, and the iterative clustering and summarization process. However, it uses the phrase 'recursively clustering' which is not present in the expected answer, and the sentence structure is slightly different."
+}

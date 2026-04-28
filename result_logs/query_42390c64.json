@@ -1,0 +1,29 @@
+{
+  "query": "In the ablation study on clustering, what accuracy does RAPTOR achieve versus the recency-based tree approach on QuALITY?",
+  "final_answer": "On the QuALITY dataset, RAPTOR (using SBERT embeddings + UnifiedQA) achieves an accuracy of 56.6%, compared to 55.8% for the recency-based tree approach (using SBERT embeddings + UnifiedQA).",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 2,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-17.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "The results of the ablation study are presented in table 9. The results from this ablation study clearly indicate an improvement in accuracy when employing RAPTOR's clustering mechanism over the recency-based tree approach. This finding substantiates our hypothesis that the clustering strategy in RAPTOR is more effective in capturing homogeneous content for summarization, thereby enhancing the overall retrieval performance."
+    },
+    {
+      "paper_name": null,
+      "node_type": "table",
+      "page_start": 17,
+      "page_end": 17,
+      "text": "Table 9: Ablation study results comparing RAPTOR with a recency-based tree approach. The table compares the accuracy of RAPTOR + SBERT embeddings + UnifiedQA (56.6%) against Recency-based tree + SBERT embeddings + UnifiedQA (55.8%)."
+    }
+  ],
+  "status": "success"
+}
