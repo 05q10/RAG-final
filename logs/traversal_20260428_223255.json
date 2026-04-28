@@ -1,0 +1,166 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0167
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.1417
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0417
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0167
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.0333
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0333
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.025
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0333
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0167
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.1333
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.1333
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.0
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0167
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0417
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.0167
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.0417
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.5417
+      }
+    ],
+    "selected": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "timestamp": "2026-04-28T22:32:44.480074"
+  },
+  {
+    "step": 2,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.025
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.1333
+      }
+    ],
+    "selected": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+    "timestamp": "2026-04-28T22:32:47.129099"
+  },
+  {
+    "step": 3,
+    "current_node": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+    "candidates": [
+      {
+        "heading": "Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning\nStanford University\npsarthi@cs.stanford.edu",
+        "score": 0.0083
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.6733
+      }
+    ],
+    "selected": "ABSTRACT",
+    "timestamp": "2026-04-28T22:32:49.755821"
+  },
+  {
+    "step": 4,
+    "current_node": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+    "candidates": [
+      {
+        "heading": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+        "score": 0.1417
+      },
+      {
+        "heading": "Figure 5: Token cost as a function of document length for QASPER, NarrativeQA, and QuaLITY. The figure contains three line charts showing the relationship between Document Length (Tokens) and Token Expenditure (Tokens) for the three datasets.",
+        "score": 0.0167
+      },
+      {
+        "heading": "Token Expenditure We empirically investigated the relationship between the initial document length and the total number of tokens expended during the tree-building process, which includes both the prompt and completion tokens. The document lengths varied significantly across the three",
+        "score": 0.1333
+      },
+      {
+        "heading": "15",
+        "score": 0.025
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0333
+      },
+      {
+        "heading": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length.",
+        "score": 0.0167
+      },
+      {
+        "heading": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase.",
+        "score": 0.1333
+      },
+      {
+        "heading": "Build Time",
+        "score": 0.0083
+      },
+      {
+        "heading": "Conclusion",
+        "score": 0.0083
+      }
+    ],
+    "selected": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+    "timestamp": "2026-04-28T22:32:52.804969"
+  },
+  {
+    "step": 5,
+    "current_node": "ABSTRACT",
+    "candidates": [
+      {
+        "heading": "Retrieval-augmented language models can better adapt to changes in world state and incorporate long-tail knowledge. However, most existing methods retrieve only short contiguous chunks from a retrieval corpus, limiting holistic understanding of the overall document context. We introduce the novel approach of recursively embedding, clustering, and summarizing chunks of text, constructing a tree with differing levels of summarization from the bottom up. At inference time, our RAPTOR model retrieves from this tree, integrating information across lengthy documents at different levels of abstraction. Controlled experiments show that retrieval with recursive abstractive processing can significantly improve translational retrieval-augmented LLMs on several tasks. On questioning-answering tasks that involve complex, multi-step reasoning, we show state-of-the-art results; for example, by coupling RAPTOR retrieval with the use of GPT-4, we can improve the best performance on the QUALITY benchmark by 20% in absolute accuracy.",
+        "score": 0.7817
+      }
+    ],
+    "selected": "Retrieval-augmented language models can better adapt to changes in world state and incorporate long-tail knowledge. However, most existing methods retrieve only short contiguous chunks from a retrieval corpus, limiting holistic understanding of the overall document context. We introduce the novel approach of recursively embedding, clustering, and summarizing chunks of text, constructing a tree with differing levels of summarization from the bottom up. At inference time, our RAPTOR model retrieves from this tree, integrating information across lengthy documents at different levels of abstraction. Controlled experiments show that retrieval with recursive abstractive processing can significantly improve translational retrieval-augmented LLMs on several tasks. On questioning-answering tasks that involve complex, multi-step reasoning, we show state-of-the-art results; for example, by coupling RAPTOR retrieval with the use of GPT-4, we can improve the best performance on the QUALITY benchmark by 20% in absolute accuracy.",
+    "timestamp": "2026-04-28T22:32:55.519870"
+  }
+]

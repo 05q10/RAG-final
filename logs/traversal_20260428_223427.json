@@ -1,0 +1,94 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0167
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.5167
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0167
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0167
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.2017
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.1133
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.3367
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.2733
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0083
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.125
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.6933
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.845
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.125
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0333
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.0083
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.0333
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.7733
+      }
+    ],
+    "selected": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+    "timestamp": "2026-04-28T22:34:25.130232"
+  },
+  {
+    "step": 2,
+    "current_node": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+    "candidates": [
+      {
+        "heading": "The average ratio of the summary length to the sum of child node lengths across all datasets is 0.28, indicating a 72% compression rate. On average, the summary length is 131 tokens, and the average child node length is 86 tokens. Below are the detailed statistics for all three datasets:",
+        "score": 0.9417
+      },
+      {
+        "heading": "Table 10: Statistics of Average Summary Length and Child Node Length Across Datasets. It lists Dataset (All Datasets, QuALITY, NarrativeQA, QASPER), Avg. Summary Length (tokens), Avg. Child Node Text Length (tokens), Avg. # of Child Nodes Per Parent, and Avg. Compression Ratio (%).",
+        "score": 0.5417
+      }
+    ],
+    "selected": "The average ratio of the summary length to the sum of child node lengths across all datasets is 0.28, indicating a 72% compression rate. On average, the summary length is 131 tokens, and the average child node length is 86 tokens. Below are the detailed statistics for all three datasets:",
+    "timestamp": "2026-04-28T22:34:27.838655"
+  }
+]

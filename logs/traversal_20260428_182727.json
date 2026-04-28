@@ -1,0 +1,190 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.1908
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0308
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-28T18:27:14.016880"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0308
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1308
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1308
+      },
+      {
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.1231
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1385
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1308
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.0231
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.6862
+      },
+      {
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.1308
+      },
+      {
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.1385
+      },
+      {
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.1385
+      },
+      {
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.1462
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.0231
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.6708
+      }
+    ],
+    "selected": "STRATEGIC APPROACH",
+    "timestamp": "2026-04-28T18:27:18.197895"
+  },
+  {
+    "step": 3,
+    "current_node": "STRATEGIC APPROACH",
+    "candidates": [
+      {
+        "heading": "The Department\u2019s strategic approach rests on the following key lines of effort (LOEs):",
+        "score": 0.3062
+      },
+      {
+        "heading": "1. Defend the U.S. Homeland",
+        "score": 0.7631
+      },
+      {
+        "heading": "2. Deter China in the Indo-Pacific Through Strength, Not Confrontation",
+        "score": 0.6108
+      },
+      {
+        "heading": "3. Increase Burden-Sharing with U.S. Allies and Partners",
+        "score": 0.4431
+      },
+      {
+        "heading": "4. Supercharge the U.S. Defense Industrial Base",
+        "score": 0.5385
+      },
+      {
+        "heading": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+        "score": 0.8585
+      }
+    ],
+    "selected": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+    "timestamp": "2026-04-28T18:27:21.401279"
+  },
+  {
+    "step": 4,
+    "current_node": "CONCLUSION",
+    "candidates": [
+      {
+        "heading": "Taking our nation from the precipice of a world war just a year ago, President Trump is now leading our nation into a new golden age, one defined by putting Americans first in a commonsense, pragmatic, and concrete way. No longer will we squander Americans' will, resources, and even lives in foolish and grandiose adventures abroad. But we will not retreat. Rather, we will unabashedly prioritize Americans' concrete interests with an approach of flexible realism. We will restore the warrior ethos. We will refocus the American military on its core, irreplaceable goal of winning the nation's wars decisively.",
+        "score": 0.1231
+      },
+      {
+        "heading": "Photograph of President Donald J. Trump, Vice President JD Vance, and Secretary of War Pete Hegseth during a Memorial Day Wreath-Laying Ceremony at the Tomb of the Unknown Soldier at Arlington National Cemetery, Arlington, Virginia.",
+        "score": 0.1231
+      },
+      {
+        "heading": "In doing so\u2014as President Trump has so memorably emphasized\u2014our purpose will not be aggression or perpetual war. Rather, our goal is peace. Peace is the highest good. But not a peace that sacrifices our people's security, freedoms, and prosperity. Rather, a peace that Americans deserve\u2014a noble and proud peace. Fortunately, this peace is compatible with the interests of our potential opponents, if they keep their demands reasonable and cabined. And we do not demand their humiliation or submission. Rather, we demand only that they respect our reasonably conceived interests and those of our allies and partners who stand stoutly with us. If we all can acknowledge this, we can achieve a flexible and sustainable balance of power among us, and peace.",
+        "score": 0.1385
+      },
+      {
+        "heading": "But we at the Department of War will be ready if our gracious opponent is spurned. We know that wishing for a decent peace is not the same thing as bringing it about. Thus, if our potential opponents are unwise enough to reject our peaceful overtures and choose conflict instead, America's armed forces will stand ready to fight and win the nation's wars in ways that make sense for Americans. To ensure that is the case, this Strategy will ensure that we see things and the choices we need to make clearly. We will prioritize addressing the most consequential and grave threats to Americans' interests. We will revamp our network of allies and partners to meet the threats we face. And we will be ready, always carrying the sharpest and most formidable sword but prepared to offer the olive branch.",
+        "score": 0.1308
+      },
+      {
+        "heading": "24\nUNCLASSIFIED",
+        "score": 0.0308
+      },
+      {
+        "heading": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+        "score": 0.0154
+      },
+      {
+        "heading": "This page left intentionally blank",
+        "score": 0.0077
+      },
+      {
+        "heading": "25\nUNCLASSIFIED",
+        "score": 0.0231
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0308
+      },
+      {
+        "heading": "Seal of the Department of War, United States of America",
+        "score": 0.1231
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0308
+      }
+    ],
+    "selected": "In doing so\u2014as President Trump has so memorably emphasized\u2014our purpose will not be aggression or perpetual war. Rather, our goal is peace. Peace is the highest good. But not a peace that sacrifices our people's security, freedoms, and prosperity. Rather, a peace that Americans deserve\u2014a noble and proud peace. Fortunately, this peace is compatible with the interests of our potential opponents, if they keep their demands reasonable and cabined. And we do not demand their humiliation or submission. Rather, we demand only that they respect our reasonably conceived interests and those of our allies and partners who stand stoutly with us. If we all can acknowledge this, we can achieve a flexible and sustainable balance of power among us, and peace.",
+    "timestamp": "2026-04-28T18:27:24.757283"
+  },
+  {
+    "step": 5,
+    "current_node": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+    "candidates": [
+      {
+        "heading": "As President Trump has said, the U.S. military\u2019s foremost priority is to defend the U.S. Homeland. The Department will therefore prioritize doing just that, including by defending America\u2019s interests throughout the Western Hemisphere. We will do so as follows:",
+        "score": 0.7554
+      },
+      {
+        "heading": "Secure Our Borders.",
+        "score": 0.5831
+      },
+      {
+        "heading": "Counter Narco-Terrorists in the Hemisphere.",
+        "score": 0.4354
+      },
+      {
+        "heading": "Secure Key Terrain in the Western Hemisphere.",
+        "score": 0.6108
+      }
+    ],
+    "selected": "As President Trump has said, the U.S. military\u2019s foremost priority is to defend the U.S. Homeland. The Department will therefore prioritize doing just that, including by defending America\u2019s interests throughout the Western Hemisphere. We will do so as follows:",
+    "timestamp": "2026-04-28T18:27:27.800012"
+  }
+]

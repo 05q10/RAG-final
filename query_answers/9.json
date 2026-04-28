@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "RAPTOR builds its tree by recursively clustering text segments. It begins by segmenting the corpus into contiguous texts of 100 tokens. These segments are embedded using SBERT (specifically the multi-qa-mpnet-base-cos-v1 model), and a clustering algorithm is used to group similar texts. These grouped texts are then summarized, re-embedded, and clustered again, creating a structured, multi-layered tree representation of the original documents.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "06269e34-0788-4a20-8684-c3977292e3db",
+  "page_start": 3,
+  "page_end": 3,
+  "attempts": 1,
+  "log_path": "result_logs\\query_27a782bf.json"
+}

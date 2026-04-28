@@ -1,0 +1,21 @@
+{
+  "query": "What dimensionality reduction technique does RAPTOR use before clustering?",
+  "final_answer": "RAPTOR uses Uniform Manifold Approximation and Projection (UMAP) for dimensionality reduction before clustering.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "The high dimensionality of vector embeddings presents a challenge for traditional GMMs, as distance metrics may behave poorly when used to measure similarity in high-dimensional spaces (Aggarwal et al., 2001). To mitigate this, we employ Uniform Manifold Approximation and Projection (UMAP), a manifold learning technique for dimensionality reduction (McInnes et al., 2018). The number of nearest neighbors parameters, n_neighbors, in UMAP determines the balance between the preservation of local and global structures. Our algorithm varies n_neighbors to create a hierarchical clustering structure: if n_neighbors identifies global clusters and then performs local clustering within these global clusters. This two-step process ensures it captures a broad spectrum of relationships among the text data, from broad themes to specific details."
+    }
+  ],
+  "status": "success"
+}

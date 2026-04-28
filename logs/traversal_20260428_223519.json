@@ -1,0 +1,174 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0188
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.1313
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.025
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0188
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.6713
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0375
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.025
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0312
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0125
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.7775
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.6175
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.1063
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0188
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0375
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.025
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.3575
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.7963
+      }
+    ],
+    "selected": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "timestamp": "2026-04-28T22:35:10.397572"
+  },
+  {
+    "step": 2,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.15
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.1375
+      }
+    ],
+    "selected": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+    "timestamp": "2026-04-28T22:35:13.122131"
+  },
+  {
+    "step": 3,
+    "current_node": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+    "candidates": [
+      {
+        "heading": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+        "score": 0.1375
+      },
+      {
+        "heading": "Figure 5: Token cost as a function of document length for QASPER, NarrativeQA, and QuaLITY. The figure contains three line charts showing the relationship between Document Length (Tokens) and Token Expenditure (Tokens) for the three datasets.",
+        "score": 0.1188
+      },
+      {
+        "heading": "Token Expenditure We empirically investigated the relationship between the initial document length and the total number of tokens expended during the tree-building process, which includes both the prompt and completion tokens. The document lengths varied significantly across the three",
+        "score": 0.1188
+      },
+      {
+        "heading": "15",
+        "score": 0.0125
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.025
+      },
+      {
+        "heading": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length.",
+        "score": 0.125
+      },
+      {
+        "heading": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase.",
+        "score": 0.1313
+      },
+      {
+        "heading": "Build Time",
+        "score": 0.1125
+      },
+      {
+        "heading": "Conclusion",
+        "score": 0.0125
+      }
+    ],
+    "selected": "To assess the computational efficiency and cost-effectiveness of RAPTOR\u2019s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node.",
+    "timestamp": "2026-04-28T22:35:16.281039"
+  },
+  {
+    "step": 4,
+    "current_node": "3 METHODS",
+    "candidates": [
+      {
+        "heading": "Overview of RAPTOR. Building on the idea that long texts often present subtopics and hierarchical structures (Cao & Wang, 2022; Dong et al., 2023B), RAPTOR addresses the issue of semantic depth and connection in reading by building a recursive tree structure that balances broader thematic comprehension with granular details and which allows nodes to be grouped based on semantic similarity not just order in the text.",
+        "score": 0.1313
+      },
+      {
+        "heading": "Construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100, limiting to traditional retrieval augmentation techniques. If a sentence exceeds the 100-token limit, we move the entire sentence to the next chunk, rather than cutting it mid-sentence. This preserves the contextual and semantic coherence of the text within each chunk. These texts are then embedded using SBERT, a BERT-based encoder (multi-qa-mpnet-base-cos-v1) (Reimers & Gurevych, 2019). The chunks and their corresponding SBERT embeddings form the leaf nodes of our tree structure.",
+        "score": 0.7838
+      },
+      {
+        "heading": "To group similar text chunks, we employ a clustering algorithm. Once clustered, a Language Model is used to summarize the grouped texts. These summarized texts are then re-embedded, and the cycle of embedding, clustering, and summarization continues until further clustering becomes infeasible, resulting in a structured, multi-layered tree representation of the original documents. An important aspect of RAPTOR is its computational efficiency. The system scales linearly in terms of both time and token expenditure, making it suitable for processing large and complex corpora. For a comprehensive discussion on RAPTOR's scalability, please refer to the Appendix A.",
+        "score": 0.1562
+      },
+      {
+        "heading": "For querying within this tree, we introduce two distinct strategies: tree traversal and collapsed tree. The tree traversal method searches the tree layer-by-layer, pruning and selecting the most relevant nodes at each level. The collapsed tree method evaluates nodes collectively across all layers to find the most relevant ones.",
+        "score": 0.1313
+      },
+      {
+        "heading": "Clustering Algorithm",
+        "score": 0.0188
+      },
+      {
+        "heading": "Model-Based Summarization",
+        "score": 0.1313
+      },
+      {
+        "heading": "Qualitative Study",
+        "score": 0.025
+      }
+    ],
+    "selected": "Construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100, limiting to traditional retrieval augmentation techniques. If a sentence exceeds the 100-token limit, we move the entire sentence to the next chunk, rather than cutting it mid-sentence. This preserves the contextual and semantic coherence of the text within each chunk. These texts are then embedded using SBERT, a BERT-based encoder (multi-qa-mpnet-base-cos-v1) (Reimers & Gurevych, 2019). The chunks and their corresponding SBERT embeddings form the leaf nodes of our tree structure.",
+    "timestamp": "2026-04-28T22:35:19.281441"
+  }
+]

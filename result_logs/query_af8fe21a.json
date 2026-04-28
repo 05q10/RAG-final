@@ -1,0 +1,21 @@
+{
+  "query": "What datasets are used to evaluate RAPTOR and what kind of questions does each test?",
+  "final_answer": "RAPTOR is evaluated using three datasets: \n- NarrativeQA: Tests the model's ability to comprehend longer texts by requiring a comprehensive understanding of the entire narrative to answer questions.\n- QASPER: Tests the model using 5,049 questions probing for information embedded within the full text, with answers categorized as Answerable/Unanswerable, Yes/No, Abstractive, and Extractive.\n- QuALity: Tests the model using multiple-choice questions that require reasoning over approximately 5,000 tokens in length, including a subset called HARD which focuses on questions that humans often answer incorrectly in a speed-setting.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-6.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "Datasets We measure RAPTOR's performance across three different question-answering datasets: NarrativeQA, QASPER, and QuaLity."
+    }
+  ],
+  "status": "success"
+}

@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "On the QASPER dataset using GPT-4, RAPTOR achieves an F-1 score of 55.7, which outperforms DPR's F-1 score of 53.0.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "759f4aae-60ff-4741-989b-09ec1aa725d2",
+  "page_start": 8,
+  "page_end": 8,
+  "attempts": 1,
+  "log_path": "result_logs\\query_9f4c41df.json"
+}

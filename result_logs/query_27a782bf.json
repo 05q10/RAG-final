@@ -1,0 +1,21 @@
+{
+  "query": "How does RAPTOR build its tree and what embedding model is used to represent leaf nodes?",
+  "final_answer": "RAPTOR builds its tree by recursively clustering text segments. It begins by segmenting the corpus into contiguous texts of 100 tokens. These segments are embedded using SBERT (specifically the multi-qa-mpnet-base-cos-v1 model), and a clustering algorithm is used to group similar texts. These grouped texts are then summarized, re-embedded, and clustered again, creating a structured, multi-layered tree representation of the original documents.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100, limiting to traditional retrieval augmentation techniques. If a sentence exceeds the 100-token limit, we move the entire sentence to the next chunk, rather than cutting it mid-sentence. This preserves the contextual and semantic coherence of the text within each chunk. These texts are then embedded using SBERT, a BERT-based encoder (multi-qa-mpnet-base-cos-v1) (Reimers & Gurevych, 2019). The chunks and their corresponding SBERT embeddings form the leaf nodes of our tree structure."
+    }
+  ],
+  "status": "success"
+}

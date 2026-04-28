@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "The average compression ratio achieved by RAPTOR's summarization step across all datasets is 0.28, which corresponds to a 72% compression rate.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "15559abd-5309-462d-b91f-656341b1e622",
+  "page_start": 17,
+  "page_end": 17,
+  "attempts": 1,
+  "log_path": "result_logs\\query_b7485909.json"
+}

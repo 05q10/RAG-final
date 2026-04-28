@@ -1,0 +1,42 @@
+{
+  "query": "What is the initial chunk size used when building the RAPTOR tree?",
+  "final_answer": "The provided text mentions that the context length was varied from 12,500 to 78,000 tokens to demonstrate the scalability and feasibility of RAPTOR, but it does not specify the initial chunk size used when building the RAPTOR tree.",
+  "confidence": 1.0,
+  "limitations": "Need the section describing the specific hyperparameters or the initial chunking process for the RAPTOR tree construction.",
+  "attempts": 4,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-15.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "To assess the computational efficiency and cost-effectiveness of RAPTOR’s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 21,
+      "page_end": 21,
+      "text": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "ABSTRACT"
+    }
+  ],
+  "status": "partial_success"
+}

@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "answer": "The provided information specifies that RAPTOR with SBERT embeddings and UnifiedQA has an accuracy of 56.6%, but it does not list the ROUGE-L score for NarrativeQA.",
+  "confidence": 1.0,
+  "limitations": "Need the specific ROUGE-L score for NarrativeQA",
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "816040bf-a8a2-450c-b8ec-338931f98f16",
+  "page_start": 17,
+  "page_end": 17,
+  "attempts": 4,
+  "log_path": "result_logs\\query_439180cb.json"
+}

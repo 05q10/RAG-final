@@ -25,6 +25,10 @@ import sys
 
 from utils.tree import load_tree
 from phase4.controller import Controller
+from phase3.traversal import TraversalEngine
+from phase4.image_loader import ImageLoader
+from phase4.verifier import Verifier
+from phase4.backtracker import Backtracker
 
 
 def format_natural_output(result):
@@ -69,57 +73,231 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
     tree_path = f"trees/{paper_name}.json"
 
     if reason:
-
         print("\nQuery:")
-
         print(query)
-
         print("\nLoading tree...")
 
     try:
-
         root = load_tree(tree_path)
 
     except Exception as e:
-
-        print(
-
-            "Failed to load tree:",
-
-            str(e)
-
-        )
-
+        print("Failed to load tree:", str(e))
         sys.exit(1)
 
     if reason:
-
         print("Tree loaded.")
+        print("\nRunning traversal...")
 
-        print("\nRunning system...")
+    traversal_engine = TraversalEngine()
 
-    controller = Controller(
-        paper_name=paper_name
-    )
+    result = traversal_engine.traverse(root, query)
 
-    result = controller.run(
-        root,
-        query
-    )
+    queue = traversal_engine.queue
+    
+
+    visited_nodes_data = []
+
+
+    backtracker = Backtracker(max_attempts=5)
+    verifier = Verifier()
+
+    all_images = []
+    best_verification = None
+    best_confidence = -1
+    best_node = None
+    best_images = []
+
+    while backtracker.can_continue():
+
+        node = result.best_node
+        visited_nodes_data.append({
+            "paper_name": node.paper_name,
+            "node_type": node.type,
+            "page_start": node.page_start,
+            "page_end": node.page_end,
+            "text": node.text
+        })
+
+        if node is None:
+            print("No node available.")
+            break
+
+        backtracker.register_visit(node)
+
+        attempt_number = backtracker.attempts
+
+        page_start = result.page_start
+        page_end = result.page_end
+
+        print(f"\nAttempt {attempt_number}")
+        print(f"Paper: {paper_name}")
+        print(f"Checking pages: {page_start} to {page_end}")
+
+        # Load images
+        image_loader = ImageLoader(paper_name=paper_name)
+
+        new_images = image_loader.load_images(page_start, page_end)
+
+        for img in new_images:
+            if img not in all_images:
+                all_images.append(img)
+
+        images = all_images
+
+        # Verify
+        verification = verifier.verify(query, images)
+
+        print("Verification:", verification)
+
+        # Track best partial
+        if verification.get("useful", False):
+            if verification.get("confidence", 0) > best_confidence:
+                best_confidence = verification.get("confidence", 0)
+                best_verification = verification
+                best_node = node
+                best_images = list(images)
+
+        # ✅ SUCCESS
+        if not verification["need_more_context"]:
+
+            os.makedirs("result_logs", exist_ok=True)
+
+            log_id = str(uuid.uuid4())[:8]
+            log_path = os.path.join("result_logs", f"query_{log_id}.json")
+
+            log_data = {
+                "query": query,
+                "final_answer": verification.get("answer", ""),
+                "confidence": verification.get("confidence", 0.0),
+                "limitations": verification.get("limitations", ""),
+                "attempts": attempt_number,
+                "paper_name": paper_name,
+                "final_pages": images,
+                "visited_nodes": visited_nodes_data,
+                "status": "success"
+            }
+
+            with open(log_path, "w", encoding="utf-8") as f:
+                json.dump(log_data, f, indent=2, ensure_ascii=False)
+
+            result = {
+                "success": True,
+                "answer": verification.get("answer", ""),
+                "confidence": verification.get("confidence", 0.0),
+                "limitations": verification.get("limitations", ""),
+                "useful": verification.get("useful", False),
+                "need_more_context": verification.get("need_more_context", False),
+                "paper_name": paper_name,
+                "node_id": node.id,
+                "page_start": page_start,
+                "page_end": page_end,
+                "attempts": attempt_number,
+                "log_path": log_path
+            }
+
+            if is_json:
+                print(json.dumps(result, indent=2))
+            else:
+                format_natural_output(result)
+
+            return result
+
+        # 🔁 Backtrack
+        print("Backtracking...")
+
+        next_path = backtracker.next_path(queue)
+
+        if next_path is None:
+            print("No more paths available.")
+            break
+
+        next_node = next_path.node
+
+        result.best_node = next_node
+        result.page_start = next_node.page_start
+        result.page_end = next_node.page_end
+
+    # ===============================
+    # PARTIAL SUCCESS
+    # ===============================
+
+    if best_verification is not None:
+
+        os.makedirs("result_logs", exist_ok=True)
+
+        log_id = str(uuid.uuid4())[:8]
+        log_path = os.path.join("result_logs", f"query_{log_id}.json")
+
+        log_data = {
+            "query": query,
+            "final_answer": best_verification.get("answer", ""),
+            "confidence": best_confidence,
+            "limitations": best_verification.get("limitations", ""),
+            "attempts": backtracker.attempts,
+            "paper_name": paper_name,
+            "final_pages": best_images,
+            "visited_nodes": visited_nodes_data,
+            "status": "partial_success"
+        }
+
+        with open(log_path, "w", encoding="utf-8") as f:
+            json.dump(log_data, f, indent=2, ensure_ascii=False)
+
+        result = {
+            "success": True,
+            "answer": best_verification.get("answer", ""),
+            "confidence": best_confidence,
+            "limitations": best_verification.get("limitations", "Answer incomplete"),
+            "paper_name": paper_name,
+            "node_id": best_node.id,
+            "page_start": best_node.page_start,
+            "page_end": best_node.page_end,
+            "attempts": backtracker.attempts,
+            "log_path": log_path
+        }
+
+        if is_json:
+            print(json.dumps(result, indent=2))
+        else:
+            format_natural_output(result)
+
+        return result
+
+    # ===============================
+    # FAILURE
+    # ===============================
+
+    os.makedirs("result_logs", exist_ok=True)
+
+    log_id = str(uuid.uuid4())[:8]
+    log_path = os.path.join("result_logs", f"query_{log_id}.json")
+
+    log_data = {
+        "query": query,
+        "final_answer": "",
+        "confidence": 0.0,
+        "limitations": "No useful information found",
+        "attempts": backtracker.attempts,
+        "visited_nodes": visited_nodes_data,
+        "status": "failed"
+    }
+
+    with open(log_path, "w", encoding="utf-8") as f:
+        json.dump(log_data, f, indent=2, ensure_ascii=False)
+
+    result = {
+        "success": False,
+        "answer": "",
+        "confidence": 0.0,
+        "reason": "No answer found in document",
+        "attempts": backtracker.attempts,
+        "log_path": log_path
+    }
 
     if is_json:
-        print(
-            json.dumps(
-                result,
-                indent=2
-            )
-        )
-
+        print(json.dumps(result, indent=2))
     else:
-
-        format_natural_output(
-            result
-        )
+        format_natural_output(result)
 
     return result
 
@@ -153,10 +331,7 @@ def run_query_on_combined(query, is_json=False, reason=False):
         print("Combined tree loaded.")
         print("\nRunning traversal...")
 
-    from phase3.traversal import TraversalEngine
-    from phase4.image_loader import ImageLoader
-    from phase4.verifier import Verifier
-    from phase4.backtracker import Backtracker
+    
 
     traversal_engine = TraversalEngine()
 
@@ -396,7 +571,9 @@ def run_query_on_combined(query, is_json=False, reason=False):
                 page_end,
 
                 "attempts":
-                attempt_number
+                attempt_number,
+
+                "log_path": log_path
             }
 
             # ALWAYS PRINT FINAL RESULT
@@ -546,7 +723,9 @@ def run_query_on_combined(query, is_json=False, reason=False):
             best_node.page_end,
 
             "attempts":
-            backtracker.attempts
+            backtracker.attempts,
+
+            "log_path": log_path
         }
 
         if is_json:
@@ -628,7 +807,8 @@ def run_query_on_combined(query, is_json=False, reason=False):
         "reason":
         "No answer found in documents",
         "attempts":
-        backtracker.attempts
+        backtracker.attempts,
+        "log_path": log_path
     }
 
     if is_json:

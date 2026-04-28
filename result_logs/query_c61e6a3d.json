@@ -1,0 +1,31 @@
+{
+  "query": "What dimensionality reduction technique does RAPTOR use before clustering?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 3,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "To assess the effectiveness of the clustering mechanism in our RAPTOR approach, we conducted an ablation study on the QuALITY dataset. This study compares RAPTOR's performance with a balanced tree-style encoding and summarization of contiguous chunks, in contrast to our clustering method."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "ABSTRACT"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 21,
+      "page_end": 21,
+      "text": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?"
+    }
+  ],
+  "status": "failed"
+}

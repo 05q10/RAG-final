@@ -1,0 +1,134 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.2554
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.4431
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.1831
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0954
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.0231
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0231
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.6708
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0231
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0154
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.1231
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.1231
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.1077
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0154
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0231
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.4154
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.5908
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.6031
+      }
+    ],
+    "selected": "5 CONCLUSION",
+    "timestamp": "2026-04-28T22:36:09.607210"
+  },
+  {
+    "step": 2,
+    "current_node": "5 CONCLUSION",
+    "candidates": [
+      {
+        "heading": "In this paper, we have presented RAPTOR, a novel tree-based retrieval system that augments the parametric knowledge of large language models with contextual information at various levels of abstraction. By employing recursive clustering and summarization techniques, RAPTOR creates a hierarchical tree structure that is capable of synthesizing information across various sections of the retrieval corpora. During the query phase, RAPTOR leverages this tree structure for more effective retrieval. Our controlled experiments demonstrated that RAPTOR not only outperforms traditional retrieval methods but also sets new performance benchmarks on several question-answering tasks.",
+        "score": 0.7631
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0077
+      }
+    ],
+    "selected": "In this paper, we have presented RAPTOR, a novel tree-based retrieval system that augments the parametric knowledge of large language models with contextual information at various levels of abstraction. By employing recursive clustering and summarization techniques, RAPTOR creates a hierarchical tree structure that is capable of synthesizing information across various sections of the retrieval corpora. During the query phase, RAPTOR leverages this tree structure for more effective retrieval. Our controlled experiments demonstrated that RAPTOR not only outperforms traditional retrieval methods but also sets new performance benchmarks on several question-answering tasks.",
+    "timestamp": "2026-04-28T22:36:12.408323"
+  },
+  {
+    "step": 3,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.1462
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.1308
+      }
+    ],
+    "selected": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+    "timestamp": "2026-04-28T22:36:15.105108"
+  },
+  {
+    "step": 4,
+    "current_node": "G QUALITATIVE ANALYSIS",
+    "candidates": [
+      {
+        "heading": "To qualitatively examine RAPTOR's retrieval process, we test it on thematic, multi-hop questions about a 1500-word version of the fairytale Cinderella. We compare the context retrieved by RAPTOR with the context retrieved by Dense Passage Retrieval (DPR). Figure 4 in the main paper presents the retrieval process within RAPTOR's tree structure for two questions. The nodes that RAPTOR selects for each question are highlighted, while the leaf nodes that DPR selects for the same question are indicated with arrows. This comparison illustrates the advantage of RAPTOR's tree structure. RAPTOR selects nodes from different layers depending on the level of granularity required by the",
+        "score": 0.1308
+      },
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0154
+      },
+      {
+        "heading": "Algorithm 2 Collapsed Tree Algorithm",
+        "score": 0.0308
+      },
+      {
+        "heading": "H NARRATIVEQA EVALUATION SCRIPT",
+        "score": 0.0154
+      }
+    ],
+    "selected": "To qualitatively examine RAPTOR's retrieval process, we test it on thematic, multi-hop questions about a 1500-word version of the fairytale Cinderella. We compare the context retrieved by RAPTOR with the context retrieved by Dense Passage Retrieval (DPR). Figure 4 in the main paper presents the retrieval process within RAPTOR's tree structure for two questions. The nodes that RAPTOR selects for each question are highlighted, while the leaf nodes that DPR selects for the same question are indicated with arrows. This comparison illustrates the advantage of RAPTOR's tree structure. RAPTOR selects nodes from different layers depending on the level of granularity required by the",
+    "timestamp": "2026-04-28T22:36:17.922941"
+  }
+]

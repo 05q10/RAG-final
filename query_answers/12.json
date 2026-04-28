@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "RAPTOR's token cost scales linearly with document length for the datasets QASPER, NarrativeQA, and QuALITY.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "c4e80117-17a3-495c-bc6f-1460e58a7468",
+  "page_start": 15,
+  "page_end": 15,
+  "attempts": 1,
+  "log_path": "result_logs\\query_35387db6.json"
+}

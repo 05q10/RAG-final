@@ -1,0 +1,21 @@
+{
+  "query": "What is the average number of child nodes per parent node across all datasets in RAPTOR?",
+  "final_answer": "The average cluster size observed in RAPTOR is approximately 6.7 nodes.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length."
+    }
+  ],
+  "status": "success"
+}

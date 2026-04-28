@@ -1,0 +1,130 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.7511
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0222
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.3422
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0111
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.1711
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0111
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.0111
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.6822
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.0
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0111
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.0
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.0111
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.5911
+      }
+    ],
+    "selected": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+    "timestamp": "2026-04-28T20:53:25.578054"
+  },
+  {
+    "step": 2,
+    "current_node": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+    "candidates": [
+      {
+        "heading": "Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning\nStanford University\npsarthi@cs.stanford.edu",
+        "score": 0.0
+      },
+      {
+        "heading": "ABSTRACT",
+        "score": 0.0111
+      }
+    ],
+    "selected": "ABSTRACT",
+    "timestamp": "2026-04-28T20:53:28.295172"
+  },
+  {
+    "step": 3,
+    "current_node": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+    "candidates": [
+      {
+        "heading": "To assess the effectiveness of the clustering mechanism in our RAPTOR approach, we conducted an ablation study on the QuALITY dataset. This study compares RAPTOR's performance with a balanced tree-style encoding and summarization of contiguous chunks, in contrast to our clustering method.",
+        "score": 0.1222
+      },
+      {
+        "heading": "B.1 METHODOLOGY",
+        "score": 0.0111
+      },
+      {
+        "heading": "B.2 RESULTS & DISCUSSION",
+        "score": 0.0222
+      }
+    ],
+    "selected": "To assess the effectiveness of the clustering mechanism in our RAPTOR approach, we conducted an ablation study on the QuALITY dataset. This study compares RAPTOR's performance with a balanced tree-style encoding and summarization of contiguous chunks, in contrast to our clustering method.",
+    "timestamp": "2026-04-28T20:53:31.016674"
+  },
+  {
+    "step": 4,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.0111
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.0111
+      }
+    ],
+    "selected": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+    "timestamp": "2026-04-28T20:53:33.737452"
+  }
+]

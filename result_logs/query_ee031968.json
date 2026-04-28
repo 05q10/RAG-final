@@ -1,0 +1,21 @@
+{
+  "query": "What criterion does RAPTOR use to determine the optimal number of clusters?",
+  "final_answer": "RAPTOR uses the Bayesian Information Criterion (BIC) to determine the optimal number of clusters, as it penalizes model complexity while rewarding goodness of fit.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "To determine the optimal number of clusters, we employ the Bayesian Information Criterion (BIC) for model selection. BIC not only penalizes model complexity but also rewards goodness of fit (Schwarz, 1978). The BIC for a given GMM is BIC = ln(N)|k| - 2ln(L), where N is the number of text segments (or data points), k is the number of model parameters, and L is the maximized value of the likelihood function for the model. In the case of GMM, the number of parameters k is a function of the dimensionality of the text input vectors and the number of clusters."
+    }
+  ],
+  "status": "success"
+}

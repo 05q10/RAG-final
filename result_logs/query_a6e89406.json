@@ -1,0 +1,21 @@
+{
+  "query": "What percentage of sampled summarization nodes contained hallucinations in the hallucination analysis?",
+  "final_answer": "4% (6 nodes) of the 150 sampled nodes contained some form of hallucination.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-17.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 17,
+      "page_end": 17,
+      "text": "Out of the 150 nodes sampled, 4% (6 nodes) contained some form of hallucination. Most commonly, these hallucinations originated from the model adding minor information possibly from its training data that was not present in the text being summarized, or from incorrectly extrapolating some information when creating the summary."
+    }
+  ],
+  "status": "success"
+}

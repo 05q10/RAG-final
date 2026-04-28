@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "RAPTOR uses Uniform Manifold Approximation and Projection (UMAP) for dimensionality reduction before clustering.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "ed185777-95c0-4487-939b-3fb0f0049e10",
+  "page_start": 4,
+  "page_end": 4,
+  "attempts": 1,
+  "log_path": "result_logs\\query_04e3a3b4.json"
+}

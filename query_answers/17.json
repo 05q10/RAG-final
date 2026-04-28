@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "The average cluster size observed in RAPTOR is approximately 6.7 nodes.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "7230e7f6-1fc2-4814-b29e-71040886c4ba",
+  "page_start": 16,
+  "page_end": 16,
+  "attempts": 1,
+  "log_path": "result_logs\\query_fe93fbcb.json"
+}

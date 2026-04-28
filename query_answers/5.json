@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "RAPTOR uses the Bayesian Information Criterion (BIC) to determine the optimal number of clusters, as it penalizes model complexity while rewarding goodness of fit.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "8af233b2-4660-4a75-83bd-4adfdd6a58fe",
+  "page_start": 4,
+  "page_end": 4,
+  "attempts": 1,
+  "log_path": "result_logs\\query_ee031968.json"
+}

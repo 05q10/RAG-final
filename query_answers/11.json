@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "answer": "The provided text mentions that RAPTOR uses a hierarchical tree structure for retrieval and compares its performance against Dense Passage Retrieval (DPR), but it does not explicitly name or describe two specific 'querying strategies' supported by RAPTOR and how they differ.",
+  "confidence": 0.5,
+  "limitations": "Need the section of the document that explicitly defines and compares the two querying strategies supported by RAPTOR.",
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "be46a80b-d780-455b-8c39-428edb564a2e",
+  "page_start": 19,
+  "page_end": 20,
+  "attempts": 5,
+  "log_path": "result_logs\\query_4a3c630e.json"
+}

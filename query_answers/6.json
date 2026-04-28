@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "4% (6 nodes) of the 150 sampled nodes contained some form of hallucination.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "bf372837-92bc-4d92-b34a-c76a7fe67376",
+  "page_start": 17,
+  "page_end": 17,
+  "attempts": 1,
+  "log_path": "result_logs\\query_a6e89406.json"
+}

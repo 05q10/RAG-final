@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "RAPTOR with GPT-4 achieves an absolute accuracy improvement of 21.5% on the QuALITY-HARD subset of the QuALITY benchmark compared to the previous best result (surpassing ColT5 XL's score of 62.3% with a score of 83.8%).",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "25df3a1c-0f47-4b5c-8317-a49483445f67",
+  "page_start": 8,
+  "page_end": 8,
+  "attempts": 1,
+  "log_path": "result_logs\\query_83c9e7d3.json"
+}

@@ -1,0 +1,29 @@
+{
+  "query": "What querying method does RAPTOR use in its main experiments and why was it chosen?",
+  "final_answer": "RAPTOR uses a collapsed tree querying strategy for its main results. This method was chosen because it provides greater flexibility and superior performance on the QASPER dataset compared to other querying approaches.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "attempts": 2,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-6.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "NarrativeQA is a dataset that comprises question-answer pairs based on the full texts of books and movie transcripts, totaling 1,572 documents (Kocišy et al., 2018; Wu et al., 2021). The NarrativeQA-Short task requires a comprehensive understanding of the entire narrative in order to accurately answer its questions, thus testing the model's ability to comprehend longer texts in its entirety. We measure performance on this dataset using the standard BLEU (B-1, B-4), ROUGE (R-L), and METEOR metrics. Please see appendix H for more details on the NarrativeQA evaluation script used in our experiments."
+    }
+  ],
+  "status": "success"
+}

@@ -1,0 +1,42 @@
+{
+  "query": "What accuracy does RAPTOR with GPT-4 achieve on the QuALITY hard subset?",
+  "final_answer": "The provided text mentions that RAPTOR with GPT-4 achieves a state-of-the-art accuracy of 82.6% on the QuALITY dataset, but it does not specify the accuracy for the 'hard subset' specifically.",
+  "confidence": 0.8,
+  "limitations": "Need specific accuracy for the QuALITY 'hard subset' rather than the overall QuALITY dataset.",
+  "attempts": 4,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-8.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 8,
+      "page_end": 8,
+      "text": "In the QualiTY dataset, as shown in Table 7, RAPTOR paired with GPT-4 sets a new state-of-the-art with an accuracy of 82.6%, surpassing the previous best result of 62.3%. In particular, it outperforms ColT5a by 21.5% on QUALITY-HARD, which represents questions that humans took unusually long to correctly answer, requiring reading parts of the text, difficult reasoning, or both."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 2,
+      "text": "1 INTRODUCTION"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 8,
+      "text": "Controlled Baseline Comparisons"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 21,
+      "page_end": 22,
+      "text": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?"
+    }
+  ],
+  "status": "partial_success"
+}

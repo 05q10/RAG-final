@@ -1,0 +1,21 @@
+{
+  "query": "How does RAPTOR's scalability in tree-building time and token usage behave as document length increases?",
+  "final_answer": "RAPTOR's token cost scales linearly with document length for the datasets QASPER, NarrativeQA, and QuALITY.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-15.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "Token Expenditure We empirically investigated the relationship between the initial document length and the total number of tokens expended during the tree-building process, which includes both the prompt and completion tokens. The document lengths varied significantly across the three"
+    }
+  ],
+  "status": "success"
+}

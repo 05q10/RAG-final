@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "RAPTOR is evaluated using three datasets: \n- NarrativeQA: Tests the model's ability to comprehend longer texts by requiring a comprehensive understanding of the entire narrative to answer questions.\n- QASPER: Tests the model using 5,049 questions probing for information embedded within the full text, with answers categorized as Answerable/Unanswerable, Yes/No, Abstractive, and Extractive.\n- QuALity: Tests the model using multiple-choice questions that require reasoning over approximately 5,000 tokens in length, including a subset called HARD which focuses on questions that humans often answer incorrectly in a speed-setting.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "60309897-9c1e-4ed5-ba1f-bb2e0d5de0e2",
+  "page_start": 6,
+  "page_end": 6,
+  "attempts": 1,
+  "log_path": "result_logs\\query_af8fe21a.json"
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.2708
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0308
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-28T18:18:15.746985"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0308
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1308
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1308
+      },
+      {
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.1231
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.7785
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1308
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.5031
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.6862
+      },
+      {
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.1308
+      },
+      {
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.1385
+      },
+      {
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.7785
+      },
+      {
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.1462
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.0231
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.6708
+      }
+    ],
+    "selected": "THE SECURITY ENVIRONMENT",
+    "timestamp": "2026-04-28T18:18:19.859168"
+  },
+  {
+    "step": 3,
+    "current_node": "THE SECURITY ENVIRONMENT",
+    "candidates": [
+      {
+        "heading": "An antique-style map of the Americas, showing North and South America with vintage cartographic details and ocean labels.",
+        "score": 0.1308
+      },
+      {
+        "heading": "7",
+        "score": 0.0077
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0308
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0308
+      },
+      {
+        "heading": "NATIONAL DEFENSE STRATEGY",
+        "score": 0.0231
+      }
+    ],
+    "selected": "An antique-style map of the Americas, showing North and South America with vintage cartographic details and ocean labels.",
+    "timestamp": "2026-04-28T18:18:22.820552"
+  },
+  {
+    "step": 4,
+    "current_node": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+    "candidates": [
+      {
+        "heading": "Consistent with the President's approach as detailed in the NSS, this Strategy prioritizes dealing with the greatest threats to Americans' interests. But it does not neglect the other threats. Rather, building on the President's approach, this Strategy relies on sensibly and prudently pressing and thus enabling U.S. allies and partners to take primary responsibility for defending against those other",
+        "score": 0.7554
+      },
+      {
+        "heading": "18\nUNCLASSIFIED",
+        "score": 0.0077
+      },
+      {
+        "heading": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+        "score": 0.5031
+      },
+      {
+        "heading": "threats, with critical but more limited U.S. support. In doing so, it sets the conditions for lasting peace through strength across all theaters.",
+        "score": 0.4431
+      },
+      {
+        "heading": "To that end, the Department will prioritize strengthening incentives for allies and partners to take primary responsibility for their own defense in Europe, the Middle East, and on the Korean Peninsula, with critical but limited support from U.S. forces. At the same time, we will seek to make it as easy as possible for allies and partners to take on a greater share of the burden of our collective defense, including through close collaboration on force and operational planning and working closely to bolster their forces' readiness for key missions.",
+        "score": 0.8508
+      },
+      {
+        "heading": "As President Trump has shown, there must be clear accountability. Incentives work and will be a critical part of our alliance policy. We will therefore prioritize cooperation and engagements with model allies-those who are spending as they need to and visibly doing more against threats in their regions, with critical but limited U.S. support-including through arms sales, defense industrial collaboration, intelligence-sharing, and other activities that leave our nations better off.",
+        "score": 0.7062
+      },
+      {
+        "heading": "In practical terms, DoW will proceed as follows:",
+        "score": 0.0231
+      },
+      {
+        "heading": "Western Hemisphere",
+        "score": 0.1754
+      },
+      {
+        "heading": "Europe",
+        "score": 0.4308
+      },
+      {
+        "heading": "Middle East.",
+        "score": 0.2631
+      },
+      {
+        "heading": "Africa.",
+        "score": 0.0954
+      },
+      {
+        "heading": "Korean Peninsula.",
+        "score": 0.5185
+      }
+    ],
+    "selected": "To that end, the Department will prioritize strengthening incentives for allies and partners to take primary responsibility for their own defense in Europe, the Middle East, and on the Korean Peninsula, with critical but limited support from U.S. forces. At the same time, we will seek to make it as easy as possible for allies and partners to take on a greater share of the burden of our collective defense, including through close collaboration on force and operational planning and working closely to bolster their forces' readiness for key missions.",
+    "timestamp": "2026-04-28T18:18:26.498767"
+  },
+  {
+    "step": 5,
+    "current_node": "STRATEGIC APPROACH",
+    "candidates": [
+      {
+        "heading": "The Department\u2019s strategic approach rests on the following key lines of effort (LOEs):",
+        "score": 0.1462
+      },
+      {
+        "heading": "1. Defend the U.S. Homeland",
+        "score": 0.7631
+      },
+      {
+        "heading": "2. Deter China in the Indo-Pacific Through Strength, Not Confrontation",
+        "score": 0.6108
+      },
+      {
+        "heading": "3. Increase Burden-Sharing with U.S. Allies and Partners",
+        "score": 0.7631
+      },
+      {
+        "heading": "4. Supercharge the U.S. Defense Industrial Base",
+        "score": 0.6185
+      },
+      {
+        "heading": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+        "score": 0.7785
+      }
+    ],
+    "selected": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+    "timestamp": "2026-04-28T18:18:29.712383"
+  }
+]

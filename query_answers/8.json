@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "answer": "RAPTOR uses a collapsed tree querying strategy for its main results. This method was chosen because it provides greater flexibility and superior performance on the QASPER dataset compared to other querying approaches.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "useful": true,
+  "need_more_context": false,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "node_id": "1b11eba3-d923-47f8-bbf5-c7e44509a0b2",
+  "page_start": 6,
+  "page_end": 6,
+  "attempts": 2,
+  "log_path": "result_logs\\query_e37acf61.json"
+}
