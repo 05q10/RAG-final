@@ -1,0 +1,174 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.6945
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-28T01:06:57.686662"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.2055
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.4455
+      },
+      {
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.0364
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.3945
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.3055
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.3564
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.4364
+      },
+      {
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.2873
+      },
+      {
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.3673
+      },
+      {
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.3655
+      },
+      {
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.5545
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.1964
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.5345
+      }
+    ],
+    "selected": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+    "timestamp": "2026-04-28T01:07:02.305677"
+  },
+  {
+    "step": 3,
+    "current_node": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+    "candidates": [
+      {
+        "heading": "The U.S. DIB is the foundation to rebuilding and adapting our military so that it remains the strongest in the world. President Trump has succeeded in working with Congress to deliver and lead a once-in-a-century revival of American industry and a generational investment in our nation's defense, and we must be good stewards of those precious resources. Doing so is vital to ensuring that U.S. forces have the weapons, equipment, and transportation and distribution capability needed to implement this Strategy. It is also critical to ensuring that the United States can help arm allies and partners as they take on a greater share of the burden of our collective defense, including by leading efforts to deter or defend against other, lesser threats. The DIB thus undergirds the other key pillars of this Strategy. We will therefore take urgent action to mobilize, renew, and secure the it-to supercharge American defense industry so that it is ready to meet the challenges of our era as effectively as it did those of the last century.",
+        "score": 0.7764
+      },
+      {
+        "heading": "Our fighting force depends on the DIB to produce, deliver, and sustain critical munitions, systems, and platforms. Our readiness, lethality, range, and survivability-and, ultimately, the military options we provide-are directly linked to the DIB's ability to securely develop, field, sustain, resupply, and transport the equipment and materiel that affords us our warfighting advantage. We will therefore bolster our organic sustainment capabilities, grow nontraditional vendors, and partner with traditional DIB vendors, Congress, our allies and partners, and other federal departments and agencies to reinvigorate and mobilize our great nation's unrivaled creativity and ingenuity, re-spark our innovative spirit, and restore our industrial capacity. Making the DIB great again requires clear vision, strong relationships, and a solid commitment to rebuild the ultimate foundation of our military strength.",
+        "score": 0.7055
+      },
+      {
+        "heading": "As the NSS makes clear, this effort will require nothing short of a national mobilization-a call to industrial arms on par with similar revivals of the last century that ultimately powered our nation to victory in the world wars and the Cold War that followed.",
+        "score": 0.4473
+      },
+      {
+        "heading": "21\nUNCLASSIFIED",
+        "score": 0.0091
+      },
+      {
+        "heading": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+        "score": 0.1455
+      },
+      {
+        "heading": "This page left intentionally blank",
+        "score": 0.0091
+      },
+      {
+        "heading": "22\nUNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      }
+    ],
+    "selected": "The U.S. DIB is the foundation to rebuilding and adapting our military so that it remains the strongest in the world. President Trump has succeeded in working with Congress to deliver and lead a once-in-a-century revival of American industry and a generational investment in our nation's defense, and we must be good stewards of those precious resources. Doing so is vital to ensuring that U.S. forces have the weapons, equipment, and transportation and distribution capability needed to implement this Strategy. It is also critical to ensuring that the United States can help arm allies and partners as they take on a greater share of the burden of our collective defense, including by leading efforts to deter or defend against other, lesser threats. The DIB thus undergirds the other key pillars of this Strategy. We will therefore take urgent action to mobilize, renew, and secure the it-to supercharge American defense industry so that it is ready to meet the challenges of our era as effectively as it did those of the last century.",
+    "timestamp": "2026-04-28T01:07:05.326842"
+  },
+  {
+    "step": 4,
+    "current_node": "CONCLUSION",
+    "candidates": [
+      {
+        "heading": "Taking our nation from the precipice of a world war just a year ago, President Trump is now leading our nation into a new golden age, one defined by putting Americans first in a commonsense, pragmatic, and concrete way. No longer will we squander Americans' will, resources, and even lives in foolish and grandiose adventures abroad. But we will not retreat. Rather, we will unabashedly prioritize Americans' concrete interests with an approach of flexible realism. We will restore the warrior ethos. We will refocus the American military on its core, irreplaceable goal of winning the nation's wars decisively.",
+        "score": 0.7582
+      },
+      {
+        "heading": "Photograph of President Donald J. Trump, Vice President JD Vance, and Secretary of War Pete Hegseth during a Memorial Day Wreath-Laying Ceremony at the Tomb of the Unknown Soldier at Arlington National Cemetery, Arlington, Virginia.",
+        "score": 0.1273
+      },
+      {
+        "heading": "In doing so\u2014as President Trump has so memorably emphasized\u2014our purpose will not be aggression or perpetual war. Rather, our goal is peace. Peace is the highest good. But not a peace that sacrifices our people's security, freedoms, and prosperity. Rather, a peace that Americans deserve\u2014a noble and proud peace. Fortunately, this peace is compatible with the interests of our potential opponents, if they keep their demands reasonable and cabined. And we do not demand their humiliation or submission. Rather, we demand only that they respect our reasonably conceived interests and those of our allies and partners who stand stoutly with us. If we all can acknowledge this, we can achieve a flexible and sustainable balance of power among us, and peace.",
+        "score": 0.6782
+      },
+      {
+        "heading": "But we at the Department of War will be ready if our gracious opponent is spurned. We know that wishing for a decent peace is not the same thing as bringing it about. Thus, if our potential opponents are unwise enough to reject our peaceful overtures and choose conflict instead, America's armed forces will stand ready to fight and win the nation's wars in ways that make sense for Americans. To ensure that is the case, this Strategy will ensure that we see things and the choices we need to make clearly. We will prioritize addressing the most consequential and grave threats to Americans' interests. We will revamp our network of allies and partners to meet the threats we face. And we will be ready, always carrying the sharpest and most formidable sword but prepared to offer the olive branch.",
+        "score": 0.8564
+      },
+      {
+        "heading": "24\nUNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+        "score": 0.6255
+      },
+      {
+        "heading": "This page left intentionally blank",
+        "score": 0.0091
+      },
+      {
+        "heading": "25\nUNCLASSIFIED",
+        "score": 0.0091
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0273
+      },
+      {
+        "heading": "Seal of the Department of War, United States of America",
+        "score": 0.1273
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      }
+    ],
+    "selected": "But we at the Department of War will be ready if our gracious opponent is spurned. We know that wishing for a decent peace is not the same thing as bringing it about. Thus, if our potential opponents are unwise enough to reject our peaceful overtures and choose conflict instead, America's armed forces will stand ready to fight and win the nation's wars in ways that make sense for Americans. To ensure that is the case, this Strategy will ensure that we see things and the choices we need to make clearly. We will prioritize addressing the most consequential and grave threats to Americans' interests. We will revamp our network of allies and partners to meet the threats we face. And we will be ready, always carrying the sharpest and most formidable sword but prepared to offer the olive branch.",
+    "timestamp": "2026-04-28T01:07:11.441263"
+  }
+]

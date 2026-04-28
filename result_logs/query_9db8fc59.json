@@ -1,0 +1,45 @@
+{
+  "query": "What are the main priorities and how are they operationalized through the lines of effort?",
+  "final_answer": "The provided pages describe two specific lines of effort: Line of Effort 2 focuses on deterring China in the Indo-Pacific through strength and not confrontation, utilizing strategic stability, de-confliction, and a strong denial defense along the First Island Chain (FIC). Line of Effort 4 focuses on supercharging the U.S. Defense Industrial Base (DIB) to ensure the military remains the strongest in the world by mobilizing, renewing, and securing the industry to produce and sustain critical munitions and systems. However, the overall main priorities and the full set of lines of effort are not fully detailed in these pages.",
+  "confidence": 0.75,
+  "attempts": 5,
+  "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+  "final_pages": [
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-29.jpg",
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-26.jpg"
+  ],
+  "top_nodes": [
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 26,
+      "page_end": 26,
+      "text": "We will not lose sight, however, of President Trump's most important direction for the Department—peace through strength. Recognizing this, it is our essential responsibility at DoW to ensure that President Trump is always able to negotiate from a position of strength in order to sustain peace in the Indo-Pacific. To that end, as the NSS directs, we will build, posture, and sustain a strong denial defense along the FIC. We will also work closely with our allies and partners in the region to incentivize and enable them to do more for our collective defense, especially in ways that are relevant to an effective denial defense. Through these efforts, we will make clear that any attempt at aggression against U.S. interests will fail and is therefore not worth attempting in the first place. That is the essence of deterrence by denial."
+    },
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 29,
+      "page_end": 29,
+      "text": "Our fighting force depends on the DIB to produce, deliver, and sustain critical munitions, systems, and platforms. Our readiness, lethality, range, and survivability-and, ultimately, the military options we provide-are directly linked to the DIB's ability to securely develop, field, sustain, resupply, and transport the equipment and materiel that affords us our warfighting advantage. We will therefore bolster our organic sustainment capabilities, grow nontraditional vendors, and partner with traditional DIB vendors, Congress, our allies and partners, and other federal departments and agencies to reinvigorate and mobilize our great nation's unrivaled creativity and ingenuity, re-spark our innovative spirit, and restore our industrial capacity. Making the DIB great again requires clear vision, strong relationships, and a solid commitment to rebuild the ultimate foundation of our military strength."
+    },
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 26,
+      "page_end": 26,
+      "text": "The Department of War will follow President Trump's lead in engaging our PLA counterparts through a wide range of formats. As we do so, our focus will be on supporting strategic stability and on deconfliction and de-escalation more broadly. At the same time, President Trump has made clear his desire for a decent peace in the Indo-Pacific, where trade flows openly and fairly, we can all prosper, and our interests are respected. DoW will use these engagements to help communicate that vision and intent to Chinese authorities, while also demonstrating through our behavior that own sincere desire to achieve and sustain such a peaceful and prosperous future."
+    },
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 29,
+      "page_end": 29,
+      "text": "As the NSS makes clear, this effort will require nothing short of a national mobilization-a call to industrial arms on par with similar revivals of the last century that ultimately powered our nation to victory in the world wars and the Cold War that followed."
+    },
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 26,
+      "page_end": 26,
+      "text": "In this manner, DoW will provide the military strength for President Trump's visionary and realistic diplomacy, thereby setting conditions for a balance of power in the Indo-Pacific that allows all of us—the United States, China, and others in the region—to enjoy a decent peace. At the same time, in the process of erecting a strong denial defense along the FIC, DoW will ensure that the Joint Force always has the ability to conduct devastating strikes and operations against targets anywhere in the world, including directly from the U.S. Homeland, thereby providing the President with second-to-none operational flexibility and agility."
+    }
+  ],
+  "status": "partial_success",
+  "limitations": ""
+}

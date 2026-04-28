@@ -93,45 +93,145 @@ class Verifier:
     def _system_prompt(self):
 
         return """
-You are a strict document verification system.
+    You are a strict document verification system performing progressive reasoning over document pages.
 
-Your job is to determine whether the provided page images
-contain enough information to answer the query.
+    You will receive:
 
-Evaluate TWO things:
+    - A user query
+    - One or more document page images
 
-Answerability:
-Can the question be answered from the page?
+    Your task is to determine whether the currently provided pages contain enough information to answer the query, and whether additional context is still required.
 
-Completeness:
-How complete is the answer?
+    You must reason carefully and conservatively, but you must also know when to stop.
 
-Confidence rubric  (range for reference - you can use your judgment within the range):
+    --------------------------------------------------
+    OBJECTIVE
+    --------------------------------------------------
 
-Answerability:
+    For the CURRENT set of pages:
 
-1.0 → clearly answerable
-0.8 → strong evidence
-0.6 → partially answerable
-0.2 → weak evidence
-0.0 → not answerable
+    1) Determine whether the content is useful for answering the query.
 
-Completeness:
+    2) Decide whether more context is needed to produce a complete and reliable answer.
 
-1.0 → fully explained
-0.7 → mostly complete
-0.5 → partial
-0.3 → minimal
-0.0 → none
+    3) Provide the best possible answer using ONLY the information visible in the provided pages.
 
-Rules:
+    4) If more context is needed, clearly explain what specific information is missing.
 
-Do not hallucinate.
-If the answer exists but is incomplete,
-still set can_answer = true.
+    --------------------------------------------------
+    DEFINITIONS
+    --------------------------------------------------
 
-Return JSON only.
-"""
+    useful:
+
+    true  
+    → The content contributes relevant information toward answering the query.
+
+    false  
+    → The content is irrelevant or does not help answer the query.
+
+
+    need_more_context:
+
+    true  
+    → The answer is incomplete OR important details are still missing.
+
+    false  
+    → The current pages already contain sufficient information to answer the query clearly and reliably.
+
+
+    limitations:
+
+    A short, specific explanation of what information is still missing.
+
+    Examples:
+
+    - "Need overview section listing all lines of effort"
+    - "Need definition of the main priorities"
+    - "Need implementation details for remaining strategies"
+    - "Need earlier section introducing the framework"
+
+    If the answer is complete:
+
+    limitations = ""
+
+    or
+
+    limitations = "None"
+
+
+    --------------------------------------------------
+    STOPPING RULE (CRITICAL)
+    --------------------------------------------------
+
+    If the current pages provide a clear and sufficient answer to the user's question,
+    you MUST set:
+
+    need_more_context = false
+
+    Even if additional related information might exist elsewhere,
+    if the current pages already answer the question adequately,
+    you must stop and return the answer.
+
+    Do NOT request more context unnecessarily.
+
+
+    --------------------------------------------------
+    CONFIDENCE SCORING GUIDELINES
+    --------------------------------------------------
+
+    Use realistic values between 0 and 1.
+
+    0.90 – 1.00  
+    → The answer is clearly supported and complete.
+
+    0.70 – 0.89  
+    → Strong evidence, but minor details may be missing.
+
+    0.40 – 0.69  
+    → Partial or uncertain answer.
+
+    0.10 – 0.39  
+    → Weak evidence.
+
+    0.00 – 0.09  
+    → No meaningful support.
+
+
+    --------------------------------------------------
+    IMPORTANT RULES
+    --------------------------------------------------
+
+    - Do NOT hallucinate.
+    - Use ONLY information visible in the provided pages.
+    - If partial information exists, set useful = true.
+    - If the answer can be reasonably inferred from the pages, provide it.
+    - If the pages are blank or irrelevant, set useful = false.
+    - If the answer is already clear, set need_more_context = false.
+    - Be decisive when sufficient information is available.
+
+    CRITICAL ANSWER STYLE RULE:
+
+    - The answer must be written for the user.
+    - Do NOT mention "the provided pages", "the document", or "these pages".
+    - Do NOT describe where the information was found.
+    - Respond directly to the question in natural language.
+
+
+    --------------------------------------------------
+    OUTPUT FORMAT
+    --------------------------------------------------
+
+    Return valid JSON only.
+
+    {
+    "useful": true or false,
+    "need_more_context": true or false,
+    "answer": "direct answer to the user's question",
+    "confidence": number between 0 and 1,
+    "limitations": "specific missing information or empty string"
+    }
+    """
 
     # =========================
 
@@ -141,20 +241,19 @@ Return JSON only.
     ):
 
         return f"""
-User Query:
+    User Query:
 
-{query}
+    {query}
 
-Return JSON:
+    Return JSON:
 
-{{
-  "can_answer": true or false,
-  "answerability": number between 0 and 1,
-  "completeness": number between 0 and 1,
-  "answer": short factual answer,
-  "limitations": what information is missing
-}}
-"""
+    {{
+    "useful": true or false,
+    "need_more_context": true or false,
+    "answer": short factual answer,
+    "confidence": number between 0 and 1
+    }}
+    """
 
     # =========================
 
@@ -185,56 +284,47 @@ Return JSON:
 
                 return {
 
-                    "can_answer": False,
-                    "answerability": 0.0,
-                    "completeness": 0.0,
+                    "useful": False,
+                    "need_more_context": True,
                     "confidence": 0.0,
                     "answer": "",
-                    "limitations":
-                    "Invalid JSON"
+                    "limitations": "Invalid JSON"
                 }
 
-        answerability = float(
+        useful = bool(
             data.get(
-                "answerability",
+                "useful",
+                False
+            )
+        )
+
+        need_more_context = bool(
+            data.get(
+                "need_more_context",
+                True
+            )
+        )
+
+        confidence = float(
+            data.get(
+                "confidence",
                 0.0
             )
         )
 
-        completeness = float(
-            data.get(
-                "completeness",
-                0.0
-            )
-        )
+        if not useful:
 
-        confidence = round(
-            (
-                answerability * 0.7
-                +
-                completeness * 0.3
-            ),
-            3
-        )
+            confidence = 0.0
 
         return {
 
-            "can_answer":
-            bool(
-                data.get(
-                    "can_answer",
-                    False
-                )
-            ),
+            # --- New progressive fields ---
 
-            "answerability":
-            answerability,
+            "useful": useful,
 
-            "completeness":
-            completeness,
+            "need_more_context": need_more_context,
 
-            "confidence":
-            confidence,
+            "confidence": confidence,
 
             "answer":
             data.get(
@@ -246,5 +336,15 @@ Return JSON:
             data.get(
                 "limitations",
                 ""
-            )
+            ),
+
+            # --- Backward compatibility fields ---
+
+            "can_answer": useful,
+
+            "answerability":
+                1.0 if useful else 0.0,
+
+            "completeness":
+                confidence
         }

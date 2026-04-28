@@ -36,7 +36,7 @@ class Controller:
 
         # Accept partial answers
 
-        self.answerability_threshold = 0.6
+        # self.answerability_threshold = 0.6
 
     # =====================================
     # MAIN PIPELINE
@@ -128,38 +128,26 @@ class Controller:
             # ACCEPTANCE RULE
             # ------------------------------
 
-            if (
-
-                verification["can_answer"]
-
-                and
-
-                verification[
-                    "answerability"
-                ]
-                >=
-                self.answerability_threshold
-
-            ):
+            if not verification["need_more_context"]:
 
                 return {
 
                     "success": True,
 
                     "answer":
-                    verification["answer"] or "",
+                    verification.get("answer", ""),
 
                     "confidence":
-                    verification["confidence"],
-
-                    "answerability":
-                    verification["answerability"],
-
-                    "completeness":
-                    verification["completeness"],
+                    verification.get("confidence", 0.0),
 
                     "limitations":
-                    verification["limitations"],
+                    verification.get("limitations", ""),
+
+                    "useful":
+                    verification.get("useful", False),
+
+                    "need_more_context":
+                    verification.get("need_more_context", False),
 
                     "node_id":
                     node.id,

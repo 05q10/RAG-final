@@ -1,0 +1,122 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.6945
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-28T01:48:20.478084"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.2055
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.4455
+      },
+      {
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.0364
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.4745
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.3855
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.1964
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.1964
+      },
+      {
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.2073
+      },
+      {
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.2073
+      },
+      {
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.2055
+      },
+      {
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.3145
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.0364
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.3745
+      }
+    ],
+    "selected": "THE SECURITY ENVIRONMENT",
+    "timestamp": "2026-04-28T01:48:24.344059"
+  },
+  {
+    "step": 3,
+    "current_node": "THE SECURITY ENVIRONMENT",
+    "candidates": [
+      {
+        "heading": "An antique-style map of the Americas, showing North and South America with vintage cartographic details and ocean labels.",
+        "score": 0.1182
+      },
+      {
+        "heading": "7",
+        "score": 0.0091
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "NATIONAL DEFENSE STRATEGY",
+        "score": 0.8655
+      }
+    ],
+    "selected": "NATIONAL DEFENSE STRATEGY",
+    "timestamp": "2026-04-28T01:48:27.052600"
+  },
+  {
+    "step": 4,
+    "current_node": "DEPARTMENT of WAR",
+    "candidates": [
+      {
+        "heading": "2026NDS",
+        "score": 0.7655
+      }
+    ],
+    "selected": "2026NDS",
+    "timestamp": "2026-04-28T01:48:29.468558"
+  }
+]

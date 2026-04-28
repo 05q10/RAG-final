@@ -1,0 +1,226 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.0308
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0308
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-28T02:04:14.200830"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0308
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1308
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1308
+      },
+      {
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.1231
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1385
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1308
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.0231
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.6862
+      },
+      {
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.1308
+      },
+      {
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.1385
+      },
+      {
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.1385
+      },
+      {
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.1462
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.0231
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.0308
+      }
+    ],
+    "selected": "STRATEGIC APPROACH",
+    "timestamp": "2026-04-28T02:04:18.360077"
+  },
+  {
+    "step": 3,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0231
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.0308
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0231
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0231
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.0154
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0308
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.0231
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0154
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0308
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.1308
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.0308
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.1154
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0154
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0231
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.0154
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.0231
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.1231
+      }
+    ],
+    "selected": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+    "timestamp": "2026-04-28T02:04:22.018820"
+  },
+  {
+    "step": 4,
+    "current_node": "STRATEGIC APPROACH",
+    "candidates": [
+      {
+        "heading": "The Department\u2019s strategic approach rests on the following key lines of effort (LOEs):",
+        "score": 0.1462
+      },
+      {
+        "heading": "1. Defend the U.S. Homeland",
+        "score": 0.6031
+      },
+      {
+        "heading": "2. Deter China in the Indo-Pacific Through Strength, Not Confrontation",
+        "score": 0.6108
+      },
+      {
+        "heading": "3. Increase Burden-Sharing with U.S. Allies and Partners",
+        "score": 0.6031
+      },
+      {
+        "heading": "4. Supercharge the U.S. Defense Industrial Base",
+        "score": 0.6185
+      },
+      {
+        "heading": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+        "score": 0.7785
+      }
+    ],
+    "selected": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+    "timestamp": "2026-04-28T02:04:25.268808"
+  },
+  {
+    "step": 5,
+    "current_node": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+    "candidates": [
+      {
+        "heading": "As President Trump has said, the U.S. military\u2019s foremost priority is to defend the U.S. Homeland. The Department will therefore prioritize doing just that, including by defending America\u2019s interests throughout the Western Hemisphere. We will do so as follows:",
+        "score": 0.7554
+      },
+      {
+        "heading": "Secure Our Borders.",
+        "score": 0.5831
+      },
+      {
+        "heading": "Counter Narco-Terrorists in the Hemisphere.",
+        "score": 0.4354
+      },
+      {
+        "heading": "Secure Key Terrain in the Western Hemisphere.",
+        "score": 0.6108
+      }
+    ],
+    "selected": "As President Trump has said, the U.S. military\u2019s foremost priority is to defend the U.S. Homeland. The Department will therefore prioritize doing just that, including by defending America\u2019s interests throughout the Western Hemisphere. We will do so as follows:",
+    "timestamp": "2026-04-28T02:04:27.984108"
+  },
+  {
+    "step": 6,
+    "current_node": "4. Supercharge the U.S. Defense Industrial Base",
+    "candidates": [
+      {
+        "heading": "The remainder of this section provides further clarity, guidance, and direction for each LOE.",
+        "score": 0.1308
+      }
+    ],
+    "selected": "The remainder of this section provides further clarity, guidance, and direction for each LOE.",
+    "timestamp": "2026-04-28T02:04:30.378850"
+  }
+]

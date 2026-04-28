@@ -1,0 +1,48 @@
+{
+  "query": "What are the main priorities outlined in the 2026 National Defense Strategy?",
+  "final_answer": "The 2026 National Defense Strategy prioritizes a 'realistic, practical approach' focused on 'America First' and 'Peace Through Strength.' Its main priorities include: 1) Defending the U.S. Homeland and ensuring interests in the Western Hemisphere are protected; 2) Deterring China in the Indo-Pacific through strength, not confrontation; 3) Increasing burden-sharing with U.S. allies and partners; and 4) Supercharging the U.S. defense industrial base.",
+  "confidence": 1.0,
+  "attempts": 2,
+  "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+  "final_pages": [
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-16.jpg",
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-3.jpg",
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-4.jpg",
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-5.jpg",
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-6.jpg",
+    "evaluation\\2026-NATIONAL-DEFENSE-STRATEGY\\page-7.jpg"
+  ],
+  "top_nodes": [
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 16,
+      "page_end": 23,
+      "text": "THE SECURITY ENVIRONMENT"
+    },
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 3,
+      "page_end": 7,
+      "text": "2026NDS"
+    },
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "An antique-style map of the Americas, showing North and South America with vintage cartographic details and ocean labels."
+    },
+    {
+      "paper_name": "8997_RAPTOR_Recursive_Abstract",
+      "page_start": 1,
+      "page_end": 22,
+      "text": "ROOT"
+    },
+    {
+      "paper_name": "2026-NATIONAL-DEFENSE-STRATEGY",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "UNCLASSIFIED"
+    }
+  ],
+  "status": "success"
+}

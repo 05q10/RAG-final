@@ -1,0 +1,134 @@
+[
+  {
+    "step": 1,
+    "current_node": "COMBINED_ROOT",
+    "candidates": [
+      {
+        "heading": "ROOT",
+        "score": 0.6945
+      },
+      {
+        "heading": "ROOT",
+        "score": 0.0182
+      }
+    ],
+    "selected": "ROOT",
+    "timestamp": "2026-04-28T01:15:53.916654"
+  },
+  {
+    "step": 2,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.0455
+      },
+      {
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.0455
+      },
+      {
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.0364
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1545
+      },
+      {
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1455
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.0364
+      },
+      {
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.0364
+      },
+      {
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.1273
+      },
+      {
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.1273
+      },
+      {
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.0455
+      },
+      {
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.1545
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.0364
+      },
+      {
+        "heading": "CONCLUSION",
+        "score": 0.2145
+      }
+    ],
+    "selected": "CONCLUSION",
+    "timestamp": "2026-04-28T01:15:57.472734"
+  },
+  {
+    "step": 3,
+    "current_node": "CONCLUSION",
+    "candidates": [
+      {
+        "heading": "Taking our nation from the precipice of a world war just a year ago, President Trump is now leading our nation into a new golden age, one defined by putting Americans first in a commonsense, pragmatic, and concrete way. No longer will we squander Americans' will, resources, and even lives in foolish and grandiose adventures abroad. But we will not retreat. Rather, we will unabashedly prioritize Americans' concrete interests with an approach of flexible realism. We will restore the warrior ethos. We will refocus the American military on its core, irreplaceable goal of winning the nation's wars decisively.",
+        "score": 0.1182
+      },
+      {
+        "heading": "Photograph of President Donald J. Trump, Vice President JD Vance, and Secretary of War Pete Hegseth during a Memorial Day Wreath-Laying Ceremony at the Tomb of the Unknown Soldier at Arlington National Cemetery, Arlington, Virginia.",
+        "score": 0.1273
+      },
+      {
+        "heading": "In doing so\u2014as President Trump has so memorably emphasized\u2014our purpose will not be aggression or perpetual war. Rather, our goal is peace. Peace is the highest good. But not a peace that sacrifices our people's security, freedoms, and prosperity. Rather, a peace that Americans deserve\u2014a noble and proud peace. Fortunately, this peace is compatible with the interests of our potential opponents, if they keep their demands reasonable and cabined. And we do not demand their humiliation or submission. Rather, we demand only that they respect our reasonably conceived interests and those of our allies and partners who stand stoutly with us. If we all can acknowledge this, we can achieve a flexible and sustainable balance of power among us, and peace.",
+        "score": 0.1182
+      },
+      {
+        "heading": "But we at the Department of War will be ready if our gracious opponent is spurned. We know that wishing for a decent peace is not the same thing as bringing it about. Thus, if our potential opponents are unwise enough to reject our peaceful overtures and choose conflict instead, America's armed forces will stand ready to fight and win the nation's wars in ways that make sense for Americans. To ensure that is the case, this Strategy will ensure that we see things and the choices we need to make clearly. We will prioritize addressing the most consequential and grave threats to Americans' interests. We will revamp our network of allies and partners to meet the threats we face. And we will be ready, always carrying the sharpest and most formidable sword but prepared to offer the olive branch.",
+        "score": 0.1364
+      },
+      {
+        "heading": "24\nUNCLASSIFIED",
+        "score": 0.0182
+      },
+      {
+        "heading": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+        "score": 0.7855
+      },
+      {
+        "heading": "This page left intentionally blank",
+        "score": 0.0091
+      },
+      {
+        "heading": "25\nUNCLASSIFIED",
+        "score": 0.0091
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0273
+      },
+      {
+        "heading": "Seal of the Department of War, United States of America",
+        "score": 0.1273
+      },
+      {
+        "heading": "UNCLASSIFIED",
+        "score": 0.0182
+      }
+    ],
+    "selected": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+    "timestamp": "2026-04-28T01:16:00.862218"
+  }
+]

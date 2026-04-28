@@ -78,3 +78,32 @@ class PriorityQueue:
     def clear(self):
 
         self.heap.clear()
+
+    # =========================
+    # GET TOP K PATHS (SAFE)
+    # =========================
+
+    def get_top_k(self, k: int):
+
+        """
+        Return top-k highest scoring paths
+        without modifying the queue.
+        """
+
+        if not self.heap:
+            return []
+
+        # Copy heap safely
+        temp = sorted(
+            self.heap,
+            key=lambda x: x[0]
+        )
+
+        top_items = temp[:k]
+
+        return [
+
+            path
+
+            for _, path in top_items
+        ]
