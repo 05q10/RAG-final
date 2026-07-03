@@ -1,0 +1,212 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "e162a26d-9b0f-4818-9ca8-f44e3e0615ec",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+        "heading": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.7257
+      },
+      {
+        "node_id": "347deb6d-1fb8-4e96-8d86-7881dde3ea21",
+        "heading": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.2029
+      }
+    ],
+    "selected_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+    "selected": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "timestamp": "2026-07-03T21:27:46.748953"
+  },
+  {
+    "step": 2,
+    "current_node_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+    "current_node": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "candidates": [
+      {
+        "node_id": "3d45ea66-6d07-4903-818e-b8d18e67b19c",
+        "heading": "Patrick Lewis, Ethan Perez,",
+        "score": 0.0
+      },
+      {
+        "node_id": "31f784cd-1ce8-4856-bc42-08c23a9205e1",
+        "heading": "Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Kuttler,",
+        "score": 0.0143
+      },
+      {
+        "node_id": "4ae00303-894d-4717-be50-3c25f7323776",
+        "heading": "Mike Lewis, Wen-tau Yih, Tim Rocktaschel, Sebastian Riedel, Douwe Kiela",
+        "score": 0.0143
+      },
+      {
+        "node_id": "fe2cc961-aa73-4ac0-aa58-74d76d44782c",
+        "heading": "Facebook AI Research; University College London; New York University; plewis@fb.com",
+        "score": 0.0143
+      },
+      {
+        "node_id": "e02cbd1d-2152-449a-827a-f74662e4503e",
+        "heading": "Abstract",
+        "score": 0.6971
+      },
+      {
+        "node_id": "9378eb87-d45f-43b4-982f-bc0582d8bf16",
+        "heading": "1 Introduction",
+        "score": 0.6029
+      },
+      {
+        "node_id": "52311f48-6278-4738-b1b1-3d5831011686",
+        "heading": "2 Methods",
+        "score": 0.4943
+      },
+      {
+        "node_id": "acb13aea-198f-4113-b504-ca96d7b5c878",
+        "heading": "3 Experiments",
+        "score": 0.7914
+      },
+      {
+        "node_id": "891d21cf-eb59-4da9-8db3-04d26696c5d1",
+        "heading": "4 Results",
+        "score": 0.9314
+      },
+      {
+        "node_id": "36633c97-91cc-493f-befa-fad9cb4c70d2",
+        "heading": "5 Related Work",
+        "score": 0.3486
+      },
+      {
+        "node_id": "3f47d66f-ed7c-4564-ba8f-5c68c67d81ed",
+        "heading": "6 Discussion",
+        "score": 0.4571
+      },
+      {
+        "node_id": "1ba89f2a-afea-42af-8948-ae72fbf41c95",
+        "heading": "References",
+        "score": 0.2829
+      }
+    ],
+    "selected_id": "891d21cf-eb59-4da9-8db3-04d26696c5d1",
+    "selected": "4 Results",
+    "timestamp": "2026-07-03T21:27:49.885957"
+  },
+  {
+    "step": 3,
+    "current_node_id": "891d21cf-eb59-4da9-8db3-04d26696c5d1",
+    "current_node": "4 Results",
+    "candidates": [
+      {
+        "node_id": "df7ef446-f3c0-4352-ae78-6ef8987ec309",
+        "heading": "4.1 Open-domain Question Answering",
+        "score": 0.8257
+      },
+      {
+        "node_id": "49c3db3e-260f-403b-8510-17b04264526b",
+        "heading": "4.2 Question Answering",
+        "score": 0.4771
+      },
+      {
+        "node_id": "28878b86-15c3-4577-a164-2779c2090b99",
+        "heading": "4.3 Jeopardy Question Generation",
+        "score": 0.2886
+      },
+      {
+        "node_id": "764a07dd-c0f0-48b1-98be-5facee9fce77",
+        "heading": "4.4 Fact Verification",
+        "score": 0.1229
+      },
+      {
+        "node_id": "a3fc207f-c737-4bf4-9179-aae4ba4ffccf",
+        "heading": "4.5 Additional Results",
+        "score": 0.6657
+      }
+    ],
+    "selected_id": "df7ef446-f3c0-4352-ae78-6ef8987ec309",
+    "selected": "4.1 Open-domain Question Answering",
+    "timestamp": "2026-07-03T21:27:52.668000"
+  },
+  {
+    "step": 4,
+    "current_node_id": "acb13aea-198f-4113-b504-ca96d7b5c878",
+    "current_node": "3 Experiments",
+    "candidates": [
+      {
+        "node_id": "bfe7ccd9-8bad-4598-9a7a-3ba6ab2f1f0b",
+        "heading": "We experiment with RAG in a wide range of knowledge-intensive tasks. For all experiments, we use a single Wikipedia dump for our non-parametric knowledge source. Following Lee et al. [31] and Karpukhin et al. [26], we use the December 2018 dump. Each Wikipedia article is split into disjoint 100-word chunks, to make a total of 21M documents. We use the document encoder to compute an embedding for each document, and build a single MIPS index using FAISS [23] with a HNSW (Hierarchical Navigable Small World approximation for fast retrieval) [37]. During training, we retrieve the top k documents for each query. We consider k = [5, 10] for training and set k for test time using dev data. We now discuss experimental details for each task.",
+        "score": 0.1143
+      },
+      {
+        "node_id": "838cd374-79de-4b5f-a757-eece0f7ee2ea",
+        "heading": "3.1 Open-domain Question Answering",
+        "score": 0.8114
+      },
+      {
+        "node_id": "e268bb09-0ed2-4a52-a37a-7ca27c9046bb",
+        "heading": "3.2 Abstractive Question Answering",
+        "score": 0.1429
+      },
+      {
+        "node_id": "978c3e3e-418d-476a-87de-244303ed9f8b",
+        "heading": "3.3 Jeopardy Question Generation",
+        "score": 0.1571
+      },
+      {
+        "node_id": "912b37b7-3aae-46b2-aa55-9004434e9544",
+        "heading": "3.4 Fact VERIFICATION",
+        "score": 0.0143
+      }
+    ],
+    "selected_id": "838cd374-79de-4b5f-a757-eece0f7ee2ea",
+    "selected": "3.1 Open-domain Question Answering",
+    "timestamp": "2026-07-03T21:27:55.401590"
+  },
+  {
+    "step": 5,
+    "current_node_id": "df7ef446-f3c0-4352-ae78-6ef8987ec309",
+    "current_node": "4.1 Open-domain Question Answering",
+    "candidates": [
+      {
+        "node_id": "ecd4daeb-7538-4659-bce1-09d148f6c74f",
+        "heading": "Table 1 shows results for RAG along with state-of-the-art models. On all four open-domain QA tasks, RAG sets a new state of the art (only on the T5-comparable split for TQA). RAG combines the generation flexibility of the \"generator\" (parametric only) approaches and the performance of \"open-book\" retrieval-based approaches. Unlike REALM and T5+SSM, RAG enjoys strong results without expensive, specialized \"salient span masking\" pre-training [20]. It is worth noting that RAG's retriever is initializing using DPR's retriever, which uses entail retrieval supervision on Natural Questions and TriviaQA. RAG compares favorably to the DPR QA system, which uses a BERT-based \"cross-encoder\" to re-rank documents, along with an extractive reader. RAG demonstrates that neither a re-ranker nor extractive reader is necessary for state-of-the-art performance.",
+        "score": 0.7971
+      },
+      {
+        "node_id": "0ac789a4-22b0-4940-8620-7f39e91e9812",
+        "heading": "There are several advantages to generating answers even when it is possible to extract them. Documents with clues about the answer but do not contain the answer verbatim can still contribute towards a correct answer being generated, which is not possible with standard extractive approaches, leading",
+        "score": 0.4343
+      },
+      {
+        "node_id": "6994aa3f-a9d0-4684-9e5e-b06ae743dea1",
+        "heading": "Table 1: Open-Domain QA Test Scores. Comparing TQA and TQA-WIKI across different models including Closed TS-11B, Open BPT, REALM, RAG-Token, and RAG-Seq.",
+        "score": 0.8914
+      },
+      {
+        "node_id": "fd02e3e0-8ca7-488c-8536-361e029df733",
+        "heading": "Table 2: Generation and classification Test Scores. Comparing Jeopardy, MSMARCO FVR3, and FVR2 across models including B1-Q, B1-R, L, and Label Acc.",
+        "score": 0.1743
+      },
+      {
+        "node_id": "d067b054-60eb-4769-8bc8-756f90538c87",
+        "heading": "to make effective dramatization over documents. Furthermore, RAG can generate correct answers even when the correct answer is not in any retrieved document, achieving 11.8% accuracy in such cases for NQ, where an extractive model would score 0%.",
+        "score": 0.5943
+      }
+    ],
+    "selected_id": "6994aa3f-a9d0-4684-9e5e-b06ae743dea1",
+    "selected": "Table 1: Open-Domain QA Test Scores. Comparing TQA and TQA-WIKI across different models including Closed TS-11B, Open BPT, REALM, RAG-Token, and RAG-Seq.",
+    "timestamp": "2026-07-03T21:27:58.209032"
+  },
+  {
+    "step": 6,
+    "current_node_id": "e02cbd1d-2152-449a-827a-f74662e4503e",
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "node_id": "5c5795bf-e097-4419-a02e-03cc36d877cb",
+        "heading": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on down-stream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge without retraining open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) - models which combine pre-trained parametric and non-parametric memory in a single language generation model. We evaluate RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, and another which can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state of the art on three open domain QA tasks. Outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+        "score": 0.7971
+      }
+    ],
+    "selected_id": "5c5795bf-e097-4419-a02e-03cc36d877cb",
+    "selected": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on down-stream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge without retraining open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) - models which combine pre-trained parametric and non-parametric memory in a single language generation model. We evaluate RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, and another which can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state of the art on three open domain QA tasks. Outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+    "timestamp": "2026-07-03T21:28:00.598708"
+  }
+]

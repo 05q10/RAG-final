@@ -1,0 +1,22 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "8010166a-a43e-4e00-b84a-9a7a58ac38ac",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "7d99e665-2af1-428e-9910-88307567a695",
+        "heading": "Cambridge Assessment International Education logo",
+        "score": 0.0
+      },
+      {
+        "node_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+        "heading": "Cambridge IGCSE\u2122",
+        "score": 0.0
+      }
+    ],
+    "selected_id": "7d99e665-2af1-428e-9910-88307567a695",
+    "selected": "Cambridge Assessment International Education logo",
+    "timestamp": "2026-07-04T00:23:35.789800"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "2",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Read Text A and then answer Questions 1(a)-(e) on the question paper.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Text A: Is there life on Mars?",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mars looks like an inhospitable wasteland, where wintertime temperatures plunge to minus 153 °C and the atmosphere is just one per cent of the density of Earth's and comprised principally of carbon dioxide.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "However, Mars wasn't always so hostile to life. For the first billion years of its existence, the planet had many oceans and seas and was protected by a thick blanket of air, meaning it had ample opportunity to accommodate at least microbial life. Eventually, however, its magnetic field shut down, allowing the solar wind to claw away the atmosphere and the water to vanish into space. 5",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Most potential life forms undoubtedly perished at this point, but research has suggested that some lingering surface markers of ancient life may have been found - lying in plain sight, in fact - meaning that possibly some basic life forms retreated underground to continue thriving in deep, warm water-bearing rocks. 10",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Scientists have sent rovers to Mars's Gale Crater, a former lake, where the rovers study rocks for clues to the planet's history. The latest rover at Gale Crater has a large memory with the potential to hold significant amounts of data, but it has had some problems with both data storage and transmitting data to scientists. Nevertheless, it successfully uses an on-board drill to collect rock samples for examination before transferring them to an oven within its body where they are quickly heated to high temperatures. Then its laser spectrometer gets to work, efficiently analysing the chemistry of the vapourised samples - looking especially for carbon, the elemental backbone of all life as we know it. 15 20",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "And plenty of carbon has been detected!",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "This could be exciting news for many on Earth, though perhaps not all. Do we need to study Mars and its potential for life in order to understand our planet's early history and evolution? Some scientists would certainly say so. Meanwhile, the extraterrestrial life forms of science fiction stir imaginations to a point that starstruck fans actually dream of meeting real-life Martians for themselves. Equally, though, there are those who believe that human dreams of material gain and power through such ventures should not be encouraged and that revenue put aside for space exploration should be redirected to our own planet's more pressing concerns. 25",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "© UCLES 2025 0500/13/INSERT/O/N/25",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "query": "Using your own words, explain why some humans might want to find evidence of life on Mars.",
+  "final_answer": "People may want to find evidence of life on Mars to gain a better understanding of the early history and evolution of Earth. Additionally, some are driven by a sense of imagination and a desire to encounter extraterrestrial beings.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "This could be exciting news for many on Earth, though perhaps not all. Do we need to study Mars and its potential for life in order to understand our planet's early history and evolution? Some scientists would certainly say so. Meanwhile, the extraterrestrial life forms of science fiction stir imaginations to a point that starstruck fans actually dream of meeting real-life Martians for themselves. Equally, though, there are those who believe that human dreams of material gain and power through such ventures should not be encouraged and that revenue put aside for space exploration should be redirected to our own planet's more pressing concerns. 25"
+    }
+  ],
+  "status": "success"
+}

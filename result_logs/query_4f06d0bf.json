@@ -1,0 +1,21 @@
+{
+  "query": "Is Thorough Decoding good or bad?",
+  "final_answer": "Thorough Decoding did not improve performance for RAG-Sequence models.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "rag",
+  "final_pages": [
+    "qasper\\rag\\page-17.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 17,
+      "page_end": 17,
+      "text": "For Open-domain QA we report test numbers using 15 retrieved documents for RAG-Token models. For RAG-Sequence models, we report test results using 50 retrieved documents, and we use the Thorough Decoding approach since answers are generally short. We use greedy decoding for QA as we did not find beam search improved results. For Open-MSMARtCO and Jeopardy question generation, we report test numbers using ten retrieved documents for both RAG-Token and RAG-Sequence, and we also train a BART-large model as a baseline. We use a beam size of four, and use the Fast Decoding approach for RAG-Sequence models, as Thorough Decoding did not improve performance."
+    }
+  ],
+  "status": "success"
+}

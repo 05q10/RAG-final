@@ -1,0 +1,52 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "8010166a-a43e-4e00-b84a-9a7a58ac38ac",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "7d99e665-2af1-428e-9910-88307567a695",
+        "heading": "Cambridge Assessment International Education logo",
+        "score": 0.0
+      },
+      {
+        "node_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+        "heading": "Cambridge IGCSE\u2122",
+        "score": 0.665
+      }
+    ],
+    "selected_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+    "selected": "Cambridge IGCSE\u2122",
+    "timestamp": "2026-07-04T00:11:57.588957"
+  },
+  {
+    "step": 2,
+    "current_node_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+    "current_node": "Cambridge IGCSE\u2122",
+    "candidates": [
+      {
+        "node_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+        "heading": "FIRST LANGUAGE ENGLISH",
+        "score": 0.0167
+      }
+    ],
+    "selected_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+    "selected": "FIRST LANGUAGE ENGLISH",
+    "timestamp": "2026-07-04T00:12:00.781234"
+  },
+  {
+    "step": 3,
+    "current_node_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+    "current_node": "FIRST LANGUAGE ENGLISH",
+    "candidates": [
+      {
+        "node_id": "7e4d70cd-92a8-47bf-a22a-e5f20b735e07",
+        "heading": "0500/13\nPaper 1 Reading October/November 2025\nINSERT 2 hours",
+        "score": 0.0
+      }
+    ],
+    "selected_id": "7e4d70cd-92a8-47bf-a22a-e5f20b735e07",
+    "selected": "0500/13\nPaper 1 Reading October/November 2025\nINSERT 2 hours",
+    "timestamp": "2026-07-04T00:12:04.128416"
+  }
+]

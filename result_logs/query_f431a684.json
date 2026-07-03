@@ -1,0 +1,37 @@
+{
+  "query": "Identify a word or phrase from the text which suggests the same idea as the words  ' jumped up at the same time '",
+  "final_answer": "jumped from the door",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 3,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-2.jpg",
+    "qasper\\igcse1\\page-3.jpg",
+    "qasper\\igcse1\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Scientists have sent rovers to Mars's Gale Crater, a former lake, where the rovers study rocks for clues to the planet's history. The latest rover at Gale Crater has a large memory with the potential to hold significant amounts of data, but it has had some problems with both data storage and transmitting data to scientists. Nevertheless, it successfully uses an on-board drill to collect rock samples for examination before transferring them to an oven within its body where they are quickly heated to high temperatures. Then its laser spectrometer gets to work, efficiently analysing the chemistry of the vapourised samples - looking especially for carbon, the elemental backbone of all life as we know it. 15 20"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Beth: Apart from my work colleagues, I didn't see any other humans for that year. Some of us found this stressful, and we had to develop our own strategies for managing both our privacy and working together professionally. Video calling home was unreliable: we were encouraged to immerse ourselves in the experience and keep such contact infrequent. Maybe one day we will connect phone lines or the internet from Mars, but who knows? Silly things like being unable to just go out and buy your favourite brand of shampoo or soap become bigger issues than they should. Same with food - though we did have a 5-star restaurant at Concordia."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "Bob did chuckle to himself, though, as he remembered their spacecraft landing two days earlier and how both Sarah and Rajah had jumped from the door, arms outstretched to prevent anyone else passing them, each shouting something something rather gently foolish for the benefit of posterity. They'd ended up in an undignified heap together on Mars's surface, while Bob and the other astronauts had ambled over and past them to inspect the base that the rover had built."
+    }
+  ],
+  "status": "success"
+}

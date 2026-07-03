@@ -1,0 +1,21 @@
+{
+  "query": "where is crestfallen mentioned; 'Oh!' Rajah said, a minute later. He looked crestfallen. 'The Captain only wants to speak to you, Bob!'",
+  "final_answer": "The word 'crestfallen' is mentioned on page 5, in the final paragraph of the text.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "'Oh!' Rajah said, a minute later. He looked crestfallen. 'The Captain only wants to speak to you, Bob!'"
+    }
+  ],
+  "status": "success"
+}

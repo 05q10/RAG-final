@@ -1,0 +1,31 @@
+{
+  "query": "Identify a word or phrase from the text which suggests the same idea as the words  'had a very sad expression on his face '",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 3,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Read Text A and then answer Questions 1(a)-(e) on the question paper."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Beth: Apart from my work colleagues, I didn't see any other humans for that year. Some of us found this stressful, and we had to develop our own strategies for managing both our privacy and working together professionally. Video calling home was unreliable: we were encouraged to immerse ourselves in the experience and keep such contact infrequent. Maybe one day we will connect phone lines or the internet from Mars, but who knows? Silly things like being unable to just go out and buy your favourite brand of shampoo or soap become bigger issues than they should. Same with food - though we did have a 5-star restaurant at Concordia."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "0500/13\nPaper 1 Reading October/November 2025\nINSERT 2 hours"
+    }
+  ],
+  "status": "failed"
+}

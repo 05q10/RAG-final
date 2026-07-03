@@ -1,0 +1,29 @@
+{
+  "query": "Explain what the rover currently on Mars has been able to do well.",
+  "final_answer": "The rover at Gale Crater has successfully used an on-board drill to collect rock and soil samples, which are then transferred to an oven within its body and heated to high temperatures. Additionally, its laser spectrometer efficiently analyzes the chemistry of the vaporized samples, and it has successfully detected carbon.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 2,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-1.jpg",
+    "qasper\\igcse1\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "• This insert contains the reading texts.\n• You may annotate this insert and use the blank spaces for planning. Do not write your answers on the insert."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Scientists have sent rovers to Mars's Gale Crater, a former lake, where the rovers study rocks for clues to the planet's history. The latest rover at Gale Crater has a large memory with the potential to hold significant amounts of data, but it has had some problems with both data storage and transmitting data to scientists. Nevertheless, it successfully uses an on-board drill to collect rock samples for examination before transferring them to an oven within its body where they are quickly heated to high temperatures. Then its laser spectrometer gets to work, efficiently analysing the chemistry of the vapourised samples - looking especially for carbon, the elemental backbone of all life as we know it. 15 20"
+    }
+  ],
+  "status": "success"
+}

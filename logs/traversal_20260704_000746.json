@@ -1,0 +1,362 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "8010166a-a43e-4e00-b84a-9a7a58ac38ac",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "7d99e665-2af1-428e-9910-88307567a695",
+        "heading": "Cambridge Assessment International Education logo",
+        "score": 0.0
+      },
+      {
+        "node_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+        "heading": "Cambridge IGCSE\u2122",
+        "score": 0.6775
+      }
+    ],
+    "selected_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+    "selected": "Cambridge IGCSE\u2122",
+    "timestamp": "2026-07-04T00:07:11.586775"
+  },
+  {
+    "step": 2,
+    "current_node_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+    "current_node": "Cambridge IGCSE\u2122",
+    "candidates": [
+      {
+        "node_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+        "heading": "FIRST LANGUAGE ENGLISH",
+        "score": 0.025
+      }
+    ],
+    "selected_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+    "selected": "FIRST LANGUAGE ENGLISH",
+    "timestamp": "2026-07-04T00:07:14.690561"
+  },
+  {
+    "step": 3,
+    "current_node_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+    "current_node": "FIRST LANGUAGE ENGLISH",
+    "candidates": [
+      {
+        "node_id": "7e4d70cd-92a8-47bf-a22a-e5f20b735e07",
+        "heading": "0500/13\nPaper 1 Reading October/November 2025\nINSERT 2 hours",
+        "score": 0.0
+      },
+      {
+        "node_id": "4efe2b02-2342-4f7f-a535-80658fe16159",
+        "heading": "INFORMATION",
+        "score": 0.6775
+      }
+    ],
+    "selected_id": "4efe2b02-2342-4f7f-a535-80658fe16159",
+    "selected": "INFORMATION",
+    "timestamp": "2026-07-04T00:07:17.895994"
+  },
+  {
+    "step": 4,
+    "current_node_id": "4efe2b02-2342-4f7f-a535-80658fe16159",
+    "current_node": "INFORMATION",
+    "candidates": [
+      {
+        "node_id": "4b26db77-44d0-4621-b69b-72963faac7f3",
+        "heading": "\u2022 This insert contains the reading texts.\n\u2022 You may annotate this insert and use the blank spaces for planning. Do not write your answers on the insert.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "3359bdd6-12d1-4f86-a46b-94c562131e8f",
+        "heading": "This document has 8 pages. Any blank pages are indicated.",
+        "score": 0.0
+      },
+      {
+        "node_id": "9933a408-e348-430d-9995-e37cf7c31f47",
+        "heading": "DC (WW) 344205/4\n\u00a9 UCLES 2025",
+        "score": 0.0
+      },
+      {
+        "node_id": "cc34ce27-0b69-4b5f-b30d-ef5743f83a5f",
+        "heading": "[Turn over",
+        "score": 0.0
+      },
+      {
+        "node_id": "a85de736-7265-4089-bdf9-a7f500e9653a",
+        "heading": "2",
+        "score": 0.0
+      },
+      {
+        "node_id": "a595640a-9a5e-48e6-b4d8-5c4f87b84844",
+        "heading": "Read Text A and then answer Questions 1(a)-(e) on the question paper.",
+        "score": 0.125
+      },
+      {
+        "node_id": "5f825feb-dd55-4e40-abdc-3c522c87fdb5",
+        "heading": "Text A: Is there life on Mars?",
+        "score": 0.1375
+      },
+      {
+        "node_id": "1684a4d9-891b-4ddd-9722-48ded247cf40",
+        "heading": "Text B: Life at Concordia Station",
+        "score": 0.125
+      },
+      {
+        "node_id": "046ed303-a101-4805-bd9e-7880d9232861",
+        "heading": "Text C: The Mars expedition",
+        "score": 0.1375
+      }
+    ],
+    "selected_id": "5f825feb-dd55-4e40-abdc-3c522c87fdb5",
+    "selected": "Text A: Is there life on Mars?",
+    "timestamp": "2026-07-04T00:07:21.672003"
+  },
+  {
+    "step": 5,
+    "current_node_id": "5f825feb-dd55-4e40-abdc-3c522c87fdb5",
+    "current_node": "Text A: Is there life on Mars?",
+    "candidates": [
+      {
+        "node_id": "5aba1d60-7af3-4e6a-abdb-f8607c4cc82a",
+        "heading": "Mars looks like an inhospitable wasteland, where wintertime temperatures plunge to minus 153 \u00b0C and the atmosphere is just one per cent of the density of Earth's and comprised principally of carbon dioxide.",
+        "score": 0.15
+      },
+      {
+        "node_id": "a7d79ca2-9407-4e3b-81f8-4f705f5eae23",
+        "heading": "However, Mars wasn't always so hostile to life. For the first billion years of its existence, the planet had many oceans and seas and was protected by a thick blanket of air, meaning it had ample opportunity to accommodate at least microbial life. Eventually, however, its magnetic field shut down, allowing the solar wind to claw away the atmosphere and the water to vanish into space. 5",
+        "score": 0.1375
+      },
+      {
+        "node_id": "1f99da15-0a75-4243-adad-5070dc182e8f",
+        "heading": "Most potential life forms undoubtedly perished at this point, but research has suggested that some lingering surface markers of ancient life may have been found - lying in plain sight, in fact - meaning that possibly some basic life forms retreated underground to continue thriving in deep, warm water-bearing rocks. 10",
+        "score": 0.025
+      },
+      {
+        "node_id": "c196b62f-dacd-4322-9580-b0b4c1c9ee4a",
+        "heading": "Scientists have sent rovers to Mars's Gale Crater, a former lake, where the rovers study rocks for clues to the planet's history. The latest rover at Gale Crater has a large memory with the potential to hold significant amounts of data, but it has had some problems with both data storage and transmitting data to scientists. Nevertheless, it successfully uses an on-board drill to collect rock samples for examination before transferring them to an oven within its body where they are quickly heated to high temperatures. Then its laser spectrometer gets to work, efficiently analysing the chemistry of the vapourised samples - looking especially for carbon, the elemental backbone of all life as we know it. 15 20",
+        "score": 0.1125
+      },
+      {
+        "node_id": "55ccf661-64e3-4b4f-b552-5f7a9854aa40",
+        "heading": "And plenty of carbon has been detected!",
+        "score": 0.0
+      },
+      {
+        "node_id": "62eef615-a914-4b20-8a42-4dca81c5017b",
+        "heading": "This could be exciting news for many on Earth, though perhaps not all. Do we need to study Mars and its potential for life in order to understand our planet's early history and evolution? Some scientists would certainly say so. Meanwhile, the extraterrestrial life forms of science fiction stir imaginations to a point that starstruck fans actually dream of meeting real-life Martians for themselves. Equally, though, there are those who believe that human dreams of material gain and power through such ventures should not be encouraged and that revenue put aside for space exploration should be redirected to our own planet's more pressing concerns. 25",
+        "score": 0.125
+      },
+      {
+        "node_id": "3c075baf-791f-44ad-8de5-7243ad259e05",
+        "heading": "\u00a9 UCLES 2025 0500/13/INSERT/O/N/25",
+        "score": 0.0
+      },
+      {
+        "node_id": "aeb38acf-35fa-427c-a184-86ad78c1d14d",
+        "heading": "3",
+        "score": 0.0
+      },
+      {
+        "node_id": "f67b478e-d0e7-4435-88b6-51f8d6eb0d83",
+        "heading": "Read Text B and then answer Question 1(f) on the question paper.",
+        "score": 0.125
+      }
+    ],
+    "selected_id": "5aba1d60-7af3-4e6a-abdb-f8607c4cc82a",
+    "selected": "Mars looks like an inhospitable wasteland, where wintertime temperatures plunge to minus 153 \u00b0C and the atmosphere is just one per cent of the density of Earth's and comprised principally of carbon dioxide.",
+    "timestamp": "2026-07-04T00:07:26.469756"
+  },
+  {
+    "step": 6,
+    "current_node_id": "046ed303-a101-4805-bd9e-7880d9232861",
+    "current_node": "Text C: The Mars expedition",
+    "candidates": [
+      {
+        "node_id": "d2c61950-e967-4b62-8bf4-016012be3e7f",
+        "heading": "Bob, Rajah and Sarah belong to a team of astronauts who have landed on Mars. Their Captain has sent them out on the first ever Martian mission to look for signs of life. They are driving in a rover: a motor vehicle designed to travel on Mars's surface.",
+        "score": 0.125
+      },
+      {
+        "node_id": "46b39bc1-c461-49f0-a194-325e6c6644c9",
+        "heading": "Bob stopped the rover, and Rajah and Sarah climbed out, Sarah carrying the shovel. Bob had decided to remain in the rover to receive communications from the Captain at the base some twenty kilometres back. Bob would also be testing any samples Sarah and Rajah brought to the rover.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "837413ba-334f-47ac-ab3a-2ab4fa3309c7",
+        "heading": "This was the last site they would be visiting and then they would be finished. Bob was relieved about that. After putting Bob in charge of today's mission, the Captain had spoken to Sarah and Rajah about working together as a team and, apparently, they had assured her that they would. But their constant arguments today told another story: it was not supposed to be a competition to go down in history as the individual who first found life on Mars.",
+        "score": 0.125
+      },
+      {
+        "node_id": "0b0ba6ce-527e-4d7b-9e14-401f6471244a",
+        "heading": "Bob did chuckle to himself, though, as he remembered their spacecraft landing two days earlier and how both Sarah and Rajah had jumped from the door, arms outstretched to prevent anyone else passing them, each shouting something something rather gently foolish for the benefit of posterity. They'd ended up in an undignified heap together on Mars's surface, while Bob and the other astronauts had ambled over and past them to inspect the base that the rover had built.",
+        "score": 0.1375
+      },
+      {
+        "node_id": "2b47ab89-6dcc-457f-b2b4-f76da12d91c8",
+        "heading": "That base, along with the spacecraft, would be their home now for another three months. It was pretty basic living but sufficed if they gave each other space. Most of the other astronauts were respectful and professional which certainly helped.",
+        "score": 0.125
+      },
+      {
+        "node_id": "d004dc59-1bc5-49a4-b327-d7656167bcf4",
+        "heading": "Suddenly, the communication device sounded in the rover: it was Rajah.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "bc300aa8-dca1-449a-b5fc-d9eaf76a851d",
+        "heading": "'I'm about to hit water!' cried Rajah.",
+        "score": 0.0
+      },
+      {
+        "node_id": "77a3d2dd-53cb-4253-8e8e-a4fda5d075b8",
+        "heading": "'Ridiculous. You've barely broken the ground surface!' Sarah's pained voice pierced Bob's ears.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "23d8ba2b-4c1e-4e02-b454-6dbaf1e692de",
+        "heading": "Bob decided to leave the rover. He saw the two silhouetted figures ahead of him, apparently engaged in a struggle over a shovel.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "5705b6cd-70e5-4055-b2d9-dcfe36f3d7ba",
+        "heading": "Bob detached his own shovel from the side of the rover and walked in another direction. The ground was promisingly soft here. His booted foot sank the shovel blade through a surface layer of fine crimson crumbs. An unmistakably damp wedge of soil was removed, and clear and liquid slipped gently into its place.",
+        "score": 0.125
+      },
+      {
+        "node_id": "7eb00fe6-7671-49a8-bb32-b3c03c6cf298",
+        "heading": "'Incredible!' exclaimed Bob. 'Rajah, Sarah, can one of you get a canister out of the rover and come over here?'",
+        "score": 0.1125
+      },
+      {
+        "node_id": "ca1d04cb-ba5e-4eb7-94dd-ab08c54c9642",
+        "heading": "Sitting in the rover a minute later, the astronauts watched as Bob emptied the liquid from the canister into the testing receptacle. Bob felt his heart pound as he looked at the results. 'OK, Rajah, Sarah, the readings are positive: biological organisms are present. I'm going to prepare a slide and put some of this liquid under the microscope to see if I can view them.'",
+        "score": 0.1125
+      },
+      {
+        "node_id": "417ea848-22a2-4580-b1d0-d9573bff3879",
+        "heading": "UCLES 2025 0500/13/INSERT/O/N/25",
+        "score": 0.0
+      },
+      {
+        "node_id": "b582c617-5076-4b86-953c-6d3340e51f25",
+        "heading": "5",
+        "score": 0.0
+      },
+      {
+        "node_id": "8ccfed42-af91-4dd3-affa-d1f328dcfcd3",
+        "heading": "Seconds passed like hours as Rajah and Sarah hung over Bob's shoulder, both closely observing him place the slide under the intense scrutiny of the microscope's eye. Silence entered the cramped space of the rover and floated inquisitively around the three absorbed figures. Bob inhaled sharply as a clear image on the slide came into view. In front of him gyrated a dozen tiny worm-shaped life forms. Their movements were subtle and deliberate, as if choreographed.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "fbf13ecd-95bb-4def-a6f6-3a24b9ed7293",
+        "heading": "35",
+        "score": 0.0
+      },
+      {
+        "node_id": "251d4b44-855b-4fc7-afad-a0b974a266e3",
+        "heading": "40",
+        "score": 0.0
+      },
+      {
+        "node_id": "ef70eeec-e157-4d03-bead-9b2a1e14a4fe",
+        "heading": "Rajah and Sarah both sprang simultaneously into action, grabbing the communication device that would connect them to the base.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "2cb4e628-2209-47e3-aa4f-d827e1193465",
+        "heading": "'Captain, this is big!' yelled Sarah.",
+        "score": 0.0
+      },
+      {
+        "node_id": "b2f6274b-676e-48bd-912d-d12f323624ae",
+        "heading": "'I have just found the first ever evidence of life on Mars!' hollered Rajah.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "9c818666-1464-49b5-aabb-37ef69409a5e",
+        "heading": "Bob realised that the many years he had trained for this expedition had been merely a poor rehearsal for this one rapturous moment. He silently contemplated the enormity of the discovery. Meanwhile, Sarah began a frenzy of 'selfie' live-streaming, parading the microscope like a glorious trophy. Rajah emailed a solemnly worded message, delineating the grandeur of his achievement. He urged the Captain to upload this immediately to their captive audience of leaders, scientists and well-wishers on Earth.",
+        "score": 0.125
+      },
+      {
+        "node_id": "e99fe182-fe33-439a-9ede-c494bcdae331",
+        "heading": "45",
+        "score": 0.0
+      },
+      {
+        "node_id": "f53a8bfd-7ff9-4041-a4d3-c08fef8f3b8a",
+        "heading": "50",
+        "score": 0.0
+      },
+      {
+        "node_id": "83028b34-b1e8-473a-a35c-38100e802117",
+        "heading": "'Oh!' Rajah said, a minute later. He looked crestfallen. 'The Captain only wants to speak to you, Bob!'",
+        "score": 0.1125
+      },
+      {
+        "node_id": "392a98a3-7edc-440d-be24-31893c127d5a",
+        "heading": "\u00a9 UCLES 2025 0500/13/INSERT/O/N/25",
+        "score": 0.0
+      },
+      {
+        "node_id": "55c088b1-8535-49bd-b235-e5e2a903cccc",
+        "heading": "6",
+        "score": 0.0
+      },
+      {
+        "node_id": "c2f6c27d-cf62-43fc-9aab-cb15cbfbb617",
+        "heading": "BLANK PAGE",
+        "score": 0.0
+      },
+      {
+        "node_id": "7958e454-72a5-44a7-ae45-8b7a252cc5c2",
+        "heading": "\u00a9 UCLES 2025 0500/13/INSERT/O/N/25",
+        "score": 0.0
+      },
+      {
+        "node_id": "6767ff49-93cc-45ba-9382-c639bd62d57a",
+        "heading": "7",
+        "score": 0.0
+      },
+      {
+        "node_id": "f854e154-2468-4abe-819a-2b76a9a99e0e",
+        "heading": "BLANK PAGE",
+        "score": 0.0
+      },
+      {
+        "node_id": "a746be39-6f4c-44f6-840f-0806808cf0d7",
+        "heading": "\u00a9 UCLES 2025 0500/13/INSERT/O/N/25",
+        "score": 0.0
+      },
+      {
+        "node_id": "d1ccd9d7-e14a-43f3-8b2d-3ea08894cc18",
+        "heading": "8",
+        "score": 0.0
+      },
+      {
+        "node_id": "c2cccd20-378d-40dd-943f-3836e337770c",
+        "heading": "BLANK PAGE",
+        "score": 0.0
+      },
+      {
+        "node_id": "ced941e3-c2f2-477a-98ee-e086cc7bcdf0",
+        "heading": "Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the publisher welcomes any information to make amends in the earliest opportunity.",
+        "score": 0.1375
+      },
+      {
+        "node_id": "6191d961-a0d0-4ef0-a675-bf051f134f46",
+        "heading": "To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced online in the Cambridge Assessment International Education Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download at www.cambridgeinternational.org after the five examination series terminate.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "24a1f2a8-af37-4d98-bcbe-e5ae272234fa",
+        "heading": "Cambridge Assessment International Education is part of Cambridge Assessment. Cambridge Assessment is the brand name of the University of Cambridge Local Examinations Syndicate (UCLES), which is a department of the University of Cambridge.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "e7f7e817-3e17-47ee-bfd9-f72e7db47177",
+        "heading": "\u00a9 UCLES 2025 0500/13INS ERT/O/N/25",
+        "score": 0.0
+      }
+    ],
+    "selected_id": "0b0ba6ce-527e-4d7b-9e14-401f6471244a",
+    "selected": "Bob did chuckle to himself, though, as he remembered their spacecraft landing two days earlier and how both Sarah and Rajah had jumped from the door, arms outstretched to prevent anyone else passing them, each shouting something something rather gently foolish for the benefit of posterity. They'd ended up in an undignified heap together on Mars's surface, while Bob and the other astronauts had ambled over and past them to inspect the base that the rover had built.",
+    "timestamp": "2026-07-04T00:07:46.872810"
+  }
+]

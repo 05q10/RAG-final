@@ -1,0 +1,21 @@
+{
+  "query": "Identify suggestions of what could have happened to life forms on Mars.",
+  "final_answer": "Most potential life forms on Mars likely perished when the planet's magnetic field shut down, causing the solar wind to clear away the atmosphere and water. However, research suggests that some basic life forms may have retreated underground to survive in deep, warm water-bearing rocks.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Most potential life forms undoubtedly perished at this point, but research has suggested that some lingering surface markers of ancient life may have been found - lying in plain sight, in fact - meaning that possibly some basic life forms retreated underground to continue thriving in deep, warm water-bearing rocks. 10"
+    }
+  ],
+  "status": "success"
+}

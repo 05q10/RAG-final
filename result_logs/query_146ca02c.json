@@ -1,0 +1,38 @@
+{
+  "query": "Is Ria Talsania a table tennis player?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 4,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Kuttler,"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce a distribution over generated text. In one approach, RAG-Sequence, the model uses the same document to predict each target token. The second approach, RAG-Token, can predict each target token based on a different document. In the following, we formally introduce both models and then describe the P_n and P_o components, as well as the training and decoding procedure."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "We explore RAG models, which use the input sequence z to retrieve text documents z and use them as additional context when generating the target sequence y. As shown in Figure 1, our models leverage two components: (i) a retriever p(z|x) with parameters θ that returns (top-K truncated) distributions over text passages given a query x and (ii) a generator p(y|x, z, y₁...y₀) parametrized"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 17,
+      "page_end": 19,
+      "text": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+    }
+  ],
+  "status": "failed"
+}

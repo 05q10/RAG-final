@@ -1,0 +1,21 @@
+{
+  "query": "What temperature can Mars reach in wintertime, according to the text?",
+  "final_answer": "In wintertime, temperatures on Mars can plunge to minus 153°C.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Mars looks like an inhospitable wasteland, where wintertime temperatures plunge to minus 153 °C and the atmosphere is just one per cent of the density of Earth's and comprised principally of carbon dioxide."
+    }
+  ],
+  "status": "success"
+}

@@ -1,0 +1,21 @@
+{
+  "query": "explain what the text means by: ‘inhospitable wasteland",
+  "final_answer": "The phrase ‘inhospitable wasteland’ refers to the current state of Mars, where conditions are unsuitable for life due to extreme cold, with winter temperatures dropping to minus 153°C, and an atmosphere that is very thin (one percent of Earth's density) and composed mainly of carbon dioxide.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Read Text A and then answer Questions 1(a)-(e) on the question paper."
+    }
+  ],
+  "status": "success"
+}

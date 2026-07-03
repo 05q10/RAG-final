@@ -1,0 +1,17 @@
+{
+  "query": "where is crestfallen mentioned",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 1,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Cambridge Assessment International Education logo"
+    }
+  ],
+  "status": "failed"
+}

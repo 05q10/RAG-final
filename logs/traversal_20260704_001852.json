@@ -1,0 +1,157 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "8010166a-a43e-4e00-b84a-9a7a58ac38ac",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "7d99e665-2af1-428e-9910-88307567a695",
+        "heading": "Cambridge Assessment International Education logo",
+        "score": 0.0
+      },
+      {
+        "node_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+        "heading": "Cambridge IGCSE\u2122",
+        "score": 0.6733
+      }
+    ],
+    "selected_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+    "selected": "Cambridge IGCSE\u2122",
+    "timestamp": "2026-07-04T00:18:38.781218"
+  },
+  {
+    "step": 2,
+    "current_node_id": "67f96997-82bb-4edd-b47f-e068023b93b9",
+    "current_node": "Cambridge IGCSE\u2122",
+    "candidates": [
+      {
+        "node_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+        "heading": "FIRST LANGUAGE ENGLISH",
+        "score": 0.0292
+      }
+    ],
+    "selected_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+    "selected": "FIRST LANGUAGE ENGLISH",
+    "timestamp": "2026-07-04T00:18:41.923974"
+  },
+  {
+    "step": 3,
+    "current_node_id": "c6d098f1-d619-43dd-9ec7-cab24edafab6",
+    "current_node": "FIRST LANGUAGE ENGLISH",
+    "candidates": [
+      {
+        "node_id": "7e4d70cd-92a8-47bf-a22a-e5f20b735e07",
+        "heading": "0500/13\nPaper 1 Reading October/November 2025\nINSERT 2 hours",
+        "score": 0.0
+      },
+      {
+        "node_id": "4efe2b02-2342-4f7f-a535-80658fe16159",
+        "heading": "INFORMATION",
+        "score": 0.6692
+      }
+    ],
+    "selected_id": "4efe2b02-2342-4f7f-a535-80658fe16159",
+    "selected": "INFORMATION",
+    "timestamp": "2026-07-04T00:18:45.113527"
+  },
+  {
+    "step": 4,
+    "current_node_id": "4efe2b02-2342-4f7f-a535-80658fe16159",
+    "current_node": "INFORMATION",
+    "candidates": [
+      {
+        "node_id": "4b26db77-44d0-4621-b69b-72963faac7f3",
+        "heading": "\u2022 This insert contains the reading texts.\n\u2022 You may annotate this insert and use the blank spaces for planning. Do not write your answers on the insert.",
+        "score": 0.1125
+      },
+      {
+        "node_id": "3359bdd6-12d1-4f86-a46b-94c562131e8f",
+        "heading": "This document has 8 pages. Any blank pages are indicated.",
+        "score": 0.0
+      },
+      {
+        "node_id": "9933a408-e348-430d-9995-e37cf7c31f47",
+        "heading": "DC (WW) 344205/4\n\u00a9 UCLES 2025",
+        "score": 0.0
+      },
+      {
+        "node_id": "cc34ce27-0b69-4b5f-b30d-ef5743f83a5f",
+        "heading": "[Turn over",
+        "score": 0.0
+      },
+      {
+        "node_id": "a85de736-7265-4089-bdf9-a7f500e9653a",
+        "heading": "2",
+        "score": 0.0
+      },
+      {
+        "node_id": "a595640a-9a5e-48e6-b4d8-5c4f87b84844",
+        "heading": "Read Text A and then answer Questions 1(a)-(e) on the question paper.",
+        "score": 0.1208
+      },
+      {
+        "node_id": "5f825feb-dd55-4e40-abdc-3c522c87fdb5",
+        "heading": "Text A: Is there life on Mars?",
+        "score": 0.125
+      },
+      {
+        "node_id": "1684a4d9-891b-4ddd-9722-48ded247cf40",
+        "heading": "Text B: Life at Concordia Station",
+        "score": 0.7858
+      },
+      {
+        "node_id": "046ed303-a101-4805-bd9e-7880d9232861",
+        "heading": "Text C: The Mars expedition",
+        "score": 0.1292
+      }
+    ],
+    "selected_id": "1684a4d9-891b-4ddd-9722-48ded247cf40",
+    "selected": "Text B: Life at Concordia Station",
+    "timestamp": "2026-07-04T00:18:49.037672"
+  },
+  {
+    "step": 5,
+    "current_node_id": "1684a4d9-891b-4ddd-9722-48ded247cf40",
+    "current_node": "Text B: Life at Concordia Station",
+    "candidates": [
+      {
+        "node_id": "6bb49473-46a7-48c9-84cc-0592b7a5a7e8",
+        "heading": "Scientist Beth recently spent a year at the Concordia International Research Station in Antarctica. In this text, she is interviewed about her time at Concordia.",
+        "score": 0.125
+      },
+      {
+        "node_id": "e59f6a50-932a-48f8-8678-144d73809450",
+        "heading": "Interviewer: I understand that Concordia Station is supposed to replicate the living conditions that astronauts experience on long flight missions. But I'm perplexed. Since Mars is known as the Red Planet, wouldn't an arid desert be a closer match than a freezing white environment like Antarctica?",
+        "score": 0.7942
+      },
+      {
+        "node_id": "b64d2fd2-a6e3-43b7-9523-89efdaf090bb",
+        "heading": "Beth: (laughs) Mars looks red because of iron minerals in the soil that oxidise and rust, not because of its temperature. It is actually far colder on Mars itself than anywhere on Earth, but at least we got a taste of what it would be like. Travelling in Antarctica was by a huge tractor of the sort we will probably use on overland missions when we get out to Mars. Looking out at the huge spaces around Concordia, I was struck by how travel over the vast barren wastelands of a Martian landscape wouldn't be too dissimilar. Very few life forms can live in Antarctica - all the polar bears are in the Arctic, remember - and the expectation is we won't find much sentient life roaming around on Martian ground either. So nothing much to engage your eye or your mind once you've settled into the unknown alien environment that you must learn to call home. In Concordia, you have to work in conditions that many would describe as extreme. Some colleagues found it hard working during the months of total darkness you get in the Antarctic. At least on Mars, extremes though there are, you have day and night.",
+        "score": 0.8742
+      },
+      {
+        "node_id": "bd753478-06a0-4e3f-a60a-9ececdbdf055",
+        "heading": "Interviewer: But you must have had contact with family and friends? You were able to video call them, surely?",
+        "score": 0.1125
+      },
+      {
+        "node_id": "8aa64047-f18a-41fd-9ff3-79c1d381ba82",
+        "heading": "Beth: Apart from my work colleagues, I didn't see any other humans for that year. Some of us found this stressful, and we had to develop our own strategies for managing both our privacy and working together professionally. Video calling home was unreliable: we were encouraged to immerse ourselves in the experience and keep such contact infrequent. Maybe one day we will connect phone lines or the internet from Mars, but who knows? Silly things like being unable to just go out and buy your favourite brand of shampoo or soap become bigger issues than they should. Same with food - though we did have a 5-star restaurant at Concordia.",
+        "score": 0.79
+      },
+      {
+        "node_id": "80d7d176-4a56-4e11-a558-b4a830e56e4b",
+        "heading": "\u00a9 UCLES 2025 0500/13/INSERT/O/N/25 [Turn over",
+        "score": 0.0
+      },
+      {
+        "node_id": "26fc2645-1636-4418-9253-9deb91374a17",
+        "heading": "Read Text C and then answer Questions 2(a)-(d) and Question 3 on the question paper.",
+        "score": 0.1167
+      }
+    ],
+    "selected_id": "b64d2fd2-a6e3-43b7-9523-89efdaf090bb",
+    "selected": "Beth: (laughs) Mars looks red because of iron minerals in the soil that oxidise and rust, not because of its temperature. It is actually far colder on Mars itself than anywhere on Earth, but at least we got a taste of what it would be like. Travelling in Antarctica was by a huge tractor of the sort we will probably use on overland missions when we get out to Mars. Looking out at the huge spaces around Concordia, I was struck by how travel over the vast barren wastelands of a Martian landscape wouldn't be too dissimilar. Very few life forms can live in Antarctica - all the polar bears are in the Arctic, remember - and the expectation is we won't find much sentient life roaming around on Martian ground either. So nothing much to engage your eye or your mind once you've settled into the unknown alien environment that you must learn to call home. In Concordia, you have to work in conditions that many would describe as extreme. Some colleagues found it hard working during the months of total darkness you get in the Antarctic. At least on Mars, extremes though there are, you have day and night.",
+    "timestamp": "2026-07-04T00:18:52.819453"
+  }
+]

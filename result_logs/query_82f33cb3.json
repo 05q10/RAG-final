@@ -1,0 +1,21 @@
+{
+  "query": "Give two factors that could have made life a possibility in the first billion years of Mars’s existence.",
+  "final_answer": "Two factors that could have made life possible on Mars during its first billion years were the presence of many oceans and a thick blanket of air.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "igcse1",
+  "final_pages": [
+    "qasper\\igcse1\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "However, Mars wasn't always so hostile to life. For the first billion years of its existence, the planet had many oceans and seas and was protected by a thick blanket of air, meaning it had ample opportunity to accommodate at least microbial life. Eventually, however, its magnetic field shut down, allowing the solar wind to claw away the atmosphere and the water to vanish into space. 5"
+    }
+  ],
+  "status": "success"
+}
