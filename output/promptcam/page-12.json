@@ -1,0 +1,108 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Supplementary Material",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The supplementary is organized as follows."
+    },
+    {
+      "type": "heading",
+      "text": "Appendix A: Related Work",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix B: Details of Architecture Variant (cf. subsection 2.4 of the main paper)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix C: Dataset Details (cf. subsection 3.1 of the main paper)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix D: Inner Workings of Visualization (cf. subsection 2.3 of the main paper)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix E: Additional Experimental Settings (cf. subsection 3.1 of the main paper)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix F: Additional Experiment Results and Analysis (cf. subsection 3.2 of the main paper)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix G: More visualizations of different dataset (cf. Figure 4 of the main paper)"
+    },
+    {
+      "type": "heading",
+      "text": "A. Related Work",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "Pre-trained Vision Transformer.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vision Transformers (ViT) [9], pre-trained on massive amounts of data, has become indispensable to modern AI development. For example, ViTs pre-trained with millions of image-text pairs via a contrastive objective (e.g., a CLIP-MLT model) show an impressive zero-shot capability, robustness to distributions shifts and serve as the encoders for various powerful generative models (e.g. Stable Diffusion [35] and LLaVA [19]). Domain-specific CLIP-based models like BioCLIP [38] and RemotoCLIP [18], trained on millions of specialized image-text pairs, outperform general-purpose CLIP models within their respective domains. More-over, ViTs pre-trained with self-supervised objectives, such as DINOv2 [4, 29], effectively capture fine-grained localization features that explicitly reveal object and part boundaries. We employ DINO, DINOv2, and BioCLIP as backbone models in lights of our focus on fine-grained analysis."
+    },
+    {
+      "type": "heading",
+      "text": "Prompting Vision Transformer.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Traditional approaches to adapt pre-trained transformers—full fine-tuning and linear probing—face challenges: the former is computationally intensive and prone to overfitting, while the latter struggles with task-specific adaptation [25, 33]. Inspired by popularized natural language processing (NLP), addressed such challenges by prepending task-specific instructions to input text, enabling large language models like GPT-3 to perform zero-shot and few-shot learning effectively [3]."
+    },
+    {
+      "type": "paragraph",
+      "text": "Recently, prompting has been introduced in vision transformers (ViTs) to enable efficient adaptation while leveraging the vast capabilities of pre-trained ViTs [12, 42, 53]."
+    },
+    {
+      "type": "paragraph",
+      "text": "Visual Prompt Tuning (VPT) [12] introduces learnable embedding vectors, either in the first transformer layer or across layers, which serve as \"prompts\" while keeping the backbone frozen. This offers a lightweight and sustainable alternative to full fine-tuning, achieving competitive performance on a diverse range of tasks while preserving the pre-trained features."
+    },
+    {
+      "type": "heading",
+      "text": "Explainable methods.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Understanding the decision-making process of neural networks has gained significant traction, particularly in tasks where model transparency is critical. Explainable methods (XAI) focus on post-hoc analysis to provide insights into pre-trained models without altering their structure. Methods like Class Activation Mapping (CAM) [52] and Gradient-weighted CAM (Grad-CAM) [37] visualize class-specific contributions by projecting gradients onto feature maps. Subsequent improvements, such as Score-CAM [46] and Egan-CAM [23], generate global feature contributions per principal component and integrate solely to generate more detailed explanations. Despite these advancements, many XAI methods produce coarse, low-resolution heatmaps, which can be imprecise for the fine-grained task the model's decision-making process."
+    },
+    {
+      "type": "heading",
+      "text": "Interpretable methods.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In contrast, interpretable methods look for objective ways to provide a direct understanding of predictions by aligning intermediate representations with human-interpretable concepts. For instance, models such as ProtoPNet [6] utilized \"learnable prototypes\" to represent class-specific features, revealing existing visual comparison between input features and prototypical examples. Extensions like ProtoConcepts [21], ProtoFormer [51], and TesNet [47] have refined this approach, integrating prototypes into transformer-based architectures to achieve higher accuracy and interpretability. Moreover, some researchers leverage Concept Bottleneck Architectures to enable interpretable decision-making. For example, Concept Transformers utilize a query-based encoder-decoder design to discover meaningful concepts [34], while methods like INR [31] employ competing query mechanisms to elucidate how the model arrives at specific predictions. While these approaches offer fine-grained interpretability, they require substantial modifications to the backbone, leading to increased training complexity and longer computational times for new datasets."
+    },
+    {
+      "type": "paragraph",
+      "text": "PROMPT-CAM aims to overcome the shortcomings of both approaches. The special prediction mechanism enhances explainable, class-specific attention that is aligned well with model predictions. Simultaneously, we leverage pre-trained ViTs by simply modifying the query using the task of"
+    }
+  ]
+}

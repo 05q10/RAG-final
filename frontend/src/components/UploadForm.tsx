@@ -10,7 +10,8 @@ interface UploadFormProps {
 
 export function UploadForm({ onUploadSuccess }: UploadFormProps) {
   const [file, setFile] = useState<File | null>(null);
-  const [paperName, setPaperName] = useState("");
+  const [loadPaperName, setLoadPaperName] = useState("");
+  const [uploadPaperName, setUploadPaperName] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -18,15 +19,15 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
     if (e.target.files && e.target.files[0]) {
       const selectedFile = e.target.files[0];
       setFile(selectedFile);
-      if (!paperName) {
-        setPaperName(selectedFile.name.replace(/\.pdf$/i, ""));
+      if (!uploadPaperName) {
+        setUploadPaperName(selectedFile.name.replace(/\.pdf$/i, ""));
       }
     }
   };
 
   const handleUpload = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!file || !paperName) return;
+    if (!file || !uploadPaperName) return;
 
     // Optional: client-side file size check (~30 pages roughly 5MB as heuristic, though could be bypassed)
     if (file.size > 10 * 1024 * 1024) {
@@ -41,7 +42,7 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
       const formData = new FormData();
       formData.append("file", file);
 
-      const res = await fetch(`http://localhost:8001/papers/${encodeURIComponent(paperName)}/upload`, {
+      const res = await fetch(`http://localhost:8001/papers/${encodeURIComponent(uploadPaperName)}/upload`, {
         method: "POST",
         body: formData,
       });
@@ -60,7 +61,7 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
         const pollData = await pollRes.json();
         if (pollData.status === "COMPLETED") {
           setLoading(false);
-          onUploadSuccess(paperName);
+          onUploadSuccess(uploadPaperName);
         } else if (pollData.status === "FAILED") {
           setError(pollData.error || "Indexing failed");
           setLoading(false);
@@ -79,8 +80,8 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
 
   const handleLoadExisting = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!paperName) return;
-    onUploadSuccess(paperName);
+    if (!loadPaperName) return;
+    onUploadSuccess(loadPaperName);
   };
 
   return (
@@ -94,25 +95,26 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
       </p>
 
       <div className="w-full flex flex-col gap-4">
-        <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Paper Name</label>
-          <input
-            type="text"
-            placeholder="e.g. ria"
-            className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all"
-            value={paperName}
-            onChange={(e) => setPaperName(e.target.value)}
-            required
-          />
-        </div>
+        <form onSubmit={handleLoadExisting} className="w-full flex flex-col gap-4">
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-1">Existing Paper Name</label>
+            <input
+              type="text"
+              placeholder="e.g. ria"
+              className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all"
+              value={loadPaperName}
+              onChange={(e) => setLoadPaperName(e.target.value)}
+            />
+          </div>
 
-        <button
-          onClick={handleLoadExisting}
-          disabled={!paperName}
-          className="w-full py-3 px-4 bg-slate-800 hover:bg-slate-900 text-white font-medium rounded-lg shadow-md hover:shadow-lg transition-all disabled:opacity-70 flex items-center justify-center gap-2"
-        >
-          Load Existing Graph
-        </button>
+          <button
+            type="submit"
+            disabled={!loadPaperName}
+            className="w-full py-3 px-4 bg-slate-800 hover:bg-slate-900 text-white font-medium rounded-lg shadow-md hover:shadow-lg transition-all disabled:opacity-70 flex items-center justify-center gap-2"
+          >
+            Load Existing Graph
+          </button>
+        </form>
 
         <div className="relative flex items-center py-2">
           <div className="flex-grow border-t border-gray-200"></div>
@@ -131,6 +133,20 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
             />
           </div>
 
+          {file && (
+            <div className="animate-in fade-in slide-in-from-top-2 duration-300">
+              <label className="block text-sm font-medium text-gray-700 mb-1">Save as (Name)</label>
+              <input
+                type="text"
+                placeholder="Name for this paper"
+                className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all"
+                value={uploadPaperName}
+                onChange={(e) => setUploadPaperName(e.target.value)}
+                required
+              />
+            </div>
+          )}
+
           {error && (
             <div className="p-3 bg-red-50 border border-red-100 text-red-600 text-sm rounded-lg">
               {error}
@@ -139,7 +155,7 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
 
           <button
             type="submit"
-            disabled={loading || !file || !paperName}
+            disabled={loading || !file || !uploadPaperName}
             className="w-full py-3 px-4 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow-md hover:shadow-lg transition-all disabled:opacity-70 flex items-center justify-center gap-2"
           >
             {loading ? (
