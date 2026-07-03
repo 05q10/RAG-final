@@ -1,0 +1,21 @@
+{
+  "query": "how is retriever and generator trained end to end",
+  "final_answer": "The retriever and generator are trained end-to-end by treating the retrieved document as a latent variable and marginalizing over the latent documents to produce a distribution over target tokens. This is implemented through two models: \n\n1. RAG-Sequence: Uses the same retrieved document to generate the entire sequence, marginalizing over a top-K approximation of retrieved documents.\n2. RAG-Token: Allows the generator to choose a different latent document for each target token, marginalizing over the top-K documents for each token.\n\nThese components are jointly trained without supervision on which specific document should be retrieved, using a fine-tuning training corpus of input/output pairs.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "rag",
+  "final_pages": [
+    "qasper\\rag\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce a distribution over generated text. In one approach, RAG-Sequence, the model uses the same document to predict each target token. The second approach, RAG-Token, can predict each target token based on a different document. In the following, we formally introduce both models and then describe the P_n and P_o components, as well as the training and decoding procedure."
+    }
+  ],
+  "status": "success"
+}

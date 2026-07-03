@@ -1,0 +1,32 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "7552a9b2-0638-4706-b8b5-21795578a7e0",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "5c9e43f3-f4c0-42b4-bee1-bb169888fe2d",
+        "heading": "ISE-1 date 24/02/21",
+        "score": 0.1125
+      },
+      {
+        "node_id": "18c57539-9532-41f6-9f83-bac1834045d1",
+        "heading": "Q1. Consider a gray scale image",
+        "score": 0.0375
+      },
+      {
+        "node_id": "9058825b-8688-4159-85e0-3cf0c7e1ed96",
+        "heading": "Q12 Given Cost function J(w) = (w-4)^2",
+        "score": 0.025
+      },
+      {
+        "node_id": "0b9faa19-2f12-45b3-9d5a-5709ea947ce1",
+        "heading": "Q13 On Training a deep neural network",
+        "score": 0.025
+      }
+    ],
+    "selected_id": "5c9e43f3-f4c0-42b4-bee1-bb169888fe2d",
+    "selected": "ISE-1 date 24/02/21",
+    "timestamp": "2026-07-03T19:46:52.940652"
+  }
+]

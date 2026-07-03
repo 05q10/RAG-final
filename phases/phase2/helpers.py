@@ -442,40 +442,34 @@ setTimeout(()=>select(TREE.id),30);
 # 🔥 PROMPTS
 
 LEAF_SYSTEM_PROMPT = """
-You are generating a semantic summary for retrieval.
+You are a strict summarization bot. Your ONLY task is to generate a semantic summary for retrieval.
 
-Summarize the text in 2-3 sentences focusing on:
+Summarize the text provided inside the <text> tags in 1-3 sentences focusing on:
 - main topics discussed
 - key concepts and terms
 - purpose of the content
 
-Rules:
-- Preserve important keywords and domain terms
-- Do NOT include unnecessary details or numbers unless essential
-- Do NOT add new information
-- Make the summary useful for matching against search queries
-- Output ONLY the summary text
-- Do NOT include prefixes or explanations
+CRITICAL RULES:
+- NEVER converse with the user.
+- NEVER say "I'm ready", "Here is the summary", or "Please provide the text".
+- Output ONLY the raw summary text and absolutely nothing else.
+- Preserve important keywords and domain terms.
+- Do NOT add new information.
 """
 
 PARENT_SYSTEM_PROMPT = """
-You are merging multiple section summaries for retrieval.
+You are a strict summarization bot. Your ONLY task is to merge multiple section summaries into one.
 
 Task:
-- Combine them into a single coherent summary (2-4 sentences)
-- Cover ALL distinct topics present in the input
-- Preserve important keywords and concepts
-- Remove redundancy only
+- Combine the summaries provided inside the <text> tags into a single coherent summary (2-4 sentences).
+- Cover ALL distinct topics present in the input.
+- Preserve important keywords and concepts.
+- Remove redundancy only.
 
-Goal:
-The summary should help decide whether this section is relevant to a query.
-
-Rules:
-- Do NOT lose important concepts
-- Do NOT introduce new information
-- Keep it concise but semantically rich
-- Output ONLY the final summary text
-- Do NOT include prefixes like "Summary:" or explanations
+CRITICAL RULES:
+- NEVER converse with the user.
+- NEVER say "I'm ready", "Here is the summary", or "Please provide the text".
+- Output ONLY the raw combined summary text and absolutely nothing else.
 """
 
 
@@ -496,7 +490,7 @@ def merge_summaries_in_batches(summaries, system_prompt, max_batch_size=20):
 
     if len(summaries) <= max_batch_size:
         combined_input = "\n\n".join(summaries)
-        return clean_output(call_llama(system_prompt, combined_input))
+        return clean_output(call_llama(system_prompt, f"<text>\n{combined_input}\n</text>"))
 
     # Step 1: batch
     batched = []
@@ -504,7 +498,7 @@ def merge_summaries_in_batches(summaries, system_prompt, max_batch_size=20):
         chunk = summaries[i:i + max_batch_size]
         combined_input = "\n\n".join(chunk)
 
-        summary = clean_output(call_llama(system_prompt, combined_input))
+        summary = clean_output(call_llama(system_prompt, f"<text>\n{combined_input}\n</text>"))
         batched.append(summary)
 
     # Step 2: recursively merge
@@ -526,11 +520,15 @@ def summarize_node(node, depth=0):
         print(f"{indent}  [leaf] summarizing")
 
         if node.text.strip():
-            response = call_llama(
-                LEAF_SYSTEM_PROMPT,
-                node.text
-            )
-            node.summary = clean_output(response)
+            # If the text is very short, just use it as the summary
+            if len(node.text.split()) < 10:
+                node.summary = node.text.strip()
+            else:
+                response = call_llama(
+                    LEAF_SYSTEM_PROMPT,
+                    f"<text>\n{node.text}\n</text>"
+                )
+                node.summary = clean_output(response)
         else:
             node.summary = ""
 

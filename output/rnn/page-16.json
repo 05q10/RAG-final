@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "DIFFERENT RNN ARCHITECTURES",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Many-to-many",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tx = Ty",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Diagram showing a Many-to-many RNN architecture where input sequence x<1>, x<2>, ..., x<Tx> is processed through hidden states to produce an output sequence y<1>, y<2>, ..., y<Ty>."
+    },
+    {
+      "type": "paragraph",
+      "text": "Example: Name entity recognition",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

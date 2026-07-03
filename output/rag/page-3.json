@@ -1,0 +1,106 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "by theta that generates a current token based on a context of the previous i - 1 tokens y_{i-1}, the original input x and a retrieved passage z.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce a distribution over generated text. In one approach, RAG-Sequence, the model uses the same document to predict each target token. The second approach, RAG-Token, can predict each target token based on a different document. In the following, we formally introduce both models and then describe the P_n and P_o components, as well as the training and decoding procedure.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.1 Models",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "RAG-Sequence Model",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The RAG-Sequence model uses the same retrieved document to generate the complete sequence. Technically, it treats the retrieved document as a single latent variable that is marginalized to get the seq2seq probability p(y|x) via a top-K Kom retrieval mechanism. Concretely, the top K documents are retrieved using the retriever, and the generator produces the output sequence probability for each document, which are then marginalized,",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Mathematical formula for RAG-Sequence probability p(y|x) expressed as a sum over the top-k documents of the product of the generator probability p(y|x, z) and retriever probability p(z|x)."
+    },
+    {
+      "type": "heading",
+      "text": "RAG-Token Model",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the RAG-Token model we can draw a different latent document for each target token and marginalize accordingly. This allows the generator to choose content from several documents when producing an answer. Concretely, the top K documents are retrieved using the retriever, and then the generator produces a distribution for the next output token for each document, before marginalizing, and repeating the process with the following output token. Formally, we define:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Mathematical formula for RAG-Token probability p(y_n|x, y_{<n}) expressed as a sum over k documents of the product of generator and retriever probabilities."
+    },
+    {
+      "type": "paragraph",
+      "text": "Finally, we note that RAG can be used for sequence classification tasks by considering the target class as a target sequence of length one, in which case RAG-Sequence and RAG-Token are equivalent.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.2 Retriever",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The retrieval component p_phi(z|x) is based on DPR [26]. DPR follows a bi-encoder architecture:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Mathematical definitions for the encoder functions: p_phi(z|x) as the exponential of dot product of d(x) and d(z), where d(z) = BERT_d(z) and d(x) = BERT_x(x)."
+    },
+    {
+      "type": "paragraph",
+      "text": "where d(z) is a dense representation of a document produced by a BERT_dbase document encoder [8], and d(x) a query representation produced by a query encoder, also based on BERT_base. Calculating top-K (p_phi(z|x)), the list of k documents z with highest prior probability p_phi(z|x), is a Maximum Inner Product Search (MIPS) problem, which can be approximately solved in sub-linear time [23]. We use a pre-trained bi-encoder from DPR to initialize our retriever and to build the document index. This retriever was trained to retrieve documents which contain answers to TriviaQA [24] questions and Natural Questions [29]. We refer to the document index as the non-parametric memory.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.3 Generator",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The generator component p_theta(y_n|x, z, y_{<n}) could be modelled using any encoder-decoder. We use BART-large [32], a pre-trained seq2seq transformer [58] with 400M parameters. To combine the input x with the retrieved content z when generating from BART, we simply concatenate them. BART was pre-trained using a denoising objective and a variety of different nosing functions. It has obtained state-of-the-art results on a diverse set of generation tasks and outperforms comparably-sized T5 models [32]. We refer to the BART generator parameters theta as the parametric memory henceforth.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.4 Training",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We jointly train the retriever and the generator components without any direct supervision on what document should be retrieved. Given a fine-tuning training corpus of input/output pairs (x_j, y_j), we",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

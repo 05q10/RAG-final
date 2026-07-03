@@ -35,10 +35,15 @@ def call_gemma(system_prompt, user_prompt, image_path=None):
                 {'role': 'system', 'content': system_prompt},
                 message
             ],
-            stream=False
+            stream=True
         )
 
-        return response['message']['content']
+        full_content = ""
+        for chunk in response:
+            if 'message' in chunk and 'content' in chunk['message']:
+                full_content += chunk['message']['content']
+        
+        return full_content
 
     except Exception as e:
         return f"Error: {e}"
@@ -70,7 +75,7 @@ def call_gemma_multi_image(system_prompt, user_prompt, image_paths=None, tempera
                 {'role': 'system', 'content': system_prompt},
                 message
             ],
-            'stream': False
+            'stream': True
         }
         
         if options:
@@ -78,7 +83,12 @@ def call_gemma_multi_image(system_prompt, user_prompt, image_paths=None, tempera
 
         response = client.chat(**chat_kwargs)
 
-        return response['message']['content']
+        full_content = ""
+        for chunk in response:
+            if 'message' in chunk and 'content' in chunk['message']:
+                full_content += chunk['message']['content']
+        
+        return full_content
 
     except Exception as e:
         return f"Error: {e}"

@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 13. Greedy approach to identify and rank important traits for species classification. For the species \"Ruby Throated Hummingbird\", we progressively blur attention heads (from top to bottom), retaining only the traits necessary for correct classification, using the PROMPT-CAM on the DINO backbone. The blurred attention heads are shown in solid blue color. The figure shows a series of input images and their corresponding attention heads (1 to 12) being progressively blurred to isolate important traits."
+    },
+    {
+      "type": "paragraph",
+      "text": "r = 1, ..., R (R attention heads), we iteratively replace the attention vector alpha_{r-1} with a uniform distribution:"
+    },
+    {
+      "type": "paragraph",
+      "text": "alpha_{r-1} <- 1/M."
+    },
+    {
+      "type": "paragraph",
+      "text": "where 1 in R^M is a vector of all ones, and M is the number of patches. This replacement effectively assigns equal importance to all patches, in the attention weights, thereby \"blurring\" the r-th head's contribution to class c. After this modification, we recalculate the score s[e] in Equation 1."
+    },
+    {
+      "type": "paragraph",
+      "text": "For each iteration, we select the attention head r* that, when blurred, results in the highest probability for the correct class c. This head r* is then added to B_c (set of blurred attention heads), as the blurred head with the highest s[e] is the least important and contributes the least discriminative information for class c. We repeat this process, iteratively blurring additional heads and updating B_c, until blurring any remaining head not in B_c changes the model's prediction. In Figure 13, for an image of \"Ruby Throated Hummingbird\" we show this greedy approach, by progressively blurring out the attention heads in each step, retaining only necessary traits."
+    },
+    {
+      "type": "heading",
+      "text": "Attention head vs species.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to image-level analysis, we conduct a species-level investigation to determine whether certain attention heads consistently focus on important traits across all images of a species. Using the greedy approach discussed in the above paragraph, we analyze each correctly classified image of a species e to iteratively select the attention head r* that minimally impacts the probability of the correct class e. We then examine how the probability s[e] changes as attention heads are progressively blurred"
+    }
+  ]
+}

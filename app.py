@@ -52,7 +52,7 @@ async def upload_paper(name: str, file: UploadFile = File(...)):
     # Rasterize pages
     for i in range(num_pages):
         page = doc.load_page(i)
-        pix = page.get_pixmap(dpi=150)
+        pix = page.get_pixmap(dpi=100)
         pix.save(f"{folder_path}/page-{i+1}.jpg")
     
     doc.close()

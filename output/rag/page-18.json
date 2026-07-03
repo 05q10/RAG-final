@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "D Further Details on Open-Domain QA",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "For open-domain QA, multiple answer annotations are often available for a given question. These answer annotations are exploited by extractive models during training as typically all the answer annotations are used to find matches within documents when preparing training data. For RAG, we also make use of multiple answer annotations for Natural Questions and WebQuestions by training the model with each (q, a) pair separately, leading to a small increase in accuracy. For TriviaQA, there are often many valid answers to a given question, some of which are not suitable training targets, such as emoji or spelling variants. For TriviaQA, we filter out answer candidates if they do not occur in 1000 top documents for the query."
+    },
+    {
+      "type": "heading",
+      "text": "CuratedTrue preprocessing",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The answers for CuratedTrue are given in the form of regular expressions, which has been suggested as a reason why it is unsuitable for answer-generation models [20]. To overcome this, we use a preprocessing step where we first retrieve the top 1000 documents for each query, and use the answer that most frequently matches the regex pattern as the supervision target. If no matches are found, we resort to a simple heuristic: generate all possible permutations for each regex, replacing non-deterministic symbols in the regex nested tree structure with a whitespace."
+    },
+    {
+      "type": "heading",
+      "text": "TriviaQA Evaluation setups",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The open-domain QA community customarily uses public development datasets as test data for QA datasets is often restricted and dedicated to reading comprehension competitions. We report our results using the datasets splits used in DPR [26], which are consistent with common practice in Open-domain QA. For TriviaQA, this test dataset is the public TriviaWeb Development split. Roberts et al. [52] used the TriviaQA official Wikipedia test set as instead. Féevy et al. [140] follow this convention in order to compare with Roberts et al. [52] (See Appendix of [140]). We report results using the TriviaWeb split, which is the most common comparison to both applicants. We find that our performance is much higher using this dataset, rather than the more conventional open-domain test set, which we attribute to the official Wiki test set questions being simpler to answer from Wikipedia."
+    },
+    {
+      "type": "heading",
+      "text": "E Further Details on FEVER",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "For FEVER classification, we follow the practice from [32], and first re-generate the claim, and then classify using the representation of the final hidden state, before finally marginalizing across documents to obtain the class probabilities. The FEVER task traditionally has two sub-tasks. The first is to classify the claim as either \"Supported\", \"Refuted\" or \"Not Enough Info\", which is the task we explore in the main paper. FEVER's other sub-task involves extracting sentences from Wikipedia as evidence supporting the classification prediction. As FEVER uses a different Wikipedia dump to us, directly tackling this task is not straightforward. We hope to address this in future work."
+    },
+    {
+      "type": "heading",
+      "text": "F Null Document Probabilities",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "We experimented with adding \"Null document\" mechanism to RAG, similar to REALM [20] in order to model cases where no useful information could be retrieved for a given input. Here, if k documents were retrieved, we would additionally \"retrieve\" an empty document and predict a logit for the null document, before marginalizing over k + 1 predictions. We explored modelling this null document logit by learning (i) a document embedding for the null document, (ii) a static latent bias term, or (iii) a neural network to predict the logit. We did not find that this improved performance, so in the interests of simplicity, we omit them. For Open MS-MARCO, where useful retrieved documents cannot always be retrieved, we suspect that the model learns to always retrieve a particular set of documents for questions that are less likely to benefit from retrieval, suggesting that null document mechanisms may not be necessary for RAG."
+    },
+    {
+      "type": "heading",
+      "text": "G Parameters",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our RAG models contain the trainable parameters for the BERT-base query and document encoder of DPR, with 110M parameters each (although we do not train the document encoder ourselves) and 406M trainable parameters from BART-large, 406M parameters, making a total of 626M trainable"
+    }
+  ]
+}

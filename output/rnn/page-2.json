@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "OUTLINE",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sequence Data"
+    },
+    {
+      "type": "paragraph",
+      "text": "Types of Applications of RNN"
+    },
+    {
+      "type": "paragraph",
+      "text": "RNN Architecture"
+    },
+    {
+      "type": "paragraph",
+      "text": "RNN with an example"
+    },
+    {
+      "type": "paragraph",
+      "text": "Types of RNN"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": "7552a9b2-0638-4706-b8b5-21795578a7e0",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 2,
+  "summary": "This section discusses various techniques in deep learning, including convolution operations, ReLU activation functions, max pooling, and gradient computation, which are used to improve model performance and prevent overfitting. Regularization techniques such as L2 regularization and batch normalization are also explored to balance model complexity and generalization. Additionally, weight updates using Gradient Descent optimization, including MiniBatch Gradient Descent and RMSProp, are compared and evaluated for their effectiveness in optimizing model parameters. The content also covers the impact of model complexity, training data size, and regularization techniques on generalization.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "5c9e43f3-f4c0-42b4-bee1-bb169888fe2d",
+      "type": "paragraph",
+      "text": "ISE-1 date 24/02/21",
+      "level": null,
+      "page_start": 1,
+      "page_end": 1,
+      "summary": "No text provided for summary.",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "18c57539-9532-41f6-9f83-bac1834045d1",
+      "type": "heading",
+      "text": "Q1. Consider a gray scale image",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "summary": "Here's the text you can use to generate a summary:\n\nThe convolution operation feature matrix is computed by applying learnable filters to input feature maps, resulting in feature maps with reduced spatial dimensions. This process involves element-wise multiplications and summing the results. Applying ReLU activation function to neural network layers improves model performance and prevents vanishing gradients.\n\nApplying ReLU activation function to neural network layers involves replacing traditional sigmoid or tanh activation with ReLU, which outputs 0 for negative inputs and the input value for non-negative inputs, improving model performance and preventing vanishing gradients. This activation function helps in reducing the risk of overfitting and accelerating training time. ReLU activation is commonly used in deep learning models for its simplicity and effectiveness.\n\nMax pooling with stride 2 is performed, reducing spatial dimensions by half, resulting in a 2x2 output.\n\nThe gradient of the loss function with respect to kernel values is computed using the chain rule, involving matrix calculus and the derivative of the loss function with respect to the kernel matrix, which can be computationally expensive for large-scale kernel methods.\n\nChanging the stride to 2 in machine learning models affects the trade-off between generalization and computational cost, influencing model complexity and training efficiency, and requiring strategies to balance regularization techniques, prevent overfitting, and optimize model performance.\n\nNow, please generate a 2-4 sentence summary based on the main topics discussed, key concepts and terms, and purpose of the content.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "0e5dca24-dc8a-4be6-8c54-96b80d507c51",
+          "type": "paragraph",
+          "text": "I = [ 1 2 0 1 ; 3 1 2 2 ; 0 1 3 1 ; 2 2 1 0 ]",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Main topics discussed: Matrix representation, numerical data. \nKey concepts and terms: Matrix, numerical data. \nPurpose of the content: Representation of numerical data in matrix form.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "f77f04c3-85d1-4010-975e-72b25bba43da",
+          "type": "paragraph",
+          "text": "Kernel K = [ 1 0 ; -1 -1 ]",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Main topics discussed: Linear Algebra, Matrix Operations, Kernel Transformation. \nKey concepts and terms: Kernel Matrix K, Matrix K, Linear Transformation. \nPurpose of the content: Mathematical representation of a linear transformation.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "d26ad78e-5f7e-4479-a7d3-88ad493b5988",
+          "type": "paragraph",
+          "text": "stride = 1 , no padding",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "However, I don't see any text provided to generate a summary from. Please provide the text you'd like me to summarize, and I'll generate a 2-3 sentence summary based on the main topics discussed, key concepts and terms, and purpose of the content.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "33ba8570-ed90-4259-91c1-04113b05d09a",
+          "type": "heading",
+          "text": "(a) Compute the convolution op feature matrix",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The convolution op feature matrix is computed by applying a set of learnable filters to the input feature maps, resulting in a set of feature maps with reduced spatial dimensions. This process involves sliding the filters across the input feature maps, performing element-wise multiplications, and summing the results to produce the feature maps. The output feature maps capture local patterns and features in the input data.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "b8193f96-1fba-4c4e-860a-34ec90119323",
+          "type": "heading",
+          "text": "(b) Apply ReLU activation",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Applying ReLU (Rectified Linear Unit) activation function to neural network layers involves replacing traditional sigmoid or tanh activation with ReLU, which outputs 0 for negative inputs and the input value for non-negative inputs, improving model performance and preventing vanishing gradients. This activation function helps in reducing the risk of overfitting and accelerating training time. ReLU activation is commonly used in deep learning models for its simplicity and effectiveness.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "64ed8b38-56ed-47cd-a9ff-9a7236c32b6a",
+          "type": "heading",
+          "text": "(c) Perform 2x2 max pooling with stride=2",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Max pooling with stride 2 is performed, reducing spatial dimensions by half, resulting in a 2x2 output.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "1ab8fe4d-a318-4526-90a1-30861a89e7d9",
+          "type": "heading",
+          "text": "(d) If the loss gradient from the next layer is dL/dp",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The gradient of the loss function with respect to kernel values is computed using the chain rule, involving matrix calculus and the derivative of the loss function with respect to the kernel matrix, which can be computationally expensive for large-scale kernel methods.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "309207b3-ab9d-4c43-85c4-db47ba6a46d2",
+              "type": "paragraph",
+              "text": "compute gradient w.r.t Kernel values",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The gradient of the loss function with respect to kernel values is computed using the chain rule, involving the derivative of the kernel matrix with respect to the kernel values and the derivative of the loss function with respect to the kernel matrix. This process typically involves matrix calculus and can be computationally expensive, especially for large-scale kernel methods.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "f3330f2a-97fb-409d-b440-19f2a86e1119",
+          "type": "heading",
+          "text": "(e) Evaluate how changing stride to 2 affects",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Changing the stride to 2 in machine learning models affects the trade-off between generalization and computational cost, influencing model complexity and training efficiency, and requiring strategies to balance regularization techniques, prevent overfitting, and optimize model performance.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "e5aeac8f-4fcc-4dcd-8139-9136e0383755",
+              "type": "paragraph",
+              "text": "generalization and computational cost",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The text discusses the trade-off between generalization and computational cost in machine learning models, highlighting the importance of balancing model complexity and training efficiency. Key concepts include regularization techniques, overfitting prevention, and model optimization methods. The purpose is to explore strategies for improving model generalizability while minimizing computational resources.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9058825b-8688-4159-85e0-3cf0c7e1ed96",
+      "type": "heading",
+      "text": "Q12 Given Cost function J(w) = (w-4)^2",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "summary": "This section discusses weight updates using Gradient Descent optimization, specifically focusing on Weight update, MiniBatch Gradient Descent updates, and RMSProp optimization techniques. It compares different methods for handling oscillation, providing mathematical justification for their effectiveness, and evaluates weight values using various iteration methods, including Gradient Descent and RMSProp. The section also explores the use of Learning Rate (alpha) and Gradient Descent to optimize model parameters, updating weights using formulas such as V_w and w.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "1eb40424-e7db-47b6-8c14-7c3b92005dfc",
+          "type": "paragraph",
+          "text": "Initial weight w0 = 0, learning rate alpha = 0.1\nGiven gradients over 3 iteration",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Main topics discussed: Weight update, Gradient Descent Optimization\nKey concepts and terms: Weight (w0), Learning Rate (alpha), Gradient\nPurpose of the content: Weight update using Gradient Descent algorithm.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "d3ce6da5-cefd-4e7e-8838-a03af671197f",
+          "type": "table",
+          "text": "A table listing the gradients for three iterations: Iteration 1 has gradient -8, Iteration 2 has gradient -6, and Iteration 3 has gradient -4.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The table lists gradients for three iterations, including Iteration 1 with a gradient of -8, Iteration 2 with a gradient of -6, and Iteration 3 with a gradient of -4.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "c74b4be1-5e8d-4855-b8f2-14f73209c585",
+          "type": "heading",
+          "text": "(a) Perform 3 updates using MiniBatch GD",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Main topics discussed: MiniBatch Gradient Descent updates, optimization techniques.\nKey concepts and terms: MiniBatch GD, Gradient Descent, optimization.\nPurpose of the content: To demonstrate and apply MiniBatch GD updates.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "6b18e679-2b35-42df-bcba-99f6effb1ca2",
+          "type": "heading",
+          "text": "(b) Perform 3 updates using RMSProp (Beta = 0.9, epsilon = 10^-8)",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "RMSProp is applied to optimize model parameters, updating weights using the formula: \n\nV_w = Beta * V_w + (1 - Beta) * (dw)^2\nw = w - learning_rate * dw / (sqrt(V_w) + epsilon)",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "2f6ab17f-02a4-49e2-bc07-6bc8fba6a0ab",
+          "type": "heading",
+          "text": "(c) Compare weight values after 3 iteration",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Main topics discussed: Weight values, iteration. \nKey concepts and terms: Weight, iteration. \nPurpose of the content: Comparison of weight values.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "1c2ccad2-4acb-4d75-82cf-3a6b53ff8ffe",
+          "type": "heading",
+          "text": "(d) Evaluate which method handles oscillation better and justify mathematically",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "This section compares and evaluates different methods for handling oscillation, with a focus on mathematical justification to determine which approach is more effective.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "efcd063c-2152-421f-8533-89d5a292927b",
+              "type": "paragraph",
+              "text": "OH",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "No summary available. Please provide the text for a summary.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b9faa19-2f12-45b3-9d5a-5709ea947ce1",
+      "type": "heading",
+      "text": "Q13 On Training a deep neural network",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "summary": "This section discusses regularization techniques in neural networks, specifically L2 regularization, which adds a penalty term to model weights to prevent overfitting. It also covers batch normalization, a method to normalize input data, and gradient computation with L2 regularization. The content analyzes model performance using metrics such as accuracy and mean squared error, and evaluates the impact of model complexity, training data size, and regularization techniques on generalization.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "900d4b05-558e-46d3-ba99-e3e08c198888",
+          "type": "paragraph",
+          "text": "given training Loss = 0.12, validation Loss = 0.25\nweights of one layer w = [2, -3, 4, -5]\nlambda = 0.1",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The text discusses regularization techniques in neural networks, specifically focusing on the impact of a hyperparameter lambda on model performance. Key concepts include training and validation loss, weight regularization, and the effect of lambda on model weights. The purpose of the content is to analyze and optimize model performance using regularization.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "fbe0dc4e-c08d-4c68-94e1-7c505aa76b9a",
+          "type": "heading",
+          "text": "(a) Compute L2 regularization Loss",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "L2 regularization loss is computed as the sum of the model's weights squared, multiplied by a hyperparameter lambda. The formula is: L2 loss = (1/2) * lambda * sum(weights^2). This loss function is used to prevent overfitting by adding a penalty term to the model's weights.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "7214d1eb-c925-4076-8d95-abd5cfbe9601",
+          "type": "heading",
+          "text": "(b) Compute gradient with L2 regularization",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The main topics discussed are gradient computation and L2 regularization. Key concepts and terms include gradient descent optimization and regularization techniques. The purpose of the content is to provide a method for computing gradients with L2 regularization in a machine learning model.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "0a3a515f-1eca-4698-ad09-08a3f3cbad1d",
+          "type": "heading",
+          "text": "(c) Given batch i/p x = [1, 2, 3, 4], compute Batch normalization (gamma = 1, beta = 0)",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Batch normalization is a technique used to normalize the input data of a batch. The main topics discussed include computing batch normalization for a given input batch. Key concepts and terms include batch normalization, gamma, and beta.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "04870366-9fee-442d-88ed-3e8c90710319",
+          "type": "heading",
+          "text": "(d) Analyze whether model is underfitted or overfitted",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The analysis focuses on model performance, evaluating metrics such as accuracy, mean squared error, and R-squared. Key concepts include model complexity, training data size, and regularization techniques. The purpose is to determine if the model is underfitted, resulting in poor generalization, or overfitted, leading to poor performance on unseen data.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

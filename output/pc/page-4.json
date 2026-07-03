@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 3. Overview of Prompt Class Attention Map (PROMPT-CAM). We explore two variants, given a pre-trained ViT with N layers and a downstream task with C classes: (a) PROMPT-CAM-DEEP: insert C learnable \"class-specific\" tokens to the last layer's input and C learnable \"class-agnostic\" tokens to each of the other N - 1 layers input; (b) PROMPT-CAM-SHALLOW: insert C learnable \"class-specific\" tokens to the first layer's input. During training, only the prompts and the prediction head are updated; while the ViT is frozen. The figure shows a schematic of the Transformer Encoder layers and the placement of prompts for both variants."
+    },
+    {
+      "type": "paragraph",
+      "text": "CAM-SHALLOW has two potential drawbacks. First, the class-specific prompts attend to every layer's patch features, i.e., En for i = (1, ..., N - 1. However, features of the early layers are often not informative enough but noisy for differentiating classes. Second, the prompts p1, ..., pC have a \"double duty\". Individually, each needs to highlight class-specific traits. Collectively, they need to adapt pre-trained ViTs to downstream tasks, which is the original purpose of VPT [12]. In our case, the downstream task is a new usage of ViTs for specific fine-grained datasets."
+    },
+    {
+      "type": "paragraph",
+      "text": "To address these issues, we want the ViT-Deep's desempenho while deliberately decoupling interpretation's roles. VPT-Deep adds learnable prompts to every layer's input. denoted by PN = [PN1, ..., PN N-1, PN N], the prompts to the i-th Transformer layer, the deployed pre-trained ViT is formulated as:"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Zi, Exi] = Li([Pi-1, Exi-1], xi), i = 1, ..., N, (3)"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is worth noting that the features Z, after the i-th layer are not input to the next layer, and they are particularly diverse."
+    },
+    {
+      "type": "paragraph",
+      "text": "In PROMPT-CAM-DEEP, we repurpose ZN for classification, following Equation 1. As such, after minimizing the cross entropy loss in Equation 2, the corresponding prompts PN = [PN1, ..., PN N-1, PN N] will be class-specific. Prompts to the other layers, i.e., PN i = [PN i, ..., PN i] for i = 1, ..., N - 1 remains class-agnostic. Because PN i does not particularly serve for the i-th class, unlike PN N, in other words, PROMPT-CAM-DEEP learns both class-specific prompts for trait localization and class-agnostic prompts for adaptation. The class-specific prompts PN-1 only attend to the patch features EN-1 inputted to the last Transformer layer LN, further addressing the other issue in PROMPT-CAM-SHALLOW."
+    },
+    {
+      "type": "paragraph",
+      "text": "In the following, we focus on PROMPT-CAM-DEEP."
+    },
+    {
+      "type": "heading",
+      "text": "2.3. Trait Identification and Localization",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "During inference, given an image I, PROMPT-CAM-DEEP extracts patch embeddings E0 = [e1, ..., eM] and follows Equation 3 to obtain ZN and Equation 1 to obtain s[c] for c in {1, ..., C}. The predicted label y is:"
+    },
+    {
+      "type": "paragraph",
+      "text": "y = arg maxc,c in {1, ..., C} s[c]. (4)"
+    },
+    {
+      "type": "heading",
+      "text": "What are the traits of class c?",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "To answer this question, one could imagine whose images and true predicted labels are both class c (i.e., correctly classified) and visualize the multi-head attention maps queried by PN in layer LN."
+    },
+    {
+      "type": "paragraph",
+      "text": "Specifically, in layer LN with R attention heads, the patch features EN-1 = [e1, ..., eM] are transformed by R key matrices KN = [K1, ..., KR] where KN r in R D x M, r = 1, ..., R. The j-th column corresponds to the j-th patch in the image I. When the prompt, PN, is projected into R key vectors QN-1 in R D x R, r = 1, ..., R. Queried by QN-1, the r-th head's attention map alpha N-1 r in R M is computed by:"
+    },
+    {
+      "type": "paragraph",
+      "text": "alpha N-1 r = softmax ( KN rT QN-1 r ) in R M. (5)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Conceptually, from the r-th head's perspective, the value alpha N-1 r [j] indicates how important the j-th patch is for classifying class c, hence localizing true traits in the image. Ideally, each head should attend to different (sets of) patches to look for multiple traits that together highlight class c's identity. By visualizing each attention map alpha N-1 r, r = 1, ..., R, instead of pooling them away preemptively, PROMPT-CAM can potentially identify up to R different traits for class c."
+    }
+  ]
+}

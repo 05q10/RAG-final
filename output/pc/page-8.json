@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 7. PROMPT-CAM on different backbones. Here we show the top attention maps for PROMPT-CAM on (a) DINO, (b) DINov2, and (c) BioCLIP backbone. All three sets of attention heads point to consistent key traits of the species \"Scott Oriole\" — yellow belly, black head, and black chest."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 8. Trait Manipulation. The top row shows attention maps for a correctly classified \"Red-winged Blackbird\" image. In the second row, the red spot on the bird's wings was removed, and PROMPT-CAM subsequently classified it as a \"Boat-tailed Grackle,\" as depicted in the reference column."
+    },
+    {
+      "type": "figure",
+      "text": "Figure 9. PROMPT-CAM can detect taxonomically meaningful traits. Give an image of the species \"Amphinomicron Clarkii,\" PROMPT-CAM highlights the pelvic fin and double stripe to distinguish it from \"Amphinomicron Melampotus\" of the species level. When it goes to the genus level, PROMPT-CAM highlights the pattern in the body and tail to classify the image as the \"Amphinomicron\" genus. As we go up, it further highlights the family level become visible. Similarly, PROMPT-CAM only needs to look at the tail and pelvic fin to classify the image as the \"Pomacentridae\" family."
+    },
+    {
+      "type": "paragraph",
+      "text": "traits. As shown in Figure 4, PROMPT-CAM consistently identifies traits from images of the same species (e.g., the red breast and white belly for Rose-breasted Grosbeaks. This is further demonstrated in Figure 1 (d), where we progressively mask attention heads (detailed in subsection 2.3) until the model can no longer generate high-confidence predictions for correctly classifying images of Scott Oriole. The remaining heads 1 and 11 highlight the essential traits, i.e., the black head and yellow belly. PROMPT-CAM also enables us to find common traits among different species. This is achieved by visualizing the image of one class (e.g., Scott Oriole) using other classes’ prompts (e.g., Brewer Blackbird or Baltimore Oriole). As shown in Figure 1 (c), Brewer Blackbird shares the black head and the neck color with Scott Oriole. These results demonstrate PROMPT-CAM’s ability to recognize species in a biologically meaningful way."
+    },
+    {
+      "type": "heading",
+      "text": "PROMPT-CAM can identify and interpret trait manipulation.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We conduct a counterfactual-style analysis to investigate whether PROMPT-CAM truly relies on the identified traits for making predictions. For instance, to correctly classify the Red-winged Blackbird, it highlights the red-wing patch (the first row of Figure 8), consistent with the field guide provided by the Cornell Lab of Ornithology. When we remove this red spot from the image to resemble a Boat-tailed Grackle, the model no longer highlights the original position of the red patch. As a result, it does not predict the image as a Red-winged Blackbird but as a Boat-tailed Grackle (the second row of Figure 8). These shows that PROMPT-CAM’s sensitivity to trait differences, showcasing its interpretability in fine-grained recognition."
+    },
+    {
+      "type": "heading",
+      "text": "PROMPT-CAM can detect taxonomically meaningful traits.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We train PROMPT-CAM based on a hierarchical framework, considering four levels of taxonomic hierarchy: Order → Family → Genus → Species of Fish Dataset. In this setup, PROMPT-CAM progressively shifts its focus from coarse-grained traits at the Family level to fine-grained traits at the Species level to distinguish categories (shown in Figure 9). This progression suggests PROMPT-CAM’s potential to automatically identify and localize taxonomy keys to aid in biological and ecological research areas. We provide more details in Suppl."
+    },
+    {
+      "type": "heading",
+      "text": "4. Conclusion",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We present Prompt Class Attention Map (PROMPT-CAM), a simple yet effective interpretable approach that leverages pre-trained ViTs to identify and localize discriminative traits for fine-grained classification. PROMPT-CAM is easy to implement and train. Extensive empirical studies highlight both the strong performance of PROMPT-CAM and the promise of repurposing standard models for interpretability."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "query": "explain the  Open-domain Question Answering results",
+  "final_answer": "In Open-domain Question Answering (ODQA), RAG-Sequence (RAG-Seq) outperforms BART on the Open-MS MARCO NLQ benchmark by 2.6 Bleu points and 2.6 Rouge-L points. RAG models are noted for hallucinating less and generating more factually correct text than BART, although BART generations are more diverse.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "rag",
+  "final_pages": [
+    "qasper\\rag\\page-6.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "table",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "Table 1: Open-Domain QA Test Scores. Comparing TQA and TQA-WIKI across different models including Closed TS-11B, Open BPT, REALM, RAG-Token, and RAG-Seq."
+    }
+  ],
+  "status": "success"
+}

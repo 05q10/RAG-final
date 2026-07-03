@@ -1,0 +1,147 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "e162a26d-9b0f-4818-9ca8-f44e3e0615ec",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+        "heading": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.6775
+      },
+      {
+        "node_id": "347deb6d-1fb8-4e96-8d86-7881dde3ea21",
+        "heading": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.1725
+      }
+    ],
+    "selected_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+    "selected": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "timestamp": "2026-07-03T21:11:12.427557"
+  },
+  {
+    "step": 2,
+    "current_node_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+    "current_node": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "candidates": [
+      {
+        "node_id": "3d45ea66-6d07-4903-818e-b8d18e67b19c",
+        "heading": "Patrick Lewis, Ethan Perez,",
+        "score": 0.0
+      },
+      {
+        "node_id": "31f784cd-1ce8-4856-bc42-08c23a9205e1",
+        "heading": "Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Kuttler,",
+        "score": 0.0
+      },
+      {
+        "node_id": "4ae00303-894d-4717-be50-3c25f7323776",
+        "heading": "Mike Lewis, Wen-tau Yih, Tim Rocktaschel, Sebastian Riedel, Douwe Kiela",
+        "score": 0.0125
+      },
+      {
+        "node_id": "fe2cc961-aa73-4ac0-aa58-74d76d44782c",
+        "heading": "Facebook AI Research; University College London; New York University; plewis@fb.com",
+        "score": 0.025
+      },
+      {
+        "node_id": "e02cbd1d-2152-449a-827a-f74662e4503e",
+        "heading": "Abstract",
+        "score": 0.025
+      },
+      {
+        "node_id": "9378eb87-d45f-43b4-982f-bc0582d8bf16",
+        "heading": "1 Introduction",
+        "score": 0.21
+      },
+      {
+        "node_id": "52311f48-6278-4738-b1b1-3d5831011686",
+        "heading": "2 Methods",
+        "score": 0.7025
+      },
+      {
+        "node_id": "acb13aea-198f-4113-b504-ca96d7b5c878",
+        "heading": "3 Experiments",
+        "score": 0.025
+      },
+      {
+        "node_id": "891d21cf-eb59-4da9-8db3-04d26696c5d1",
+        "heading": "4 Results",
+        "score": 0.025
+      },
+      {
+        "node_id": "36633c97-91cc-493f-befa-fad9cb4c70d2",
+        "heading": "5 Related Work",
+        "score": 0.0375
+      },
+      {
+        "node_id": "3f47d66f-ed7c-4564-ba8f-5c68c67d81ed",
+        "heading": "6 Discussion",
+        "score": 0.025
+      },
+      {
+        "node_id": "1ba89f2a-afea-42af-8948-ae72fbf41c95",
+        "heading": "References",
+        "score": 0.025
+      }
+    ],
+    "selected_id": "52311f48-6278-4738-b1b1-3d5831011686",
+    "selected": "2 Methods",
+    "timestamp": "2026-07-03T21:11:15.990505"
+  },
+  {
+    "step": 3,
+    "current_node_id": "52311f48-6278-4738-b1b1-3d5831011686",
+    "current_node": "2 Methods",
+    "candidates": [
+      {
+        "node_id": "f205b411-f6be-4c3f-a742-9f4bdb183b21",
+        "heading": "We explore RAG models, which use the input sequence z to retrieve text documents z and use them as additional context when generating the target sequence y. As shown in Figure 1, our models leverage two components: (i) a retriever p(z|x) with parameters \u03b8 that returns (top-K truncated) distributions over text passages given a query x and (ii) a generator p(y|x, z, y\u2081...y\u2080) parametrized",
+        "score": 0.15
+      },
+      {
+        "node_id": "d5907cf0-111c-4155-92f7-8c1613e07324",
+        "heading": "Code to run experiments with RAG has been open-sourced as part of the HuggingFace Transformers Library (60) and can be found at https://github.com/huggingface/transformers/blob/master/examples/rag/. An interactive demo of RAG models can be found at https://huggingface.co/rag/",
+        "score": 0.1375
+      },
+      {
+        "node_id": "2fa50a1d-f8f7-492e-945f-a5ef403fe63f",
+        "heading": "by theta that generates a current token based on a context of the previous i - 1 tokens y_{i-1}, the original input x and a retrieved passage z.",
+        "score": 0.1375
+      },
+      {
+        "node_id": "c7cf8555-354d-4c7f-ada0-4007ebef2241",
+        "heading": "To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce a distribution over generated text. In one approach, RAG-Sequence, the model uses the same document to predict each target token. The second approach, RAG-Token, can predict each target token based on a different document. In the following, we formally introduce both models and then describe the P_n and P_o components, as well as the training and decoding procedure.",
+        "score": 0.815
+      },
+      {
+        "node_id": "d81a872f-dd34-4988-a3e0-d90e7874f12c",
+        "heading": "2.1 Models",
+        "score": 0.61
+      },
+      {
+        "node_id": "76dae93a-4586-4e53-929c-082e316957f1",
+        "heading": "2.2 Retriever",
+        "score": 0.15
+      },
+      {
+        "node_id": "bc1e078c-4db2-4019-93c4-e668a4f9dd46",
+        "heading": "2.3 Generator",
+        "score": 0.15
+      },
+      {
+        "node_id": "f1faf953-9a5c-433b-8642-f5315a310d17",
+        "heading": "2.4 Training",
+        "score": 0.7825
+      },
+      {
+        "node_id": "a46c314e-fec3-4e35-be1a-a319c3baf4db",
+        "heading": "2.5 Decoding",
+        "score": 0.025
+      }
+    ],
+    "selected_id": "c7cf8555-354d-4c7f-ada0-4007ebef2241",
+    "selected": "To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce a distribution over generated text. In one approach, RAG-Sequence, the model uses the same document to predict each target token. The second approach, RAG-Token, can predict each target token based on a different document. In the following, we formally introduce both models and then describe the P_n and P_o components, as well as the training and decoding procedure.",
+    "timestamp": "2026-07-03T21:11:19.682382"
+  }
+]

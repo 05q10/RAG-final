@@ -1,0 +1,132 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "w, to align with. Moreover, the model can no longer produce holistic features with no spatial resolution; otherwise, it cannot distinguish among classes since all of their scores e[c] will be exactly the same, no matter what α is.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In response, in the model must be equipped with two capabilities to minimize the cross-entropy error:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Generate localized features n that highlight discriminative parts (e.g., the red spot on the wing of an image).",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Generate distinctive attention weights α across classes, each focusing on traits frequently seen in class c.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "These properties are what fine-grained analysis needs.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In sum, PROMPT-CAM discourages patch features from encoding class-discriminative holistic information (e.g., the whole object shapes or mysterious long-distance pixel correlation), even if such information can be \"beneficial\" to a conventional classifier. To this end, PROMPT-CAM needs to distill fine-grained, trait-specific information from the pre-trained ViT's patch features, which is achieved through the injected class-agnostic prompts in PROMPT-CAM-DEEP.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3. Experiments",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "3.1. Experimental Setup",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dataset. We comprehensively evaluate the performance of PROMPT-CAM on 13 diverse fine-grained image-classification datasets across three domains: (1) Animal-based: CUB-200-2011 (CUB) [45], Birds-Species (Bird) [33], Stanford Dogs (Dog) [15], Oxford Pet (Pet) [30], Naturalist-2021-Moths (Moth) [43], Fish Vista (Fish) [24], Rare Species (RareS) [14] and Insects-2 (Unr-sec) [1]; (2) plant and fungi-based: Naturalist-2021-Fungi (Fungi) [45], Oxford Flowers (Flower) [28] and Medicinal Leaf (Medleaf) [36]; (3) object-based: Stanford Cars (Car) [16] and Food 101 (Food) [2]. We provide details about data processing and statistics in Suppl.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Model. We consider three pre-trained ViT backbones, DINO [4], NOJA [29], and BiCLIP [38], across different scale settings CUB (in the main text) we use ONE and ViT-S. The backbones are kept completely frozen when applying PROMPT-CAM. We mainly used DINO, unless otherwise stated. More details can be found in Suppl.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Baseline Methods. We compare PROMPT-CAM with explainable methods like Grad-CAM [37], Layer-CAM [13] and Eigen-CAM [25] as well as interpretable methods like ProtoFormer [51], TesNet [47], ProtoConcepts [21] and INTR [31]. More details are in Suppl.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2. Experiment Results",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "Is PROMPT-CAM faithful?",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We first investigate whether PROMPT-CAM highlights the image regions that the corresponding classifier focuses on when making predictions. We use PROMPT-CAM to rank pixels based on the aggre-",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 1. Faithfulness evaluation based on insertion and deletion scores. It compares Method (Grad-CAM, Layer-CAM, Eigen-CAM, Attention roll-out, and PROMPT-CAM) against Insertion and Deletion scores."
+    },
+    {
+      "type": "table",
+      "text": "Table 2. Accuracy (%) comparison using the DINO backbone, showing results for Linear Probing and PROMPT-CAM across Bird, CUB, Dog, and Pet datasets."
+    },
+    {
+      "type": "paragraph",
+      "text": "gated attention maps over the top heads. We then select the insertion and deletion metrics [32], mainly highlighting rank related pixels to measure confidence increase and drop.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "For comparison, we consider post-explainable methods like Grad-CAM [37], Eigen-CAM [25], Layer-CAM [13], and attention roll-out [14], based on the same ViT backbone with Linear Probing. As summarized in Table 1, PROMPT-CAM yields higher insertion scores and lower deletion scores, indicating a stronger focus on discriminative image traits and highlighting PROMPT-CAM's enhancement in interpretablity over standard post-hoc algorithms.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "PROMPT-CAM excels in trait identification (human-as-expert assessment).",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We then conduct a qualitative human study to evaluate the trait identification quality for PROMPT-CAM, TesNet [47], and ProtoConcepts [21]. Participants with no prior knowledge about the algorithms were instructed to compare the expert-identified traits (in text, such as orange belly) and the top heatmaps generated by each method. If an expert-identified trait is seen in the heatmaps, it is considered identified by the algorithm. On average, participants recognized 60.9% of traits for PROMPT-CAM, while the others, outperforming TesNet and ProtoConcepts whose recognition rates are 39.1% and 30.9%, respectively. the results highlight PROMPT-CAM's superiority in emphasizing and conveying relevant traits effectively. More details are in Suppl.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Classification accuracy comparison.",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We observe that PROMPT-CAM shows a slight accuracy drop compared to Linear Probing (see Table 2). However, the images misclassified by PROMPT-CAM but correctly classified by Linear Probing align with our design philosophy: PROMPT-CAM classifies images based on the presence of class traits, so localized traits and would fail if they are invisible. As shown in Figure 5, discriminative traits—such as the red breast of the Red-breasted Grosbeak—are barely visible in images misclassified by PROMPT-CAM due to occlusion, unusual poses, or lighting conditions. Linear Probing correctly classifies them by leveraging global information location such as body",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

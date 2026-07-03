@@ -1,0 +1,45 @@
+{
+  "query": "explain the values of this table :Open-DomainQATestScores.ForTQA, leftcolumnusesthestandardtestsetforOpen DomainQA, rightcolumnusestheTQA-Wiki testset.SeeAppendixDforfurtherdetails.",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 5,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 19,
+      "page_end": 19,
+      "text": "The number of training, development and test datapoints in each of our datasets is shown in Table 7."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 9,
+      "page_end": 10,
+      "text": "6 Discussion"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 4,
+      "page_end": 5,
+      "text": "3 Experiments"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 18,
+      "page_end": 19,
+      "text": "G Parameters"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 2,
+      "text": "1 Introduction"
+    }
+  ],
+  "status": "failed"
+}

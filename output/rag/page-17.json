@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "A Implementation Details",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "For Open-domain QA we report test numbers using 15 retrieved documents for RAG-Token models. For RAG-Sequence models, we report test results using 50 retrieved documents, and we use the Thorough Decoding approach since answers are generally short. We use greedy decoding for QA as we did not find beam search improved results. For Open-MSMARtCO and Jeopardy question generation, we report test numbers using ten retrieved documents for both RAG-Token and RAG-Sequence, and we also train a BART-large model as a baseline. We use a beam size of four, and use the Fast Decoding approach for RAG-Sequence models, as Thorough Decoding did not improve performance."
+    },
+    {
+      "type": "heading",
+      "text": "B Human Evaluation",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "figure",
+      "text": "Figure 4: Annotation interface for human evaluation of factuality. A pop-out for detailed instructions and a worked example appear when clicking \"view tool guide\". The figure shows a UI with a question, several sentence options, and a selection panel for choosing the correct sentence."
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 4 shows the user interface for human evaluation. To avoid any biases for screen position, which model corresponded to sentence A and sentence B was randomly selected for each example. Annotators were encouraged to research the topic using the internet, and we were given detailed instruction and worked examples in a full instructions tab. We included some gold sentences in order to assess the accuracy of the annotators. Two annotators did not perform well on these examples and their annotations were removed from the results."
+    },
+    {
+      "type": "heading",
+      "text": "C Training setup Details",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "We train all RAG models and BART baselines using Fairseq [45]. We train with a mixed precision floating point arithmetic [40], distributing training across 8, 32GB NVIDIA V100 GPUs, though training and inference can be run on one GPU. We find that doing Maximum Inner Product Search with FAISS is substantially fast on CPU, so we store document index vectors on CPU, requiring ~ 100 GB of CPU memory for all of Wikipedia. We have ported our code to HuggingFace Transformers [66], which achieves equivalent performance to the previous version but is a cleaner and easier to use implementation. This version is also open-sourced. We also compress the document index using FAISS's compression tools, reducing the CPU memory requirement to 36GB. Scripts to run experiments with RAG can be found at https://github.com/huggingface/transformers/blob/master/examples/rag/README.md and an interactive demo of a RAG model can be found at https://huggingface.co/rag/"
+    },
+    {
+      "type": "paragraph",
+      "text": "https://github.com/pytorch/fairseq\nhttps://github.com/huggingface/transformers"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 7: Number of instances in the datasets used. *A hidden subset of this data is used for evaluation. The table lists the number of Train, Development, and Test instances for tasks including Natural Questions, TriviaQA, WebQuestions, CuratedTrue, Jeopardy Question Generation, MS-MARCO, FEVER-1-way, and FEVER-2-way."
+    },
+    {
+      "type": "paragraph",
+      "text": "parameters. The best performing \"closed-book\" (parametric only) open-domain QA model is T5-11B with 11 Billion trainable parameters. The T5 model with the closest number of parameters to our models is T5-large (770M parameters), which achieves a score of 28.9 EM on Natural Questions [52], substantially below the 44.5 that RAG-Sequence achieves, indicating that hybrid parametric/non-parametric models require far fewer trainable parameters for strong open-domain QA performance. The non-parametric memory index does not consist of trainable parameters, but does consists of 21M 728 dimensional vectors, consisting of 15.3B values. These can be easily stored at 8-bit floating point precision to manage memory and disk footprints."
+    },
+    {
+      "type": "heading",
+      "text": "H Retrieval Collapse",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "In preliminary experiments, we observed that for some tasks such as story generation [11], the retrieval component would \"collapse\" and learn to retrieve the same documents regardless of the input. In these cases, once retrieval had collapsed, the generator would learn to ignore the documents, and the RAG model would perform equivalently to BART. The collapse could be due to a less-explicit requirement for factual knowledge in some tasks, or the longer target sequences, which could result in less informative gradients for the retriever. Perez et al. [46] also found spurious retrieval results when optimizing a retrieval component in order to improve performance on downstream tasks."
+    },
+    {
+      "type": "heading",
+      "text": "I Number of instances per dataset",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "The number of training, development and test datapoints in each of our datasets is shown in Table 7."
+    }
+  ]
+}

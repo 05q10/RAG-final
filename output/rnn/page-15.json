@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "DIFFERENT RNN ARCHITECTURES",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Many-to-one",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tx > 1, Ty = 1"
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating a many-to-one RNN architecture where a sequence of input tokens (x<0>, x<1>, x<2>... x<Tx>) is processed through hidden states to produce a single output y-hat. The figure is captioned as 'Example: Sentiment classification'."
+    }
+  ]
+}

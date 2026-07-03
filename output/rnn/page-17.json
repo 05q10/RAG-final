@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "DIFFERENT RNN ARCHITECTURES",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Many-to-many",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tx != Ty",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Diagram of a Many-to-many RNN architecture where the input sequence length (Tx) differs from the output sequence length (Ty), showing an encoder-decoder structure. Example: Machine translation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Example: Machine translation",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

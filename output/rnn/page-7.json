@@ -1,0 +1,18 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "CASE STUDY: NAMED ENTITY RECOGNITION",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Named entities: person, company, location"
+    },
+    {
+      "type": "paragraph",
+      "text": "RNN Approach: Construct representations of words using one-hot encoding, train using back propagation through time"
+    }
+  ]
+}

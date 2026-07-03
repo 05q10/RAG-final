@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "grained objects [10, 40, 54], DINO [4] and DINOv2 [29] further showed remarkable abilities to extract features that are localized and informative, precisely representing the corresponding coordinates in the input image. These advancements open up the possibility of using pre-trained ViTs to discover \"traits\" that highlight each category's identity and differentiate it from other closely related classes.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "One popular approach to this is saliency maps, for example, Class Activation Map (CAM) [13, 25, 37, 52]. After extracting the feature maps from an image, CAM highlights the spatial grids whose feature vectors align with the target class's fully connected weight. While easy to implement and efficient, the reported CAM saliency on ViTs is often devoid from expression. It frequently locates the whole object with a blurred, coarse beam rather than focusing on the specific traits that tell this visually similar objects (e.g., birds arts). One may argue that CAM was not originally developed for ViTs, but even with dedicated variations like attention rollout [1, 5, 14], the issue is mildly attenuated only.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "What if we look at the attention maps within ViTs? ViTs rely on attention to relate image patches, the [CLS] token aggregates information from these patches by attending to informative patches. As shown in [7, 27, 39], the attention maps of the [CLS] token do highlight long relations inside the object. However, these regions are not \"class-specific\". Instead, they often focus on the same object regions across different categories, such as body parts like heads, wings, and tails of bird species. While there were traits usually rare, yet distinctive. For example, the presence of the \"Red-winged Blackbird\" and other bird species is the red spot on the wing, having little to do with other body parts.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "How can we leverage pre-trained ViTs, particularly their localized and informative patch features, to identify traits that are special for each category?",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Our proposal is to prompt ViTs with learnable \"class-specific\" tokens, one for each class, inspired by [17, 20, 31, 50]. These \"class-specific\" tokens, once input into ViTs, attend to image patches via self-attention, similar to the [CLS] token. However, unlike the [CLS] token, which is \"class-agnostic\", these \"class-specific\" tokens can attend to the same image differently, with the potential to highlight regions specific to the corresponding classes, i.e., traits.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We implement our approach, named Prompt Class Attention Map (PROMPT-CAM), as follows. Given a pre-trained ViT fine-tuned for fine-grained classification with C classes, we add C learnable tokens as additional inputs alongside the input image. To make these tokens \"class-specific\", we collect their corresponding output vectors after the final Transformer layer and perform inner products with a shared vector (also learnable) to obtain C \"class-specific\" scores, following [31]. One may interpret each class-specific score as how clearly the corresponding class's traits are visible in the input image. Intuitively, the input image's ground-truth class should possess the highest score, and we encourage this by minimizing a cross-entropy loss, treating the scores as logits. We keep the whole pre-trained ViT frozen and only optimize the C tokens and the shared scoring vector. See section 2 for details and variations.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "For visualizing the traits, given an input image and the C tokens simultaneously to the ViT to obtain the C scores. One can then select a specific class (e.g., the highest-score class) and visualize its multi-head attention maps over the image patches. See Figure 1 for an illustration and section 2 for how to rank these maps to highlight the most distinctive traits. When the highest-score class is the ground-truth class, the attention maps reveal its traits. Otherwise, comparing the attention maps of the highest-score class with those of the ground-truth class helps to identify why the image is misclassified. Possible reasons include the object being partially occluded or in an unusual pose, making its traits invisible, or the appearance being too similar to a wrong class, possibly due to lighting conditions (Figure 5).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "PROMPT-CAM is fairly easy to implement and train. It requires no change to pre-trained ViTs and no specialty dataset functioning or training strategies - just the standard cross-entropy loss and SGD. Indeed, unlike Behavioral Visual Prompting (VPT) [12] or one-time prompts adapted of a few lines of code and can be fine-tuned internally (Figure 1). This simplicity sharply contrasts other interpretability methods like ProtoNet [6] and ProtoTree [26]. Compared to Interpretable Transformer (INT) [31], which also feature similarity. PROMPT-CAM has three notable advantages. First, PROMPT-CAM is encoder-only, meaning it potentially utilize any ViT encoder. In contrast, INT is built upon an encoder-decoder model pre-trained on object detection datasets. As a result, PROMPT-CAM can more easily leverage up-to-date pre-trained models. Second, PROMPT-CAM can be trained much faster - only the prompts and the shared vector need to be learned. In contrast, INT requires deeper and sharper attention maps than INT, PROMPT-CAM produces sharper and cleaner attention maps than INT, which we attribute to the use of state-of-the-art ViTs like DINO [4] or DINOv2 [29] together. Taken together, we view PROMPT-CAM as a simpler yet more powerful interpretability framework.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We validate PROMPT-CAM on a diverse set of datasets: CUB-200-2011 [45], Birds-525 [33], Oxford Pet [30], Stanford Dogs [15], Stanford Cars [16], [Naturalisti-Naturalist2016] [33], Fine-Grained [1, 3], Rare Species [1, 25, 26, 27, 28], ProtoBirds-2021-Fung [13], Oxford Flowers [28], Medicinal Leaf [36], Stanford [16], Cars [16] and Food [12] [1]. PROMPT-CAM can identify different traits of a category through multi-head attention and consistently localize them in images. To our knowledge, PROMPT-CAM is the only explainable or interpretable method for vision that has been evaluated on such a broad range of domains. We further",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

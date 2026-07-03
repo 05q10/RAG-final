@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Q12 Given Cost function J(w) = (w-4)^2",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Initial weight w0 = 0, learning rate alpha = 0.1\nGiven gradients over 3 iteration"
+    },
+    {
+      "type": "table",
+      "text": "A table listing the gradients for three iterations: Iteration 1 has gradient -8, Iteration 2 has gradient -6, and Iteration 3 has gradient -4."
+    },
+    {
+      "type": "heading",
+      "text": "(a) Perform 3 updates using MiniBatch GD",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(b) Perform 3 updates using RMSProp (Beta = 0.9, epsilon = 10^-8)",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(c) Compare weight values after 3 iteration",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(d) Evaluate which method handles oscillation better and justify mathematically",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "OH"
+    },
+    {
+      "type": "heading",
+      "text": "Q13 On Training a deep neural network",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "given training Loss = 0.12, validation Loss = 0.25\nweights of one layer w = [2, -3, 4, -5]\nlambda = 0.1"
+    },
+    {
+      "type": "heading",
+      "text": "(a) Compute L2 regularization Loss",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(b) Compute gradient with L2 regularization",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(c) Given batch i/p x = [1, 2, 3, 4], compute Batch normalization (gamma = 1, beta = 0)",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(d) Analyze whether model is underfitted or overfitted",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    }
+  ]
+}

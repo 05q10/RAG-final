@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 1: Overview of our approach. We combine a pre-trained retriever (Query Encoder + Document Index) with a pre-trained seq2seq model (Generator) and fine-tune end-to-end. For query q, we use Maximum Inner Product Search (MIPS) to find the top-K documents z. For final prediction y, we treat z as a latent variable and marginalize over seq2seq predictions given different documents. The figure shows the flow from Query Answer Question Query through Query Encoder to Retriever and Generator, including the MIPS process and final generation."
+    },
+    {
+      "type": "paragraph",
+      "text": "but have only explored open-domain extractive question answering. Here, we bring hybrid parametric and non-parametric memory to the \"workhorse of NLP,\" i.e. sequence-to-sequence (seq2seq) models."
+    },
+    {
+      "type": "paragraph",
+      "text": "We endow pre-trained, parametric-memory generation models with a non-parametric memory through a general-purpose fine-tuning approach which we refer to as retrieval-augmented generation (RAG). We build RAG models where the parametric memory is a pre-trained seq2seq transformer, and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We combine these components in a model that is trained end-to-end (Dense Passage Retrieval [26] then DPR) latent documents conditioned on the input, and the seq2seq model (BART [32]) then conditions on these latent documents together with the input to generate the output. We marginalize the latent documents with a top-K approximation, either on a per-document basis (assuming the same document is responsible for all tokens) or a per-token basis (where different documents may be responsible for different tokens). Like T5 [T5] or BART [32], RAG can be fine-tuned on any seq2seq task, where whereby both the generator and retriever are jointly learned."
+    },
+    {
+      "type": "paragraph",
+      "text": "There has been extensive previous work proposing architectures in which synthesis systems with non-parametric memory are written from scratch for specific tasks, e.g. memory networks [64, 55], stack-augmented networks [25] and memory layers [30]. In contrast, we explore a setting where both the parametric and non-parametric components are pre-trained and pre-loaded with extensive knowledge. Crucially, by using pre-trained access mechanisms, the ability to access knowledge is present without additional training."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our results highlight the benefits of combining parametric and non-parametric memory with gener-ation for knowledge-intensive tasks—tasks that humans could not reasonably be expected to perform without access to an external knowledge source. Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTreC [2] and strongly outperform recent approaches that use specialized pre-training objectives on TriviaQA [24]. Despite these being extensive tasks, we find that the underlying mechanisms are similar to previous extractive approaches. For knowledge-intensive generation, we experiment with MS-MARCO [1] and Jeopardy question generation, and we find that our models generate responses that are more factual, specific, and diverse than a BART baseline. For FEVER [56] fact verification, we achieve results within 4.3% of state-of-the-art pipeline models which use strong retrieval supervision. Finally, we demonstrate that the non-parametric memory can be replaced to update the models' knowledge as the world changes.1"
+    },
+    {
+      "type": "heading",
+      "text": "2 Methods",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We explore RAG models, which use the input sequence z to retrieve text documents z and use them as additional context when generating the target sequence y. As shown in Figure 1, our models leverage two components: (i) a retriever p(z|x) with parameters θ that returns (top-K truncated) distributions over text passages given a query x and (ii) a generator p(y|x, z, y₁...y₀) parametrized"
+    },
+    {
+      "type": "paragraph",
+      "text": "Code to run experiments with RAG has been open-sourced as part of the HuggingFace Transformers Library (60) and can be found at https://github.com/huggingface/transformers/blob/master/examples/rag/. An interactive demo of RAG models can be found at https://huggingface.co/rag/"
+    }
+  ]
+}

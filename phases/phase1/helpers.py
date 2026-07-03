@@ -206,11 +206,15 @@ Return COMPLETE and VALID JSON ending with }"""
 
 # ------------------ IMAGE COMPRESS ------------------ #
 def compress_image(path):
-    img = Image.open(path)
-    img.thumbnail((1024, 1024))  # reduce size
-    temp_path = "temp_compressed.jpg"
-    img.save(temp_path, quality=60)
-    return temp_path
+    try:
+        img = Image.open(path)
+        img.thumbnail((768, 768))  # reduce size even more
+        temp_path = f"temp_compressed_{os.path.basename(path)}.jpg"
+        img.save(temp_path, quality=50)
+        return temp_path
+    except Exception as e:
+        print(f"Compression failed: {e}")
+        return path
 
 
 def is_valid_json_output(raw_output):
@@ -231,43 +235,32 @@ def is_524_error(output):
 
 
 def call_with_retry(system_prompt, user_prompt, image_path):
-
-    # ---- 1st attempt ---- #
-    raw_output = call_gemma(system_prompt, user_prompt, image_path)
-
-    if is_valid_json_output(raw_output):
-        return raw_output
-
-    print(raw_output)
-    if is_524_error(raw_output):
-        print("⏳ 524 timeout → waiting 15s...")
-        time.sleep(15)
-    else:
-        print("⚠️ JSON error → retrying...")
-        time.sleep(2)
-
-    # ---- 2nd attempt ---- #
-    raw_output = call_gemma(system_prompt, user_prompt, image_path)
-    if is_valid_json_output(raw_output):
-        return raw_output
-    print(raw_output)
-    
-
-    if is_524_error(raw_output):
-        print("⏳ 524 timeout → waiting 15s...")
-        time.sleep(15)
-    else:
-        print("⚠️ Still failing → compressing image...")
-
-    # ---- 3rd attempt ---- #
     compressed_path = compress_image(image_path)
 
-    raw_output = call_gemma(system_prompt, user_prompt, compressed_path)
+    for attempt in range(3):
+        print(f"--- Attempt {attempt + 1} ---")
+        raw_output = call_gemma(system_prompt, user_prompt, compressed_path)
 
-    if is_valid_json_output(raw_output):
-        return raw_output
-    print(raw_output)
+        if is_valid_json_output(raw_output):
+            if compressed_path != image_path and os.path.exists(compressed_path):
+                os.remove(compressed_path)
+            return raw_output
+
+        print(raw_output)
+        
+        if is_524_error(raw_output):
+            print(f"⏳ 524 timeout → waiting {30 * (attempt + 1)}s before retry...")
+            time.sleep(30 * (attempt + 1))
+        elif "-1" in str(raw_output) or "Internal Server Error" in str(raw_output):
+            print(f"⚠️ Internal Server Error → waiting {10 * (attempt + 1)}s before retry...")
+            time.sleep(10 * (attempt + 1))
+        else:
+            print("⚠️ JSON error → retrying in 5s...")
+            time.sleep(5)
+
     print("❌ Failed after retries")
+    if compressed_path != image_path and os.path.exists(compressed_path):
+        os.remove(compressed_path)
     return None
 
 def process_pages(input_folder, output_folder):

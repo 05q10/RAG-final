@@ -1,0 +1,112 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Which traits are more discriminative? For categories that are so distinctive, like \"Red-winged Blackbird\", a few traits are sufficient to distinguish them from others. To automatically identify these most discriminative traits, we take a greedy approach, progressively blurring the least important attention maps until the image is unrecognizable. The remaining ones are the most important traits that are most discriminative.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Suppose class c is the true class and the image is correctly classified. In each step, for every d \\(c \\neq r\\) unlabeled boxes \\(s[e]\\) in Equation 1, where \\(I \\in \\mathbb{R}^{m \\times n}\\) is an all-one vector. Doing so eliminates blur the r-th band for class c, preventing it from focusing. The head with the highest blurred \\(s[e]\\) is thus the least important, as blurring it degrades classification the least. See Supp. for details.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Why is an image wrongly classified?",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "When \\(f(y \\mid I, c)\\) you could visualize both \\((\\alpha^{c}_{x,y})\\) and \\((\\alpha^{r}_{x,y})\\) to understand why the classifier made such a prediction. For example, some traits of class c may be invisible or unseen in I, or the object in I may possess class r's visual traits, for example, due to light conditions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.4. Variants and Extensions",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Other PROMPT-CAM designs. Besides injecting class-specific prompts to the first layer (i.e., PROMPT-CAMSHalloW) or the last (i.e., PROMPT-CAM-DEEP), we also explore their interpolations. We introduce class-specific prompts like PROMPT-CAM-SHalloW to the i-th layer and class-agnostic prompts like PROMPT-CAM-Deep to the first i - 1 layers. See the Supp. for a comparison.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "PROMPT-CAM for discovering taxonomy keys. So far, we have focused on a \"flat\" comparison over all the categories. In domains like biology that are full of fine-grained categories, researchers often have built hierarchical decision trees to ease manual categorization, such as taxonomy. The role of each intermediate \"tree node\" is to dichotomize a subset of categories into multiple groups, each possessing certain common grey-level characteristics (i.e., taxonomy keys).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The simplicity of PROMPT-CAM allows us to efficiently train multiple sets of prompts, one for each intermediate tree node, potentially (re-discovering the taxonomy keys. One just needs to relabel the categories of the same group by a single label, before training. In expectation, along the path from the root to a leaf node, each of the intermediate tree nodes should look for different group-level traits on the same image of that leaf node. See Figure 5 for a preliminary result.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2.5. What is PROMPT-CAM suited for?",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "As our paper is titled, PROMPT-CAM is dedicated to fine-grained analysis, aiming to identify and, more importantly, localize traits useful for differentiating categories. This, however, does not mean that PROMPT-CAM would excel in fine-grained classification accuracy. Modern neural networks easily have millions if not billions of parameters. How a model predicts is thus still an unanswered question, at least, not fully. It is known if a model is trained mainly to chase accuracies with no constraints, it will inevitably discover \"shortcuts\" in the collected data that are useful for classification but not analysis [8, 11]. We thus argue:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To make a model suitable for fine-grained analysis, one must constrain its capacity, while knowing that doing so would unavoidably hurt its classification accuracy.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "PROMPT-CAM is designed with this mindset. Unlike conventional classifiers that employ a fully connected layer to learn a shared vector w in Equation 5, PROMPT-CAM learns a shared vector w in Equation 7. The goal of w is not to capture class-specific information BUT to answer a \"binary\" question: Based on where a class-specific prompt attends, does the class recognize itself in the input image?",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To elucidate the difference, let us consider a simplified single-head attention Transformer layer with no layer normalization, residual connection, MLP block, and other non-linear operations. For an input image I, let \\(v^c \\in \\mathbb{R}^{h \\times w \\times d}\\) be the image patches' value features, \\(\\alpha^c \\in \\mathbb{R}^{h \\times w}\\) be the attention weights of class c, and \\(a^c \\in \\mathbb{R}^m\\) be the attention weights of the [CLS] token. Conventional models predict classes by:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "\\(y = arg\\max_{w^c} w^c \\top \\sum_{j} [\\alpha^c[j] \\times v^c[j]] \\quad (6)\\)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where \\(w^c\\) stores the fully connected weights for class c. We argue that this formulation allows for a potential \"detour\", enabling the model to correctly classify an image I of class y without even mentioning attention weights. In essence, the model can choose to produce holistically discriminative value features from I without preserving spatial resolution, but that \\(v^c\\) aligns with \\(w^c\\), but \\(v^c \\neq v^r \\quad \\forall j \\neq c\\). In this case, regardless of the specific values of \\(\\alpha^c\\), as long as they sum to one—as is default in the softmax formulation—the prediction remains unaffected.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In contrast, PROMPT-CAM predicts classes by:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "\\(y = arg\\max_{w^c} w^c \\top \\sum_{j} [\\alpha^c[j] \\times v^c[j]] \\quad (7)\\)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "where w is the shared binary classifier. (For brevity, we assume no self-attention among the prompts.) While the difference between Equation 7 and Equation 6 is subtle at first glance, it fundamentally changes the model's behavior. In essence, it becomes less effective to store class discriminative information in the channels of \\(v^c\\), because there is no",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

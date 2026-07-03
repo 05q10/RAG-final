@@ -1,0 +1,26 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "RNN: BACKPROPAGATION THROUGH TIME",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "Diagram showing an unrolled Recurrent Neural Network (RNN) architecture over time steps 1 to Ty, depicting the flow of inputs X<t>, hidden states a<t>, and outputs y_hat<t>."
+    },
+    {
+      "type": "paragraph",
+      "text": "Define a Loss Function: (Cross-entropy)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L<t>(y_hat<t>, y<t>) = -y<t>log y_hat<t> - (1- y<t>) log(1- y_hat<t>)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L(y_hat, y) = Sum from t=1 to Ty of L < t > (y, y_hat)"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "7552a9b2-0638-4706-b8b5-21795578a7e0",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "5c9e43f3-f4c0-42b4-bee1-bb169888fe2d",
+        "heading": "ISE-1 date 24/02/21",
+        "score": 0.1125
+      },
+      {
+        "node_id": "18c57539-9532-41f6-9f83-bac1834045d1",
+        "heading": "Q1. Consider a gray scale image",
+        "score": 0.0375
+      },
+      {
+        "node_id": "9058825b-8688-4159-85e0-3cf0c7e1ed96",
+        "heading": "Q12 Given Cost function J(w) = (w-4)^2",
+        "score": 0.665
+      },
+      {
+        "node_id": "0b9faa19-2f12-45b3-9d5a-5709ea947ce1",
+        "heading": "Q13 On Training a deep neural network",
+        "score": 0.185
+      }
+    ],
+    "selected_id": "9058825b-8688-4159-85e0-3cf0c7e1ed96",
+    "selected": "Q12 Given Cost function J(w) = (w-4)^2",
+    "timestamp": "2026-07-03T19:46:01.068307"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9058825b-8688-4159-85e0-3cf0c7e1ed96",
+    "current_node": "Q12 Given Cost function J(w) = (w-4)^2",
+    "candidates": [
+      {
+        "node_id": "1eb40424-e7db-47b6-8c14-7c3b92005dfc",
+        "heading": "Initial weight w0 = 0, learning rate alpha = 0.1\nGiven gradients over 3 iteration",
+        "score": 0.1375
+      },
+      {
+        "node_id": "d3ce6da5-cefd-4e7e-8838-a03af671197f",
+        "heading": "A table listing the gradients for three iterations: Iteration 1 has gradient -8, Iteration 2 has gradient -6, and Iteration 3 has gradient -4.",
+        "score": 0.1375
+      },
+      {
+        "node_id": "c74b4be1-5e8d-4855-b8f2-14f73209c585",
+        "heading": "(a) Perform 3 updates using MiniBatch GD",
+        "score": 0.025
+      },
+      {
+        "node_id": "6b18e679-2b35-42df-bcba-99f6effb1ca2",
+        "heading": "(b) Perform 3 updates using RMSProp (Beta = 0.9, epsilon = 10^-8)",
+        "score": 0.0375
+      },
+      {
+        "node_id": "2f6ab17f-02a4-49e2-bc07-6bc8fba6a0ab",
+        "heading": "(c) Compare weight values after 3 iteration",
+        "score": 0.025
+      },
+      {
+        "node_id": "1c2ccad2-4acb-4d75-82cf-3a6b53ff8ffe",
+        "heading": "(d) Evaluate which method handles oscillation better and justify mathematically",
+        "score": 0.0125
+      }
+    ],
+    "selected_id": "1eb40424-e7db-47b6-8c14-7c3b92005dfc",
+    "selected": "Initial weight w0 = 0, learning rate alpha = 0.1\nGiven gradients over 3 iteration",
+    "timestamp": "2026-07-03T19:46:04.403930"
+  },
+  {
+    "step": 3,
+    "current_node_id": "0b9faa19-2f12-45b3-9d5a-5709ea947ce1",
+    "current_node": "Q13 On Training a deep neural network",
+    "candidates": [
+      {
+        "node_id": "900d4b05-558e-46d3-ba99-e3e08c198888",
+        "heading": "given training Loss = 0.12, validation Loss = 0.25\nweights of one layer w = [2, -3, 4, -5]\nlambda = 0.1",
+        "score": 0.15
+      },
+      {
+        "node_id": "fbe0dc4e-c08d-4c68-94e1-7c505aa76b9a",
+        "heading": "(a) Compute L2 regularization Loss",
+        "score": 0.05
+      },
+      {
+        "node_id": "7214d1eb-c925-4076-8d95-abd5cfbe9601",
+        "heading": "(b) Compute gradient with L2 regularization",
+        "score": 0.0375
+      },
+      {
+        "node_id": "0a3a515f-1eca-4698-ad09-08a3f3cbad1d",
+        "heading": "(c) Given batch i/p x = [1, 2, 3, 4], compute Batch normalization (gamma = 1, beta = 0)",
+        "score": 0.15
+      },
+      {
+        "node_id": "04870366-9fee-442d-88ed-3e8c90710319",
+        "heading": "(d) Analyze whether model is underfitted or overfitted",
+        "score": 0.125
+      }
+    ],
+    "selected_id": "900d4b05-558e-46d3-ba99-e3e08c198888",
+    "selected": "given training Loss = 0.12, validation Loss = 0.25\nweights of one layer w = [2, -3, 4, -5]\nlambda = 0.1",
+    "timestamp": "2026-07-03T19:46:07.988478"
+  }
+]

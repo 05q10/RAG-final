@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "ISE-1 date 24/02/21",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Q1. Consider a gray scale image",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "I = [ 1 2 0 1 ; 3 1 2 2 ; 0 1 3 1 ; 2 2 1 0 ]",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Kernel K = [ 1 0 ; -1 -1 ]",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "stride = 1 , no padding",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "(a) Compute the convolution op feature matrix",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(b) Apply ReLU activation",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(c) Perform 2x2 max pooling with stride=2",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "(d) If the loss gradient from the next layer is dL/dp",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "compute gradient w.r.t Kernel values",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "(e) Evaluate how changing stride to 2 affects",
+      "level": 2,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "generalization and computational cost",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

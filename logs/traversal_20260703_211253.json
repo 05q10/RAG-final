@@ -1,0 +1,187 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "e162a26d-9b0f-4818-9ca8-f44e3e0615ec",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+        "heading": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.0267
+      },
+      {
+        "node_id": "347deb6d-1fb8-4e96-8d86-7881dde3ea21",
+        "heading": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.0267
+      }
+    ],
+    "selected_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+    "selected": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "timestamp": "2026-07-03T21:12:40.929332"
+  },
+  {
+    "step": 2,
+    "current_node_id": "b2daa667-7cc7-40e8-bb24-371a9fa221d5",
+    "current_node": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "candidates": [
+      {
+        "node_id": "3d45ea66-6d07-4903-818e-b8d18e67b19c",
+        "heading": "Patrick Lewis, Ethan Perez,",
+        "score": 0.0
+      },
+      {
+        "node_id": "31f784cd-1ce8-4856-bc42-08c23a9205e1",
+        "heading": "Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Kuttler,",
+        "score": 0.0133
+      },
+      {
+        "node_id": "4ae00303-894d-4717-be50-3c25f7323776",
+        "heading": "Mike Lewis, Wen-tau Yih, Tim Rocktaschel, Sebastian Riedel, Douwe Kiela",
+        "score": 0.0133
+      },
+      {
+        "node_id": "fe2cc961-aa73-4ac0-aa58-74d76d44782c",
+        "heading": "Facebook AI Research; University College London; New York University; plewis@fb.com",
+        "score": 0.0067
+      },
+      {
+        "node_id": "e02cbd1d-2152-449a-827a-f74662e4503e",
+        "heading": "Abstract",
+        "score": 0.02
+      },
+      {
+        "node_id": "9378eb87-d45f-43b4-982f-bc0582d8bf16",
+        "heading": "1 Introduction",
+        "score": 0.0267
+      },
+      {
+        "node_id": "52311f48-6278-4738-b1b1-3d5831011686",
+        "heading": "2 Methods",
+        "score": 0.0133
+      },
+      {
+        "node_id": "acb13aea-198f-4113-b504-ca96d7b5c878",
+        "heading": "3 Experiments",
+        "score": 0.0267
+      },
+      {
+        "node_id": "891d21cf-eb59-4da9-8db3-04d26696c5d1",
+        "heading": "4 Results",
+        "score": 0.02
+      },
+      {
+        "node_id": "36633c97-91cc-493f-befa-fad9cb4c70d2",
+        "heading": "5 Related Work",
+        "score": 0.0067
+      },
+      {
+        "node_id": "3f47d66f-ed7c-4564-ba8f-5c68c67d81ed",
+        "heading": "6 Discussion",
+        "score": 0.0267
+      },
+      {
+        "node_id": "1ba89f2a-afea-42af-8948-ae72fbf41c95",
+        "heading": "References",
+        "score": 0.0133
+      }
+    ],
+    "selected_id": "9378eb87-d45f-43b4-982f-bc0582d8bf16",
+    "selected": "1 Introduction",
+    "timestamp": "2026-07-03T21:12:44.298096"
+  },
+  {
+    "step": 3,
+    "current_node_id": "347deb6d-1fb8-4e96-8d86-7881dde3ea21",
+    "current_node": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "candidates": [
+      {
+        "node_id": "d21e8a95-f7e3-4b9b-86ce-5457d8cae6c9",
+        "heading": "A Implementation Details",
+        "score": 0.0067
+      },
+      {
+        "node_id": "8370d168-34f1-4341-9d7b-99dd6ed1bf9c",
+        "heading": "B Human Evaluation",
+        "score": 0.02
+      },
+      {
+        "node_id": "dfe295b0-cd8b-46f7-b460-7bd4d2f9b08a",
+        "heading": "C Training setup Details",
+        "score": 0.02
+      },
+      {
+        "node_id": "19222cc5-8810-42eb-a07a-301ed0982e44",
+        "heading": "D Further Details on Open-Domain QA",
+        "score": 0.1067
+      },
+      {
+        "node_id": "2572944e-aa23-4d7d-a25d-b8e53a1011bf",
+        "heading": "E Further Details on FEVER",
+        "score": 0.0133
+      },
+      {
+        "node_id": "4a7e33e9-d98b-4b25-a55f-efa1a2f8d4f4",
+        "heading": "F Null Document Probabilities",
+        "score": 0.0133
+      },
+      {
+        "node_id": "2d264126-8559-4f13-b719-f68cf88de197",
+        "heading": "G Parameters",
+        "score": 0.0267
+      },
+      {
+        "node_id": "8104e8a7-003b-42de-94a5-17787fa74007",
+        "heading": "H Retrieval Collapse",
+        "score": 0.02
+      },
+      {
+        "node_id": "d3d689b2-c913-408b-92f4-62602b920071",
+        "heading": "I Number of instances per dataset",
+        "score": 0.7533
+      }
+    ],
+    "selected_id": "d3d689b2-c913-408b-92f4-62602b920071",
+    "selected": "I Number of instances per dataset",
+    "timestamp": "2026-07-03T21:12:47.203923"
+  },
+  {
+    "step": 4,
+    "current_node_id": "d3d689b2-c913-408b-92f4-62602b920071",
+    "current_node": "I Number of instances per dataset",
+    "candidates": [
+      {
+        "node_id": "d27a4998-4e5d-44e5-8425-e5b0fc85f005",
+        "heading": "The number of training, development and test datapoints in each of our datasets is shown in Table 7.",
+        "score": 0.12
+      }
+    ],
+    "selected_id": "d27a4998-4e5d-44e5-8425-e5b0fc85f005",
+    "selected": "The number of training, development and test datapoints in each of our datasets is shown in Table 7.",
+    "timestamp": "2026-07-03T21:12:50.144603"
+  },
+  {
+    "step": 5,
+    "current_node_id": "19222cc5-8810-42eb-a07a-301ed0982e44",
+    "current_node": "D Further Details on Open-Domain QA",
+    "candidates": [
+      {
+        "node_id": "8b8f48be-bcec-45c7-a9e6-a389aa383fe2",
+        "heading": "For open-domain QA, multiple answer annotations are often available for a given question. These answer annotations are exploited by extractive models during training as typically all the answer annotations are used to find matches within documents when preparing training data. For RAG, we also make use of multiple answer annotations for Natural Questions and WebQuestions by training the model with each (q, a) pair separately, leading to a small increase in accuracy. For TriviaQA, there are often many valid answers to a given question, some of which are not suitable training targets, such as emoji or spelling variants. For TriviaQA, we filter out answer candidates if they do not occur in 1000 top documents for the query.",
+        "score": 0.12
+      },
+      {
+        "node_id": "17a81b4b-da3d-468d-a3c4-1e26122268d5",
+        "heading": "CuratedTrue preprocessing",
+        "score": 0.0
+      },
+      {
+        "node_id": "905fcfdd-723b-4cb5-9386-579f815b8029",
+        "heading": "TriviaQA Evaluation setups",
+        "score": 0.02
+      }
+    ],
+    "selected_id": "8b8f48be-bcec-45c7-a9e6-a389aa383fe2",
+    "selected": "For open-domain QA, multiple answer annotations are often available for a given question. These answer annotations are exploited by extractive models during training as typically all the answer annotations are used to find matches within documents when preparing training data. For RAG, we also make use of multiple answer annotations for Natural Questions and WebQuestions by training the model with each (q, a) pair separately, leading to a small increase in accuracy. For TriviaQA, there are often many valid answers to a given question, some of which are not suitable training targets, such as emoji or spelling variants. For TriviaQA, we filter out answer candidates if they do not occur in 1000 top documents for the query.",
+    "timestamp": "2026-07-03T21:12:53.497527"
+  }
+]

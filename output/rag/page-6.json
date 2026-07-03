@@ -1,0 +1,50 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 1: Open-Domain QA Test Scores. Comparing TQA and TQA-WIKI across different models including Closed TS-11B, Open BPT, REALM, RAG-Token, and RAG-Seq."
+    },
+    {
+      "type": "table",
+      "text": "Table 2: Generation and classification Test Scores. Comparing Jeopardy, MSMARCO FVR3, and FVR2 across models including B1-Q, B1-R, L, and Label Acc."
+    },
+    {
+      "type": "paragraph",
+      "text": "to make effective dramatization over documents. Furthermore, RAG can generate correct answers even when the correct answer is not in any retrieved document, achieving 11.8% accuracy in such cases for NQ, where an extractive model would score 0%."
+    },
+    {
+      "type": "heading",
+      "text": "4.2 Question Answering",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "As shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu points and 2.6 Rouge-L points. RAG approaches state-of-the-art model performance, which is impressive given that (i) the these models access gold passages with specific information required to generate the reference answer, (ii) many questions are answered without the gold passages, and (iii) not all questions are answered from Wikipedia alone. Table 3 shows some generated answers from our models. Qualitatively, we find that RAG models hallucinate less and generate factually correct text more often than BART. Later, we also show that RAG generations are more diverse than BART generations (see §4.5)."
+    },
+    {
+      "type": "heading",
+      "text": "4.3 Jeopardy Question Generation",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 2 shows that RAG-Token performs better than RAG-Sequence on Jeopardy question generation, with both models outperforming BART on Q-BLEU-1. 4 shows human evaluation results, over 452 pairs of generations from BART and RAG-Token. Evaluators indicated that BART was more factual than RAG in only 7.1% of cases, while RAG was more factual in 12.7% of cases, and both RAG and BART were factual in a further 17% of cases, overall demonstrating the effectiveness of RAG on the task over a state-of-the-art generation model. Evaluators also find RAG generations to be more specific by a large margin. Table 3 shows typical generations from each model."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jeopardy questions often contain two separate pieces of information, and RAG-Token may perform best because it can generate responses that combine content from several documents. Figure 2 shows an example. When generating \"Sun\", the posterior for high document 2 which mentions \"The Sun Also Rises\", similarly document 1 dominates the posterior when \"A Farewell to Arms\" is generated. Intriguingly, after the first few tokens of each book are mentioned, the document posteriors flatten. This observation suggests that the generator can complete the titles without depending on specific documents. In other words, the model's parametric knowledge is sufficient to complete the titles. We find evidence for this hypothesis by feeding the BART-only baseline with the partial decoding \"The Sun Al\", and the BART-only baseline generates \"The Sun Also Rises\" (followed by this author of \"The Sun Also Rises\" indicating the title \"The Sun Also Rises\" is stored in BART's parameters. Similarly, BART will complete the partial decoding \"The Sun Also Rises\" is a novel by this author of \"A with \"The Sun Also Rises\" is a novel by this author of \"A Farewell to Arms\". This example shows how parametric and non-parametric memories work together—the non-parametric component helps to guide the generation, drawing out specific knowledge stored in the parametric memory."
+    },
+    {
+      "type": "heading",
+      "text": "4.4 Fact Verification",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 2 shows our results on FEVER. For 3-way classification, RAG scores are within 4.3% of state-of-the-art models, which are complex pipeline systems with domain-specific architectures and substantial engineering, trained using intermediate retrieval supervision, which RAG does not require."
+    }
+  ]
+}

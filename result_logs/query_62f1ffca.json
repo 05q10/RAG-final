@@ -1,0 +1,53 @@
+{
+  "query": "what are the different types of rnn?",
+  "final_answer": "Different RNN architectures include many-to-many (e.g., name entity recognition), many-to-one (e.g., sentiment classification), and one-to-many (e.g., music generation).",
+  "confidence": 0.7,
+  "limitations": "Need information on other types of RNNs, such as LSTM or GRU, which are likely listed under the 'Types of RNN' section mentioned in the outline.",
+  "attempts": 5,
+  "paper_name": "rnn",
+  "final_pages": [
+    "qasper\\rnn\\page-16.jpg",
+    "qasper\\rnn\\page-2.jpg",
+    "qasper\\rnn\\page-15.jpg",
+    "qasper\\rnn\\page-6.jpg",
+    "qasper\\rnn\\page-14.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "Diagram showing a Many-to-many RNN architecture where input sequence x<1>, x<2>, ..., x<Tx> is processed through hidden states to produce an output sequence y<1>, y<2>, ..., y<Ty>."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "OUTLINE"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "Many-to-one"
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "Diagram illustrating the unfolding of a Recurrent Neural Network (RNN). It shows a folded representation on the left with a hidden state s, weights W, U, and V, and an input x and output o. An arrow labeled 'Unfold' points to the unfolded representation on the right, showing the network across time steps t-1, t, and t+1, with corresponding inputs (xt-1, xt, xt+1), hidden states (st-1, st, st+1), and outputs (ot-1, ot, ot+1)."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 14,
+      "page_end": 14,
+      "text": "One-to-many"
+    }
+  ],
+  "status": "partial_success"
+}

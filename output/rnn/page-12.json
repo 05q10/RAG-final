@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "RNN: FORWARD PROPAGATION",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating the forward propagation of a Recurrent Neural Network (RNN) showing the flow of input vectors X<t>, hidden state vectors a<t>, and output vectors y <t> across time steps t=1, 2, 3, ..., Ty."
+    },
+    {
+      "type": "paragraph",
+      "text": "a<0>=0"
+    },
+    {
+      "type": "paragraph",
+      "text": "a<I> = f(W a<0>+Ux<I>+ba) -> usually tanh/relu"
+    },
+    {
+      "type": "paragraph",
+      "text": "y <I>=h(V a<I> + by) -> sigmoid/softmax"
+    },
+    {
+      "type": "paragraph",
+      "text": "a<t>=f(Wa<t-I>+Ux<t>+ba)"
+    },
+    {
+      "type": "paragraph",
+      "text": "y <t>=h(V a<t> + by)"
+    }
+  ]
+}

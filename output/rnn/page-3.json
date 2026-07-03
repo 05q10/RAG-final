@@ -1,0 +1,18 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "RNN: SEQUENCE DATA",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "• Time Dependent Data (stock)\n• Sentences\n• Audio\n• Music ...\n(sequences)"
+    },
+    {
+      "type": "paragraph",
+      "text": "• Order matters\n• One/more elements related to some previous elements"
+    }
+  ]
+}

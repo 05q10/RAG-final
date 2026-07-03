@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Figure 2. PROMPT-CAM vs. Visual Prompt Tuning (VPT). (a) VPT [12] adds the prediction head on top of the CLS token's output, a default design to use ViTs for classification. (b) PROMPT-CAM adds the prediction head on top of the injected prompts' outputs, making them class-specific to identify and localize its targets. The figure shows a conceptual comparison between VPT and PROMPT-CAM architectures."
+    },
+    {
+      "type": "paragraph",
+      "text": "show PROMPT-CAM's extendability by applying it to diverse covering taxonomy keys. Our contributions are two-fold."
+    },
+    {
+      "type": "heading",
+      "text": "We present PROMPT-CAM, an easily implementable, trainable, and reproducible interpretable method that leverages the representations of pre-trained ViTs to identify and localize traits for fine-grained analysis.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "We conduct extensive experiments on more than a dozen datasets to validate PROMPT-CAM's interpretation quality, wide applicability, and extendability.",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comparison to closely related work. Besides INTRE [31], our class-specific attentions are inspired by two other works in different contexts. MCFormer for weekly supervised semantic segmentation [50] and Query2Label for multi-label classification [20]. Both of them learned class-specific tokens to 함께 localize visually distinct common object tokens (e.g., people, horses, and dogs). In contrast, we focus on the fine-grained analysis, supervised by labels of visually similar objecties (e.g., bird species, bin species), we aim to localize their traits (e.g., red spots on wings). One particular feature of PROMPT-CAM is its simplicity, in both implementation and compatibility with pre-trained backbones, without extra modules, loss terms, and changes to the backbones, making it an almost plug-and-play approach to interpretation."
+    },
+    {
+      "type": "paragraph",
+      "text": "Due to space constraints, we provide a detailed related work section in the Supplementary Material (Supplementary Part)."
+    },
+    {
+      "type": "heading",
+      "text": "2. Approach",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We propose Prompt Class Attention Map (PROMPT-CAM) to leverage pre-trained Vision Transformers (ViTs) [9] for fine-grained analysis. The goal is to identify and localize traits that highlight an object category's identity. PROMPT-CAM adds learnable class-specific tokens to prompt ViTs, producing class-specific attention maps that reveal traits. The overall framework is presented in Figure 3. We deliberately follow the notation and naming of Visual Prompt Tuning (VPT) [12] for ease of reference."
+    },
+    {
+      "type": "heading",
+      "text": "2.1. Preliminaries",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "A ViT typically contains N Transformer layers [44]. Each consists of a Multi-head Self-Attention (MSA) block, a Multi-Layer Perceptron (MLP) block, and several other operations like layer normalization and residual connections."
+    },
+    {
+      "type": "paragraph",
+      "text": "The input image I to ViTs is first divided into M fixed-sized patches. Each is then projected into a D-dimensional feature space with positional encoding, denoted by ej, with 1 <= j <= M. We use Eo = [e0, ..., eM-1] ∈ R^(M x D) to denote the input sequence concatenated with the CLS token. Together with a learnable [CLS] token xo ∈ R^D, the whole ViT formulated as:"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Ex, xi] = Lx([Ex-1, xi-1]), i = 1, ..., N,"
+    },
+    {
+      "type": "paragraph",
+      "text": "where Lx denotes the i-th Transformer layer. The final xN is typically used to represent the whole image and fed into a prediction head for classification."
+    },
+    {
+      "type": "heading",
+      "text": "2.2. Prompt Class Attention Map (PROMPT-CAM)",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Given a pre-trained ViT and a downstream classification dataset with C classes, we introduce a set of C learnable D-dimensional vectors to prompt the ViT. These vectors are learned to be \"class-specific\" by minimizing the cross-entropy loss, during which the ViT backbone is frozen. In the following, we first introduce the baseline version."
+    },
+    {
+      "type": "heading",
+      "text": "PROMPT-CAM-SHALLOW",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The C class-specific prompts are injected into the first Transformer layer L1. We denote each prompt by pi ∈ R^D, where 1 <= c <= C, and use P = [p1, ..., pC] ∈ R^(C x D) to indicate their column-wise concatenation. The prompted ViT is:"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Z1, Ex, Ei] = L1([P, Eo, xo]),\n[Zi, Ex, Ei] = L i([Zi-1, Ei-1, xi-1]), i = 2, ..., N,"
+    },
+    {
+      "type": "paragraph",
+      "text": "where Zi represents the features corresponding to P, computed by the i-th Transformer layer Li. The order among Eo, Ex, and P does not matter since the positional encoding of patch locations has already been inserted into Eo."
+    },
+    {
+      "type": "paragraph",
+      "text": "To make P = [p1, ..., pC] class-specific, we employ a cross-entropy loss on top of the corresponding ViT's output, i.e., Zn = [z1, ..., zC]. Given a labeled training example (I, y) where y ∈ {1, ..., C}, we calculate the logit of each class by:"
+    },
+    {
+      "type": "paragraph",
+      "text": "s[c] = w^T zn, 1 <= c <= C, (1)"
+    },
+    {
+      "type": "paragraph",
+      "text": "where w ∈ R^D is a learnable vector. P can then be updated by minimizing the loss:"
+    },
+    {
+      "type": "paragraph",
+      "text": "- log (exp(s[y]) / Σ_c exp(s[c])) (2)"
+    },
+    {
+      "type": "heading",
+      "text": "PROMPT-CAM-DEEP",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "While straightforward, PROMPT-"
+    }
+  ]
+}

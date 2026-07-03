@@ -1,0 +1,14 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "NER EXAMPLE: RNN ARCHITECTURE",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating a Recurrent Neural Network (RNN) architecture for Named Entity Recognition (NER). It shows a sequence of inputs (X<1>, X<2>, X<3>, X<Tx>) feeding into hidden states, with horizontal arrows representing the hidden state transitions (a<0>, a<1>, a<2>, a<3>) and vertical arrows pointing to the outputs (y<1>, y<2>, y<3>, y<Ty>)."
+    }
+  ]
+}

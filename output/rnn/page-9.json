@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "HOW DO WE REPRESENT INDIVIDUAL WORDS?",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Define a vocabulary (Unique words in your data)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Save all words indexed in a dictionary"
+    },
+    {
+      "type": "paragraph",
+      "text": "Create a one-hot representation of the data - a binary vector of all 0s and a single element with value 1 corresponding to the index in the dictionary"
+    },
+    {
+      "type": "paragraph",
+      "text": "Length of this vector equals the length of the vocabulary"
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating the mapping of words (a, and, alice, hatter, yay) to unique integer indices (1, 2, 2000, 3687, 10000) and the resulting one-hot encoding vector for the word 'alice', where only the position corresponding to index 2000 is set to 1."
+    }
+  ]
+}

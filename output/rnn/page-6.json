@@ -1,0 +1,14 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "RNN ARCHITECTURE",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "Diagram illustrating the unfolding of a Recurrent Neural Network (RNN). It shows a folded representation on the left with a hidden state s, weights W, U, and V, and an input x and output o. An arrow labeled 'Unfold' points to the unfolded representation on the right, showing the network across time steps t-1, t, and t+1, with corresponding inputs (xt-1, xt, xt+1), hidden states (st-1, st, st+1), and outputs (ot-1, ot, ot+1)."
+    }
+  ]
+}

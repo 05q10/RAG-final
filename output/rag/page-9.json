@@ -1,0 +1,54 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "General-Purpose Architectures for NLP",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prior work on general-purpose architectures for NLP tasks has shown great success without the use of retrieval. A single, pre-trained language model has been shown to achieve strong performance on various classification tasks in the GLUE benchmarks [60, 61] after fine-tuning [49, 8]. GPT-2 [50] later showed that a single, left-to-right pre-trained language model could achieve strong performance across both discriminative and generative tasks. For further improvement, BART [32] and TS [51, 52] propose a single, pre-trained encoder-decoder model that leverages bi-directional attention to achieve stronger performance on discriminative and generative tasks. Our work aims to expand the scope of possible tasks with a single, unified architecture, by leveraging a retrieval module to augment pre-trained, generative language models."
+    },
+    {
+      "type": "heading",
+      "text": "Learned Retrieval",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is significant work on learning to retrieve documents in information retrieval, more recently with pre-trained, neural language models [44, 26] similar to our ones. Some work optimizes the retrieval module to aid in a specific, downstream task such as question answering, using search ranking [46], reinforcement learning [6, 63, 62], or a latent variable approach [31, 20] in our work. These successes leverage pre-trained language models to improve signatures and optimization techniques to achieve strong performance on a single task, while we show that a single retrieval-based architecture can be fine-tuned for strong performance on a variety of tasks."
+    },
+    {
+      "type": "heading",
+      "text": "Memory-based Architectures",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our document index can be seen as a large external memory for neural networks to attend to, analogous to memory networks [64, 55]. Concurrent work [14] learns to retrieve a trained embedding for each entity in the input, rather than to retrieve raw text as in our work. Other works employ the ability of language models to generate factual text by attending over entity embeddings [15, 13]. A key feature of our memory is that it is comprised of raw text rather distributed representations, which allows it to be (i) transparent and explainable, (ii) robust from a standpoint of interpretability to our model, and (ii) human-writable, enabling us to dynamically update the model's memory by editing the document index. This approach has also been used in knowledge-intensive dialog, where generators have been conditioned on retrieved text directy, albeit obtained via TF-IDF rather than end-to-end learned retrieval [9]."
+    },
+    {
+      "type": "heading",
+      "text": "Retrieve-and-edit Approaches",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our method shares some similarities with retrieve-and-edit style approaches, where a similar training input-output pair is retrieved for a given input, and then, edited to provide a final output. These approaches have proved successful in a number of domains including Machine Translation [18, 22] and Semantic Parsing [21]. Our approach does have several differences, including less emphasis on editing the retrieved output, more emphasis on aggregating content from several pieces of retrieved content, as well as learning latent retrieval, and retrieving evidence documents rather than related training pairs. This said, RAG techniques may work well in these settings, and could represent promising future work."
+    },
+    {
+      "type": "heading",
+      "text": "6 Discussion",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this work, we presented hybrid generation models with access to parametric and non-parametric memory. We showed that our RAG models obtain state of the art results on open-domain QA. We found that people prefer RAG's generation over purely parametric BART, finding RAG more factual and specific. We conducted an thorough investigation of the learned retrieval component, validating its effectiveness, and we illustrated how the retrieval index can be hot-swapped to update the model without requiring any retraining. In future work we intend to investigate (i) the two components can be jointly pre-trained from scratch, either with a denoising objective similar to BART or some other an objective. Our work opens up new research directions on how parametric and non-parametric memories interact and how to most effectively combine them, showing promising in being applied to a wide variety of NLP tasks."
+    }
+  ]
+}

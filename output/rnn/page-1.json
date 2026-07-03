@@ -1,0 +1,20 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Abstract digital background showing binary code, data graphs, and neural network patterns in blue and red tones."
+    },
+    {
+      "type": "heading",
+      "text": "Natural Language Processing",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Module IV: DEEP LEARNING: RECURRENT NEURAL NETWORKS",
+      "level": 2,
+      "indexing_type": "roman"
+    }
+  ]
+}

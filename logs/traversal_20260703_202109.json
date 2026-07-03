@@ -1,0 +1,212 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "4606c616-7ffe-489f-b886-13dbd7c81e52",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "b77a9b58-377b-4ddc-ad5c-8e5f65e97181",
+        "heading": "Abstract digital background showing binary code, data graphs, and neural network patterns in blue and red tones.",
+        "score": 0.0
+      },
+      {
+        "node_id": "fd953b35-2ff0-453e-83d5-4df332e664ea",
+        "heading": "Natural Language Processing",
+        "score": 0.6829
+      },
+      {
+        "node_id": "e92adaa0-fb67-47da-bf9f-8d5aaa7ab7e2",
+        "heading": "RNN: SEQUENCE DATA",
+        "score": 0.5943
+      },
+      {
+        "node_id": "3956db86-cf3a-43db-a107-9339ba037dad",
+        "heading": "RNN APPLICATION AREAS",
+        "score": 0.4486
+      },
+      {
+        "node_id": "1bb2e5d9-561e-4cf0-b849-2173c960aeb2",
+        "heading": "RNN ARCHITECTURE",
+        "score": 0.6086
+      },
+      {
+        "node_id": "cd81d8ed-89a8-41a8-8f7f-14ebe11c449a",
+        "heading": "CASE STUDY: NAMED ENTITY RECOGNITION",
+        "score": 0.2029
+      },
+      {
+        "node_id": "08c9a0be-3d07-4017-9a11-c1315390006b",
+        "heading": "NER EXAMPLE: RNN ARCHITECTURE",
+        "score": 0.7829
+      },
+      {
+        "node_id": "63000c43-b6e7-449e-8fa9-f2e8806747b5",
+        "heading": "Thank You",
+        "score": 0.0429
+      }
+    ],
+    "selected_id": "08c9a0be-3d07-4017-9a11-c1315390006b",
+    "selected": "NER EXAMPLE: RNN ARCHITECTURE",
+    "timestamp": "2026-07-03T20:20:45.028938"
+  },
+  {
+    "step": 2,
+    "current_node_id": "08c9a0be-3d07-4017-9a11-c1315390006b",
+    "current_node": "NER EXAMPLE: RNN ARCHITECTURE",
+    "candidates": [
+      {
+        "node_id": "730edb3f-dddf-4ecb-ac62-83a551ca8f42",
+        "heading": "A diagram illustrating a Recurrent Neural Network (RNN) architecture for Named Entity Recognition (NER). It shows a sequence of inputs (X<1>, X<2>, X<3>, X<Tx>) feeding into hidden states, with horizontal arrows representing the hidden state transitions (a<0>, a<1>, a<2>, a<3>) and vertical arrows pointing to the outputs (y<1>, y<2>, y<3>, y<Ty>).",
+        "score": 0.1429
+      },
+      {
+        "node_id": "ab9e4a58-b32f-4af1-befa-6cf1be0b156d",
+        "heading": "RNN: FORWARD PROPAGATION",
+        "score": 0.1429
+      },
+      {
+        "node_id": "8f61ca78-6da6-4afe-8ef9-7155d38be496",
+        "heading": "RNN: BACKPROPAGATION THROUGH TIME",
+        "score": 0.1429
+      },
+      {
+        "node_id": "abdd0085-7aff-46b5-8c62-9c95ac8b6e58",
+        "heading": "DIFFERENT RNN ARCHITECTURES",
+        "score": 0.7829
+      },
+      {
+        "node_id": "e2d89776-d554-4dac-99a4-2d873639deb0",
+        "heading": "DIFFERENT RNN ARCHITECTURES",
+        "score": 0.8114
+      },
+      {
+        "node_id": "22e4ec3c-c751-4e73-8187-96025fef5efb",
+        "heading": "DIFFERENT RNN ARCHITECTURES",
+        "score": 0.7829
+      },
+      {
+        "node_id": "f5cfbfce-da93-4106-8180-05f4d9212e50",
+        "heading": "DIFFERENT RNN ARCHITECTURES",
+        "score": 0.7829
+      }
+    ],
+    "selected_id": "e2d89776-d554-4dac-99a4-2d873639deb0",
+    "selected": "DIFFERENT RNN ARCHITECTURES",
+    "timestamp": "2026-07-03T20:20:48.557555"
+  },
+  {
+    "step": 3,
+    "current_node_id": "fd953b35-2ff0-453e-83d5-4df332e664ea",
+    "current_node": "Natural Language Processing",
+    "candidates": [
+      {
+        "node_id": "9da94743-5f7f-4a73-9580-df3e5ceaa836",
+        "heading": "Module IV: DEEP LEARNING: RECURRENT NEURAL NETWORKS",
+        "score": 0.6829
+      }
+    ],
+    "selected_id": "9da94743-5f7f-4a73-9580-df3e5ceaa836",
+    "selected": "Module IV: DEEP LEARNING: RECURRENT NEURAL NETWORKS",
+    "timestamp": "2026-07-03T20:20:51.481451"
+  },
+  {
+    "step": 4,
+    "current_node_id": "e2d89776-d554-4dac-99a4-2d873639deb0",
+    "current_node": "DIFFERENT RNN ARCHITECTURES",
+    "candidates": [
+      {
+        "node_id": "7e9ba67b-bfe7-4eed-8cba-40e9a7393283",
+        "heading": "Many-to-one",
+        "score": 0.2171
+      }
+    ],
+    "selected_id": "7e9ba67b-bfe7-4eed-8cba-40e9a7393283",
+    "selected": "Many-to-one",
+    "timestamp": "2026-07-03T20:20:54.378542"
+  },
+  {
+    "step": 5,
+    "current_node_id": "22e4ec3c-c751-4e73-8187-96025fef5efb",
+    "current_node": "DIFFERENT RNN ARCHITECTURES",
+    "candidates": [
+      {
+        "node_id": "4d9a06ad-62dd-4b0d-9ac6-662b816d019b",
+        "heading": "Many-to-many",
+        "score": 0.6829
+      }
+    ],
+    "selected_id": "4d9a06ad-62dd-4b0d-9ac6-662b816d019b",
+    "selected": "Many-to-many",
+    "timestamp": "2026-07-03T20:20:57.319222"
+  },
+  {
+    "step": 6,
+    "current_node_id": "abdd0085-7aff-46b5-8c62-9c95ac8b6e58",
+    "current_node": "DIFFERENT RNN ARCHITECTURES",
+    "candidates": [
+      {
+        "node_id": "fe03eb3f-3b4b-4274-836e-1946db32bd61",
+        "heading": "One-to-many",
+        "score": 0.0429
+      }
+    ],
+    "selected_id": "fe03eb3f-3b4b-4274-836e-1946db32bd61",
+    "selected": "One-to-many",
+    "timestamp": "2026-07-03T20:21:00.102397"
+  },
+  {
+    "step": 7,
+    "current_node_id": "1bb2e5d9-561e-4cf0-b849-2173c960aeb2",
+    "current_node": "RNN ARCHITECTURE",
+    "candidates": [
+      {
+        "node_id": "75d34c17-2b55-4024-b413-1164e79091a4",
+        "heading": "Diagram illustrating the unfolding of a Recurrent Neural Network (RNN). It shows a folded representation on the left with a hidden state s, weights W, U, and V, and an input x and output o. An arrow labeled 'Unfold' points to the unfolded representation on the right, showing the network across time steps t-1, t, and t+1, with corresponding inputs (xt-1, xt, xt+1), hidden states (st-1, st, st+1), and outputs (ot-1, ot, ot+1).",
+        "score": 0.1429
+      }
+    ],
+    "selected_id": "75d34c17-2b55-4024-b413-1164e79091a4",
+    "selected": "Diagram illustrating the unfolding of a Recurrent Neural Network (RNN). It shows a folded representation on the left with a hidden state s, weights W, U, and V, and an input x and output o. An arrow labeled 'Unfold' points to the unfolded representation on the right, showing the network across time steps t-1, t, and t+1, with corresponding inputs (xt-1, xt, xt+1), hidden states (st-1, st, st+1), and outputs (ot-1, ot, ot+1).",
+    "timestamp": "2026-07-03T20:21:03.017359"
+  },
+  {
+    "step": 8,
+    "current_node_id": "9da94743-5f7f-4a73-9580-df3e5ceaa836",
+    "current_node": "Module IV: DEEP LEARNING: RECURRENT NEURAL NETWORKS",
+    "candidates": [
+      {
+        "node_id": "5805db69-26c9-460d-9c8f-4ebad8da5fda",
+        "heading": "OUTLINE",
+        "score": 0.6971
+      }
+    ],
+    "selected_id": "5805db69-26c9-460d-9c8f-4ebad8da5fda",
+    "selected": "OUTLINE",
+    "timestamp": "2026-07-03T20:21:05.943292"
+  },
+  {
+    "step": 9,
+    "current_node_id": "4d9a06ad-62dd-4b0d-9ac6-662b816d019b",
+    "current_node": "Many-to-many",
+    "candidates": [
+      {
+        "node_id": "d72aeabf-8f2b-4223-9209-433b2e159f98",
+        "heading": "Tx = Ty",
+        "score": 0.0143
+      },
+      {
+        "node_id": "45c88ecb-707e-419f-a602-231fd9402305",
+        "heading": "Diagram showing a Many-to-many RNN architecture where input sequence x<1>, x<2>, ..., x<Tx> is processed through hidden states to produce an output sequence y<1>, y<2>, ..., y<Ty>.",
+        "score": 0.7829
+      },
+      {
+        "node_id": "2cc55f78-cb26-4a29-a92b-656f90bc6f10",
+        "heading": "Example: Name entity recognition",
+        "score": 0.16
+      }
+    ],
+    "selected_id": "45c88ecb-707e-419f-a602-231fd9402305",
+    "selected": "Diagram showing a Many-to-many RNN architecture where input sequence x<1>, x<2>, ..., x<Tx> is processed through hidden states to produce an output sequence y<1>, y<2>, ..., y<Ty>.",
+    "timestamp": "2026-07-03T20:21:09.153959"
+  }
+]
