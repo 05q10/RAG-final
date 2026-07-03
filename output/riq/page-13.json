@@ -1,0 +1,136 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "https://arxiv.org/abs/2206.04281",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[4] DKFZ. Longitudinal Segmentation of MS Lesions via Temporal Difference Weighting. arXiv, 2024.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://arxiv.org/abs/2409.13416",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[5] Jian et al. TimeFlow: Temporal Conditioning for Longitudinal Brain MRI Registration and Aging Analysis. IEEE TMI, 2025.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://arxiv.org/abs/2501.08667",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[6] Reuter et al. FreeSurfer Longitudinal Pipeline. NeuroImage, 2012.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://surfer.nmr.mgh.harvard.edu/fswiki/LongitudinalProcessing",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[7] Tustison et al. Longitudinal Mapping of Cortical Thickness Measurements: An ADNI-Based Evaluation Study. PMC, 2023.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204115/",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[8] Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration. PMC, 2021.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://onlinelibrary.wiley.com/doi/10.1002/hbm.25455",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] Discriminant Analysis of Longitudinal Cortical Thickness Changes in AD Using Dynamic and Network Features. NeuroImage, 2012.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3086988/",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] Bachmann et al. Longitudinal Changes in Surface-Based Brain Morphometry Measures in aMCI and AD. NeuroImage Clinical, 2023.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://www.sciencedirect.com/science/article/pii/S2213158223000608",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Zeng et al. Segmentation of Supragranular and Infragranular Layers in Ultra-High Resolution 7T Ex Vivo MRI. Cerebral Cortex, 2024.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://www.researchgate.net/publication/37663690_Segmentation_of_supragranular_and_infragranular_layers_in_ultra-high_resolution_7T_ex_vivo_MRI_of_the_human_cerebral_cortex/link/65746096fc4b416622adfd8/download/?tp=evJb250Zxh0ljp1ZmZcnN0UGFznZI6InB1IymxPY2F0aWuliwicGfZNs16InB1IymxPY2F0aW9uI19",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Billot et al. SynthSeg: Robust Machine Learning Segmentation for Large-Scale Analysis of Heterogeneous Clinical Brain MRI. PNAS, 2023.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://www.pnas.org/doi/10.1073/pnas.2216399120",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[13] Forecasting Future Anatomies: Longitudinal Brain MRI-to-MRI Prediction. arXiv, 2025.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "https://arxiv.org/abs/2511.02558",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[14] Moases Ghaffary et al. Longitudinal Structural MRI-Based Deep Learning and Radiomics Features for Predicting Alzheimer's Disease Progression. Alzheimer's Research and Therapy, 2025.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

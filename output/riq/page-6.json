@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Group C: Cortical Atrophy in Alzheimer's Disease",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "1. Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration , PMC 2021",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This study focuses on improving the sensitivity of longitudinal cortical atrophy detection in AD by incorporating anatomical constraints into the registration step. The argument is that standard registration methods can incorrectly warp brain structures, leading to underestimation or overestimation of atrophy. By constraining deformation fields to respect known anatomical boundaries, registration produces more accurate correspondence between timepoints. The study maps longitudinal changes in cortical thickness and surface area over two years across four diagnostic groups: cognitively normal, stable MCI, MCI converting to AD, and AD. The anatomically constrained method detects significant atrophy in regions where FreeSurfer fails to reach significance, particularly in early-stage MCI where changes are subtle.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Demonstrates that anatomical constraints in registration improve sensitivity to cortical atrophy detection. Provides detailed group-level atrophy maps showing which parcels change most in each disease stage.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The diagnostic group comparison framework here is exactly the clinical validation structure for our project. The atrophy maps also help identify which cortical regions are most sensitive and should be prioritized in our evaluation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2. Discriminant Analysis of Longitudinal Cortical Thickness Changes in AD Using Dynamic and Network Features , PMC 2012",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper argues that the dynamics of cortical thickness change over time are more informative than static measurements at a single visit. Rather than using thickness at one timepoint, the authors extract two temporal features: thinning speed (mm per year) and thinning ratio (endline thickness divided by baseline thickness). These are computed for each cortical ROI across ADNI subjects in four groups: AD, normal control, progressive MCI (who convert to AD), and stable MCI. A brain network is then built by computing correlations between longitudinal thickness changes across different ROIs, capturing how different regions co-degenerate. The network's clustering coefficient decreases significantly in progressive MCI, indicating disrupted cortical connectivity. A discriminant analysis classifier combining all three feature types achieves 96.1% accuracy for AD vs. NC and detects 81.7% of MCI converters six months before conversion.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "First use of temporal dynamics (rate and ratio) rather than cross-sectional thickness as classification features. The brain network approach captures inter-regional longitudinal correlations not accessible from individual ROI analysis.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper directly motivates why longitudinal segmentation needs to be consistent. Measurement noise in thickness trajectories reduces the predictive power of trajectory features. If segmentation inconsistency inflates noise, the thinning speed and ratio features become unreliable.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

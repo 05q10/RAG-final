@@ -67,7 +67,7 @@ class ImageLoader:
         ):
 
             filepath = os.path.join(
-                "evaluation",
+                "qasper",
                 self.paper_name,
                 f"page-{page_num}.jpg"
             )

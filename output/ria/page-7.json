@@ -1,0 +1,60 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "3. Longitudinal Changes in Surface-Based Brain Morphometry Measures in aMCI and AD Bachmann et al. (2023)",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bachmann et al. investigate whether cortical geometry measures beyond thickness can better capture neurodegeneration in AD and amnestic MCI. Using FreeSurfer parcellation on ADNI T1 scans at baseline and two-year follow-up, they compute four morphometric measures: cortical thickness (CTh) as the standard measure; fractal dimension (FD) as a measure of cortical complexity and gyrification at fine scales; gyrification index (GI) as a measure of local cortical folding; and sulcal depth (SD) as a measure of fold depth. All four are computed per Desikan-Killiany parcel. Statistical comparisons between AD, aMCI, and cognitively unimpaired controls are made using two-sample t-tests, and correlations with two-year ADAS-Cog 11 decline are computed via regression. FD and SD both decline significantly in AD and aMCI and correlate with cognitive decline in regions where CTh alone does not reach significance, suggesting that multi-measure morphometry provides richer information about cortical degeneration."
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Provides one of the most comprehensive multi-measure longitudinal cortical characterizations in ADNI, showing that fractal dimension and sulcal depth carry complementary information to cortical thickness."
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This establishes our clinical validation standard: ADAS-Cog correlation is the metric our pipeline must match or exceed compared to FreeSurfer. It also motivates going beyond cortical thickness to laminar measures, which may capture even finer aspects of cortical degeneration."
+    },
+    {
+      "type": "heading",
+      "text": "Group D: Laminar Segmentation",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "1. Segmentation of Supragranular and Infragranular Layers in Ultra-High Resolution 7T Ex Vivo MRI , Zeng et al. (Cerebral Cortex 2024)",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper is the foundational work for the laminar segmentation part of the project. The cortex is not homogeneous: it is organized into six distinct layers with different cell densities, connectivities patterns, and functional roles. At a coarser level, these six layers group into supragranular (layers I-III, involved in cortico-cortical communication) and infragranular (layers V-VI, involved in subcortical projections). Understanding how each compartment degenerates in AD could reveal more specific biomarkers than whole-cortical thickness. Zeng et al. work with 7T ex vivo MRI at 120 micrometre isotropic resolution from 17 human whole-hemisphere samples. Manual annotation is this resolution is expensive and limited, and laminar boundaries are only visible in small patches at a time. The proposed MrU-Net operates at multiple scales simultaneously, combining local high-resolution detail with global anatomical context. A semi-supervised training strategy uses a small number of annotated patches alongside a larger pool of unannotated images. The method achieves Dice scores above 0.8 for both supragranular and infragranular layers."
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "First automated deep learning framework for whole-hemisphere supragranular/infragranular segmentation, using a multi-resolution semi-supervised design suited to ultra-high-resolution sparse annotation settings."
+    }
+  ]
+}

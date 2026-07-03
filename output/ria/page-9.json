@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "continuous temporal encoding is also architecturally compatible with TimeFlow's approach.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3. Longitudinal Structural MRI-Based Deep Learning and Radiomics Features for Predicting Alzheimer's Disease Progression, Moaes Ghaffary et al. (Alzheimer's Research and Therapy 2025)",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper directly quantifies the clinical value of using longitudinal MRI over cross-sectional MRI. Using 228 MCI participants from ADNI with at least three T1 scans within 18 months of baseline, the authors combine 3D ResNet embeddings and gray matter radiomics features with a time-aware LSTM and attention mechanism. The model predicts MCI-to-AD conversion as a survival analysis problem. A single-timepoint ResNet achieves a c-index of roughly 0.70. Incorporating the full longitudinal MRI sequence into the LSTM raises this to 0.80 to 0.90, with gray matter radiomics providing a further marginal improvement. External validation is performed on a separate ADNI subset.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rigorous quantification of the incremental clinical value of longitudinal over cross-sectional MRI for AD progression prediction. The c-index gain of 0.10 to 0.20 is substantial and motivates the entire longitudinal approach.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Directly motivates the core premise of our project: consistent longitudinal segmentation has measurable downstream clinical value. The LSTM temporal model is also architecturally relevant as a way to integrate the four ADNI timepoints into a trajectory representation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "2. Identified Gaps",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Reading through the papers above, several consistent limitations emerge that collectively motivate the proposed project. These gaps span methodology, evaluation, and clinical translation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The most immediate methodological gap is the narrow scope of existing longitudinal deep learning segmentation methods. Wei et al. [2] and Bateriwala and Bourgeat [1], the two most directly relevant papers, both restrict temporal consistency enforcement to a small number of subcortical ROIs. No deep learning paper has applied longitudinal consistency across the full Desikan-Killyani cortical parcellation, and none has attempted consistent laminar boundary segmentation in a longitudinal setting. Zeng et al. [11] demonstrate that supragranular and infragranular segmentation is feasible using a multi-resolution semi-supervised U-Net at 7T ex vivo resolution, but this work has never been extended to in vivo 3T data or to any longitudinal cohort. The interaction between supragranular and infragranular thinning rates over time in AD, which could reveal whether laminar degeneration follows a specific spatial pattern, remains entirely unquantified.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "A second structural gap is the coupling between registration and segmentation in all existing pipelines. Wei et al. [2] require rigid pre-registration to the first timepoint before training begins. Ren et al. [3] similarly assume that intra-subject scans have been non-linearly registered. Both FreeSurfer [6] and ANTs [7] are built around registration as the primary mechanism for longitudinal consistency. None of these papers evaluate what happens when segmentation is applied to unregistered native-space scans and compared against a registered pipeline with reverse registration back to native space. This comparison, which Prof. Zeng has specifically asked for,",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

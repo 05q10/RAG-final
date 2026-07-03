@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "pushes the network to produce the same parcel labels for the same anatomy across adjacent timepoints. The smoothness constraint penalizes irregular boundary changes. The age constraint is the most novel part: it encodes expected direction and magnitude of change for each diagnostic group (CN, MCI, AD) as a soft prior, nudging the model toward biologically reasonable trajectories. The backbone throughout is V-Net.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "First paper to combine supervised cross-sectional pretraining with semi-supervised longitudinal fine-tuning using biologically motivated spatio-temporal loss terms, especially the group-level age constraint.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The framework design and loss structure are the most directly adoptable for our project. The main limitations we want to address are the narrow ROI scope (four structures vs. full parcellation and laminar layers) and the fact that the age constraint is group-level rather than subject-specific, both of which are gaps we plan to extend.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3. Local Spatiotemporal Representation Learning for Longitudinally-Consistent Neuroimage Analysis, NeurIPS 2022",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper addresses something that I had not thought about before reading it: standard self-supervised pretraining methods assume training images are independent and identically distributed, which is not true when the same subject is scanned repeatedly. Ren et al. build a pretraining framework that explicitly exploits the fact that repeated scans of the same subject's anatomy should produce similar internal feature representations. They sample pairs of scans from the same subject at different timepoints and enforce patch-level feature similarity across a shared U-Net encoder and decoder using a contrastive objective that does not require negative samples. The key technical contributions are regularization terms applied to the decoder: orthogonality regularization (preventing the decoder from collapsing to encoder features via skip connections), variance regularization (maintaining diverse spatial representations), and covariance regularization (decorrelating channel-wise activations). During fine-tuning, an additional consistency loss penalizes disagreements between segmentations for registered adjacent timepoints of the same subject. Experiments run on OASIS3 and IBIS, covering both adult and infant brain MRI. The method outperforms baselines across one-shot, few-shot, and full-supervision settings on segmentation accuracy and longitudinal consistency metrics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "First multi-scale spatiotemporal self-supervised pretraining framework for longitudinal segmentation, with a decoder regularization technique that prevents degenerate representations under longitudinal self-supervision.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The pretraining strategy is directly applicable to ADNI, where longitudinal annotations are essentially unavailable. The one-shot evaluation closely mirrors our expected label scarcity. The consistency fine-tuning loss is architecturally compatible with our four-timepoint ADNI setup.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

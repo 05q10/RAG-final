@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Experiment 4: Clinical Validation via ADAS-Cog Correlation",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "To ensure that improvements in segmentation consistency translate to meaningful outcomes, clinical validation is essential."
+    },
+    {
+      "type": "paragraph",
+      "text": "Longitudinal features such as cortical thickness and volume change rates can be extracted from the segmentation outputs. Linear mixed-effects models can then be used to study their relationship with ADAS-Cog score changes, while controlling for covariates such as age, sex, and APOE4 status."
+    },
+    {
+      "type": "paragraph",
+      "text": "Results can be compared across:"
+    },
+    {
+      "type": "heading",
+      "text": "the proposed longitudinal model",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "FreeSurfer longitudinal pipeline",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "ANTs-based measurements",
+      "level": 4,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Stronger correlations or larger effect sizes would indicate that improved temporal consistency leads to more reliable clinical biomarkers."
+    },
+    {
+      "type": "heading",
+      "text": "Experiment 5: TimeFlow Integration for Scan Synthesis and Initialization",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This experiment explores using TimeFlow as a supporting component to improve both initialization and data efficiency in the longitudinal segmentation pipeline. The deformation fields can be used to propagate baseline (t=0) segmentations to later timepoints (t=0.5, 1, and 2 years), providing temporally consistent initializations without requiring manual annotations for follow-up scans. In addition, TimeFlow's interpolation capability allows generation of intermediate scans (e.g., t=0.25 and t=0.75), which can be incorporated into training to densify the temporal signal."
+    },
+    {
+      "type": "paragraph",
+      "text": "We evaluate whether this improves training convergence, reduces inter-timepoint variability, and enhances overall temporal consistency. Since TimeFlow can be applied to both registered and unregistered scans, this also provides a way to assess how well its deformation fields generalize in native space. The data requirements remain the same as earlier experiments, with the addition of publicly available TimeFlow weights and no need for extra annotations."
+    },
+    {
+      "type": "heading",
+      "text": "References",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "[1] Bateriwala and Bourgeat. Enforcing Temporal Consistency in Deep Learning Segmentation of Brain MR Images. arXiv, 2019. https://arxiv.org/abs/1906.07160"
+    },
+    {
+      "type": "paragraph",
+      "text": "[2] Wei et al. Consistent Segmentation of Longitudinal Brain MR Images with Spatio-Temporal Constrained Networks. MICCAI, 2021. https://miccai2021.org/openaccess/paperlinks/2021/09/01/103-Paper0241.html"
+    },
+    {
+      "type": "paragraph",
+      "text": "[3] Ren et al. Local Spatiotemporal Representation Learning for Longitudinally-Consistent Neuroimage Analysis. NeurIPS, 2022."
+    }
+  ]
+}

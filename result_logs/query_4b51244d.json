@@ -1,0 +1,21 @@
+{
+  "query": "what announcement does Prophet fajan make?",
+  "final_answer": "Prophet Fajan announces that God is dead and that he has come to choose a successor from the creatures of the earth. To do this, he presents a bridge that the creatures must overcome, with the one who lasts until the end being proclaimed as the 'overman' to preserve the sanctity of the earth.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "THE BRIDGE",
+  "final_pages": [
+    "qasper\\THE BRIDGE\\page-1.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Prophet Fajan had descended from the Zagros Mountain range into the wilderness, he carried some depressing news for the many species thriving on earth."
+    }
+  ],
+  "status": "success"
+}

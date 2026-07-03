@@ -1,0 +1,41 @@
+{
+  "query": "explain methodology of Consistent Segmentation of Longitudinal Brain MR Images with Spatio-Temporal  Constrained Networks , Wei et al., MICCAI 2021",
+  "final_answer": "The methodology of Wei et al. (MICCAI 2021) employs a two-stage pipeline for the consistent segmentation of longitudinal brain MR images. First, a coarse-to-fine network consisting of CSegNet (for region localization) and FSegNet (for boundary refinement) is trained in a fully supervised manner using 257 in-house cross-sectional images across four regions of interest: the left and right hippocampus, lateral ventricle, and entorhinal cortex. Second, this network is fine-tuned on 53 ADNI longitudinal subjects (averaging 4.5 timepoints) without labels, utilizing three self-supervised loss terms: a consistency constraint to ensure the same anatomy receives the same parcel labels across adjacent timepoints, a smoothness constraint to penalize irregular boundary changes, and an age constraint that encodes the expected direction and magnitude of change for different diagnostic groups (CN, MCI, AD) as a soft prior. The backbone architecture used throughout is V-Net.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 3,
+  "paper_name": "ria",
+  "final_pages": [
+    "qasper\\ria\\page-6.jpg",
+    "qasper\\ria\\page-7.jpg",
+    "qasper\\ria\\page-1.jpg",
+    "qasper\\ria\\page-2.jpg",
+    "qasper\\ria\\page-3.jpg",
+    "qasper\\ria\\page-4.jpg",
+    "qasper\\ria\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "This paper argues that the dynamics of cortical thickness change over time are more informative than static measurements at a single visit. Rather than using thickness at one timepoint, the authors extract two temporal features: thinning speed (mm per year) and thinning ratio (endline thickness divided by baseline thickness). These are computed for each cortical ROI across ADNI subjects in four groups: AD, normal control, progressive MCI (who convert to AD), and stable MCI. A brain network is then built by computing correlations between longitudinal thickness changes across different ROIs, capturing how different regions co-degenerate. The network's clustering coefficient decreases significantly in progressive MCI, indicating disrupted cortical connectivity. A discriminant analysis classifier combining all three feature types achieves 96.1% accuracy for AD vs. NC and detects 81.7% of MCI converters six months before conversion."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 7,
+      "page_end": 7,
+      "text": "3. Longitudinal Changes in Surface-Based Brain Morphometry Measures in aMCI and AD Bachmann et al. (2023)"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 5,
+      "text": "1. Literature Review"
+    }
+  ],
+  "status": "success"
+}

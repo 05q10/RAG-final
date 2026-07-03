@@ -1,0 +1,147 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "f33a1f6f-1da7-4796-99f6-e6b97c904f45",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "25889976-b458-4098-93bf-53d5e2965087",
+        "heading": "The Bridge",
+        "score": 0.0
+      }
+    ],
+    "selected_id": "25889976-b458-4098-93bf-53d5e2965087",
+    "selected": "The Bridge",
+    "timestamp": "2026-07-03T17:24:13.673170"
+  },
+  {
+    "step": 2,
+    "current_node_id": "25889976-b458-4098-93bf-53d5e2965087",
+    "current_node": "The Bridge",
+    "candidates": [
+      {
+        "node_id": "0ce0dddc-0a8b-4957-b63e-bbb1917e31ac",
+        "heading": "Prophet Fajan had descended from the Zagros Mountain range into the wilderness, he carried some depressing news for the many species thriving on earth.",
+        "score": 0.1333
+      },
+      {
+        "node_id": "e204ed83-6645-475f-92ac-18c90a63c4d0",
+        "heading": "\"God is dead!\", he professed. \"I am here to choose his successor from you fellow beings. I present you a test, a bridge to overcome and the one that lasts at the end shall be proclaimed as the 'overman' to preserve the sanctity of earth!\" Prophet Fajan announced to the creatures.",
+        "score": 0.1333
+      },
+      {
+        "node_id": "cd113fb5-6bef-48af-8ada-5e382adc13bb",
+        "heading": "The bridge had certain hurdles and only the animals with respective qualities could overcome the segment and carry on with the journey. After accepting the devastating news of losing their god, the animals mustered up their courage and decided to find the true successor by taking up the challenge and crossing the bridge.",
+        "score": 0.0
+      },
+      {
+        "node_id": "a232172f-35ee-4581-bb12-17af0d9ed7f9",
+        "heading": "Vibrant peacocks, gibbering parakeets, giant elephants, scampering cattle of sheep and goat, the valiant lion and the wity apes were few of the animals that gathered near the bridge.",
+        "score": 0.0
+      },
+      {
+        "node_id": "370a218f-59f8-4275-acfb-5ba930464ff0",
+        "heading": "For the first test, the animals were expected to trudge barefoot, for a complete fortnight on the bridge which passed through the arid moorland.",
+        "score": 0.0
+      },
+      {
+        "node_id": "ebd80808-3b4f-43f0-89d8-aff3129596f0",
+        "heading": "The lion rebelled, \"I am the king and I shall never traverse the moors without my entourage and facilities of my hackney.\" The nonchalant peacocks followed the same notion and suggested, \"We are the most precious and appealing courtesans of the lion's court. We shall never travel barefoot or without a carriage!\"",
+        "score": 0.0
+      },
+      {
+        "node_id": "24432157-1666-492d-9857-4b238e2e3ea8",
+        "heading": "Prophet Fajan smirked and said, \"A true heir of God would never discriminate among his fellow citizens; one shall always see everyone equally. Now, as the lion and peacock might notice, the bridge has disappeared for them, thus the remaining animals shall cross the moors and wait for their second assessment.\"",
+        "score": 0.1333
+      },
+      {
+        "node_id": "d84c971e-8936-40d2-a7db-ccde444671ed",
+        "heading": "Across the moors, laid a placid lake wherein a black swan swam calmly.",
+        "score": 0.0
+      },
+      {
+        "node_id": "448e0d7a-f4f1-428c-8c6a-4a86d9c27a4e",
+        "heading": "The parakeet whispered to the crow, \"What a peculiar swan, the most displeasing one I have ever seen. \"I have heard from the other birds that it was cursed by a saint. Ugly is now what it has.\", the crow gossiped back.",
+        "score": 0.1167
+      },
+      {
+        "node_id": "7f10aac8-6d0f-46a3-817d-61515d56e3b9",
+        "heading": "Fajan appeared from dust and enunciated, \"One shall embrace imperfections and most importantly, shall never pass judgements about anyone else. Canards and surmises shall only infect a pure soul.\"",
+        "score": 0.1167
+      },
+      {
+        "node_id": "f076967d-7589-4397-b82f-14d493984095",
+        "heading": "Furthermore, for the next task, the animals had to build their houses on the bridge.",
+        "score": 0.0
+      },
+      {
+        "node_id": "524abe80-0a81-4949-9e88-1e169902b08c",
+        "heading": "Some used twigs and rocks, some saved wood, others fetched bricks and timber and finally when each creature had designed their home, the Prophet came to light and preached an aphorism,",
+        "score": 0.1167
+      },
+      {
+        "node_id": "29824477-9fa8-41ab-bd91-0250e8ba03f6",
+        "heading": "\"Individuality is the essence of an honest ancestor. I am here to choose the one that can lead not not the one that can follow. The herds of elephant and cattle have constructed the exact same houses as their neighbours. We shall leave you be.\"",
+        "score": 0.0
+      },
+      {
+        "node_id": "eeff7e95-37b2-4efd-96db-a77e00b3771a",
+        "heading": "As the animals continued their marathon on the bridge, each of them had now become more cautious and alert.",
+        "score": 0.0
+      },
+      {
+        "node_id": "a61fac32-5140-48d4-9ac8-deebcca531c6",
+        "heading": "So, for their final assessment, Prophet Fajan set up an arduous task:",
+        "score": 0.1333
+      },
+      {
+        "node_id": "87e420e4-f6b8-440d-85d0-75a397e02822",
+        "heading": "To live in a cave.",
+        "score": 0.0
+      },
+      {
+        "node_id": "7fbc6d19-44cd-400b-9bc0-6388448db95e",
+        "heading": "Although the quest seemed lucid, it had a deeper meaning.",
+        "score": 0.0
+      },
+      {
+        "node_id": "4c8f3225-9ea6-49bc-acbe-23997d2b6d45",
+        "heading": "The one who can master solitude could achieve great heights. To be self-absorbed, driven, undistracted by worldly desires is what makes a deserving heir.",
+        "score": 0.1167
+      },
+      {
+        "node_id": "3928242d-8260-41ff-8b05-c5d8ee7a189f",
+        "heading": "The horses and giraffes begged beseechingly, \"Please let us out of this doom. We cannot survive here!\"",
+        "score": 0.0
+      },
+      {
+        "node_id": "826f655b-1abb-42b9-b90b-9bc659db8880",
+        "heading": "Serpents and scorpions ended up poisoning each other and the remaining creatures could not contain their sanity!",
+        "score": 0.0
+      },
+      {
+        "node_id": "8663751b-c72e-48fe-8aa8-0efe0a05fe7b",
+        "heading": "However, the Prophet was surprised that the apes had made no such request. Out of curiosity he peeped through a narrow crevice in the cave and was flummoxed by the sight.",
+        "score": 0.1167
+      },
+      {
+        "node_id": "93b70f08-0c6c-4f4a-bc6c-cc515a7edb40",
+        "heading": "The apes had discovered fire, made carvings on the walls of the cave, grown shrubs from the seeds they had collected while travelling across the bridge and made their lives self-sufficient. Accepting and optimizing their situation, the apes had found the key to survival and proved that each one of us exists for a reason and it is only time before we unfold it!",
+        "score": 0.0
+      },
+      {
+        "node_id": "f48207ca-9d30-4a53-b615-b51246cd5653",
+        "heading": "Prophet Fajan declared the apes as the creators of the new earth with improvised values and cultures. As a gift of his utmost admiration for them, he converted them into the first earthlings that would evolve to become smarter, wittier, and an advanced species known as the humans!",
+        "score": 0.7733
+      },
+      {
+        "node_id": "9b7b80b2-55b3-40c8-9945-ddb4d92b4ae4",
+        "heading": "The bridge that the apes overcame was a bridge to transform themselves into a higher self and establish a realm of species that believed in their own intellect rather than a conjured-up faith that was termed as God!",
+        "score": 0.48
+      }
+    ],
+    "selected_id": "0ce0dddc-0a8b-4957-b63e-bbb1917e31ac",
+    "selected": "Prophet Fajan had descended from the Zagros Mountain range into the wilderness, he carried some depressing news for the many species thriving on earth.",
+    "timestamp": "2026-07-03T17:24:19.361022"
+  }
+]

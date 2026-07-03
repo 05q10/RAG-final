@@ -106,6 +106,7 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
     best_confidence = -1
     best_node = None
     best_images = []
+    backtracking_trace = []
 
     while backtracker.can_continue():
 
@@ -148,6 +149,14 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
         verification = verifier.verify(query, images)
 
         print("Verification:", verification)
+        
+        backtracking_trace.append({
+            "attempt": attempt_number,
+            "node_id": node.id if node else None,
+            "page_start": page_start,
+            "page_end": page_end,
+            "verification": verification
+        })
 
         # Track best partial
         if verification.get("useful", False):
@@ -192,7 +201,9 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
                 "page_start": page_start,
                 "page_end": page_end,
                 "attempts": attempt_number,
-                "log_path": log_path
+                "log_path": log_path,
+                "trace": traversal_engine.logger.logs,
+                "backtracking": backtracking_trace
             }
 
             if is_json:
@@ -253,7 +264,9 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
             "page_start": best_node.page_start,
             "page_end": best_node.page_end,
             "attempts": backtracker.attempts,
-            "log_path": log_path
+            "log_path": log_path,
+            "trace": traversal_engine.logger.logs,
+            "backtracking": backtracking_trace
         }
 
         if is_json:
@@ -291,7 +304,9 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
         "confidence": 0.0,
         "reason": "No answer found in document",
         "attempts": backtracker.attempts,
-        "log_path": log_path
+        "log_path": log_path,
+        "trace": traversal_engine.logger.logs,
+        "backtracking": backtracking_trace
     }
 
     if is_json:

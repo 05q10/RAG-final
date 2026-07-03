@@ -37,10 +37,11 @@ class TraversalLogger:
 
         entry = {
             "step": step,
-            "current_node": node.text,
+            "current_node_id": node.id if node else None,
+            "current_node": node.text if node else None,
             "candidates": candidates,
-            "selected": selected.text
-            if selected else None,
+            "selected_id": selected.id if selected else None,
+            "selected": selected.text if selected else None,
             "timestamp": datetime.now().isoformat()
         }
 

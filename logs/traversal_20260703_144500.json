@@ -1,0 +1,197 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "6c82619d-5ab2-4d76-8fc0-d5fd9e2b4753",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "9861ae26-25ae-4a3c-b5a0-e6295afa7cd8",
+        "heading": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+        "score": 0.665
+      },
+      {
+        "node_id": "f8d7d246-2e19-4e15-a5b2-4e381a86a9a3",
+        "heading": "Group C: Cortical Atrophy in Alzheimer's Disease",
+        "score": 0.345
+      },
+      {
+        "node_id": "299eaa5b-e632-4c6f-bcf5-76ddb388b0ea",
+        "heading": "Group D: Laminar Segmentation",
+        "score": 0.185
+      },
+      {
+        "node_id": "3fad3550-5179-4074-8f39-65888326e349",
+        "heading": "Group E: Background and Supporting Papers",
+        "score": 0.505
+      }
+    ],
+    "selected_id": "9861ae26-25ae-4a3c-b5a0-e6295afa7cd8",
+    "selected": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+    "timestamp": "2026-07-03T14:44:42.942424"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9861ae26-25ae-4a3c-b5a0-e6295afa7cd8",
+    "current_node": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+    "candidates": [
+      {
+        "node_id": "56c330c2-3789-455e-b413-7727186a0c69",
+        "heading": "1. Literature Review",
+        "score": 0.665
+      }
+    ],
+    "selected_id": "56c330c2-3789-455e-b413-7727186a0c69",
+    "selected": "1. Literature Review",
+    "timestamp": "2026-07-03T14:44:45.703538"
+  },
+  {
+    "step": 3,
+    "current_node_id": "3fad3550-5179-4074-8f39-65888326e349",
+    "current_node": "Group E: Background and Supporting Papers",
+    "candidates": [
+      {
+        "node_id": "93e0a00f-82bc-42c2-8cb6-a48f73b8cff8",
+        "heading": "1. SynthSeg+: Robust Machine Learning Segmentation for Large-Scale Analysis of Heterogeneous Clinical Brain MRI , Billot et al. (PNAS 2023)",
+        "score": 0.665
+      },
+      {
+        "node_id": "e5c38f98-568a-4ac7-afa3-421460f1d8a7",
+        "heading": "2. Longitudinal Brain MRI-to-MRI Prediction , Forecasting Future Anatomies (arXiv 2025)",
+        "score": 0.345
+      },
+      {
+        "node_id": "7d6dba82-6456-4646-b33e-2b22504e3356",
+        "heading": "3. Longitudinal Structural MRI-Based Deep Learning and Radiomics Features for Predicting Alzheimer's Disease Progression, Moaes Ghaffary et al. (Alzheimer's Research and Therapy 2025)",
+        "score": 0.505
+      },
+      {
+        "node_id": "58b8f06a-9548-446e-9fcd-647505751bf0",
+        "heading": "2. Identified Gaps",
+        "score": 0.185
+      },
+      {
+        "node_id": "75ca1129-427b-47c1-8bb4-0a018c76b44a",
+        "heading": "3. Research Proposal",
+        "score": 0.425
+      },
+      {
+        "node_id": "cdd45d79-0708-4037-8252-67da0cd2bc7c",
+        "heading": "References",
+        "score": 0.025
+      }
+    ],
+    "selected_id": "93e0a00f-82bc-42c2-8cb6-a48f73b8cff8",
+    "selected": "1. SynthSeg+: Robust Machine Learning Segmentation for Large-Scale Analysis of Heterogeneous Clinical Brain MRI , Billot et al. (PNAS 2023)",
+    "timestamp": "2026-07-03T14:44:48.782646"
+  },
+  {
+    "step": 4,
+    "current_node_id": "56c330c2-3789-455e-b413-7727186a0c69",
+    "current_node": "1. Literature Review",
+    "candidates": [
+      {
+        "node_id": "5364b4dd-b920-4508-9bba-155122bc9395",
+        "heading": "The papers reviewed below are organized across five thematic groups. For each paper, I have tried to summarize what the method actually does, what makes it different from prior work, what dataset it uses, and why it is relevant to our project specifically.",
+        "score": 0.125
+      },
+      {
+        "node_id": "d12190b8-126d-4b4a-90c9-5f9dd6e99e71",
+        "heading": "Group A: Longitudinal Brain MRI Segmentation (Deep Learning)",
+        "score": 0.665
+      },
+      {
+        "node_id": "b6c9e941-5767-459d-8436-aa05d2f2dfd2",
+        "heading": "Group B: Classical and Probabilistic Longitudinal Pipelines (Baselines)",
+        "score": 0.185
+      }
+    ],
+    "selected_id": "d12190b8-126d-4b4a-90c9-5f9dd6e99e71",
+    "selected": "Group A: Longitudinal Brain MRI Segmentation (Deep Learning)",
+    "timestamp": "2026-07-03T14:44:51.927764"
+  },
+  {
+    "step": 5,
+    "current_node_id": "f8d7d246-2e19-4e15-a5b2-4e381a86a9a3",
+    "current_node": "Group C: Cortical Atrophy in Alzheimer's Disease",
+    "candidates": [
+      {
+        "node_id": "a9ba33c5-50c1-4b3e-a6b8-b5fc2ff37f01",
+        "heading": "1. Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration , PMC 2021",
+        "score": 0.665
+      },
+      {
+        "node_id": "d58ace14-3283-43f7-af62-99e19ceacf8a",
+        "heading": "2. Discriminant Analysis of Longitudinal Cortical Thickness Changes in AD Using Dynamic and Network Features , PMC 2012",
+        "score": 0.345
+      },
+      {
+        "node_id": "7545cf74-6b87-4f65-9d5d-5bcdcbec0ff0",
+        "heading": "3. Longitudinal Changes in Surface-Based Brain Morphometry Measures in aMCI and AD Bachmann et al. (2023)",
+        "score": 0.185
+      }
+    ],
+    "selected_id": "a9ba33c5-50c1-4b3e-a6b8-b5fc2ff37f01",
+    "selected": "1. Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration , PMC 2021",
+    "timestamp": "2026-07-03T14:44:54.711255"
+  },
+  {
+    "step": 6,
+    "current_node_id": "93e0a00f-82bc-42c2-8cb6-a48f73b8cff8",
+    "current_node": "1. SynthSeg+: Robust Machine Learning Segmentation for Large-Scale Analysis of Heterogeneous Clinical Brain MRI , Billot et al. (PNAS 2023)",
+    "candidates": [
+      {
+        "node_id": "e5ea79f1-8870-459c-9505-f2dbd149a38f",
+        "heading": "SynthSeg+ addresses a practical problem that I think most neuroimaging papers underestimate: models trained on one scanner or protocol fail when deployed on different acquisitions. The solution is to train exclusively on synthetic MRI generated by randomizing intensity appearance over anatomical label maps. Because the model never sees real MRI during training, it learns features based on anatomy rather than acquisition-specific contrast. At test time, it generalizes to any contrast or resolution without retraining. SynthSeg+ extends the original SynthSeg with modules for cortex parcelsation, automated quality control, and intracranial volume estimation. Validation on over 15,000 heterogeneous clinical scans demonstrates consistent performance across field strengths, scanners, and pathologies.",
+        "score": 0.845
+      },
+      {
+        "node_id": "5fc87187-3d70-484e-94cf-67fe44caaf2c",
+        "heading": "Novelty:",
+        "score": 0.32
+      },
+      {
+        "node_id": "37470d8b-14dc-429b-843d-8d475acfbed7",
+        "heading": "Relevance:",
+        "score": 0.185
+      }
+    ],
+    "selected_id": "e5ea79f1-8870-459c-9505-f2dbd149a38f",
+    "selected": "SynthSeg+ addresses a practical problem that I think most neuroimaging papers underestimate: models trained on one scanner or protocol fail when deployed on different acquisitions. The solution is to train exclusively on synthetic MRI generated by randomizing intensity appearance over anatomical label maps. Because the model never sees real MRI during training, it learns features based on anatomy rather than acquisition-specific contrast. At test time, it generalizes to any contrast or resolution without retraining. SynthSeg+ extends the original SynthSeg with modules for cortex parcelsation, automated quality control, and intracranial volume estimation. Validation on over 15,000 heterogeneous clinical scans demonstrates consistent performance across field strengths, scanners, and pathologies.",
+    "timestamp": "2026-07-03T14:44:57.651934"
+  },
+  {
+    "step": 7,
+    "current_node_id": "d12190b8-126d-4b4a-90c9-5f9dd6e99e71",
+    "current_node": "Group A: Longitudinal Brain MRI Segmentation (Deep Learning)",
+    "candidates": [
+      {
+        "node_id": "1946eb14-1868-4066-9d82-4e9436c4bb2b",
+        "heading": "1. Enforcing Temporal Consistency in Deep Learning Segmentation of Brain MR Images, Bateriwala and Bourgeat (arXiv 2019)",
+        "score": 0.665
+      },
+      {
+        "node_id": "beba0fbb-cdbb-44d5-b8cf-f36c379f147c",
+        "heading": "2. Consistent Segmentation of Longitudinal Brain MR Images with Spatio-Temporal Constrained Networks , Wei et al., MICCAI 2021",
+        "score": 0.585
+      },
+      {
+        "node_id": "30a05680-41ff-4bae-b1b4-2584d8bd6372",
+        "heading": "3. Local Spatiotemporal Representation Learning for Longitudinally-Consistent Neuroimage Analysis, NeurIPS 2022",
+        "score": 0.505
+      },
+      {
+        "node_id": "2efe07fa-20e5-4d40-8eef-c863d633fc3f",
+        "heading": "4. Longitudinal Segmentation of MS Lesions via Temporal Difference Weighting, DKFZ (arXiv 2024)",
+        "score": 0.345
+      },
+      {
+        "node_id": "301fc1f1-6a85-4196-8dc4-8bbbe40197c7",
+        "heading": "5. TimeFlow: Temporal Conditioning for Longitudinal Brain MRI Registration and Aging Analysis , Jian et al. (IEEE TMI 2025)",
+        "score": 0.24
+      }
+    ],
+    "selected_id": "1946eb14-1868-4066-9d82-4e9436c4bb2b",
+    "selected": "1. Enforcing Temporal Consistency in Deep Learning Segmentation of Brain MR Images, Bateriwala and Bourgeat (arXiv 2019)",
+    "timestamp": "2026-07-03T14:45:00.772854"
+  }
+]

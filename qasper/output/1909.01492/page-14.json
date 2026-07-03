@@ -1,8 +1,0 @@
-{
-  "blocks": [
-    {
-      "type": "figure",
-      "text": "Figure 7: AG News character-level models with different training objectives (trained at δ=3) against different pertubation budgets in nominal accuracy, adversarial accuracy, exhaustively verified accuracy (Oracle), and IBP verified accuracy. Note that exhaustive verification is not scalable to pertubation budget 3 and beyond. The figure contains four subplots (a) Normal Training, (b) Adversarial Training, (c) Data Augmentation Training, and (d) Verifiable Training (IBP), each plotting Accuracy (%), Adv. Acc, Oracle, and IBP-verified against Perturbation Budget from 1 to 6."
-    }
-  ]
-}

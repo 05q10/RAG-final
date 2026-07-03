@@ -154,6 +154,7 @@ class TraversalEngine:
 
                 candidates_log.append(
                     {
+                        "node_id": child.id,
                         "heading": child.text,
                         "score": round(plc, 4)
                     }

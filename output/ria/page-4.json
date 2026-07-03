@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "First registration framework to model neuroanatomy as a continuous function of age, enabling future brain state extrapolation from only two input scans without explicit smoothness regularizers. The bidirectional consistency constraints are a principled alternative to explicit temporal regularization."
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "TimeFlow's deformation fields can propagate a t=0 segmentation mask forward to t=0.5, 1, and 2 years as consistently warm initializations for the segmentation network. Its interpolation capability can also synthesize intermediate timepoints as training augmentation. We can additionally test it on both registered and unregistered ADNI data to support the core comparison experiment."
+    },
+    {
+      "type": "heading",
+      "text": "Group B: Classical and Probabilistic Longitudinal Pipelines (Baselines)",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "1. FreeSurfer Longitudinal Pipeline , Reuter et al. (2012)",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "FreeSurfer's longitudinal pipeline is the standard classical method for longitudinal brain MRI analysis. The key idea is that initializing processing from any single timepoint introduces a systematic bias that towatimepoint's image characteristics. The longitudinal stream instead constructs an unbiased within-subject template by registering all of a subject's scans to a common space and averaging them. This template is then used to initialize skull stripping, subcortical segmentation, and cortical surface reconstruction at each timepoint. Because all visits share the same initialization, the resulting measurements are more consistent and more sensitive to true biological change rather than processing artifacts. The pipeline has been validated on multiple longitudinal cohorts and is extensively used in ADNI analyses."
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The within-subject template construction eliminates inter-timepoint processing bias that affects cross-sectional pipelines applied to longitudinal data. This was a major methodological contribution to neuroimaging."
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is our primary classical baseline. The proposed DL pipeline needs to demonstrate more consistent trajectories and stronger clinical correlations than FreeSurfer to justify the added complexity. FreeSurfer cross-sectional labels will also serve as noisy pseudo ground truth for supervised pretraining."
+    },
+    {
+      "type": "heading",
+      "text": "2. Longitudinal Mapping of Cortical Thickness Measurements: An ADNI-Based Evaluation Study, Tuxiston et al. (PMC 2023)",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper introduces the longitudinal version of the ANTs cortical thickness pipeline and evaluates it comprehensively on over 600 ADNI-1 subjects with multiple timepoints from baseline to 36 months. Like FreeSurfer, ANTs constructs a single-subject template from all timepoints. The paper's main contribution is methodological: it shows that specific processing choices, such as whether to work in template space or native subject space, have measurable impacts on both residual variability (noise) and between-subject variability (signal). Using linear mixed-effects models on the Desikan-KCillyani-Tourville parcellation, the authors show that the ANTs longitudinal pipeline achieves competitive or superior statistical power to FreeSurfer longitudinal for detecting group differences in cortical"
+    }
+  ]
+}

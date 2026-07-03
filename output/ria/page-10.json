@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "would directly isolate how much of the consistency improvement in any longitudinal pipeline comes from registration preprocessing versus the temporal consistency learning itself.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Third, the temporal regularization used in existing deep learning methods is too coarse for subject-level analysis. Wei et al. [2] include an age constraint that encodes expected population-level aging trends, but this group-level prior is not personalized to individual subjects. In a clinically heterogeneous cohort like ADNI, which spans cognitively normal subjects, stable MCI, and MCI converters, individual subjects may deviate substantially from the group trajectory. A subject who is an MCI converter will likely show faster atrophy than the group mean, and using a group-level prior as a regularizer may actually suppress detection of exactly this clinically relevant deviation. No paper in this review incorporates a subject-specific temporal prior estimated from the subject's own early scans as a personalized regularization target.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Fourth, evaluation in this field suffers from a fundamental circularity problem. All longitudinal deep learning segmentation papers evaluate against FreeSurfer or ANTs as reference standards, but both pipelines are known to produce longitudinally inconsistent labels when cross-sectional processing is used, and even the longitudinal versions have residual inconsistency. Ren et al. [3] explicitly note that FreeSurfer labels are too inconsistent to use as a reliable evaluation target for fine-grained longitudinal changes, and Jian et al. [5] make the same observation. This means that improvements in temporal consistency reported in the literature may be underestimated because the reference itself is noisy. A clean benchmark using synthetic data with programmed atrophy rates would allow objective evaluation that is not contaminated by the reference pipeline's own inconsistency.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Fifth, existing deep learning segmentation papers do not close the loop to clinical outcomes. Wei et al. [2] and Ren et al. [3] evaluate only segmentation quality metrics: Dice overlap, volume agreement, and spatiotemporal consistency scores. Neither paper tests whether improved temporal consistency translates into more meaningful clinical measurements. Bachmann et al. [10] perform ADAS-Cog correlation analysis, but they use cross-sectional FreeSurfer rather than any temporally consistent deep learning model. The paper by Moaes Ghaffary et al. [14] provides the strongest evidence that longitudinal MRI information improves clinical prediction, raising the c-index for MCI conversion from 0.70 to 0.80 to 0.90, but this improvement is achieved using raw image features rather than segmentation segmentations. Demonstrating that a deep learning pipeline with explicit temporal consistency produces stronger ADAS-Cog correlations than FreeSurfer would be the most clinically compelling result this project could produce.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3. Research Proposal",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The following experiments are proposed to directly address the gaps identified above. Each experiment is motivated by a specific gap, specifies the data and infrastructure needed, and identifies what a successful result would look like. The experiments are designed to be modular and build incrementally on each other so that early results can inform later design decisions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Experiment 1: Registered vs. Unregistered Longitudinal Segmentation",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "One of the key questions that emerged from the literature is how much of the observed temporal consistency comes from registration versus what is actually learned by the model. Most existing methods assume pre-registered scans, but this makes it difficult to separate the effect of alignment",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

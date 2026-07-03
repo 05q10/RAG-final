@@ -1,0 +1,112 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "efff809c-e017-4151-af87-a8e9772cdcef",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "44de247c-dec2-4918-9880-455bdca8de79",
+        "heading": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+        "score": 0.025
+      },
+      {
+        "node_id": "8ea8580d-c5c3-41f9-91da-7d468e9a9abe",
+        "heading": "Group C: Cortical Atrophy in Alzheimer's Disease",
+        "score": 0.025
+      },
+      {
+        "node_id": "571f41f8-a5cf-422f-ba15-68932d091b40",
+        "heading": "Group D: Laminar Segmentation",
+        "score": 0.025
+      },
+      {
+        "node_id": "2272b83b-d979-490b-a578-8a7c2c8f6a06",
+        "heading": "Group E: Background and Supporting Papers",
+        "score": 0.025
+      }
+    ],
+    "selected_id": "44de247c-dec2-4918-9880-455bdca8de79",
+    "selected": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+    "timestamp": "2026-07-03T16:31:46.554642"
+  },
+  {
+    "step": 2,
+    "current_node_id": "44de247c-dec2-4918-9880-455bdca8de79",
+    "current_node": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+    "candidates": [
+      {
+        "node_id": "ea215b9c-0b87-4f29-8879-9c2329ecb2dc",
+        "heading": "1. Literature Review",
+        "score": 0.025
+      }
+    ],
+    "selected_id": "ea215b9c-0b87-4f29-8879-9c2329ecb2dc",
+    "selected": "1. Literature Review",
+    "timestamp": "2026-07-03T16:31:49.090697"
+  },
+  {
+    "step": 3,
+    "current_node_id": "8ea8580d-c5c3-41f9-91da-7d468e9a9abe",
+    "current_node": "Group C: Cortical Atrophy in Alzheimer's Disease",
+    "candidates": [
+      {
+        "node_id": "1e40cbd4-9e2a-4fd2-94a4-6d52f5793e2c",
+        "heading": "1. Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration , PMC 2021",
+        "score": 0.665
+      },
+      {
+        "node_id": "f24d1b4a-d5d1-4f84-9a3d-fde0a01c66bf",
+        "heading": "2. Discriminant Analysis of Longitudinal Cortical Thickness Changes in AD Using Dynamic and Network Features , PMC 2012",
+        "score": 0.345
+      },
+      {
+        "node_id": "1b466653-774f-49b7-b936-d551efd971f3",
+        "heading": "3. Longitudinal Changes in Surface-Based Brain Morphometry Measures in aMCI and AD Bachmann et al. (2023)",
+        "score": 0.185
+      }
+    ],
+    "selected_id": "1e40cbd4-9e2a-4fd2-94a4-6d52f5793e2c",
+    "selected": "1. Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration , PMC 2021",
+    "timestamp": "2026-07-03T16:31:52.243006"
+  },
+  {
+    "step": 4,
+    "current_node_id": "571f41f8-a5cf-422f-ba15-68932d091b40",
+    "current_node": "Group D: Laminar Segmentation",
+    "candidates": [
+      {
+        "node_id": "946faec5-6d6c-45fd-ae15-60d2887046fd",
+        "heading": "1. Segmentation of Supragranular and Infragranular Layers in Ultra-High Resolution 7T Ex Vivo MRI , Zeng et al. (Cerebral Cortex 2024)",
+        "score": 0.05
+      }
+    ],
+    "selected_id": "946faec5-6d6c-45fd-ae15-60d2887046fd",
+    "selected": "1. Segmentation of Supragranular and Infragranular Layers in Ultra-High Resolution 7T Ex Vivo MRI , Zeng et al. (Cerebral Cortex 2024)",
+    "timestamp": "2026-07-03T16:31:54.649175"
+  },
+  {
+    "step": 5,
+    "current_node_id": "1e40cbd4-9e2a-4fd2-94a4-6d52f5793e2c",
+    "current_node": "1. Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration , PMC 2021",
+    "candidates": [
+      {
+        "node_id": "eac94d78-6f5b-4ac7-ac15-bb36746b749a",
+        "heading": "This study focuses on improving the sensitivity of longitudinal cortical atrophy detection in AD by incorporating anatomical constraints into the registration step. The argument is that standard registration methods can incorrectly warp brain structures, leading to underestimation or overestimation of atrophy. By constraining deformation fields to respect known anatomical boundaries, registration produces more accurate correspondence between timepoints. The study maps longitudinal changes in cortical thickness and surface area over two years across four diagnostic groups: cognitively normal, stable MCI, MCI converting to AD, and AD. The anatomically constrained method detects significant atrophy in regions where FreeSurfer fails to reach significance, particularly in early-stage MCI where changes are subtle.",
+        "score": 0.79
+      },
+      {
+        "node_id": "cdb70045-81b5-45bb-b3b2-f2a4edaaed0d",
+        "heading": "Novelty:",
+        "score": 0.32
+      },
+      {
+        "node_id": "5ec1b804-0a41-4068-b2a1-f0f78bd930d8",
+        "heading": "Relevance:",
+        "score": 0.21
+      }
+    ],
+    "selected_id": "eac94d78-6f5b-4ac7-ac15-bb36746b749a",
+    "selected": "This study focuses on improving the sensitivity of longitudinal cortical atrophy detection in AD by incorporating anatomical constraints into the registration step. The argument is that standard registration methods can incorrectly warp brain structures, leading to underestimation or overestimation of atrophy. By constraining deformation fields to respect known anatomical boundaries, registration produces more accurate correspondence between timepoints. The study maps longitudinal changes in cortical thickness and surface area over two years across four diagnostic groups: cognitively normal, stable MCI, MCI converting to AD, and AD. The anatomically constrained method detects significant atrophy in regions where FreeSurfer fails to reach significance, particularly in early-stage MCI where changes are subtle.",
+    "timestamp": "2026-07-03T16:31:57.292154"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "from the effect of temporal modeling. To explore this, two parallel pipelines can be set up on the same ADNI subjects. In the first pipeline, unregistered native-space scans are directly used as input to a temporally-conditioned segmentation model that processes all four timepoints jointly. To help capture temporal changes without explicit alignment, a Difference Weighting Block can be incorporated to extract change-specific features across time.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In the second pipeline, the same model is applied to rigidly pre-registered scans, and the resulting segmentation masks are reverse-registered back to native space to ensure a fair comparison. Both pipelines can be evaluated using inter-timepoint consistency metrics such as ASPC and STCS, along with smoothness of cortical thickness trajectories and correlation of atrophy rates with ADAS-Cog scores. If the unregistered pipeline performs comparably to the registered one, this would indicate that temporal consistency can be learned directly, reducing dependence on preprocessing steps like registration.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Experiment 2: Temporally-Consistent Full Cortical Parcel Segmentation",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most existing longitudinal segmentation approaches focus on a limited set of regions, which restricts their applicability. Extending these methods to full cortical parcellation is therefore an important step. A possible approach is to build on the coarse-to-fine framework proposed by Wei et al., but extend it to the full Desikan-Killiany atlas. Supervised pretraining can be performed using FreeSurfer cross-sectional labels as pseudo ground truth, followed by longitudinal fine-tuning on ADNI subjects using temporal consistency constraints.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Instead of using a group-level age prior, a subject-specific trajectory prior can be introduced. This can be estimated from the first two timepoints (t=0 and t=0.5 years) and used as a soft constraint to guide predictions at later timepoints. Evaluation can include Dice scores for each parcel, inter-timepoint consistency metrics, and correlation between cortical thickness trajectories and ADAS-Cog scores. Comparison with the FreeSurfer longitudinal pipeline will help assess whether the proposed approach improves both consistency and clinical relevance.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Experiment 3: Longitudinal Laminar Segmentation on In Vivo ADNI Data",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "A particularly novel direction is extending laminar segmentation to a longitudinal in vivo setting. The starting point is a model trained on high-resolution 7T ex vivo data, which distinguishes supragranular and infragranular layers. Since ADNI data is 3T in vivo and much lower resolution, there is a significant domain gap. To address this, knowledge distillation can be used, where the high-resolution model provides soft targets to guide adaptation to 3T data.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Incorporating even a small number of manually annotated in vivo samples could further stabilise training and provide a benchmark for evaluation. Once adapted, a temporal consistency constraint can be applied across all four timepoints to ensure that laminar boundaries evolve smoothly over time. This setup allows investigation of whether supragranular and infragranular layers exhibit different thinning patterns during disease progression, and whether one consistently precedes the other.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

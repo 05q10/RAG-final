@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "1. Literature Review",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The papers reviewed below are organized across five thematic groups. For each paper, I have tried to summarize what the method actually does, what makes it different from prior work, what dataset it uses, and why it is relevant to our project specifically."
+    },
+    {
+      "type": "heading",
+      "text": "Group A: Longitudinal Brain MRI Segmentation (Deep Learning)",
+      "level": 3,
+      "indexing_type": "mixed"
+    },
+    {
+      "type": "heading",
+      "text": "1. Enforcing Temporal Consistency in Deep Learning Segmentation of Brain MR Images, Bateriwala and Bourgeat (arXiv 2019)",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is probably the earliest deep learning paper that explicitly tries to deal with temporal inconsistency in brain MRI segmentation. The core observation is simple but important: standard CNNs trained independently on each scan will sometimes assign different labels to the same anatomy at different timepoints, which does not make biological sense given that brain changes are gradual. The fix the authors propose is to feed the model slices from prior timepoints of the same subject alongside the current scan, so the network can condition its current prediction on what it saw before. They try a few versions of this, from basic concatenation to more structured conditioning, and test everything on the EADC-ADNI Harmonized Hippocampus Protocol, which provides 135 ADNI scans with expert hippocampus labels. The main finding is that temporally-conditioned 2D models can achieve Dice scores comparable to 3D models while also producing smoother volume measurements across timepoints."
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is the first deep learning paper to treat longitudinal segmentation as a temporal conditioning problem and directly demonstrate reduced inter-timepoint label inconsistency on ADNI data."
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper sets up the core problem for our project. The ADNI hippocampus setting overlaps directly with what we are working with, and the basic design here functions as a starting baseline to build on."
+    },
+    {
+      "type": "heading",
+      "text": "2. Consistent Segmentation of Longitudinal Brain MR Images with Spatio-Temporal Constrained Networks, Wei et al., MICCAI 2021",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is probably the most directly related paper to what we are proposing. The scenario the authors tackle is one where labelled data exists only for cross-sectional images, not for the longitudinal follow-up scans. Their pipeline has two stages. First, a coarse-to-fine network (CSegNet for region localization and FSegNet for finer boundary refinement) is trained in a fully supervised way on 257 in-house cross-sectional images across four ROIs: left and right hippocampus, lateral ventricle, and entorhinal cortex. Second, this network is fine-tuned on 53 ADNI longitudinal subjects (each with 2 to 11 visits, mean 4.5 timepoints) without any labels, using three self-supervised loss terms. The consistency constraint"
+    }
+  ]
+}

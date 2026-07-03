@@ -1,0 +1,112 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "70543c06-2f16-4a5f-a982-4d23918d9ef2",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "5a45faf4-039f-48bc-bc0b-221121d31cac",
+        "heading": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+        "score": 0.7611
+      },
+      {
+        "node_id": "5da3c1bd-b61c-4c9c-a8fe-39579b69096b",
+        "heading": "Group C: Cortical Atrophy in Alzheimer's Disease",
+        "score": 0.5916
+      },
+      {
+        "node_id": "1708568e-e548-4e53-a4a5-957851c791eb",
+        "heading": "Group D: Laminar Segmentation",
+        "score": 0.6168
+      },
+      {
+        "node_id": "2f07cf81-29c7-425c-a674-8059e7ce7a15",
+        "heading": "Group E: Background and Supporting Papers",
+        "score": 0.3621
+      }
+    ],
+    "selected_id": "5a45faf4-039f-48bc-bc0b-221121d31cac",
+    "selected": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+    "timestamp": "2026-07-03T14:02:27.534046"
+  },
+  {
+    "step": 2,
+    "current_node_id": "5a45faf4-039f-48bc-bc0b-221121d31cac",
+    "current_node": "Longitudinal Brain MRI Segmentation for Quantifying Volumetric and Laminar Neurodegeneration in Alzheimer's Disease",
+    "candidates": [
+      {
+        "node_id": "072f629e-7d31-4323-9adb-8efcb0992ba0",
+        "heading": "1. Literature Review",
+        "score": 0.0211
+      }
+    ],
+    "selected_id": "072f629e-7d31-4323-9adb-8efcb0992ba0",
+    "selected": "1. Literature Review",
+    "timestamp": "2026-07-03T14:02:29.950532"
+  },
+  {
+    "step": 3,
+    "current_node_id": "1708568e-e548-4e53-a4a5-957851c791eb",
+    "current_node": "Group D: Laminar Segmentation",
+    "candidates": [
+      {
+        "node_id": "8e3eef19-0b41-438f-837c-28faf684eba6",
+        "heading": "1. Segmentation of Supragranular and Infragranular Layers in Ultra-High Resolution 7T Ex Vivo MRI , Zeng et al. (Cerebral Cortex 2024)",
+        "score": 0.1368
+      }
+    ],
+    "selected_id": "8e3eef19-0b41-438f-837c-28faf684eba6",
+    "selected": "1. Segmentation of Supragranular and Infragranular Layers in Ultra-High Resolution 7T Ex Vivo MRI , Zeng et al. (Cerebral Cortex 2024)",
+    "timestamp": "2026-07-03T14:02:32.717877"
+  },
+  {
+    "step": 4,
+    "current_node_id": "5da3c1bd-b61c-4c9c-a8fe-39579b69096b",
+    "current_node": "Group C: Cortical Atrophy in Alzheimer's Disease",
+    "candidates": [
+      {
+        "node_id": "a1840628-8d56-46e9-abb6-f65c0497afad",
+        "heading": "1. Enhanced Detection of Cortical Atrophy in AD Using Structural MRI with Anatomically Constrained Longitudinal Registration , PMC 2021",
+        "score": 0.1263
+      },
+      {
+        "node_id": "89393744-39ee-49ec-add8-b7d248af70bd",
+        "heading": "2. Discriminant Analysis of Longitudinal Cortical Thickness Changes in AD Using Dynamic and Network Features , PMC 2012",
+        "score": 0.7716
+      },
+      {
+        "node_id": "b3b9730f-9f53-41ba-a720-980264b6c116",
+        "heading": "3. Longitudinal Changes in Surface-Based Brain Morphometry Measures in aMCI and AD Bachmann et al. (2023)",
+        "score": 0.4463
+      }
+    ],
+    "selected_id": "89393744-39ee-49ec-add8-b7d248af70bd",
+    "selected": "2. Discriminant Analysis of Longitudinal Cortical Thickness Changes in AD Using Dynamic and Network Features , PMC 2012",
+    "timestamp": "2026-07-03T14:02:35.990272"
+  },
+  {
+    "step": 5,
+    "current_node_id": "89393744-39ee-49ec-add8-b7d248af70bd",
+    "current_node": "2. Discriminant Analysis of Longitudinal Cortical Thickness Changes in AD Using Dynamic and Network Features , PMC 2012",
+    "candidates": [
+      {
+        "node_id": "74504e0f-acd2-4c4d-b335-edd614150db4",
+        "heading": "This paper argues that the dynamics of cortical thickness change over time are more informative than static measurements at a single visit. Rather than using thickness at one timepoint, the authors extract two temporal features: thinning speed (mm per year) and thinning ratio (endline thickness divided by baseline thickness). These are computed for each cortical ROI across ADNI subjects in four groups: AD, normal control, progressive MCI (who convert to AD), and stable MCI. A brain network is then built by computing correlations between longitudinal thickness changes across different ROIs, capturing how different regions co-degenerate. The network's clustering coefficient decreases significantly in progressive MCI, indicating disrupted cortical connectivity. A discriminant analysis classifier combining all three feature types achieves 96.1% accuracy for AD vs. NC and detects 81.7% of MCI converters six months before conversion.",
+        "score": 0.7663
+      },
+      {
+        "node_id": "da4f4e90-2edc-410f-9fe9-e27bcba922ce",
+        "heading": "Novelty:",
+        "score": 0.1758
+      },
+      {
+        "node_id": "a9ef08cd-9ebe-4426-a3f6-4ff660fbe792",
+        "heading": "Relevance:",
+        "score": 0.0958
+      }
+    ],
+    "selected_id": "74504e0f-acd2-4c4d-b335-edd614150db4",
+    "selected": "This paper argues that the dynamics of cortical thickness change over time are more informative than static measurements at a single visit. Rather than using thickness at one timepoint, the authors extract two temporal features: thinning speed (mm per year) and thinning ratio (endline thickness divided by baseline thickness). These are computed for each cortical ROI across ADNI subjects in four groups: AD, normal control, progressive MCI (who convert to AD), and stable MCI. A brain network is then built by computing correlations between longitudinal thickness changes across different ROIs, capturing how different regions co-degenerate. The network's clustering coefficient decreases significantly in progressive MCI, indicating disrupted cortical connectivity. A discriminant analysis classifier combining all three feature types achieves 96.1% accuracy for AD vs. NC and detects 81.7% of MCI converters six months before conversion.",
+    "timestamp": "2026-07-03T14:02:39.263997"
+  }
+]

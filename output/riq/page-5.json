@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "thickness. This is one of the more rigorous methodological evaluations of longitudinal processing pipelines on ADNI that I came across.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Demonstrates that pipeline design choices have a quantifiable effect on scientific interpretability, and provides a rigorous statistical framework for evaluating longitudinal processing methods.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is our second classical baseline. The Desikan-Killiany-Tourville parcellation used here is the same target as our project. The statistical evaluation framework (LME with residual and between-subject variance) is directly adoptable for evaluating the proposed DL pipeline.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3. An open-source tool for longitudinal whole-brain and white matter lesion segmentation, Cerri et al",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper introduces SAMSEG-Long, a probabilistic longitudinal segmentation framework that extends the SAMSEG cross-sectional model to explicitly account for temporal consistency across repeated scans of the same subject. Unlike FreeSurfer and ANTs, which rely heavily on registration and template construction, this method introduces subject-specific latent variables that act as a shared anatomical and intensity prior across timepoints. This effectively creates a \"subject-specific atlas\" that regularizes segmentation while still allowing gradual biological changes.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The key idea is to model all timepoints jointly within a generative Bayesian framework rather than processing them independently or only linking them through registration. Temporal consistency is enforced both in the segmentation prior (through shared atlas deformation parameters) and in the intensity model (through shared Gaussian parameters across timepoints). The method is evaluated on large-scale datasets including ADNI and OASIS, where it demonstrates improved test-retest reliability and greater sensitivity to longitudinal disease effects compared to both cross-sectional SAMSEG and FreeSurfer's longitudinal pipeline.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Novelty:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Introduces a fully probabilistic generative framework for longitudinal segmentation with explicit temporal coupling via subject-specific latent variables, rather than relying solely on registration or post-hoc smoothing.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Relevance:",
+      "level": 5,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This provides a strong non-deep-learning baseline that already achieves high temporal consistency and improved disease sensitivity. It is particularly important for our project because it shows that longitudinal consistency can be achieved without deep learning, raising the bar for demonstrating the added value of DL-based temporal models.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}
