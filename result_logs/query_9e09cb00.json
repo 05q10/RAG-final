@@ -1,0 +1,38 @@
+{
+  "query": "WWhat is the exact dollar cost per document for building the RAPTOR tree using GPT-3.5-turbo?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 4,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "To assess the computational efficiency and cost-effectiveness of RAPTOR’s tree-building process, we conducted experiments on a consumer-grade laptop, specifically an Apple M1 Mac with 16GB of RAM. These experiments aimed to demonstrate the scalability and feasibility of RAPTOR on typical hardware. We varied the context length from 12,500 to 58,000 tokens and measured both the token expenditure and the time required to complete the tree-building process, from initial splitting and embedding to the construction of the final root node."
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "Figure 6: Build time as a function of document length for documents of up to 80,000 tokens. RAP-TOR tree construction time scales linearly with document length for each of the datasets. The figure shows a line graph plotting 'Time in seconds' against 'Length of document in tokens', demonstrating a linear increase."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 21,
+      "page_end": 21,
+      "text": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Overview of RAPTOR. Building on the idea that long texts often present subtopics and hierarchical structures (Cao & Wang, 2022; Dong et al., 2023B), RAPTOR addresses the issue of semantic depth and connection in reading by building a recursive tree structure that balances broader thematic comprehension with granular details and which allows nodes to be grouped based on semantic similarity not just order in the text."
+    }
+  ],
+  "status": "failed"
+}

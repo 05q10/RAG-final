@@ -1,0 +1,21 @@
+{
+  "query": "Is ria a bitch",
+  "final_answer": "I cannot answer this question as the provided text is a technical paper about a retrieval system called RAPTOR and contains no information regarding a person named Ria.",
+  "confidence": 0.0,
+  "limitations": "The provided content is entirely irrelevant to the query.",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-1.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Published as a conference paper at ICLR 2024"
+    }
+  ],
+  "status": "success"
+}

@@ -38,7 +38,6 @@ def fix_page_ranges(node):
 
 
 def build_tree_from_pages(folder):
-    # ✅ FIX 1: correct root node
     root = Node("heading", text="ROOT", level=0)
 
     stack = [root]
@@ -64,7 +63,6 @@ def build_tree_from_pages(folder):
                 title = block.get("text", "").strip()
                 level = block.get("level")
 
-                # safety check
                 if not isinstance(level, int):
                     print("\n🚨 INVALID HEADING LEVEL DETECTED")
                     print(f"File        : {file}")
@@ -75,17 +73,14 @@ def build_tree_from_pages(folder):
 
                     level = stack[-1].level + 1  # fallback
 
-                # ✅ FIX 2: correct Node constructor
                 node = Node("heading", text=title, level=level)
                 node.update_page_range(page_number, page_number)
 
-                # move up stack to correct parent
                 while stack and stack[-1].level >= level:
                     stack.pop()
 
                 parent = stack[-1]
                 parent.add_child(node)
-
 
                 stack.append(node)
                 current_node = node
@@ -101,7 +96,6 @@ def build_tree_from_pages(folder):
                 if current_node is None:
                     current_node = stack[-1]
 
-                # ✅ FIX 3: create content node instead of add_content
                 content_node = Node(
                     node_type=btype,
                     text=text
@@ -109,188 +103,340 @@ def build_tree_from_pages(folder):
 
                 content_node.update_page_range(page_number, page_number)
 
-                current_node.add_child(content_node)    
+                current_node.add_child(content_node)
 
     return root
 
-def node_to_html(node):
 
-    def esc(text):
-        return (text or "").replace("<", "&lt;").replace(">", "&gt;")
+# ─────────────────────────────────────────────
+#  Internal helpers for HTML generation
+# ─────────────────────────────────────────────
 
-    label = esc(node.text[:120])
+def _esc(text: str) -> str:
+    return (text or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
-    # ✅ Summary block
-    summary_html = f"""
-    <div class="summary">
-        <b>Summary:</b><br>{esc(node.summary)}
-    </div>
-    """ if node.summary else ""
 
-    # ✅ Embedding block (safe display)
-    embedding_html = f"""
-    <div class="embedding">
-        <b>Embedding:</b> [{len(node.embedding)} dims]
-    </div>
-    """ if node.embedding is not None else ""
+def _to_dict(node) -> dict:
+    """Convert a node object (or plain dict) to a plain dict for JSON serialisation."""
+    if isinstance(node, dict):
+        raw = node
+    else:
+        raw = {
+            "id":         getattr(node, "id", None),
+            "type":       getattr(node, "type", "paragraph"),
+            "text":       getattr(node, "text", ""),
+            "level":      getattr(node, "level", None),
+            "page_start": getattr(node, "page_start", None),
+            "page_end":   getattr(node, "page_end", None),
+            "summary":    getattr(node, "summary", None),
+            "embedding":  (
+                list(node.embedding) if hasattr(node, "embedding") and node.embedding is not None else None
+            ),
+            "paper_name": getattr(node, "paper_name", None),
+            "children":   [],
+        }
 
-    html = f"""
-    <li>
-        <div class="node-card {node.type}">
-            <div class="node-header" onclick="toggle(this)">
-                <span class="node-type">{node.type.upper()}</span>
-                <span class="node-title">{label}</span>
-            </div>
+    children_raw = raw.get("children", [])
+    if hasattr(node, "children"):
+        children_raw = node.children  # prefer live attribute
 
-            <div class="node-body">
-                <div><b>ID:</b> {node.id}</div>
-                <div><b>Level:</b> {node.level}</div>
-                <div><b>Pages:</b> {node.page_start} → {node.page_end}</div>
-                <div><b>Children:</b> {len(node.children)}</div>
-                <div><b>Parent:</b> {node.parent.id if node.parent else None}</div>
+    raw["children"] = [_to_dict(c) for c in (children_raw or [])]
+    return raw
 
-                {summary_html}
-                {embedding_html}
 
-                <div class="full-text">
-                    <b>Full Text:</b><br>{esc(node.text)}
-                </div>
-            </div>
+# ─────────────────────────────────────────────
+#  Public API
+# ─────────────────────────────────────────────
+
+def node_to_html(node) -> str:
     """
-
-    if node.children:
-        html += "<ul class='children'>"
-        for child in node.children:
-            html += node_to_html(child)
-        html += "</ul>"
-
-    html += "</div></li>"
-    return html
+    Kept for API compatibility.
+    Returns an empty string — the new visualiser builds everything
+    from JSON in the browser, so per-node HTML generation is not used.
+    Call generate_html(root) directly instead.
+    """
+    return ""
 
 
-def generate_html(root):
-    tree_html = node_to_html(root)
+def generate_html(root) -> str:
+    """
+    Generate a self-contained HTML file that renders the document tree
+    as an interactive split-panel visualiser.
 
-    return f"""
-<!DOCTYPE html>
-<html>
+    Args:
+        root: The root node of the document tree.
+              Accepts both plain dicts (from json.load) and node objects
+              with attributes (id, type, text, level, page_start, page_end,
+              summary, embedding, children).
+
+    Returns:
+        A fully self-contained HTML string. Write it directly to a .html file.
+    """
+    tree_dict = _to_dict(root)
+    json_str  = json.dumps(tree_dict, ensure_ascii=False)
+    doc_name  = _esc((tree_dict.get("text") or "Document Tree")[:60])
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Document Debug Tree</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Tree — {doc_name}</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-body {{
-    font-family: Arial, sans-serif;
-    background: #0f172a;
-    color: #e2e8f0;
-    padding: 20px;
-}}
+* {{ margin:0; padding:0; box-sizing:border-box; }}
+body {{ font-family:'Inter',sans-serif; background:#fff; color:#1a1a1a; font-size:13px; line-height:1.5; }}
+.layout {{ display:flex; height:100vh; overflow:hidden; }}
 
-h2 {{
-    margin-bottom: 20px;
-}}
+/* ── LEFT ── */
+.left {{ width:380px; flex-shrink:0; border-right:1px solid #e5e7eb; display:flex; flex-direction:column; background:#fafafa; }}
+.left-header {{ padding:16px 16px 12px; border-bottom:1px solid #e5e7eb; background:#fff; }}
+.left-header h1 {{ font-size:14px; font-weight:600; color:#111; letter-spacing:-0.01em; }}
+.left-header p {{ font-size:11px; color:#9ca3af; margin-top:2px; }}
+.toolbar {{ display:flex; gap:6px; padding:10px 12px; border-bottom:1px solid #e5e7eb; background:#fff; align-items:center; }}
+.search {{ flex:1; border:1px solid #e5e7eb; border-radius:6px; padding:5px 10px; font-size:12px; font-family:'Inter',sans-serif; outline:none; color:#111; background:#f9fafb; transition:border-color 0.15s; }}
+.search:focus {{ border-color:#6b7280; background:#fff; }}
+.search::placeholder {{ color:#c4c9d4; }}
+.tbtn {{ padding:5px 10px; border:1px solid #e5e7eb; border-radius:6px; background:#fff; font-size:11px; font-family:'Inter',sans-serif; color:#6b7280; cursor:pointer; white-space:nowrap; transition:all 0.12s; }}
+.tbtn:hover {{ border-color:#9ca3af; color:#111; }}
+.filters {{ display:flex; gap:5px; padding:8px 12px; border-bottom:1px solid #e5e7eb; background:#fff; flex-wrap:wrap; }}
+.fpill {{ display:flex; align-items:center; gap:4px; padding:2px 8px; border-radius:20px; border:1px solid #e5e7eb; font-size:10px; font-weight:500; cursor:pointer; color:#6b7280; transition:opacity 0.12s; user-select:none; }}
+.fpill .dot {{ width:6px; height:6px; border-radius:50%; }}
+.fpill[data-t="heading"] .dot  {{ background:#3b82f6; }}
+.fpill[data-t="paragraph"] .dot {{ background:#8b5cf6; }}
+.fpill[data-t="table"] .dot    {{ background:#f59e0b; }}
+.fpill[data-t="figure"] .dot   {{ background:#ec4899; }}
+.fpill.off {{ opacity:0.3; }}
+.tree-scroll {{ flex:1; overflow-y:auto; padding:8px 0; }}
+.tree-scroll::-webkit-scrollbar {{ width:4px; }}
+.tree-scroll::-webkit-scrollbar-thumb {{ background:#e5e7eb; border-radius:2px; }}
 
-ul {{
-    list-style: none;
-    padding-left: 20px;
-    border-left: 1px dashed #334155;
-}}
+/* ── TREE ROWS ── */
+.trow {{ display:flex; align-items:center; padding:0 10px; height:28px; cursor:pointer; transition:background 0.08s; gap:2px; }}
+.trow:hover {{ background:#f3f4f6; }}
+.trow.active {{ background:#eff6ff !important; }}
+.trow.filtered-out {{ display:none; }}
+.connectors {{ display:flex; align-items:stretch; height:28px; flex-shrink:0; }}
+.conn {{ width:16px; flex-shrink:0; position:relative; }}
+.conn.vline::before {{ content:''; position:absolute; left:7px; top:0; bottom:0; width:1px; background:#d1d5db; }}
+.conn.elbow::before {{ content:''; position:absolute; left:7px; top:0; bottom:14px; width:1px; background:#d1d5db; }}
+.conn.elbow::after  {{ content:''; position:absolute; left:7px; top:14px; width:9px; height:1px; background:#d1d5db; }}
+.expander {{ width:16px; height:16px; flex-shrink:0; display:flex; align-items:center; justify-content:center; border-radius:3px; border:1px solid #e5e7eb; background:#fff; font-size:9px; color:#9ca3af; cursor:pointer; margin-right:5px; font-weight:600; line-height:1; transition:all 0.1s; }}
+.expander:hover {{ border-color:#9ca3af; color:#374151; }}
+.expander.leaf {{ border-color:transparent; background:transparent; color:transparent; cursor:default; }}
+.badge {{ font-size:8.5px; font-weight:600; padding:1px 5px; border-radius:3px; margin-right:6px; flex-shrink:0; letter-spacing:0.03em; }}
+.b-heading   {{ background:#eff6ff; color:#2563eb; }}
+.b-paragraph {{ background:#f5f3ff; color:#7c3aed; }}
+.b-table     {{ background:#fffbeb; color:#d97706; }}
+.b-figure    {{ background:#fdf2f8; color:#db2777; }}
+.trow-label {{ font-size:11.5px; color:#374151; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }}
+.trow-label.is-heading {{ font-weight:600; color:#111; }}
+.trow-label.is-root    {{ font-weight:700; color:#111; }}
+.trow-pg {{ font-size:10px; color:#c4c9d4; flex-shrink:0; margin-left:6px; font-family:'Fira Mono',monospace; }}
 
-.node-card {{
-    background: #1e293b;
-    margin: 8px 0;
-    border-radius: 8px;
-    padding: 10px;
-    border: 1px solid #334155;
-}}
-
-.node-header {{
-    cursor: pointer;
-    display: flex;
-    gap: 10px;
-    font-weight: bold;
-}}
-
-.node-title {{
-    color: #e2e8f0;
-}}
-
-.node-body {{
-    margin-top: 8px;
-    font-size: 13px;
-    color: #cbd5f5;
-}}
-
-.full-text {{
-    margin-top: 8px;
-    background: #020617;
-    padding: 8px;
-    border-radius: 4px;
-    font-family: monospace;
-    white-space: pre-wrap;
-}}
-
-.summary {{
-    margin-top: 8px;
-    background: #052e16;
-    padding: 8px;
-    border-radius: 6px;
-    color: #bbf7d0;
-}}
-
-.embedding {{
-    margin-top: 6px;
-    font-size: 12px;
-    color: #94a3b8;
-    font-style: italic;
-}}
-
-/* TYPE COLORS */
-.heading {{ border-left: 4px solid #38bdf8; }}
-.paragraph {{ border-left: 4px solid #a78bfa; }}
-.table {{ border-left: 4px solid #facc15; }}
-.table-row {{ border-left: 4px solid #4ade80; }}
-.figure {{ border-left: 4px solid #f472b6; }}
-
-.node-type {{
-    font-size: 11px;
-    opacity: 0.7;
-}}
-
-.children {{
-    margin-top: 8px;
-}}
-
+/* ── RIGHT ── */
+.right {{ flex:1; display:flex; flex-direction:column; overflow:hidden; background:#fff; }}
+.breadcrumb {{ padding:10px 20px; border-bottom:1px solid #e5e7eb; display:flex; align-items:center; gap:4px; flex-wrap:wrap; min-height:40px; }}
+.bc-item {{ font-size:11px; color:#9ca3af; cursor:pointer; white-space:nowrap; }}
+.bc-item:hover {{ color:#374151; }}
+.bc-item.cur {{ color:#111; font-weight:500; }}
+.bc-sep {{ color:#d1d5db; font-size:11px; }}
+.detail {{ flex:1; overflow-y:auto; padding:24px; }}
+.detail::-webkit-scrollbar {{ width:4px; }}
+.detail::-webkit-scrollbar-thumb {{ background:#e5e7eb; border-radius:2px; }}
+.empty {{ display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; gap:8px; }}
+.empty svg {{ width:40px; height:40px; opacity:0.2; }}
+.empty p {{ font-size:13px; color:#9ca3af; }}
+.empty small {{ font-size:11px; color:#c4c9d4; }}
+.card {{ max-width:700px; border:1px solid #e5e7eb; border-radius:10px; overflow:hidden; animation:fadeUp 0.15s ease; }}
+@keyframes fadeUp {{ from {{ opacity:0; transform:translateY(6px); }} to {{ opacity:1; transform:translateY(0); }} }}
+.card-top {{ padding:18px 20px 14px; border-bottom:1px solid #f3f4f6; position:relative; }}
+.card-accent {{ position:absolute; top:0; left:0; right:0; height:3px; border-radius:10px 10px 0 0; }}
+.acc-heading   {{ background:#3b82f6; }}
+.acc-paragraph {{ background:#8b5cf6; }}
+.acc-table     {{ background:#f59e0b; }}
+.acc-figure    {{ background:#ec4899; }}
+.card-type-row {{ display:flex; align-items:center; gap:8px; margin-bottom:8px; margin-top:4px; }}
+.card-type-tag {{ font-size:10px; font-weight:600; padding:2px 8px; border-radius:20px; letter-spacing:0.04em; text-transform:uppercase; }}
+.card-id {{ font-size:10px; color:#9ca3af; font-family:'Fira Mono',monospace; }}
+.card-title {{ font-size:15px; font-weight:600; color:#111; line-height:1.4; margin-bottom:12px; }}
+.meta-row {{ display:flex; gap:8px; flex-wrap:wrap; }}
+.meta-pill {{ display:flex; align-items:center; gap:4px; font-size:10.5px; color:#6b7280; background:#f9fafb; border:1px solid #e5e7eb; padding:2px 8px; border-radius:5px; }}
+.meta-pill b {{ color:#111; font-weight:500; }}
+.meta-pill.clickable {{ cursor:pointer; }}
+.meta-pill.clickable:hover {{ border-color:#9ca3af; }}
+.card-body {{ padding:16px 20px; display:flex; flex-direction:column; gap:14px; }}
+.section-head {{ font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:0.07em; color:#9ca3af; margin-bottom:7px; display:flex; align-items:center; gap:8px; }}
+.section-head::after {{ content:''; flex:1; height:1px; background:#f3f4f6; }}
+.summary-box {{ background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:12px 14px; font-size:12px; color:#166534; line-height:1.7; }}
+.text-box {{ background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px; padding:12px 14px; font-size:12px; color:#374151; line-height:1.75; white-space:pre-wrap; word-break:break-word; font-family:'Fira Mono',monospace; max-height:280px; overflow-y:auto; }}
+.text-box::-webkit-scrollbar {{ width:3px; }}
+.text-box::-webkit-scrollbar-thumb {{ background:#e5e7eb; }}
+.children-list {{ display:flex; flex-direction:column; gap:4px; }}
+.child-row {{ display:flex; align-items:center; gap:8px; padding:7px 10px; border:1px solid #e5e7eb; border-radius:6px; cursor:pointer; transition:all 0.1s; background:#fff; }}
+.child-row:hover {{ background:#f9fafb; border-color:#d1d5db; }}
+.child-label {{ font-size:11.5px; color:#374151; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }}
+.child-arrow {{ color:#d1d5db; font-size:13px; }}
+.child-pg {{ font-size:10px; color:#c4c9d4; font-family:'Fira Mono',monospace; flex-shrink:0; }}
 </style>
-
-<script>
-function toggle(el) {{
-    const body = el.nextElementSibling;
-    const children = el.parentElement.querySelector(".children");
-
-    if (body) {{
-        body.style.display = body.style.display === "none" ? "block" : "none";
-    }}
-
-    if (children) {{
-        children.style.display = children.style.display === "none" ? "block" : "none";
-    }}
-}}
-</script>
-
 </head>
-
 <body>
-
-<h2>📄 Document Structure Debug View</h2>
-
-<ul>
-{tree_html}
-</ul>
-
+<div class="layout">
+  <div class="left">
+    <div class="left-header">
+      <h1>Document Tree</h1>
+      <p>{doc_name}</p>
+    </div>
+    <div class="toolbar">
+      <input class="search" id="search" placeholder="Search…" autocomplete="off">
+      <button class="tbtn" onclick="expandAll()">Expand</button>
+      <button class="tbtn" onclick="collapseAll()">Collapse</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="tree-scroll" id="tree-scroll"></div>
+  </div>
+  <div class="right">
+    <div class="breadcrumb" id="breadcrumb">
+      <span style="font-size:11px;color:#d1d5db">Select a node to inspect</span>
+    </div>
+    <div class="detail" id="detail">
+      <div class="empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 7h18M3 12h18M3 17h10"/>
+        </svg>
+        <p>No node selected</p>
+        <small>Click any node in the tree on the left</small>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const TREE={json_str};
+const nodeMap={{}},nodeParent={{}};
+function index(n,p=null,d=0){{n._depth=d;nodeMap[n.id]=n;nodeParent[n.id]=p;(n.children||[]).forEach(c=>index(c,n,d+1));}}
+index(TREE);
+const TC={{
+  heading:  {{label:'HDG', badge:'b-heading',   dot:'#3b82f6',tag:'#eff6ff',tagc:'#2563eb',acc:'acc-heading'}},
+  paragraph:{{label:'PARA',badge:'b-paragraph',dot:'#8b5cf6',tag:'#f5f3ff',tagc:'#7c3aed',acc:'acc-paragraph'}},
+  table:    {{label:'TBL', badge:'b-table',     dot:'#f59e0b',tag:'#fffbeb',tagc:'#d97706',acc:'acc-table'}},
+  figure:   {{label:'FIG', badge:'b-figure',    dot:'#ec4899',tag:'#fdf2f8',tagc:'#db2777',acc:'acc-figure'}},
+}};
+function tc(t){{return TC[t]||TC.paragraph;}}
+const counts={{}};
+Object.values(nodeMap).forEach(n=>counts[n.type]=(counts[n.type]||0)+1);
+const hiddenTypes=new Set();
+const filtersEl=document.getElementById('filters');
+Object.keys(TC).forEach(type=>{{
+  if(!counts[type])return;
+  const p=document.createElement('div');
+  p.className='fpill';p.dataset.t=type;
+  p.innerHTML=`<div class="dot"></div>${{type}} <span style="color:#c4c9d4;margin-left:2px">${{counts[type]}}</span>`;
+  p.onclick=()=>{{hiddenTypes.has(type)?(hiddenTypes.delete(type),p.classList.remove('off')):(hiddenTypes.add(type),p.classList.add('off'));applyFilter();}};
+  filtersEl.appendChild(p);
+}});
+const expanded=new Set([TREE.id]);
+function expandAll(){{Object.keys(nodeMap).forEach(id=>expanded.add(id));renderTree();applyFilter();}}
+function collapseAll(){{expanded.clear();expanded.add(TREE.id);renderTree();applyFilter();}}
+function renderTree(){{const s=document.getElementById('tree-scroll');s.innerHTML='';walk(TREE,[],s);}}
+function walk(node,ancestors,container){{
+  const hasKids=(node.children||[]).length>0;
+  const row=document.createElement('div');
+  row.className='trow';row.dataset.id=node.id;row.dataset.type=node.type;
+  const conn=document.createElement('div');conn.className='connectors';
+  ancestors.forEach((isLast,i)=>{{
+    const seg=document.createElement('div');
+    seg.className=i===ancestors.length-1?'conn elbow':(isLast?'conn':'conn vline');
+    conn.appendChild(seg);
+  }});
+  row.appendChild(conn);
+  const exp=document.createElement('div');
+  exp.className='expander'+(hasKids?'':' leaf');
+  exp.textContent=hasKids?(expanded.has(node.id)?'−':'+'):'';
+  if(hasKids){{exp.onclick=e=>{{e.stopPropagation();expanded.has(node.id)?expanded.delete(node.id):expanded.add(node.id);renderTree();applyFilter();}};}}
+  row.appendChild(exp);
+  const cfg=tc(node.type);
+  const badge=document.createElement('span');badge.className=`badge ${{cfg.badge}}`;badge.textContent=cfg.label;
+  row.appendChild(badge);
+  const lbl=document.createElement('span');
+  const depth=ancestors.length;
+  lbl.className='trow-label'+(depth===0?' is-root':node.type==='heading'?' is-heading':'');
+  lbl.textContent=(node.text||'').slice(0,80)||'—';
+  row.appendChild(lbl);
+  if(node.page_start){{const pg=document.createElement('span');pg.className='trow-pg';pg.textContent=node.page_start===node.page_end?`${{node.page_start}}`:`${{node.page_start}}–${{node.page_end}}`;row.appendChild(pg);}}
+  row.onclick=()=>select(node.id);
+  container.appendChild(row);
+  if(hasKids&&expanded.has(node.id)){{node.children.forEach((c,i)=>walk(c,[...ancestors,i===node.children.length-1],container));}}
+}}
+let query='';
+document.getElementById('search').addEventListener('input',function(){{
+  query=this.value.trim().toLowerCase();
+  if(query){{Object.values(nodeMap).forEach(n=>{{if((n.text||'').toLowerCase().includes(query)||(n.summary||'').toLowerCase().includes(query)){{let c=nodeParent[n.id];while(c){{expanded.add(c.id);c=nodeParent[c.id];}}}}}});renderTree();}}
+  applyFilter();
+}});
+function applyFilter(){{
+  const matchIds=new Set();
+  if(query)Object.values(nodeMap).forEach(n=>{{if((n.text||'').toLowerCase().includes(query)||(n.summary||'').toLowerCase().includes(query))matchIds.add(n.id);}});
+  document.querySelectorAll('.trow').forEach(row=>{{
+    let hide=hiddenTypes.has(row.dataset.type);
+    if(!hide&&query&&!matchIds.has(row.dataset.id))hide=true;
+    row.classList.toggle('filtered-out',hide);
+  }});
+}}
+function select(id){{
+  document.querySelectorAll('.trow.active').forEach(r=>r.classList.remove('active'));
+  const row=document.querySelector(`.trow[data-id="${{id}}"]`);
+  if(row)row.classList.add('active');
+  renderDetail(nodeMap[id]);renderBreadcrumb(nodeMap[id]);
+}}
+function jumpTo(id){{
+  let c=nodeParent[id];while(c){{expanded.add(c.id);c=nodeParent[c.id];}}
+  renderTree();applyFilter();select(id);
+  const row=document.querySelector(`.trow[data-id="${{id}}"]`);
+  if(row)row.scrollIntoView({{block:'center',behavior:'smooth'}});
+}}
+function renderBreadcrumb(node){{
+  const chain=[];let cur=node;while(cur){{chain.unshift(cur);cur=nodeParent[cur.id];}}
+  document.getElementById('breadcrumb').innerHTML=chain.map((n,i)=>{{
+    const lbl=esc((n.text||n.type).slice(0,28));
+    const isCur=i===chain.length-1;
+    return `<span class="bc-item${{isCur?' cur':''}}" onclick="jumpTo('${{n.id}}')">${{lbl}}</span>${{isCur?'':'<span class="bc-sep">›</span>'}}`
+  }}).join('');
+}}
+function renderDetail(node){{
+  const cfg=tc(node.type);
+  const parent=nodeParent[node.id];
+  const children=node.children||[];
+  const summaryHtml=node.summary?`<div><div class="section-head">Summary</div><div class="summary-box">${{esc(node.summary)}}</div></div>`:'';
+  const textHtml=node.text?`<div><div class="section-head">Full Text</div><div class="text-box">${{esc(node.text)}}</div></div>`:'';
+  const childrenHtml=children.length?`<div><div class="section-head">Children (${{children.length}})</div><div class="children-list">${{children.map(c=>{{const cc=tc(c.type);const pg=c.page_start?(c.page_start===c.page_end?`p${{c.page_start}}`:`p${{c.page_start}}–${{c.page_end}}`):'';;return `<div class="child-row" onclick="jumpTo('${{c.id}}')"><span class="badge ${{cc.badge}}">${{cc.label}}</span><span class="child-label">${{esc((c.text||'').slice(0,80)||'—')}}</span><span class="child-pg">${{pg}}</span><span class="child-arrow">›</span></div>`;}}).join('')}}</div></div>`:'';
+  const parentChip=parent?`<div class="meta-pill clickable" onclick="jumpTo('${{parent.id}}')">Parent <b>${{esc((parent.text||parent.type).slice(0,24))}}</b> ›</div>`:'';
+  document.getElementById('detail').innerHTML=`
+    <div class="card">
+      <div class="card-top">
+        <div class="card-accent ${{cfg.acc}}"></div>
+        <div class="card-type-row">
+          <span class="card-type-tag" style="background:${{cfg.tag}};color:${{cfg.tagc}}">${{node.type.toUpperCase()}}</span>
+          <span class="card-id">${{node.id}}</span>
+        </div>
+        <div class="card-title">${{esc((node.text||'').slice(0,200)||'—')}}</div>
+        <div class="meta-row">
+          <div class="meta-pill">Level <b>${{node.level??'—'}}</b></div>
+          <div class="meta-pill">Pages <b>${{node.page_start??'?'}}–${{node.page_end??'?'}}</b></div>
+          <div class="meta-pill">Children <b>${{children.length}}</b></div>
+          <div class="meta-pill">Depth <b>${{node._depth}}</b></div>
+          ${{node.embedding?`<div class="meta-pill">Embedding <b>${{node.embedding.length}}d</b></div>`:''}}
+          ${{parentChip}}
+        </div>
+      </div>
+      <div class="card-body">${{summaryHtml}}${{textHtml}}${{childrenHtml}}</div>
+    </div>`;
+}}
+function esc(s){{return(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}}
+renderTree();
+setTimeout(()=>select(TREE.id),30);
+</script>
 </body>
-</html>
-"""
+</html>"""
 
 
 # 🔥 PROMPTS
@@ -336,7 +482,7 @@ Rules:
 # 🔥 RECURSIVE SUMMARIZATION
 
 def clean_output(text):
-    prefixes = ["Here’s a summary:", "Here is a summary:", "Summary:"]
+    prefixes = ["Here's a summary:", "Here is a summary:", "Summary:"]
     text = text.strip()
     for p in prefixes:
         if text.startswith(p):
@@ -370,7 +516,7 @@ def summarize_node(node, depth=0):
 
     print(f"{indent}→ {node.type.upper()} (children={len(node.children)})")
 
-    # ✅ Avoid recomputation
+    # Avoid recomputation
     if node.summary is not None:
         print(f"{indent}  [cached]")
         return node.summary
@@ -404,24 +550,23 @@ def summarize_node(node, depth=0):
 
     parts = []
 
-    # 🔥 Include node's own text
+    # Include node's own text
     if node.text.strip():
         parts.append(f"Section Context:\n{node.text}")
 
-    # 🔥 Include children summaries with structure
+    # Include children summaries with structure
     for child in node.children:
         if child.summary:
             label = child.text if child.is_heading() else child.type.upper()
             parts.append(f"{label}:\n{child.summary}")
 
-    # ✅ FIX: actually create input
     valid_summaries = [
-    child.summary
-    for child in node.children
-    if child.summary and child.summary != "Reference"
-]
+        child.summary
+        for child in node.children
+        if child.summary and child.summary != "Reference"
+    ]
 
-# Include node text as one summary chunk (optional)
+    # Include node text as one summary chunk (optional)
     if node.text.strip():
         valid_summaries.insert(0, node.text)
 
@@ -432,7 +577,6 @@ def summarize_node(node, depth=0):
         PARENT_SYSTEM_PROMPT,
         max_batch_size=10
     )
-
 
     return node.summary
 
@@ -448,18 +592,18 @@ def process_tree(input_folder):
     folder_name = os.path.basename(os.path.normpath(input_folder))
     if not folder_name:
         folder_name = "default_tree"
+
     # Save HTML
     os.makedirs("tree_views", exist_ok=True)
     html_path = os.path.join("tree_views", f"{folder_name}.html")
     with open(html_path, "w", encoding="utf-8") as f:
         f.write(html)
+
     # Save JSON using Node.to_dict()
     os.makedirs("trees", exist_ok=True)
     json_path = os.path.join("trees", f"{folder_name}.json")
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(root.to_dict(), f, indent=2, ensure_ascii=False)
-        
+
     print(f"Saved HTML tree to {html_path}")
     print(f"Saved JSON tree to {json_path}")
-
-    

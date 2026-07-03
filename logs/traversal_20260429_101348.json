@@ -1,0 +1,194 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0174
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.1217
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.2991
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0217
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.6835
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.7878
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.0174
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0391
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0174
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.1348
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.1304
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.1174
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0217
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0348
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.1217
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.6791
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.7835
+      }
+    ],
+    "selected": "4 EXPERIMENTS",
+    "timestamp": "2026-04-29T10:13:36.463224"
+  },
+  {
+    "step": 2,
+    "current_node": "4 EXPERIMENTS",
+    "candidates": [
+      {
+        "heading": "Datasets We measure RAPTOR's performance across three different question-answering datasets: NarrativeQA, QASPER, and QuaLity.",
+        "score": 0.1217
+      },
+      {
+        "heading": "NarrativeQA is a dataset that comprises question-answer pairs based on the full texts of books and movie transcripts, totaling 1,572 documents (Koci\u0161y et al., 2018; Wu et al., 2021). The NarrativeQA-Short task requires a comprehensive understanding of the entire narrative in order to accurately answer its questions, thus testing the model's ability to comprehend longer texts in its entirety. We measure performance on this dataset using the standard BLEU (B-1, B-4), ROUGE (R-L), and METEOR metrics. Please see appendix H for more details on the NarrativeQA evaluation script used in our experiments.",
+        "score": 0.1435
+      },
+      {
+        "heading": "The QASPER dataset includes 5,049 questions across 1,585 NLP papers, with each question probing for information embedded within the full text (Dasgi et al., 2021). The answer types in QASPER are categorized as Answerable/Unanswerable, Yes/No, Abstractive, and Extractive. Accuracy is measured using standard F1.",
+        "score": 0.7791
+      },
+      {
+        "heading": "Lastly, the QuaLity dataset contains mostly of single-choice questions, each accompanied by context passages averaging approximately 5,000 tokens in length (Fang et al., 2022). This dataset calls for reasoning over the entire document for QA tasks, enabling us to measure the performance of our retrieval system on medium-length documents. The dataset includes a challenging subset, Quality-HARD, which contains questions that may have a majority of honest annotators answered incorrectly in a speed-setting. We report accuracies for both the entire test set and the HARD subset.",
+        "score": 0.1304
+      },
+      {
+        "heading": "Controlled Baseline Comparisons",
+        "score": 0.2122
+      },
+      {
+        "heading": "Comparison to State-of-the-art systems",
+        "score": 0.8939
+      },
+      {
+        "heading": "4.1 CONTRIBUTION OF THE TREE STRUCTURE",
+        "score": 0.1478
+      }
+    ],
+    "selected": "Comparison to State-of-the-art systems",
+    "timestamp": "2026-04-29T10:13:39.709229"
+  },
+  {
+    "step": 3,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.1391
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.1435
+      }
+    ],
+    "selected": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+    "timestamp": "2026-04-29T10:13:42.295425"
+  },
+  {
+    "step": 4,
+    "current_node": "Comparison to State-of-the-art systems",
+    "candidates": [
+      {
+        "heading": "Building upon our controlled comparisons, we examine RAPTOR's performance relative to other state-of-the-art models. As shown in Table 5, RAPTOR with GPT-4 sets a new benchmark on QASPER, with a 55.7% F-1 score, surpassing the ColT5 XL's score of 53.9%.",
+        "score": 0.9565
+      },
+      {
+        "heading": "In the QualiTY dataset, as shown in Table 7, RAPTOR paired with GPT-4 sets a new state-of-the-art with an accuracy of 82.6%, surpassing the previous best result of 62.3%. In particular, it outperforms ColT5a by 21.5% on QUALITY-HARD, which represents questions that humans took unusually long to correctly answer, requiring reading parts of the text, difficult reasoning, or both.",
+        "score": 0.1435
+      },
+      {
+        "heading": "For the NarrativeQA dataset, as represented in Table 6, RAPTOR paired with UniCQA sets a new state-of-the-art NATMETEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UniCQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance.",
+        "score": 0.1565
+      },
+      {
+        "heading": "Table 4: Comparison of accuracies on the QualiTY dataset for two different language models (GPT-3 and UniCQA 3B) using various retrieval methods (BM25, DPR, RAPTOR).",
+        "score": 0.1478
+      },
+      {
+        "heading": "Table 5: Results on F-1 Match scores of various models (LongT5 XL, ColT5 XL, and RAPTOR + GPT-4) on the QASPER dataset.",
+        "score": 0.1522
+      }
+    ],
+    "selected": "Building upon our controlled comparisons, we examine RAPTOR's performance relative to other state-of-the-art models. As shown in Table 5, RAPTOR with GPT-4 sets a new benchmark on QASPER, with a 55.7% F-1 score, surpassing the ColT5 XL's score of 53.9%.",
+    "timestamp": "2026-04-29T10:13:45.133367"
+  },
+  {
+    "step": 5,
+    "current_node": "3 METHODS",
+    "candidates": [
+      {
+        "heading": "Overview of RAPTOR. Building on the idea that long texts often present subtopics and hierarchical structures (Cao & Wang, 2022; Dong et al., 2023B), RAPTOR addresses the issue of semantic depth and connection in reading by building a recursive tree structure that balances broader thematic comprehension with granular details and which allows nodes to be grouped based on semantic similarity not just order in the text.",
+        "score": 0.1348
+      },
+      {
+        "heading": "Construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100, limiting to traditional retrieval augmentation techniques. If a sentence exceeds the 100-token limit, we move the entire sentence to the next chunk, rather than cutting it mid-sentence. This preserves the contextual and semantic coherence of the text within each chunk. These texts are then embedded using SBERT, a BERT-based encoder (multi-qa-mpnet-base-cos-v1) (Reimers & Gurevych, 2019). The chunks and their corresponding SBERT embeddings form the leaf nodes of our tree structure.",
+        "score": 0.1304
+      },
+      {
+        "heading": "To group similar text chunks, we employ a clustering algorithm. Once clustered, a Language Model is used to summarize the grouped texts. These summarized texts are then re-embedded, and the cycle of embedding, clustering, and summarization continues until further clustering becomes infeasible, resulting in a structured, multi-layered tree representation of the original documents. An important aspect of RAPTOR is its computational efficiency. The system scales linearly in terms of both time and token expenditure, making it suitable for processing large and complex corpora. For a comprehensive discussion on RAPTOR's scalability, please refer to the Appendix A.",
+        "score": 0.1348
+      },
+      {
+        "heading": "For querying within this tree, we introduce two distinct strategies: tree traversal and collapsed tree. The tree traversal method searches the tree layer-by-layer, pruning and selecting the most relevant nodes at each level. The collapsed tree method evaluates nodes collectively across all layers to find the most relevant ones.",
+        "score": 0.1217
+      },
+      {
+        "heading": "Clustering Algorithm",
+        "score": 0.0261
+      },
+      {
+        "heading": "Model-Based Summarization",
+        "score": 0.0391
+      },
+      {
+        "heading": "Qualitative Study",
+        "score": 0.6661
+      }
+    ],
+    "selected": "Qualitative Study",
+    "timestamp": "2026-04-29T10:13:48.049858"
+  }
+]

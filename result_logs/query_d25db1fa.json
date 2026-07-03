@@ -1,0 +1,38 @@
+{
+  "query": "What are the benchmarks used in the Raptor Paper?",
+  "final_answer": "The benchmarks used in the Raptor paper include QuALITY, QASPER, and NarrativeQA.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 3,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-1.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-15.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-17.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Published as a conference paper at ICLR 2024"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 15,
+      "page_end": 16,
+      "text": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 16,
+      "page_end": 17,
+      "text": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR"
+    }
+  ],
+  "status": "success"
+}

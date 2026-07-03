@@ -1,0 +1,21 @@
+{
+  "query": "What is the paper about. Explain the methodology in brief.",
+  "final_answer": "The paper introduces RAPTOR, a method designed to improve the retrieval of documents by building a recursive tree structure that captures both granular details and broader semantic themes. The methodology involves segmenting a corpus into chunks, embedding them using SBERT, and then recursively clustering these chunks using a Language Model and a clustering algorithm (based on Gaussian Mixture Models) to create a multi-layered representation of the original text. This allows for more effective querying through strategies such as tree traversal and collapsed tree methods.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Overview of RAPTOR. Building on the idea that long texts often present subtopics and hierarchical structures (Cao & Wang, 2022; Dong et al., 2023B), RAPTOR addresses the issue of semantic depth and connection in reading by building a recursive tree structure that balances broader thematic comprehension with granular details and which allows nodes to be grouped based on semantic similarity not just order in the text."
+    }
+  ],
+  "status": "success"
+}

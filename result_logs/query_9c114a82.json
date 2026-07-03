@@ -1,0 +1,43 @@
+{
+  "query": "How does RAPTOR build its tree and what embedding model is used to represent leaf nodes?",
+  "final_answer": "RAPTOR builds its tree by recursively clustering and summarizing contiguous text chunks. SBERT embeddings are used in the process.",
+  "confidence": 0.7,
+  "limitations": "Need more detailed explanation of the tree construction process and explicit confirmation if SBERT is specifically used for the leaf nodes.",
+  "attempts": 4,
+  "paper_name": "8997_RAPTOR_Recursive_Abstract",
+  "final_pages": [
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-16.jpg",
+    "evaluation\\8997_RAPTOR_Recursive_Abstract\\page-17.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "datasets examined: QuALITY, QASPER, and NarrativeQA. Figure 5 illustrates a clear linear correlation between the initial document length and the total token expenditure, emphasizing that RAP-TOR maintains a linear token scaling regardless of document complexity or length."
+    },
+    {
+      "paper_name": null,
+      "node_type": "table",
+      "page_start": 17,
+      "page_end": 17,
+      "text": "Table 9: Ablation study results comparing RAPTOR with a recency-based tree approach. The table compares the accuracy of RAPTOR + SBERT embeddings + UnifiedQA (56.6%) against Recency-based tree + SBERT embeddings + UnifiedQA (55.8%)."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 15,
+      "page_end": 15,
+      "text": "Token Expenditure We empirically investigated the relationship between the initial document length and the total number of tokens expended during the tree-building process, which includes both the prompt and completion tokens. The document lengths varied significantly across the three"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 21,
+      "page_end": 21,
+      "text": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?"
+    }
+  ],
+  "status": "partial_success"
+}

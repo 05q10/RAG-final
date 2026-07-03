@@ -1,0 +1,78 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.15
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.025
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.025
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.05
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.05
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.025
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.025
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.125
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.025
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.025
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.05
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.05
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.025
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.05
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.025
+      }
+    ],
+    "selected": "Published as a conference paper at ICLR 2024",
+    "timestamp": "2026-04-29T10:18:47.905173"
+  }
+]

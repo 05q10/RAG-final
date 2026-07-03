@@ -1,0 +1,210 @@
+[
+  {
+    "step": 1,
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "heading": "Published as a conference paper at ICLR 2024",
+        "score": 0.0143
+      },
+      {
+        "heading": "RAPTOR: RECURSIVE ABSTRACTIVE PROCESSING FOR TREE-ORGANIZED RETRIEVAL",
+        "score": 0.0143
+      },
+      {
+        "heading": "1 INTRODUCTION",
+        "score": 0.0143
+      },
+      {
+        "heading": "2 RELATED WORK",
+        "score": 0.0143
+      },
+      {
+        "heading": "3 METHODS",
+        "score": 0.6829
+      },
+      {
+        "heading": "4 EXPERIMENTS",
+        "score": 0.0286
+      },
+      {
+        "heading": "5 CONCLUSION",
+        "score": 0.0
+      },
+      {
+        "heading": "6 REPRODUCIBILITY STATEMENT",
+        "score": 0.0143
+      },
+      {
+        "heading": "REFERENCES",
+        "score": 0.0
+      },
+      {
+        "heading": "A SCALABILITY AND COMPUTATIONAL EFFICIENCY OF THE TREE-BUILDING PROCESS",
+        "score": 0.0143
+      },
+      {
+        "heading": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+        "score": 0.8486
+      },
+      {
+        "heading": "C DATASET STATISTICS AND COMPRESSION RATIOS",
+        "score": 0.0
+      },
+      {
+        "heading": "D SUMMARIZATION PROMPT",
+        "score": 0.0143
+      },
+      {
+        "heading": "E HALLUCINATION ANALYSIS",
+        "score": 0.0286
+      },
+      {
+        "heading": "F PSEUDOCODE FOR RETRIEVAL METHODS",
+        "score": 0.0
+      },
+      {
+        "heading": "G QUALITATIVE ANALYSIS",
+        "score": 0.0286
+      },
+      {
+        "heading": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+        "score": 0.6686
+      }
+    ],
+    "selected": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+    "timestamp": "2026-04-29T09:43:15.900014"
+  },
+  {
+    "step": 2,
+    "current_node": "B ABLATION STUDY ON CLUSTERING MECHANISM IN RAPTOR",
+    "candidates": [
+      {
+        "heading": "To assess the effectiveness of the clustering mechanism in our RAPTOR approach, we conducted an ablation study on the QuALITY dataset. This study compares RAPTOR's performance with a balanced tree-style encoding and summarization of contiguous chunks, in contrast to our clustering method.",
+        "score": 0.1286
+      },
+      {
+        "heading": "B.1 METHODOLOGY",
+        "score": 0.0286
+      },
+      {
+        "heading": "B.2 RESULTS & DISCUSSION",
+        "score": 0.0286
+      }
+    ],
+    "selected": "To assess the effectiveness of the clustering mechanism in our RAPTOR approach, we conducted an ablation study on the QuALITY dataset. This study compares RAPTOR's performance with a balanced tree-style encoding and summarization of contiguous chunks, in contrast to our clustering method.",
+    "timestamp": "2026-04-29T09:43:18.606147"
+  },
+  {
+    "step": 3,
+    "current_node": "3 METHODS",
+    "candidates": [
+      {
+        "heading": "Overview of RAPTOR. Building on the idea that long texts often present subtopics and hierarchical structures (Cao & Wang, 2022; Dong et al., 2023B), RAPTOR addresses the issue of semantic depth and connection in reading by building a recursive tree structure that balances broader thematic comprehension with granular details and which allows nodes to be grouped based on semantic similarity not just order in the text.",
+        "score": 0.0143
+      },
+      {
+        "heading": "Construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100, limiting to traditional retrieval augmentation techniques. If a sentence exceeds the 100-token limit, we move the entire sentence to the next chunk, rather than cutting it mid-sentence. This preserves the contextual and semantic coherence of the text within each chunk. These texts are then embedded using SBERT, a BERT-based encoder (multi-qa-mpnet-base-cos-v1) (Reimers & Gurevych, 2019). The chunks and their corresponding SBERT embeddings form the leaf nodes of our tree structure.",
+        "score": 0.1143
+      },
+      {
+        "heading": "To group similar text chunks, we employ a clustering algorithm. Once clustered, a Language Model is used to summarize the grouped texts. These summarized texts are then re-embedded, and the cycle of embedding, clustering, and summarization continues until further clustering becomes infeasible, resulting in a structured, multi-layered tree representation of the original documents. An important aspect of RAPTOR is its computational efficiency. The system scales linearly in terms of both time and token expenditure, making it suitable for processing large and complex corpora. For a comprehensive discussion on RAPTOR's scalability, please refer to the Appendix A.",
+        "score": 0.7829
+      },
+      {
+        "heading": "For querying within this tree, we introduce two distinct strategies: tree traversal and collapsed tree. The tree traversal method searches the tree layer-by-layer, pruning and selecting the most relevant nodes at each level. The collapsed tree method evaluates nodes collectively across all layers to find the most relevant ones.",
+        "score": 0.0143
+      },
+      {
+        "heading": "Clustering Algorithm",
+        "score": 0.1286
+      },
+      {
+        "heading": "Model-Based Summarization",
+        "score": 0.8486
+      },
+      {
+        "heading": "Qualitative Study",
+        "score": 0.0
+      }
+    ],
+    "selected": "Model-Based Summarization",
+    "timestamp": "2026-04-29T09:43:21.457469"
+  },
+  {
+    "step": 4,
+    "current_node": "I ANALYSIS OF DIFFERENT LAYERS ON RAPTOR'S PERFORMANCE",
+    "candidates": [
+      {
+        "heading": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+        "score": 0.1286
+      },
+      {
+        "heading": "1.2 WHICH LAYERS DO RETRIEVED NODES COME FROM ?",
+        "score": 0.0143
+      }
+    ],
+    "selected": "1.1 HOW DO DIFFERENT LAYERS IMPACT PERFORMANCE ?",
+    "timestamp": "2026-04-29T09:43:23.907981"
+  },
+  {
+    "step": 5,
+    "current_node": "Model-Based Summarization",
+    "candidates": [
+      {
+        "heading": "After clustering the nodes using Gaussian Mixture Models, the nodes in each cluster are sent to a language model for summarization. This step allows the model to transform large clusters of text into concise, coherent summaries of the selected nodes. For our experiments, we use gpt-3.5-turbo to generate the summaries. The summarization step consequently potentialy the large volume of retrieved information into a manageable size. We provide statistics on the compression due to the summarization in Appendix C and the prompt used for summarization in Appendix D.",
+        "score": 0.1571
+      },
+      {
+        "heading": "While the summarization model generally produces reliable summaries, a few anomalous summary revealed that about 4% of the summaries contained minor hallucinations. These did not propagate to parent nodes and had no discernible impact on question-answering tasks. For an in-depth analysis of hallucinations, refer to the appendix E.",
+        "score": 0.1143
+      },
+      {
+        "heading": "Querying in this section, we elaborate on the two querying mechanisms employed by RAPTOR: tree traversal and collapsed tree. These methods offer unique ways of traversing the multi-layered RAPTOR tree to retrieve relevant information, each with its own advantages and trade-offs. We provide the pseudocode of the method both in Appendix F. Note that we embed all nodes using SBERT.",
+        "score": 0.1143
+      },
+      {
+        "heading": "The tree traversal method first selects the top-k most relevant root nodes based on their cosine similarity to the query embedding. The children of these selected nodes are considered at the next layer and the top-k nodes are selected from this pool again based on their cosine similarity to the query vector. This process is repeated until we reach the leaf nodes. Finally, the text from all selected nodes is concatenated to form the retrieved context. The algorithm's steps are outlined as below:",
+        "score": 0.1143
+      },
+      {
+        "heading": "1. Start at the root layer of the RAPTOR tree. Compute the cosine similarity between the query embedding and the embeddings of all nodes present at this initial layer.",
+        "score": 0.0143
+      },
+      {
+        "heading": "2. Choose the top-k nodes based on the highest cosine similarity scores, forming the first set S1.",
+        "score": 0.0286
+      },
+      {
+        "heading": "3. Proceed to the child nodes of the elements in set S1. Compute the cosine similarity between the query vector and the vector embeddings of these child nodes.",
+        "score": 0.0143
+      },
+      {
+        "heading": "4. Select the top k child nodes with the highest cosine similarity scores to the query, forming the set S2.",
+        "score": 0.0143
+      },
+      {
+        "heading": "5. Continue this process recursively for d layers, producing sets S1, S2, ..., Sd.",
+        "score": 0.0
+      },
+      {
+        "heading": "6. Concatenate sets S1 through Sd to assemble the relevant context to the query.",
+        "score": 0.0
+      },
+      {
+        "heading": "1. First, collapse the entire RAPTOR tree into a single layer. This new set of nodes, denoted as C, contains nodes from every layer of the original tree.",
+        "score": 0.0143
+      },
+      {
+        "heading": "2. Next, calculate the cosine similarity between the query embedding and the embeddings of all nodes present in the collapsed set C.",
+        "score": 0.0
+      },
+      {
+        "heading": "3. Finally, pick the top-k nodes that have the highest cosine similarity scores with the query. Keep adding nodes to the result set until you reach a predefined maximum number of tokens, ensuring you don't exceed the model's input limitations.",
+        "score": 0.1429
+      }
+    ],
+    "selected": "After clustering the nodes using Gaussian Mixture Models, the nodes in each cluster are sent to a language model for summarization. This step allows the model to transform large clusters of text into concise, coherent summaries of the selected nodes. For our experiments, we use gpt-3.5-turbo to generate the summaries. The summarization step consequently potentialy the large volume of retrieved information into a manageable size. We provide statistics on the compression due to the summarization in Appendix C and the prompt used for summarization in Appendix D.",
+    "timestamp": "2026-04-29T09:43:27.272578"
+  }
+]
