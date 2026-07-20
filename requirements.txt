@@ -1,0 +1,10 @@
+# Backend dependencies for HiPath-RAG
+fastapi
+uvicorn
+python-multipart
+pydantic
+PyMuPDF
+python-dotenv
+groq
+ollama
+Pillow
