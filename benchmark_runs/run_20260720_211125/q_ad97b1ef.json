@@ -1,0 +1,157 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2259afa-8e05-4673-ac88-45a942834879",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+        "heading": "United Nations System",
+        "score": 0.1231
+      },
+      {
+        "node_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.0
+      },
+      {
+        "node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+        "heading": "Chief Executives Board for Coordination",
+        "score": 0.6708
+      },
+      {
+        "node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+        "heading": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+        "score": 0.8585
+      },
+      {
+        "node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+        "heading": "IV. Other matters",
+        "score": 0.0077
+      }
+    ],
+    "selected_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+    "selected": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+    "timestamp": "2026-07-20T21:28:16.869461"
+  },
+  {
+    "step": 2,
+    "current_node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+    "current_node": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+        "heading": "28.",
+        "score": 0.6785
+      },
+      {
+        "node_id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+        "heading": "29.",
+        "score": 0.4877
+      },
+      {
+        "node_id": "ef4337b3-7d1d-4a61-9af7-a1dad9775590",
+        "heading": "30.",
+        "score": 0.3585
+      },
+      {
+        "node_id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+        "heading": "31.",
+        "score": 0.1908
+      }
+    ],
+    "selected_id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+    "selected": "28.",
+    "timestamp": "2026-07-20T21:28:20.571173"
+  },
+  {
+    "step": 3,
+    "current_node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "current_node": "Chief Executives Board for Coordination",
+    "candidates": [
+      {
+        "node_id": "5a16c521-7925-4f7f-8790-d98039d62dc7",
+        "heading": "Distr.: General\n21 August 2020\nEnglish only",
+        "score": 0.0
+      },
+      {
+        "node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+        "heading": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+        "score": 0.6708
+      },
+      {
+        "node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+        "heading": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+        "score": 0.8662
+      }
+    ],
+    "selected_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+    "selected": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+    "timestamp": "2026-07-20T21:28:24.098959"
+  },
+  {
+    "step": 4,
+    "current_node_id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+    "current_node": "28.",
+    "candidates": [
+      {
+        "node_id": "7c518e5e-0215-4409-aac1-f3ed0dbb7284",
+        "heading": "In introducing the informational item, the Chair noted that the Committee, in 2019, had approved the United Nations system-wide strategic approach and roadmap for supporting capacity development on artificial intelligence, which was subsequently endorsed by CEB, and invited the speaker from the International Telecommunications Union (ITU), the lead agency, to provide an update on its implementation.",
+        "score": 0.8738
+      }
+    ],
+    "selected_id": "7c518e5e-0215-4409-aac1-f3ed0dbb7284",
+    "selected": "In introducing the informational item, the Chair noted that the Committee, in 2019, had approved the United Nations system-wide strategic approach and roadmap for supporting capacity development on artificial intelligence, which was subsequently endorsed by CEB, and invited the speaker from the International Telecommunications Union (ITU), the lead agency, to provide an update on its implementation.",
+    "timestamp": "2026-07-20T21:28:28.497832"
+  },
+  {
+    "step": 5,
+    "current_node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+    "current_node": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "d1d2c873-d69f-4d74-9be3-0a39e9fc2842",
+        "heading": "19.",
+        "score": 0.6862
+      },
+      {
+        "node_id": "8c910a3a-8041-4569-a150-86411aed31b7",
+        "heading": "20.",
+        "score": 0.5985
+      },
+      {
+        "node_id": "512a681a-2de6-4957-ab8d-85f246afecd8",
+        "heading": "21.",
+        "score": 0.5031
+      },
+      {
+        "node_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+        "heading": "22.",
+        "score": 0.7662
+      },
+      {
+        "node_id": "27c69caa-5bea-479e-ab09-dff2fb30b11b",
+        "heading": "23.",
+        "score": 0.6785
+      },
+      {
+        "node_id": "b81506a1-e0e5-4ecb-83c3-f804466367a7",
+        "heading": "24.",
+        "score": 0.4231
+      },
+      {
+        "node_id": "82cb9b4c-d87c-4835-93f9-009470859b89",
+        "heading": "25.",
+        "score": 0.5262
+      },
+      {
+        "node_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+        "heading": "Conclusion",
+        "score": 0.3815
+      }
+    ],
+    "selected_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+    "selected": "22.",
+    "timestamp": "2026-07-20T21:28:32.453134"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "query": "How do the virtual consultations on AI ethics convened by the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes compare in terms of their focus?",
+  "final_answer": "The provided text describes a single virtual consultation on the ethics of artificial intelligence convened by the High-level Committee on Programmes on 29 July 2020. It does not mention multiple virtual consultations to compare; rather, it focuses on the Committee's role in providing a United Nations system-wide input to the UNESCO Ad Hoc Expert Group's draft recommendation on the ethics of AI.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 5,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-4.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-5.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-7.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "United Nations System"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 2,
+      "page_end": 5,
+      "text": "II. Ethics of artificial intelligence"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "Conclusion"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 5,
+      "page_end": 6,
+      "text": "22."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 7,
+      "page_end": 7,
+      "text": "31."
+    }
+  ],
+  "status": "success"
+}

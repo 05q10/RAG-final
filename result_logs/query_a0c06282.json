@@ -1,0 +1,55 @@
+{
+  "query": "What are the key concepts included in the draft recommendation to strengthen the international legal framework for digital justice and human rights?",
+  "final_answer": "The draft recommendation to strengthen the international legal framework for digital justice and human rights (specifically regarding artificial intelligence) includes several key concepts: \n\n- **Human Rights and Legal Protections:** Ensuring the protection of human rights in the digital age, including the incorporation of specific references to human rights norms and standards such as civil, political, economic, social, cultural, and labour rights.\n- **Governance and Accountability:** Strengthening governance through transparency, regulation, and safeguarding systems, covering the entire life cycle of AI from inception to assessment.\n- **Equity and Non-Discrimination:** Addressing gender bias in AI and automation to prevent the reinforcement of gender stereotypes and discriminatory social norms, and ensuring the inclusion of diverse groups, including transgender and non-binary people.\n- **Protection of Vulnerable Groups:** Specific considerations for the rights of children (based on the Convention on the Rights of the Child) and the needs of migrants, displaced persons, women, and children.\n- **Ethical Guardrails:** Establishing a global standard-setting instrument to address ethical concerns such as privacy, data protection, and gender and racial biases.\n- **Environmental Sustainability:** Integrating climate change aspects, including environmental management of natural resources, biodiversity, and animal welfare.\n- **Global Inclusivity:** Addressing the digital divide between developed and developing countries and ensuring capacity-building for AI in those regions.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "attempts": 5,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-5.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-4.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-7.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "In the paper before the Committee, the drafting group had identified areas that could benefit from further United Nations system engagement, including in developing internal United Nations system-wide guidance and elaborating appropriate methodologies on ethical issues surrounding artificial intelligence, as well as guidance for Member States and other actors. A number of the recommended actions were expected to be taken forward through the creation of an inter-agency working group on the ethics of artificial intelligence, for which UNESCO could play a lead coordinating role, while other more general proposals were also put forward for consideration. The moderator highlighted the possible need to address the ethics of technology more generally, including to encompass recent advancements in biotechnology, nanotechnology, genomics, and neurotechnology."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 2,
+      "page_end": 5,
+      "text": "II. Ethics of artificial intelligence"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "23."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 7,
+      "page_end": 7,
+      "text": "29."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 2,
+      "text": "1. Introduction"
+    }
+  ],
+  "status": "success"
+}

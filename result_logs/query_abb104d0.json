@@ -1,0 +1,30 @@
+{
+  "query": "please explain to me what this document is about",
+  "final_answer": "This document is a report from the High-level Committee on Programmes of the United Nations System Chief Executives Board for Coordination (CEB) regarding a virtual intersessional meeting held on July 29, 2020. The primary focus of the meeting was the ethics of artificial intelligence, specifically discussing the development of a global standard-setting instrument led by UNESCO and the follow-up to the UN system-wide strategic approach and roadmap for supporting capacity development on artificial intelligence.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 2,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 2,
+      "text": "1. Introduction"
+    }
+  ],
+  "status": "success"
+}

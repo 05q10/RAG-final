@@ -1,0 +1,29 @@
+{
+  "query": "What is the main goal of the draft recommendation on AI ethics?",
+  "final_answer": "The main goal of the draft recommendation is to serve as the first global normative instrument to address the ethical developments and applications of artificial intelligence. It provides a framework to address ethical concerns including privacy and data protection, gender and racial biases, increased digital exposure for populations at risk, and the increase of disinformation.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 2,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September."
+    }
+  ],
+  "status": "success"
+}

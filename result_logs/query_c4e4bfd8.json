@@ -1,0 +1,21 @@
+{
+  "query": "How does the draft recommendation aim to address gender bias in AI and automation?",
+  "final_answer": "The draft recommendation aims to address gender bias by strengthening the focus on women and gender-diverse groups, including those from different ethnic origins. It emphasizes that these groups should be involved in the design and deployment of artificial intelligence tools to prevent the reproduction and reinforcement of gender stereotypes and discriminatory social norms. Additionally, it stresses the importance of reinforcing gender equality, diversity, and inclusion, specifically mentioning the inclusion of transgender and non-binary people.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "Committee members proposed strengthening the focus on women, including the recognition of gender bias in artificial intelligence and automation. If the technologies were not developed and applied in a gender-responsive way, they would likely reproduce and reinforce existing gender stereotypes and discriminatory social norms. More women and gender-diverse groups, including persons from different ethnic origins, should be involved in the design and deployment of artificial intelligence tools. Gender equality, diversity and inclusion should be reinforced to ensure that everyone could benefit equally. The importance of including transgender and non-binary people was also stressed."
+    }
+  ],
+  "status": "success"
+}

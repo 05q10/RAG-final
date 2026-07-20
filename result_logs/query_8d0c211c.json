@@ -1,0 +1,33 @@
+{
+  "query": "How does the COVID-19 pandemic impact the 39th session of the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes?",
+  "final_answer": "The 39th session of the High-level Committee on Programmes, which was scheduled to be held on 6 and 7 April 2020 at the UNESCO headquarters in Paris, was cancelled as a result of the coronavirus disease (COVID-19) pandemic.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 2,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-7.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-4.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 7,
+      "page_end": 7,
+      "text": "The Chair confirmed the dates of 1 and 2 October 2020 for the Committee's fortieth session, to be held at the Greentree Estate in Manhasset, New York, while continuing to take into due consideration the evolving status of the COVID-19 pandemic and prioritizing the health and well-being of Committee members."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 5,
+      "text": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020"
+    }
+  ],
+  "status": "success"
+}

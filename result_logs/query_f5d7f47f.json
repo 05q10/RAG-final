@@ -1,0 +1,21 @@
+{
+  "query": "Which organization is mandated to develop a global standard-setting instrument on AI ethics?",
+  "final_answer": "UNESCO is mandated to support a multi-stakeholder, multicultural, multidisciplinary and pluralist consultative process to elaborate the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "5. Turning to the main item, the Chair recalled that during the General Conference of UNESCO held in November 2019, member States had mandated UNESCO to support a multi-stakeholder, multicultural, multidisciplinary and pluralist consultative process of elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation, for possible adoption by the forty-first General Conference of UNESCO, to be held in 2021. A first draft version of the recommendation, prepared by an Ad Hoc Expert Group appointed by the Director-General of UNESCO, had been published in May 2020 and was undergoing extensive multi-stakeholder virtual consultations. The Chair also mentioned that UNESCO, as a Co-Champion of Recommendation 3C on artificial intelligence, had been working closely to ensure synergies with the Secretary-General's High-level Panel on Digital Cooperation."
+    }
+  ],
+  "status": "success"
+}

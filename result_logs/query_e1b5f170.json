@@ -1,0 +1,21 @@
+{
+  "query": "What is the main topic?",
+  "final_answer": "The main topic is cortical atrophy in Alzheimer's Disease, specifically focusing on the use of structural MRI, longitudinal registration, and the analysis of cortical thickness changes to detect and analyze the disease.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "ria",
+  "final_pages": [
+    "qasper\\ria\\page-6.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "This study focuses on improving the sensitivity of longitudinal cortical atrophy detection in AD by incorporating anatomical constraints into the registration step. The argument is that standard registration methods can incorrectly warp brain structures, leading to underestimation or overestimation of atrophy. By constraining deformation fields to respect known anatomical boundaries, registration produces more accurate correspondence between timepoints. The study maps longitudinal changes in cortical thickness and surface area over two years across four diagnostic groups: cognitively normal, stable MCI, MCI converting to AD, and AD. The anatomically constrained method detects significant atrophy in regions where FreeSurfer fails to reach significance, particularly in early-stage MCI where changes are subtle."
+    }
+  ],
+  "status": "success"
+}

@@ -53,7 +53,7 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
       }
 
       const data = await res.json();
-      
+
       // Poll for job completion
       const jobId = data.job_id;
       const poll = async () => {
@@ -69,7 +69,7 @@ export function UploadForm({ onUploadSuccess }: UploadFormProps) {
           setTimeout(poll, 2000);
         }
       };
-      
+
       poll();
 
     } catch (err: any) {

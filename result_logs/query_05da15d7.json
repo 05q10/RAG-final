@@ -1,0 +1,21 @@
+{
+  "query": "What is the purpose of the United Nations in developing AI capacities?",
+  "final_answer": "The United Nations aims to support Member States in developing their artificial intelligence capacities and serve as a platform for various stakeholders—including the private sector, academia, and youth—to discuss norms regarding artificial intelligence and frontier technologies. Additionally, the United Nations system seeks to strengthen its own internal capacity to benefit from AI and other technologies, ensuring these efforts are anchored in human rights and related principles.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "In introducing the informational item, the Chair noted that the Committee, in 2019, had approved the United Nations system-wide strategic approach and roadmap for supporting capacity development on artificial intelligence, which was subsequently endorsed by CEB, and invited the speaker from the International Telecommunications Union (ITU), the lead agency, to provide an update on its implementation."
+    }
+  ],
+  "status": "success"
+}

@@ -1,0 +1,33 @@
+{
+  "query": "What are the key concepts emphasized in the draft United Nations system input note?",
+  "final_answer": "The draft United Nations system input note emphasizes the need for appropriate laws and frameworks to be applied to artificial intelligence and other new technologies, with a particular focus on strengthening accountability and transparency elements.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 2,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-4.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "In introducing the informational item, the Chair noted that the Committee, in 2019, had approved the United Nations system-wide strategic approach and roadmap for supporting capacity development on artificial intelligence, which was subsequently endorsed by CEB, and invited the speaker from the International Telecommunications Union (ITU), the lead agency, to provide an update on its implementation."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 5,
+      "text": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020"
+    }
+  ],
+  "status": "success"
+}

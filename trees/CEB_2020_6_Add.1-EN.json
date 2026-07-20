@@ -1,0 +1,1093 @@
+{
+  "id": "d2259afa-8e05-4673-ac88-45a942834879",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 7,
+  "summary": "The United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes convened a virtual consultation on AI ethics, focusing on the future of work, learning, and education, and developing a global standard-setting instrument to establish guidelines for responsible AI use. This instrument aims to strengthen the international legal framework for digital justice and human rights, ensuring responsible AI development and utilization. The Committee also discussed a system-wide strategic approach for supporting capacity development on artificial intelligence, considering technical, ethical, human rights, and socioeconomic factors, and received an update on the ITU mapping exercise and gap analysis.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+      "type": "paragraph",
+      "text": "United Nations System",
+      "level": null,
+      "page_start": 1,
+      "page_end": 1,
+      "summary": "United Nations System",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+      "type": "paragraph",
+      "text": "CEB/2020/6/Add.1",
+      "level": null,
+      "page_start": 1,
+      "page_end": 1,
+      "summary": "CEB/2020/6/Add.1",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+      "type": "heading",
+      "text": "Chief Executives Board for Coordination",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 6,
+      "summary": "The United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes convened a virtual consultation on AI ethics with UNESCO, focusing on the future of work, learning, and education. A global standard-setting instrument on AI ethics is being developed to establish guidelines for responsible AI use, prioritizing vulnerable groups, addressing gender bias, and promoting inclusive governance. This instrument aims to strengthen the international legal framework for digital justice and human rights, ensuring responsible AI development and utilization, and promoting a human rights-based approach to AI development.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "5a16c521-7925-4f7f-8790-d98039d62dc7",
+          "type": "paragraph",
+          "text": "Distr.: General\n21 August 2020\nEnglish only",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Distr.: General\n21 August 2020\nEnglish only",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+          "type": "heading",
+          "text": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 5,
+          "summary": "The United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes convened a virtual consultation on AI ethics with UNESCO, focusing on the future of work, learning, and education. A global standard-setting instrument on AI ethics is being developed to establish guidelines for responsible AI use, prioritizing vulnerable groups, addressing gender bias, and promoting inclusive governance. This instrument aims to strengthen the international legal framework for digital justice and human rights, ensuring responsible AI development and utilization.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "5bf00381-02ee-490f-b23e-53123498b8da",
+              "type": "heading",
+              "text": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+              "level": 3,
+              "page_start": 1,
+              "page_end": 5,
+              "summary": "The United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes convened a virtual consultation on AI ethics with UNESCO, focusing on the future of work, learning, and education, and emphasizing the need to address the ethical concerns in AI applications in support of the 2030 sustainable development Goals. A global standard-setting instrument on AI ethics is being developed to establish guidelines for responsible AI use, prioritizing vulnerable groups, addressing gender bias, and promoting inclusive governance. The instrument aims to strengthen the international legal framework for digital justice and human rights, ensuring responsible AI development and utilization, and incorporating due diligence, data protection principles, and multi-stakeholder processes.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "0e27f72e-95b6-461b-946a-d17b1cf361bc",
+                  "type": "heading",
+                  "text": "1. Introduction",
+                  "level": 4,
+                  "page_start": 1,
+                  "page_end": 2,
+                  "summary": "The 39th session of the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes was impacted by the COVID-19 pandemic, leading to a virtual format for discussing sustainable development Goals and the ethics of artificial intelligence. The Committee convened a virtual consultation on AI ethics with UNESCO, promoting synergies and coherence in AI-related workstreams, and discussed the ethics of artificial intelligence in its first all-virtual meeting, focusing on the future of work, learning, and education. The discussion revolves around the ethics of artificial intelligence, particularly in response to the COVID-19 pandemic, and its implications on human rights, emphasizing the need to address the ethical concerns in AI applications, in support of the 2030 sustainable development Goals.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "3505e034-fa88-45c6-9d5b-c5d2cd97daf1",
+                      "type": "paragraph",
+                      "text": "1. The thirty-ninth session of the High-level Committee on Programmes of the United Nations System Chief Executives Board for Coordination (CEB), which had been scheduled to be held on 6 and 7 April 2020 at the headquarters of the United Nations Educational, Scientific and Cultural Organization (UNESCO) in Paris, was cancelled as a result of the coronavirus disease (COVID-19) pandemic. The envisaged agenda for the session had been structured to advance the Committee's work in support of the decade of action and delivery for sustainable development Goals to 2030, including a discussion on the ethics of artificial intelligence to be led by UNESCO. In view of the cancellation, the Chair of the Committee, Guy Ryder, Director-General of the International Labour Organization, requested the Secretary of the Committee to support the respective lead entities in continuing the individual workstreams in a virtual format. Subsequently, the Chair, in consultation with UNESCO, decided that the workstream on the ethics of artificial intelligence would be the focus of a virtual intersessional Committee meeting prior to the fortieth session.",
+                      "level": null,
+                      "page_start": 1,
+                      "page_end": 1,
+                      "summary": "The 39th session of the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes was cancelled due to the COVID-19 pandemic, impacting plans to discuss sustainable development Goals and the ethics of artificial intelligence. The Committee's Chair, Guy Ryder, directed lead entities to continue work in a virtual format, with a focus on the ethics of artificial intelligence for a virtual intersessional meeting. This meeting aimed to advance the Committee's work in support of the 2030 sustainable development Goals.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "56f75c19-92e4-43ff-b63e-cae3e658a1b9",
+                      "type": "paragraph",
+                      "text": "2. Accordingly, the Committee's consultation on the ethics of artificial intelligence was convened by UNESCO on 29 July 2020 in a virtual format. During the meeting the Committee also received a brief update on the follow-up to the CEB-endorsed United Nations system-wide strategic approach and road map for supporting capacity development on artificial intelligence to promote synergies and coherence between the workstreams.",
+                      "level": null,
+                      "page_start": 1,
+                      "page_end": 1,
+                      "summary": "The Committee convened a virtual consultation on AI ethics with UNESCO, discussing the follow-up to the United Nations system-wide strategic approach for AI capacity development. Key concepts include artificial intelligence, ethics, and capacity development. The purpose is to promote synergies and coherence in AI-related workstreams.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "1d5617b9-86fe-4709-a897-171836a41cca",
+                      "type": "paragraph",
+                      "text": "3. In his opening remarks, the Chair welcomed participants to the first all-virtual Committee meeting, held between regular sessions, on the topic of the ethics of artificial intelligence. He noted that the global pandemic had forced the Committee, and the wider United Nations system, to adapt rapidly to new ways of working. He recalled that, along with the future of work and the future of learning and education, artificial intelligence was an area in which the Committee had shown leadership and forward thinking through its system-wide strategic approach and road map for",
+                      "level": null,
+                      "page_start": 1,
+                      "page_end": 1,
+                      "summary": "The Committee discussed the ethics of artificial intelligence in its first all-virtual meeting, adapting to the global pandemic's impact on the United Nations system. Key topics included the future of work, learning, and education, with a focus on leadership and strategic approaches to artificial intelligence. The meeting aimed to address the ethics of AI through a system-wide approach.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "53d3ddc4-8ec8-4d57-abd5-9993588031e7",
+                      "type": "paragraph",
+                      "text": "1 See CEB/2019/1/Add.2 and CEB/2019/1/Add.4.",
+                      "level": null,
+                      "page_start": 1,
+                      "page_end": 1,
+                      "summary": "1 See CEB/2019/1/Add.2 and CEB/2019/1/Add.4.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "9beb4d18-5d75-469a-ad16-30f4e40fc8c7",
+                      "type": "paragraph",
+                      "text": "20-16126 (E) 211220",
+                      "level": null,
+                      "page_start": 1,
+                      "page_end": 1,
+                      "summary": "20-16126 (E) 211220",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "a3279b41-35db-4e37-aaaf-6ce16cbbd0f1",
+                      "type": "paragraph",
+                      "text": "Please recycle",
+                      "level": null,
+                      "page_start": 1,
+                      "page_end": 1,
+                      "summary": "Please recycle",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "9d057d54-4018-4f08-8781-322b428a23ea",
+                      "type": "figure",
+                      "text": "QR code located at the bottom right of the page.",
+                      "level": null,
+                      "page_start": 1,
+                      "page_end": 1,
+                      "summary": "The main topic discussed is QR code placement. Key concepts and terms include QR code and page layout. The purpose of the content is to provide information about the location of a QR code on a page.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "9bdac99e-5b48-41ac-a003-7e31bbc818ec",
+                      "type": "paragraph",
+                      "text": "CEB/2020/6/Add.1",
+                      "level": null,
+                      "page_start": 2,
+                      "page_end": 2,
+                      "summary": "CEB/2020/6/Add.1",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "3462c7a4-1d5f-43e6-9092-17788ac226ea",
+                      "type": "paragraph",
+                      "text": "supporting capacity development on artificial intelligence, which had been endorsed by CEB in 2019.",
+                      "level": null,
+                      "page_start": 2,
+                      "page_end": 2,
+                      "summary": "The main topic discussed is capacity development on artificial intelligence. Key concepts include artificial intelligence and capacity development, with a focus on a 2019 endorsement by the CEB. The purpose of the content is to highlight support for AI capacity development.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "ba7162d2-7639-49a9-8881-fe4ad83050a9",
+                      "type": "paragraph",
+                      "text": "4. Underscoring that the primary purpose of the virtual meeting was to advance the Committee's work on the ethics of artificial intelligence, the Chair noted that in the COVID-19 context, artificial intelligence was being deployed by countries in response to the pandemic, as well as in many other applications. While artificial intelligence systems could be of great service to humanity in responding to the crisis and beyond, they would not be value neutral and raised fundamental ethical and human rights concerns.",
+                      "level": null,
+                      "page_start": 2,
+                      "page_end": 2,
+                      "summary": "The main topics discussed include the ethics of artificial intelligence and its deployment in response to the COVID-19 pandemic. Key concepts and terms include artificial intelligence, ethics, and human rights concerns. The purpose of the content is to highlight the importance of addressing the ethical implications of artificial intelligence in various applications.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+                  "type": "heading",
+                  "text": "II. Ethics of artificial intelligence",
+                  "level": 4,
+                  "page_start": 2,
+                  "page_end": 5,
+                  "summary": "The United Nations system, led by UNESCO, is developing a global standard-setting instrument on AI ethics to establish guidelines for responsible AI use, strengthening the international legal framework for digital justice and human rights. The instrument prioritizes protecting vulnerable groups, addressing gender bias, and promoting inclusive governance, while ensuring responsible AI development and utilization. It emphasizes the need for stronger accountability, transparency, and regulatory frameworks for AI, incorporating due diligence, data protection principles, and multi-stakeholder processes to foster human rights in AI development and mitigate environmental impacts.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "853f6e5a-8b1c-4d08-a1e0-0a08b1c7deb1",
+                      "type": "paragraph",
+                      "text": "5. Turning to the main item, the Chair recalled that during the General Conference of UNESCO held in November 2019, member States had mandated UNESCO to support a multi-stakeholder, multicultural, multidisciplinary and pluralist consultative process of elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation, for possible adoption by the forty-first General Conference of UNESCO, to be held in 2021. A first draft version of the recommendation, prepared by an Ad Hoc Expert Group appointed by the Director-General of UNESCO, had been published in May 2020 and was undergoing extensive multi-stakeholder virtual consultations. The Chair also mentioned that UNESCO, as a Co-Champion of Recommendation 3C on artificial intelligence, had been working closely to ensure synergies with the Secretary-General's High-level Panel on Digital Cooperation.",
+                      "level": null,
+                      "page_start": 2,
+                      "page_end": 2,
+                      "summary": "UNESCO was mandated to develop a global standard-setting instrument on AI ethics through a multi-stakeholder process, with a first draft published in 2020. The instrument, in the form of a recommendation, aimed for adoption at the 2021 General Conference. UNESCO collaborated with the Secretary-General's High-level Panel on Digital Cooperation to ensure synergies.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "a0bf6854-f77e-422d-9268-031e75d53cb9",
+                      "type": "paragraph",
+                      "text": "6. The Chair noted that in keeping with its function as a think tank and a catalyser of ideas, and in order to ensure strong ethical and human rights guardrails for artificial intelligence, the Committee provided a platform to develop a joint United Nations Systems input on the draft recommendation. During that meeting, the Committee was to discuss and approve the United Nations system-wide contribution to the Ad Hoc Expert Group as prepared by the Committee's artificial intelligence ethics drafting group, under UNESCO leadership. The Committee would also begin to frame a discussion around United Nations system action on the ethics of artificial intelligence, based on the related proposals prepared by the drafting group, with a view to deepening its deliberations during the Committee's fortieth session.",
+                      "level": null,
+                      "page_start": 2,
+                      "page_end": 2,
+                      "summary": "The United Nations Committee discussed artificial intelligence ethics, providing a platform for a joint system-wide input on a draft recommendation. Key concepts include strong ethical and human rights guardrails for AI, and a United Nations system-wide contribution to an Ad Hoc Expert Group. The Committee aimed to frame a discussion on UN system action on AI ethics.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "6274afa5-f83b-43c3-a112-3686df1012b3",
+                      "type": "heading",
+                      "text": "A. United Nations system-wide contribution to the Ad Hoc Expert Group on the Ethics of Artificial Intelligence",
+                      "level": 5,
+                      "page_start": 2,
+                      "page_end": 5,
+                      "summary": "The United Nations system, led by UNESCO, is developing a global standard-setting instrument on AI ethics to establish guidelines for responsible AI use, strengthening the international legal framework for digital justice and human rights. The draft recommendation prioritizes protecting vulnerable groups, addressing gender bias, and promoting inclusive governance, while ensuring responsible AI development and utilization. It also emphasizes the need for stronger accountability, transparency, and regulatory frameworks for AI, incorporating due diligence, data protection principles, and multi-stakeholder processes to foster human rights in AI development and mitigate environmental impacts.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": [
+                        {
+                          "id": "8d3ea22d-21be-4386-b2bd-65703d85a2da",
+                          "type": "paragraph",
+                          "text": "7. In her role as moderator, the Assistant Director-General for Social and Human Sciences of UNESCO, Gabriela Ramos, recalled in her introductory remarks that UNESCO was elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation. If adopted by the General",
+                          "level": null,
+                          "page_start": 2,
+                          "page_end": 2,
+                          "summary": "UNESCO is developing a global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation. The instrument aims to establish guidelines for the responsible use of AI. Gabriela Ramos, Assistant Director-General, is leading the effort as moderator.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": []
+                        },
+                        {
+                          "id": "bd62a506-5038-4cf7-9f8e-7b555b8a190b",
+                          "type": "paragraph",
+                          "text": "2 See CEB/2019/1/Add.3.\n3 The following entities, departments and offices participated in the drafting group: UNESCO (lead), Food and Agriculture Organization of the United Nations, International Labour Organization, the International Organization for Migration, International Telecommunication Union, Office of the United Nations High Commissioner for Human Rights, United Nations Children's Fund, United Nations Office on Drugs and Crime, Department of Economic and Social Affairs of the Secretariat, Global Pulse initiative, United Nations Entity for Gender Equality and the Empowerment of Women, and Office of the Under-Secretary-General and Special Adviser to the Secretary-General on the Preparations for the Commemoration of the United Nations 75th Anniversary and the Secretary-General's Road Map for Digital Cooperation.",
+                          "level": null,
+                          "page_start": 2,
+                          "page_end": 2,
+                          "summary": "The summary focuses on the entities involved in drafting a document, specifically the United Nations and its affiliated organizations, including UNESCO and the Food and Agriculture Organization. Key concepts include international cooperation, digital cooperation, and human rights. The purpose of the content appears to be documenting the participants in a drafting group.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": []
+                        },
+                        {
+                          "id": "933b32be-2b59-4cd1-ab75-63c44cf52b24",
+                          "type": "paragraph",
+                          "text": "2/7 20-16126",
+                          "level": null,
+                          "page_start": 2,
+                          "page_end": 2,
+                          "summary": "2/7 20-16126",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": []
+                        },
+                        {
+                          "id": "4042f8f1-1a77-426f-8c1d-5cab4fc6f997",
+                          "type": "paragraph",
+                          "text": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September.",
+                          "level": null,
+                          "page_start": 3,
+                          "page_end": 3,
+                          "summary": "The 2021 UNESCO conference aimed to establish a global framework for addressing AI ethics, focusing on concerns like privacy, biases, and disinformation. The recommendation provided a starting point for capacity-building and policy support to ensure effective implementation. It represented the collective expertise of the UN system on AI issues.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": []
+                        },
+                        {
+                          "id": "e1072299-3ed3-44da-8171-615a9605d2b1",
+                          "type": "heading",
+                          "text": "8.",
+                          "level": 6,
+                          "page_start": 3,
+                          "page_end": 3,
+                          "summary": "The Committee members expressed gratitude to UNESCO for its consultation process, supporting the draft input to the Ad Hoc Expert Group with comments and suggestions for improvement. The goal is to strengthen and amend the draft to better reflect the UN system's contribution.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "4669f2fc-3459-4f69-b16c-1b542f738e30",
+                              "type": "paragraph",
+                              "text": "In the subsequent discussion, the Committee members thanked UNESCO for the wide consultations and inclusive process, recognized the effort of the Committee's drafting group and voiced their general support for the draft input to the Ad Hoc Expert Group. Committee members also provided comments and suggestions on aspects of the draft recommendation that could be strengthened or amended to be reflected in the United Nations system's contribution.",
+                              "level": null,
+                              "page_start": 3,
+                              "page_end": 3,
+                              "summary": "The Committee members expressed gratitude to UNESCO for its consultation process and supported the draft input to the Ad Hoc Expert Group, while also providing comments and suggestions for improvement. Key concepts include the United Nations system's contribution and the draft recommendation. The purpose is to strengthen and amend the draft for better reflection in the UN system.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "908f3f79-ffe2-47dd-a8de-f4e75f0b3e58",
+                          "type": "heading",
+                          "text": "9.",
+                          "level": 6,
+                          "page_start": 3,
+                          "page_end": 3,
+                          "summary": "The draft recommendation aims to strengthen the international legal framework for digital justice and human rights by making it more ambitious and assertive, while clarifying ethical principles and policy actions. Key concepts include social dialogue, ethics, artificial intelligence, and addressing ambiguity in terminology to improve the draft's effectiveness across countries and cultures. This will make the recommendation more targeted, tangible, and accessible for implementation.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "7ec16fea-f615-4570-88d3-96e37c59dffb",
+                              "type": "paragraph",
+                              "text": "Several members recommended that the text be more ambitious in its aims. That would include making bold proposals and being more assertive in suggesting that a stronger international legal framework would be needed to ensure justice and the protection of human rights in the digital age. Also emphasised was the need to make the ethical principles and policy actions referenced in the draft recommendation more targeted and tangible, while already considering how to approach possible trade-offs between conflicting principles. In that regard, social dialogue was suggested as a way to agree on which ethical principles should be prioritized. Members further commented including definitions or providing explanations of the terminology used in the draft recommendation (such as ethics and artificial intelligence), as ambiguity could become an obstacle to effective implementation. However, the moderator noted that some terms were not easy to define and might not have universally acceptable definitions within the United Nations system, which was especially true for the notions of artificial intelligence and ethics and might therefore risk detracting from the focus of the recommendation. Moreover, clear and accessible language would be key for translation across countries and cultures.",
+                              "level": null,
+                              "page_start": 3,
+                              "page_end": 3,
+                              "summary": "The main topics discussed include strengthening the international legal framework for digital justice and human rights, making the draft recommendation more ambitious and assertive, and clarifying ethical principles and policy actions. Key concepts and terms include social dialogue, ethics, artificial intelligence, and ambiguity in terminology. The purpose of the content is to improve the draft recommendation by making it more targeted, tangible, and accessible for effective implementation across countries and cultures.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "49841e83-db48-43d6-b0ad-1d8e9aead8cc",
+                          "type": "heading",
+                          "text": "10.",
+                          "level": 6,
+                          "page_start": 3,
+                          "page_end": 3,
+                          "summary": "The Committee emphasized the significance of addressing digital divides and country diversity in AI technology development, access, and regulation, particularly in developing countries, where capacity-building on AI is crucial for their development. Key concepts include digital divides, artificial intelligence, and institutional capacity-building.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "b99da76a-8f98-4d5b-909b-a9288dea29ed",
+                              "type": "paragraph",
+                              "text": "The Committee welcomed the fact that the draft included recognition of the particular situation of developing countries. While members highlighted differences within and between countries regarding digital divides, they also stressed the importance of addressing the diversity of countries in terms of development, access and use of artificial intelligence technologies and capacities, in relation to their capacity to regulate and govern artificial intelligence at the national, regional and global levels. While information and communications technology capabilities were advancing rapidly within developing countries, that was not always the case for artificial intelligence technology. In that regard, Committee members underlined the urgent need for institutional capacity-building on artificial intelligence.",
+                              "level": null,
+                              "page_start": 3,
+                              "page_end": 3,
+                              "summary": "The Committee discussed digital divides and the importance of addressing country diversity in AI technology development, access, and regulation. Key concepts include digital divides, artificial intelligence, institutional capacity-building, and country development. The purpose of the content is to highlight the need for capacity-building on AI in developing countries.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "3db955a9-f926-4a5e-b820-768812e5c1b5",
+                          "type": "heading",
+                          "text": "11.",
+                          "level": 6,
+                          "page_start": 3,
+                          "page_end": 3,
+                          "summary": "The summary focuses on addressing challenges faced by vulnerable groups, ensuring AI tools protect human rights, and promoting inclusion through AI technology, aligning with the 2030 Agenda for Sustainable Development.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "91b6ea76-3fff-43f2-8932-f551834f8a58",
+                              "type": "paragraph",
+                              "text": "Committee members highlighted the importance of addressing the challenges faced by vulnerable groups, such as migrants, displaced persons, women, children, and youth. They recognized the need to ensure that artificial intelligence tools were used to protect the rights of people and also noted that the proper use of artificial intelligence technology could support the inclusion of all people in societies and communities. It was noted that young people had an important role to play in realizing the 2030 Agenda for Sustainable Development, particularly on digital issues, and should be considered as key stakeholders.",
+                              "level": null,
+                              "page_start": 3,
+                              "page_end": 3,
+                              "summary": "The summary focuses on addressing challenges faced by vulnerable groups, ensuring AI tools protect human rights, and promoting inclusion through AI technology. Key concepts include vulnerable groups, artificial intelligence, human rights, and the 2030 Agenda for Sustainable Development.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "5412ae76-f430-4a50-b4ac-b994a54022f1",
+                          "type": "heading",
+                          "text": "12.",
+                          "level": 6,
+                          "page_start": 4,
+                          "page_end": 4,
+                          "summary": "The draft recommendation aims to strengthen protection for children's rights, particularly in the context of artificial intelligence, by incorporating concrete suggestions and references based on the Convention on the Rights of the Child. It considers the specific rights of children and their exposure to AI, which can impact their development and social/psychological attributes.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "11fcdf3e-510f-4675-bfab-9718f774babe",
+                              "type": "paragraph",
+                              "text": "In view of the vulnerability of children, a member suggested that the draft recommendation be strengthened with concrete suggestions and references based on the Convention on the Rights of the Child. In reflecting on rights-based approaches, explicit consideration should be given to the specific rights of children, recognizing that they would have greater exposure to artificial intelligence over the course of their lives, and their development would be mediated and filtered by artificial intelligence through the information received, the opportunities afforded, the services received, and by the eventual impact of artificial intelligence on their social and psychological attributes.",
+                              "level": null,
+                              "page_start": 4,
+                              "page_end": 4,
+                              "summary": "The draft recommendation aims to strengthen protection for children's rights, particularly in the context of artificial intelligence, by incorporating concrete suggestions and references based on the Convention on the Rights of the Child. Key considerations include the specific rights of children and their exposure to AI, which can impact their development and social/psychological attributes.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "2411f3d5-68ae-48a0-8834-fc95a9111dcc",
+                          "type": "heading",
+                          "text": "13.",
+                          "level": 6,
+                          "page_start": 4,
+                          "page_end": 4,
+                          "summary": "The content emphasizes the importance of addressing gender bias in AI and automation, promoting gender equality and diversity in technology development, and ensuring inclusive design and deployment of AI tools to avoid perpetuating social inequalities. Key concepts include gender-responsive technologies, gender stereotypes, and diversity and inclusion, which are crucial for equitable and inclusive AI development.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "903882c6-3a11-4d20-ae95-8bba42865cf5",
+                              "type": "paragraph",
+                              "text": "Committee members proposed strengthening the focus on women, including the recognition of gender bias in artificial intelligence and automation. If the technologies were not developed and applied in a gender-responsive way, they would likely reproduce and reinforce existing gender stereotypes and discriminatory social norms. More women and gender-diverse groups, including persons from different ethnic origins, should be involved in the design and deployment of artificial intelligence tools. Gender equality, diversity and inclusion should be reinforced to ensure that everyone could benefit equally. The importance of including transgender and non-binary people was also stressed.",
+                              "level": null,
+                              "page_start": 4,
+                              "page_end": 4,
+                              "summary": "The main topics discussed include addressing gender bias in AI and automation, promoting gender equality and diversity in technology development, and ensuring inclusive design and deployment of AI tools. Key concepts and terms include gender-responsive technologies, gender stereotypes, and diversity and inclusion. The purpose of the content is to highlight the need for equitable and inclusive development of artificial intelligence to avoid perpetuating existing social inequalities.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "fd69bdd4-b94a-4648-a349-159758d6b791",
+                          "type": "heading",
+                          "text": "14.",
+                          "level": 6,
+                          "page_start": 4,
+                          "page_end": 4,
+                          "summary": "The draft recommendation aims to enhance governance of artificial intelligence by focusing on individual rights, privacy, data transparency, regulation, and safeguarding systems throughout its life cycle, prioritizing inclusive governance and human rights norms, including civil, political, economic, social, cultural, and labour rights, to ensure responsible AI development and utilization.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "f00fb3e1-c2d6-4351-a1e8-1fdaa08c7f44",
+                              "type": "paragraph",
+                              "text": "Members suggested making the draft recommendation more ambitious with regard to governance, particularly in relation to the rights of individuals and privacy concerns, as well as data, transparency, regulation and safeguarding systems. Governance, which should be focused on ensuring that artificial intelligence is inclusive, should apply to the entire life cycle of artificial intelligence, from the inception phase to the assessment phase. It was observed that the degree to which artificial intelligence could be utilized for good or bad would depend almost entirely on the way it was governed and regulated. Furthermore, it was noted that it would be useful to incorporate more explicit references to specific human rights norms and standards, such as civil, political, economic, social, cultural and labour rights, throughout the sections of the document in which such references had not yet been incorporated.",
+                              "level": null,
+                              "page_start": 4,
+                              "page_end": 4,
+                              "summary": "The draft recommendation aims to enhance governance of artificial intelligence, focusing on individual rights, privacy, data transparency, regulation, and safeguarding systems throughout its life cycle. Key concepts include inclusive governance, human rights norms, and standards such as civil, political, economic, social, cultural, and labour rights. The purpose is to ensure responsible AI development and utilization.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "149f4ed8-3707-4226-9a38-bf3cc7795ca8",
+                          "type": "heading",
+                          "text": "15.",
+                          "level": 6,
+                          "page_start": 4,
+                          "page_end": 4,
+                          "summary": "The United Nations system input note emphasizes the need for stronger accountability, transparency, and regulatory frameworks for artificial intelligence and new technologies, leveraging existing laws and addressing regulatory gaps. Key concepts include accountability, transparency, and legal frameworks for AI and new technologies.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "071135a1-039a-4177-bd35-c11335d22625",
+                              "type": "paragraph",
+                              "text": "As for legal frameworks, it was appreciated that the draft United Nations system input note indicated that appropriate laws and frameworks existed and could be applied to artificial intelligence and other new technologies as well, but the need for controls and a stronger accountability and transparency element could be highlighted.",
+                              "level": null,
+                              "page_start": 4,
+                              "page_end": 4,
+                              "summary": "The draft United Nations system input note emphasizes the need for controls and stronger accountability and transparency in artificial intelligence and new technologies, highlighting the applicability of existing laws and frameworks. Key concepts include accountability, transparency, and legal frameworks for AI and new technologies. The purpose is to address regulatory gaps in AI and new technologies.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "dbd5714c-deec-44bb-a398-97853de26810",
+                          "type": "heading",
+                          "text": "16.",
+                          "level": 6,
+                          "page_start": 4,
+                          "page_end": 4,
+                          "summary": "Impact assessments are crucial in linking private sector actions with international human rights norms and standards, particularly in AI development. Key concepts include due diligence, data protection principles, and the role of corporations as stakeholders and duty bearers. This fosters human rights in AI development through multi-stakeholder processes and ex ante impact assessments.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "b698e5ae-ee81-40cf-b43d-d340f8bf5831",
+                              "type": "paragraph",
+                              "text": "The importance of impact assessments was highlighted, and it was also stressed that the principle of due diligence deserved explicit attention to link action in the private sector with international human rights norms and standards and extend the rights-based principles, as well as data protection principles contained in the document to the private sphere. It was noted that addressing the role of corporations was not without challenges, yet they were recognized as key artificial intelligence stakeholders as well as duty bearers. It was therefore seen as important to bring corporations into the multi-stakeholder process to genuinely foster human rights in the development of artificial intelligence systems. Furthermore, ex ante impact assessments could be used as important tools to prevent the misuse of technology. The inclusion of specifically ethical impact assessments, proposed in the draft text, should be further elaborated.",
+                              "level": null,
+                              "page_start": 4,
+                              "page_end": 4,
+                              "summary": "The summary focuses on the importance of impact assessments in linking private sector actions with international human rights norms and standards, particularly in the development of artificial intelligence systems. Key concepts include due diligence, data protection principles, and the role of corporations as stakeholders and duty bearers. The purpose is to foster human rights in AI development through multi-stakeholder processes and ex ante impact assessments.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "4a991620-88a8-4346-87e9-68ea1ade80a5",
+                          "type": "heading",
+                          "text": "17.",
+                          "level": 6,
+                          "page_start": 4,
+                          "page_end": 5,
+                          "summary": "The draft recommendation aims to strengthen environmental and climate change aspects, focusing on environmental management, biodiversity preservation, animal welfare, food safety, and combating climate change, with key concepts including environmental well-being and natural resource management.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "b2e82085-c147-434e-8270-20fa482467ae",
+                              "type": "paragraph",
+                              "text": "The need to strengthen the environmental and climate change aspects in the draft recommendation was also pointed out during the discussion. In particular, it was underlined that such issues as environmental management of natural resources, preservation of biodiversity, animal welfare, food safety and combating climate change were not necessarily covered by the notion of environmental well-being used in the draft recommendation.",
+                              "level": null,
+                              "page_start": 4,
+                              "page_end": 4,
+                              "summary": "The main topics discussed include environmental management, biodiversity preservation, animal welfare, food safety, and climate change. Key concepts and terms emphasized are environmental well-being, natural resource management, and combating climate change. The purpose of the content is to strengthen the environmental and climate change aspects in a draft recommendation.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            },
+                            {
+                              "id": "328d710b-c59b-4498-b858-cf952cf6a73a",
+                              "type": "paragraph",
+                              "text": "CEB/2020/6/Add.1\n4/7\n20-16126",
+                              "level": null,
+                              "page_start": 4,
+                              "page_end": 4,
+                              "summary": "CEB/2020/6/Add.1\n4/7\n20-16126",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            },
+                            {
+                              "id": "f4cd80a0-3041-4974-8bb8-40a35a52f664",
+                              "type": "paragraph",
+                              "text": "CEB/2020/6/Add.1",
+                              "level": null,
+                              "page_start": 5,
+                              "page_end": 5,
+                              "summary": "CEB/2020/6/Add.1",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "84d34bbf-a869-4ded-b88a-d94baa9ae480",
+                          "type": "heading",
+                          "text": "18.",
+                          "level": 6,
+                          "page_start": 5,
+                          "page_end": 5,
+                          "summary": "UNESCO incorporated Committee feedback into a revised draft, planning further consultations in August and a second draft by September 2020, with the Expert Group submitting the draft to Member States for intergovernmental consultations.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": [
+                            {
+                              "id": "a6237388-173c-4b0e-978a-75ac224ce888",
+                              "type": "paragraph",
+                              "text": "The moderator thanked Committee members for their valuable feedback and noted that UNESCO would incorporate the comments into a revised draft. As for next steps in the intergovernmental process, UNESCO would continue with consultations in August, followed by the production of the second draft of the recommendation by the Expert Group by September 2020 and its submission to Member States for intergovernmental consultations. The Committee was expected to take up the topic again at its next regular meeting.",
+                              "level": null,
+                              "page_start": 5,
+                              "page_end": 5,
+                              "summary": "UNESCO incorporated Committee feedback into a revised draft, planning further consultations in August and a second draft by September 2020. The Expert Group will submit the draft to Member States for intergovernmental consultations. The Committee will revisit the topic at its next regular meeting.",
+                              "embedding": null,
+                              "paper_name": null,
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "274184d1-28df-45c8-9580-ffef63cfe886",
+          "type": "heading",
+          "text": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 6,
+          "summary": "The United Nations system is proposed to engage in developing AI ethics guidance and methodologies, creating an inter-agency working group on AI ethics to address emerging technologies, including AI, biotechnology, nanotechnology, genomics, and neurotechnology. The Committee aims to promote a human rights-based approach to AI development, leveraging its past work to build a comprehensive understanding of these technologies. A potential normative instrument is being considered to provide a global standard for AI application across various sectors, with UNESCO's expertise playing a key role in developing ethical technologies. The Committee will continue discussing system-wide action on AI ethics, potentially establishing a working group to address AI ethics through collaboration and coordination.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "d1d2c873-d69f-4d74-9be3-0a39e9fc2842",
+              "type": "heading",
+              "text": "19.",
+              "level": 6,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The Committee discussed United Nations system actions on artificial intelligence ethics, focusing on proposals related to the strategic approach and the Secretary-General's Road Map for Digital Cooperation, with key concepts including artificial intelligence ethics, capacity development, and digital cooperation.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "feefca9b-5c74-49b2-ba57-f52079df18c7",
+                  "type": "paragraph",
+                  "text": "The moderator then invited the Committee to reflect on United Nations system actions on the ethics of artificial intelligence as introduced in the related discussion paper, developed by the Committee's artificial intelligence ethics drafting group. She noted that the proposals contained therein related to a variety of related initiatives, including the CEB-approved United Nations system-wide strategic approach and road map for supporting capacity development on artificial intelligence, and the Secretary-General's Road Map for Digital Cooperation.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The Committee reflected on United Nations system actions on artificial intelligence ethics, specifically proposals related to the CEB-approved strategic approach and the Secretary-General's Road Map for Digital Cooperation. Key concepts include artificial intelligence ethics, capacity development, and digital cooperation. The purpose is to discuss initiatives supporting the United Nations system's approach to artificial intelligence.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "8c910a3a-8041-4569-a150-86411aed31b7",
+              "type": "heading",
+              "text": "20.",
+              "level": 6,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The United Nations system is proposed to engage in developing AI ethics guidance and methodologies, as well as creating an inter-agency working group on AI ethics to address the ethics of emerging technologies, including AI, biotechnology, nanotechnology, genomics, and neurotechnology.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "f9bbb278-958f-47fa-9cf6-42dd385e6772",
+                  "type": "paragraph",
+                  "text": "In the paper before the Committee, the drafting group had identified areas that could benefit from further United Nations system engagement, including in developing internal United Nations system-wide guidance and elaborating appropriate methodologies on ethical issues surrounding artificial intelligence, as well as guidance for Member States and other actors. A number of the recommended actions were expected to be taken forward through the creation of an inter-agency working group on the ethics of artificial intelligence, for which UNESCO could play a lead coordinating role, while other more general proposals were also put forward for consideration. The moderator highlighted the possible need to address the ethics of technology more generally, including to encompass recent advancements in biotechnology, nanotechnology, genomics, and neurotechnology.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The paper proposes United Nations system engagement in areas such as developing AI ethics guidance and methodologies, and creating an inter-agency working group on AI ethics. Key concepts include artificial intelligence, ethics, and inter-agency collaboration. The purpose is to address the ethics of emerging technologies, including AI, biotechnology, nanotechnology, genomics, and neurotechnology.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "512a681a-2de6-4957-ab8d-85f246afecd8",
+              "type": "heading",
+              "text": "21.",
+              "level": 6,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The discussion focused on forming an inter-agency working group to address artificial intelligence ethics and related issues, including human rights, data protection, and digital cooperation, with proposals for a broader United Nations strategy. The goal is to ensure collaboration and coordination between initiatives addressing artificial intelligence and frontier technologies.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "cb7d736e-2ff6-4adc-a456-cda05187751d",
+                  "type": "paragraph",
+                  "text": "During the discussion, members expressed their initial support for the recommendations in the discussion paper, including the possibility of forming an inter-agency working group. Various views were offered with regard to the group's scope: whether it should focus specifically on artificial intelligence ethics, be broadened beyond ethics to cover a wider array of artificial intelligence-related issues (such as human rights-approaches, data protection and privacy, and environmental and sustainability aspects), be extended beyond artificial intelligence to encompass ethical issues also applicable to other frontier technologies (such as biotechnology, nanotechnology, genomics, and neurotechnology), or take up wider \"digital\" issues (such as connectivity, trust and other elements addressed in the Secretary-General's Road Map for Digital Cooperation). Some members suggested that if an inter-agency working group were to be formed, it could contribute to efforts to produce a broader artificial intelligence strategy for the United Nations that was being developed under the auspices of the Secretary-General. More generally, the importance of ensuring collaboration, coordination and coherence between the proposed inter-agency group and various related initiatives was stressed. Several entities were proposed to co-lead the group (or prospective thematic subgroups) alongside UNESCO, subject to decisions on its scope and operating modalities. Given the complexity of the issue and the range of possibilities indicated by members, the moderator noted it would further discuss potential collaborative approaches during its regular session in October.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The discussion centered on forming an inter-agency working group to address artificial intelligence ethics and related issues, with varying views on scope and potential collaborations. Key concepts include artificial intelligence ethics, human rights, data protection, and digital cooperation, with proposals for a broader strategy for the United Nations. The purpose of the discussion is to ensure collaboration and coordination between initiatives addressing artificial intelligence and related frontier technologies.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+              "type": "heading",
+              "text": "22.",
+              "level": 6,
+              "page_start": 5,
+              "page_end": 6,
+              "summary": "The United Nations Committee is a unique forum focused on deepening understanding of artificial intelligence and frontier technologies within the UN system. Its key objectives include supporting Member States in developing AI capacities and serving as a platform for stakeholders to discuss AI norms, aligning with existing initiatives and strengthening the UN system's internal capacity to benefit from AI and other technologies. The Committee aims to promote a human rights-based approach to AI development, leveraging its past work to build a more comprehensive understanding of these emerging technologies.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "341342f5-f331-42a2-aca3-e00fbcea46cc",
+                  "type": "paragraph",
+                  "text": "The Committee was regarded as a unique forum in the United Nations system that could deepen a coherent system-wide understanding of artificial intelligence and other frontier technologies, as evidenced by its past work. The United Nations system",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The Committee is a unique United Nations forum focused on deepening system-wide understanding of artificial intelligence and frontier technologies, building on its past work. Key concepts include artificial intelligence and frontier technologies, within the United Nations system.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "38bdc543-6264-4602-8e4e-f3be71edd9a1",
+                  "type": "paragraph",
+                  "text": "20-16126",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "20-16126",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "322e7e88-81d8-4ffe-bcf2-4cc6a66d9f6f",
+                  "type": "paragraph",
+                  "text": "5/7",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "5/7",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "2b7166b4-35e5-4751-b54c-9b4198ef8f9c",
+                  "type": "paragraph",
+                  "text": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The United Nations aimed to support Member States in developing AI capacities and serve as a platform for stakeholders to discuss AI norms. Key concepts include artificial intelligence, frontier technologies, and human rights based approach. The purpose is to align with existing initiatives and strengthen the UN system's internal capacity to benefit from AI and other technologies.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "27c69caa-5bea-479e-ab09-dff2fb30b11b",
+              "type": "heading",
+              "text": "23.",
+              "level": 6,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The United Nations is considering establishing an inter-agency working group to advance ethical recommendations for artificial intelligence, with a potential normative instrument to provide a global standard for AI application across various sectors. This initiative aims to leverage the UN's leadership role in developing ethical technologies, with UNESCO's expertise being a key factor.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "300a15ee-e653-4eb2-81ef-587a27974019",
+                  "type": "paragraph",
+                  "text": "In summarizing the discussion, the moderator noted the support offered for an inter-agency working group, whether dedicated to helping advance the ethical recommendations or with a broadened scope, which would be discussed in more detail at the Committee's next meeting. The normative instrument on artificial intelligence ethics was envisioned as providing a global standard that would inform the application of artificial intelligence in a variety of sectors of relevance to the United Nations system. She underscored that the United Nations had a strong leadership role to play in developing technologies on an ethical basis, an area in which UNESCO had specialized expertise, and that the impact would depend on how United Nations system entities coordinated amongst themselves and leveraged their respective strengths.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The discussion centered on establishing an inter-agency working group for advancing ethical recommendations, potentially with a broadened scope, to be further discussed at the Committee's next meeting. A normative instrument on artificial intelligence ethics was proposed to provide a global standard for AI application across various sectors relevant to the United Nations system. The United Nations' leadership role in developing ethical technologies was emphasized, with UNESCO's specialized expertise being a key factor.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "b81506a1-e0e5-4ecb-83c3-f804466367a7",
+              "type": "heading",
+              "text": "24.",
+              "level": 6,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "UNESCO's consultation process involves discussions on artificial intelligence ethics, with a focus on inclusive consultation and moderation, as part of the draft input to the Ad Hoc Advisory Group on the Ethics of Artificial Intelligence.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "e6547ee3-43b3-424c-9650-60e1d85caa8a",
+                  "type": "paragraph",
+                  "text": "Taking the moderator for her skilful moderation, the Chair concluded by recognizing the inclusive consultation process undertaken by UNESCO and the artificial intelligence ethics drafting group, noting the positive discussion and the Committee's broad support for the draft input to the Ad Hoc Advisory Group on the Ethics of Artificial Intelligence and by requesting UNESCO to incorporate the comments made into a revised version, which would be sent to the Committee for virtual approval.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The main topics discussed involve UNESCO's consultation process and the draft input to the Ad Hoc Advisory Group on the Ethics of Artificial Intelligence. Key concepts include artificial intelligence ethics, inclusive consultation, and moderation. The purpose of the content is to acknowledge and incorporate comments on the draft input.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "82cb9b4c-d87c-4835-93f9-009470859b89",
+              "type": "heading",
+              "text": "25.",
+              "level": 6,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The United Nations Committee will continue discussing future system-wide action on artificial intelligence ethics, potentially establishing an inter-agency working group to address AI ethics through collaboration. Key concepts include artificial intelligence ethics and United Nations system-wide action.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "ac7d0841-72fc-4186-a453-d6a95754fd70",
+                  "type": "paragraph",
+                  "text": "He also reiterated that the Committee would continue its discussion on future United Nations system-wide action on the ethics of artificial intelligence during the Committee's session in October, including regarding the potential establishment of an inter-agency working group.",
+                  "level": null,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The Committee will continue discussing future United Nations system-wide action on the ethics of artificial intelligence, including the potential establishment of an inter-agency working group. Key concepts include artificial intelligence ethics and United Nations system-wide action. The purpose is to address AI ethics through inter-agency collaboration.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+              "type": "heading",
+              "text": "Conclusion",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The United Nations Committee, led by UNESCO, will consider system-wide action on the ethics of artificial intelligence, incorporating refinements and additions to a draft input for the Ad Hoc Expert Group on AI Ethics. This initiative focuses on further discussion and potential action on the topic, involving key concepts such as artificial intelligence and ethics. The updated draft will be distributed to the Committee for final approval.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "813018b6-58d3-49b6-b799-86065038a70b",
+                  "type": "heading",
+                  "text": "26.",
+                  "level": 6,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The Chair requested UNESCO to revise a draft input for the Ad Hoc Expert Group on AI Ethics, incorporating suggested refinements and additions to enhance the paper's strength. The updated draft will be distributed to the Committee for final approval by the Secretary.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "4f2780ab-95f0-44bd-b8c5-eab7f7025bbf",
+                      "type": "paragraph",
+                      "text": "The Chair requested that UNESCO update the draft input to the Ad Hoc Expert Group on the Ethics of Artificial Intelligence, taking into account the various refinements and additions suggested by members to strengthen the paper, which would be circulated to the Committee by the Secretary for final approval.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "The Chair requested UNESCO to update a draft input for the Ad Hoc Expert Group on AI Ethics, incorporating suggested refinements and additions to strengthen the paper. The updated draft will be circulated to the Committee for final approval by the Secretary.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "9aa95426-541d-4c94-a791-36577d4e9cef",
+                  "type": "heading",
+                  "text": "27.",
+                  "level": 6,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The United Nations Committee will consider system-wide action on the ethics of artificial intelligence, led by UNESCO, with a focus on further discussion and potential action on the topic. This initiative involves key concepts such as artificial intelligence, ethics, and United Nations system-wide action.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "376427e0-69a7-46ae-b245-1760aa2caa84",
+                      "type": "paragraph",
+                      "text": "Taking into account the feedback provided by members in the initial discussion, the Committee will further consider United Nations system-wide action on the ethics of artificial intelligence at its October 2020 session, under UNESCO leadership.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "The Committee will consider United Nations system-wide action on the ethics of artificial intelligence, led by UNESCO, at its October 2020 session. Key concepts include artificial intelligence, ethics, and United Nations system-wide action. The purpose is to further discuss and consider action on the ethics of artificial intelligence.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+      "type": "heading",
+      "text": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+      "level": 1,
+      "page_start": 6,
+      "page_end": 7,
+      "summary": "The United Nations Committee discussed the implementation of a system-wide strategic approach for supporting capacity development on artificial intelligence, endorsed by CEB in 2019. This approach focuses on capacity development, artificial intelligence, and a system-wide strategic approach within the UN, considering technical, ethical, human rights, and socioeconomic factors. The ITU conducted a mapping exercise to identify gaps in AI initiatives and prioritize further action, producing an AI capability catalogue through a third compendium of UN system activities on AI. The Committee will receive an update on the ITU mapping exercise and gap analysis at its October session.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+          "type": "heading",
+          "text": "28.",
+          "level": 6,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "The United Nations Committee discussed the implementation of a system-wide strategic approach for supporting capacity development on artificial intelligence, endorsed by CEB in 2019. This approach focuses on capacity development, artificial intelligence, and a system-wide strategic approach within the United Nations.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "7c518e5e-0215-4409-aac1-f3ed0dbb7284",
+              "type": "paragraph",
+              "text": "In introducing the informational item, the Chair noted that the Committee, in 2019, had approved the United Nations system-wide strategic approach and roadmap for supporting capacity development on artificial intelligence, which was subsequently endorsed by CEB, and invited the speaker from the International Telecommunications Union (ITU), the lead agency, to provide an update on its implementation.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The Committee discussed the implementation of the United Nations system-wide strategic approach for supporting capacity development on artificial intelligence, which was endorsed by CEB in 2019. Key concepts include capacity development, artificial intelligence, and the United Nations system-wide strategic approach. The purpose of the content is to provide an update on the implementation of the strategic approach.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+          "type": "heading",
+          "text": "29.",
+          "level": 6,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "The ITU Strategic Planning and Membership Department developed a strategic approach to artificial intelligence, considering technical, ethical, human rights, and socioeconomic factors. This approach aims to address the complexities of AI through a multi-stakeholder community, with ITU coordinating related initiatives and leveraging the Annual Artificial Intelligence for Global Good Summit.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "27386e74-6296-491e-b91a-d9a7431b3abb",
+              "type": "paragraph",
+              "text": "The Head of the Emerging Technologies Division in the ITU Strategic Planning and Membership Department, Preetam Maloor, recalled the content of the strategic approach and the process to develop it. He highlighted that the strategy had been developed taking into account the complex technical, ethical, human rights, and socioeconomic facets of artificial intelligence. He noted that the implementation was to be taken forward by ITU in a collaborative manner within existing mechanisms. In line with those expectations, ITU had since worked to pursue the strategy by coordinating related initiatives through the UN Office of United Nations system stakeholders supporting the Annual Artificial Intelligence for Global Good Summit, also taking advantage of the inputs from the large multi-stakeholder community contributing to the Summit.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The ITU Strategic Planning and Membership Department developed a strategic approach to artificial intelligence, considering technical, ethical, human rights, and socioeconomic factors. The implementation involves collaboration within existing mechanisms, with ITU coordinating related initiatives and leveraging the Annual Artificial Intelligence for Global Good Summit. This approach aims to address the complexities of AI through a multi-stakeholder community.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "ef4337b3-7d1d-4a61-9af7-a1dad9775590",
+          "type": "heading",
+          "text": "30.",
+          "level": 6,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "The United Nations ITU conducted a mapping exercise to identify gaps in artificial intelligence initiatives and prioritize further action, involving a stocktaking of AI resources within and outside the UN system. This exercise aims to produce an AI capability catalogue through a third compendium of UN system activities on AI.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "bb06f452-f14e-45f9-9e26-52adbaa0c936",
+              "type": "paragraph",
+              "text": "Following from discussions across the United Nations system, ITU was conducting a mapping exercise of existing artificial intelligence initiatives corresponding to the plan of action as set out in the strategic approach and would identify any gaps to drive and prioritize further action. He noted that ITU with the United Nations Environment Programme and other partners were also undertaking a stocktaking exercise of the various artificial intelligence resources within and outside the United Nations system, as well as identifying external resources that the system could utilize and leverage for the implementation of the strategic approach. Finally, he highlighted that the third compendium of United Nations system activities on artificial intelligence was under development, with the aim of producing an artificial intelligence capability catalogue, including information on artificial intelligence tools and data sets.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The United Nations ITU conducted a mapping exercise to identify gaps in artificial intelligence initiatives and prioritize further action. The exercise involved a stocktaking of AI resources within and outside the UN system, and identifying external resources for implementation. A third compendium of UN system activities on AI is under development, aiming to produce an AI capability catalogue.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+          "type": "heading",
+          "text": "31.",
+          "level": 6,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "The Committee will receive an update on the ITU mapping exercise and gap analysis at its October session, with potential guidance on areas of the Strategic Approach requiring further United Nations system attention to inform areas for further attention.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "d2ea2e1b-bbe1-4a36-8479-68d89988b73c",
+              "type": "paragraph",
+              "text": "The Committee would receive an update from ITU on the mapping exercise and gap analysis at the Committee's October session, when it might wish to provide guidance, within its remit, on which areas of the Strategic Approach merited further attention from the United Nations system.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The Committee will receive an update on the ITU mapping exercise and gap analysis at its October session, with potential guidance on areas of the Strategic Approach requiring further United Nations system attention. Key concepts include the ITU mapping exercise, gap analysis, and the Strategic Approach. The purpose is to inform guidance on areas for further attention.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+      "type": "heading",
+      "text": "IV. Other matters",
+      "level": 1,
+      "page_start": 7,
+      "page_end": 7,
+      "summary": "The fortieth session of the Committee was initially scheduled for October 1-2, 2020, but due to the COVID-19 pandemic, it was held virtually with two half-day sessions on October 1 and 14.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "9c8d8135-da28-420e-8bd5-ff51d5397c36",
+          "type": "heading",
+          "text": "A. Dates and location of the fortieth session of the Committee",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "The fortieth session of the Committee was initially scheduled for October 1-2, 2020, at the Greentree Estate in New York, but due to the COVID-19 pandemic, it was held virtually with two half-day sessions on October 1 and 14.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "f70c9f9e-4d60-4ba2-a291-9f30ef13fdd7",
+              "type": "heading",
+              "text": "32.",
+              "level": 6,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The Committee confirmed the fortieth session dates as October 1-2, 2020, initially planned for the Greentree Estate in New York, prioritizing member health due to the COVID-19 pandemic. However, the pandemic led to a decision to hold the session virtually, with two half-day sessions on October 1 and 14, adapting to the volatile situation.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "1e529bfe-0864-457e-8b47-898973185ec7",
+                  "type": "paragraph",
+                  "text": "The Chair confirmed the dates of 1 and 2 October 2020 for the Committee's fortieth session, to be held at the Greentree Estate in Manhasset, New York, while continuing to take into due consideration the evolving status of the COVID-19 pandemic and prioritizing the health and well-being of Committee members.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The Committee confirmed dates for its fortieth session, scheduled to take place on October 1-2, 2020, at the Greentree Estate in New York, considering the COVID-19 pandemic status and prioritizing member health. Key concepts include session dates, COVID-19 pandemic, and member health prioritization. The purpose is to confirm session arrangements.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "17d1c7ea-6725-4e8d-b343-bde047fff293",
+                  "type": "paragraph",
+                  "text": "See https://aiforgood.itu.int/.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "See https://aiforgood.itu.int/.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "e0d5b963-59df-4936-8455-fe08a86c0abe",
+                  "type": "paragraph",
+                  "text": "Given the still volatile and unpredictable situation due to the global COVID-19 pandemic, it was subsequently decided, in consultation with the Chair, to hold the fortieth session in a virtual format, with two half-day sessions, on 1 and 14 October.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "The COVID-19 pandemic led to the decision to hold the fortieth session virtually, with two half-day sessions on October 1 and 14. Key concepts include pandemic response and virtual event management. The purpose was to adapt to the volatile situation.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

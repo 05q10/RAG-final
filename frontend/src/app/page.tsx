@@ -9,7 +9,7 @@ export default function Home() {
   const [paperName, setPaperName] = useState<string | null>(null);
   const [treeData, setTreeData] = useState<any>(null);
   const [selectedNode, setSelectedNode] = useState<any>(null);
-  
+
   // Tracing states
   const [exploredIds, setExploredIds] = useState<string[]>([]);
   const [backtrackedIds, setBacktrackedIds] = useState<string[]>([]);
@@ -31,7 +31,7 @@ export default function Home() {
 
   const handleQueryComplete = (result: any) => {
     if (!result) return;
-    
+
     // Parse the trace and backtracking logs to determine coloring
     const explored = new Set<string>();
     const backtracked = new Set<string>();
@@ -53,7 +53,7 @@ export default function Home() {
         if (bt.node_id) {
           backtracked.add(bt.node_id);
           // If it was backtracked, it shouldn't be counted as the "final taken" anymore
-          taken.delete(bt.node_id); 
+          taken.delete(bt.node_id);
         }
       });
     }
@@ -85,16 +85,16 @@ export default function Home() {
         ) : (
           <>
             <div className="flex-1 flex flex-col relative h-full">
-              <TreeVisualizer 
-                treeData={treeData} 
-                onNodeClick={setSelectedNode} 
+              <TreeVisualizer
+                treeData={treeData}
+                onNodeClick={setSelectedNode}
                 exploredIds={exploredIds}
                 backtrackedIds={backtrackedIds}
                 takenIds={takenIds}
                 finalId={finalId}
                 paperName={paperName}
               />
-              
+
               {selectedNode && (
                 <div className="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur shadow-xl rounded-xl border border-gray-200 p-5 z-20 animate-in slide-in-from-bottom-4">
                   <div className="flex justify-between items-start mb-2">

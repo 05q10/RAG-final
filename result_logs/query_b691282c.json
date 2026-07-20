@@ -1,0 +1,38 @@
+{
+  "query": "What is the main focus of the virtual consultation on AI ethics convened by the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes?",
+  "final_answer": "The primary purpose of the virtual meeting was to advance the Committee's work on the ethics of artificial intelligence, particularly in the context of how AI was being deployed by countries to respond to the COVID-19 pandemic and in other applications, while addressing the fundamental ethical and human rights concerns associated with these systems.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 3,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-5.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 5,
+      "page_end": 6,
+      "text": "22."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "7. In her role as moderator, the Assistant Director-General for Social and Human Sciences of UNESCO, Gabriela Ramos, recalled in her introductory remarks that UNESCO was elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation. If adopted by the General"
+    }
+  ],
+  "status": "success"
+}

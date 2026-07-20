@@ -1,0 +1,21 @@
+{
+  "query": "What is the purpose of the global standard-setting instrument on AI ethics being developed by the United Nations system?",
+  "final_answer": "The global normative instrument on AI ethics is intended to address the ethical developments and applications of artificial intelligence, specifically focusing on concerns such as privacy and data protection, gender and racial biases, the increase of the digital divide for populations at risk, and the increase of disinformation.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September."
+    }
+  ],
+  "status": "success"
+}

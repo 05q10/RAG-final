@@ -1,0 +1,352 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2259afa-8e05-4673-ac88-45a942834879",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+        "heading": "United Nations System",
+        "score": 0.0
+      },
+      {
+        "node_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.0
+      },
+      {
+        "node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+        "heading": "Chief Executives Board for Coordination",
+        "score": 0.6945
+      },
+      {
+        "node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+        "heading": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+        "score": 0.2964
+      },
+      {
+        "node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+        "heading": "IV. Other matters",
+        "score": 0.0273
+      }
+    ],
+    "selected_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "selected": "Chief Executives Board for Coordination",
+    "timestamp": "2026-07-20T21:19:42.898276"
+  },
+  {
+    "step": 2,
+    "current_node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "current_node": "Chief Executives Board for Coordination",
+    "candidates": [
+      {
+        "node_id": "5a16c521-7925-4f7f-8790-d98039d62dc7",
+        "heading": "Distr.: General\n21 August 2020\nEnglish only",
+        "score": 0.0
+      },
+      {
+        "node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+        "heading": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+        "score": 0.7945
+      },
+      {
+        "node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+        "heading": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+        "score": 0.8745
+      }
+    ],
+    "selected_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+    "selected": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+    "timestamp": "2026-07-20T21:19:46.512992"
+  },
+  {
+    "step": 3,
+    "current_node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+    "current_node": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "d1d2c873-d69f-4d74-9be3-0a39e9fc2842",
+        "heading": "19.",
+        "score": 0.0273
+      },
+      {
+        "node_id": "8c910a3a-8041-4569-a150-86411aed31b7",
+        "heading": "20.",
+        "score": 0.2145
+      },
+      {
+        "node_id": "512a681a-2de6-4957-ab8d-85f246afecd8",
+        "heading": "21.",
+        "score": 0.2855
+      },
+      {
+        "node_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+        "heading": "22.",
+        "score": 0.5255
+      },
+      {
+        "node_id": "27c69caa-5bea-479e-ab09-dff2fb30b11b",
+        "heading": "23.",
+        "score": 0.6673
+      },
+      {
+        "node_id": "b81506a1-e0e5-4ecb-83c3-f804466367a7",
+        "heading": "24.",
+        "score": 0.0455
+      },
+      {
+        "node_id": "82cb9b4c-d87c-4835-93f9-009470859b89",
+        "heading": "25.",
+        "score": 0.0364
+      },
+      {
+        "node_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+        "heading": "Conclusion",
+        "score": 0.7745
+      }
+    ],
+    "selected_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+    "selected": "Conclusion",
+    "timestamp": "2026-07-20T21:19:49.593265"
+  },
+  {
+    "step": 4,
+    "current_node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+    "current_node": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+    "candidates": [
+      {
+        "node_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+        "heading": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+        "score": 0.7945
+      }
+    ],
+    "selected_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+    "selected": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+    "timestamp": "2026-07-20T21:19:52.012711"
+  },
+  {
+    "step": 5,
+    "current_node_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+    "current_node": "Conclusion",
+    "candidates": [
+      {
+        "node_id": "813018b6-58d3-49b6-b799-86065038a70b",
+        "heading": "26.",
+        "score": 0.0455
+      },
+      {
+        "node_id": "9aa95426-541d-4c94-a791-36577d4e9cef",
+        "heading": "27.",
+        "score": 0.0364
+      }
+    ],
+    "selected_id": "813018b6-58d3-49b6-b799-86065038a70b",
+    "selected": "26.",
+    "timestamp": "2026-07-20T21:19:54.513966"
+  },
+  {
+    "step": 6,
+    "current_node_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+    "current_node": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "0e27f72e-95b6-461b-946a-d17b1cf361bc",
+        "heading": "1. Introduction",
+        "score": 0.0455
+      },
+      {
+        "node_id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+        "heading": "II. Ethics of artificial intelligence",
+        "score": 0.7945
+      }
+    ],
+    "selected_id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+    "selected": "II. Ethics of artificial intelligence",
+    "timestamp": "2026-07-20T21:19:57.399716"
+  },
+  {
+    "step": 7,
+    "current_node_id": "27c69caa-5bea-479e-ab09-dff2fb30b11b",
+    "current_node": "23.",
+    "candidates": [
+      {
+        "node_id": "300a15ee-e653-4eb2-81ef-587a27974019",
+        "heading": "In summarizing the discussion, the moderator noted the support offered for an inter-agency working group, whether dedicated to helping advance the ethical recommendations or with a broadened scope, which would be discussed in more detail at the Committee's next meeting. The normative instrument on artificial intelligence ethics was envisioned as providing a global standard that would inform the application of artificial intelligence in a variety of sectors of relevance to the United Nations system. She underscored that the United Nations had a strong leadership role to play in developing technologies on an ethical basis, an area in which UNESCO had specialized expertise, and that the impact would depend on how United Nations system entities coordinated amongst themselves and leveraged their respective strengths.",
+        "score": 0.1455
+      }
+    ],
+    "selected_id": "300a15ee-e653-4eb2-81ef-587a27974019",
+    "selected": "In summarizing the discussion, the moderator noted the support offered for an inter-agency working group, whether dedicated to helping advance the ethical recommendations or with a broadened scope, which would be discussed in more detail at the Committee's next meeting. The normative instrument on artificial intelligence ethics was envisioned as providing a global standard that would inform the application of artificial intelligence in a variety of sectors of relevance to the United Nations system. She underscored that the United Nations had a strong leadership role to play in developing technologies on an ethical basis, an area in which UNESCO had specialized expertise, and that the impact would depend on how United Nations system entities coordinated amongst themselves and leveraged their respective strengths.",
+    "timestamp": "2026-07-20T21:19:59.846038"
+  },
+  {
+    "step": 8,
+    "current_node_id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+    "current_node": "II. Ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "853f6e5a-8b1c-4d08-a1e0-0a08b1c7deb1",
+        "heading": "5. Turning to the main item, the Chair recalled that during the General Conference of UNESCO held in November 2019, member States had mandated UNESCO to support a multi-stakeholder, multicultural, multidisciplinary and pluralist consultative process of elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation, for possible adoption by the forty-first General Conference of UNESCO, to be held in 2021. A first draft version of the recommendation, prepared by an Ad Hoc Expert Group appointed by the Director-General of UNESCO, had been published in May 2020 and was undergoing extensive multi-stakeholder virtual consultations. The Chair also mentioned that UNESCO, as a Co-Champion of Recommendation 3C on artificial intelligence, had been working closely to ensure synergies with the Secretary-General's High-level Panel on Digital Cooperation.",
+        "score": 0.3327
+      },
+      {
+        "node_id": "a0bf6854-f77e-422d-9268-031e75d53cb9",
+        "heading": "6. The Chair noted that in keeping with its function as a think tank and a catalyser of ideas, and in order to ensure strong ethical and human rights guardrails for artificial intelligence, the Committee provided a platform to develop a joint United Nations Systems input on the draft recommendation. During that meeting, the Committee was to discuss and approve the United Nations system-wide contribution to the Ad Hoc Expert Group as prepared by the Committee's artificial intelligence ethics drafting group, under UNESCO leadership. The Committee would also begin to frame a discussion around United Nations system action on the ethics of artificial intelligence, based on the related proposals prepared by the drafting group, with a view to deepening its deliberations during the Committee's fortieth session.",
+        "score": 0.2436
+      },
+      {
+        "node_id": "6274afa5-f83b-43c3-a112-3686df1012b3",
+        "heading": "A. United Nations system-wide contribution to the Ad Hoc Expert Group on the Ethics of Artificial Intelligence",
+        "score": 0.7327
+      }
+    ],
+    "selected_id": "6274afa5-f83b-43c3-a112-3686df1012b3",
+    "selected": "A. United Nations system-wide contribution to the Ad Hoc Expert Group on the Ethics of Artificial Intelligence",
+    "timestamp": "2026-07-20T21:20:03.348433"
+  },
+  {
+    "step": 9,
+    "current_node_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+    "current_node": "22.",
+    "candidates": [
+      {
+        "node_id": "341342f5-f331-42a2-aca3-e00fbcea46cc",
+        "heading": "The Committee was regarded as a unique forum in the United Nations system that could deepen a coherent system-wide understanding of artificial intelligence and other frontier technologies, as evidenced by its past work. The United Nations system",
+        "score": 0.1364
+      },
+      {
+        "node_id": "38bdc543-6264-4602-8e4e-f3be71edd9a1",
+        "heading": "20-16126",
+        "score": 0.0
+      },
+      {
+        "node_id": "322e7e88-81d8-4ffe-bcf2-4cc6a66d9f6f",
+        "heading": "5/7",
+        "score": 0.0
+      },
+      {
+        "node_id": "2b7166b4-35e5-4751-b54c-9b4198ef8f9c",
+        "heading": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles.",
+        "score": 0.7764
+      }
+    ],
+    "selected_id": "2b7166b4-35e5-4751-b54c-9b4198ef8f9c",
+    "selected": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles.",
+    "timestamp": "2026-07-20T21:20:06.152591"
+  },
+  {
+    "step": 10,
+    "current_node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+    "current_node": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+        "heading": "28.",
+        "score": 0.1873
+      },
+      {
+        "node_id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+        "heading": "29.",
+        "score": 0.4273
+      },
+      {
+        "node_id": "ef4337b3-7d1d-4a61-9af7-a1dad9775590",
+        "heading": "30.",
+        "score": 0.1164
+      },
+      {
+        "node_id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+        "heading": "31.",
+        "score": 0.0273
+      }
+    ],
+    "selected_id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+    "selected": "29.",
+    "timestamp": "2026-07-20T21:20:08.838800"
+  },
+  {
+    "step": 11,
+    "current_node_id": "6274afa5-f83b-43c3-a112-3686df1012b3",
+    "current_node": "A. United Nations system-wide contribution to the Ad Hoc Expert Group on the Ethics of Artificial Intelligence",
+    "candidates": [
+      {
+        "node_id": "8d3ea22d-21be-4386-b2bd-65703d85a2da",
+        "heading": "7. In her role as moderator, the Assistant Director-General for Social and Human Sciences of UNESCO, Gabriela Ramos, recalled in her introductory remarks that UNESCO was elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation. If adopted by the General",
+        "score": 0.3236
+      },
+      {
+        "node_id": "bd62a506-5038-4cf7-9f8e-7b555b8a190b",
+        "heading": "2 See CEB/2019/1/Add.3.\n3 The following entities, departments and offices participated in the drafting group: UNESCO (lead), Food and Agriculture Organization of the United Nations, International Labour Organization, the International Organization for Migration, International Telecommunication Union, Office of the United Nations High Commissioner for Human Rights, United Nations Children's Fund, United Nations Office on Drugs and Crime, Department of Economic and Social Affairs of the Secretariat, Global Pulse initiative, United Nations Entity for Gender Equality and the Empowerment of Women, and Office of the Under-Secretary-General and Special Adviser to the Secretary-General on the Preparations for the Commemoration of the United Nations 75th Anniversary and the Secretary-General's Road Map for Digital Cooperation.",
+        "score": 0.1273
+      },
+      {
+        "node_id": "933b32be-2b59-4cd1-ab75-63c44cf52b24",
+        "heading": "2/7 20-16126",
+        "score": 0.0
+      },
+      {
+        "node_id": "4042f8f1-1a77-426f-8c1d-5cab4fc6f997",
+        "heading": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September.",
+        "score": 0.8036
+      },
+      {
+        "node_id": "e1072299-3ed3-44da-8171-615a9605d2b1",
+        "heading": "8.",
+        "score": 0.1964
+      },
+      {
+        "node_id": "908f3f79-ffe2-47dd-a8de-f4e75f0b3e58",
+        "heading": "9.",
+        "score": 0.5164
+      },
+      {
+        "node_id": "49841e83-db48-43d6-b0ad-1d8e9aead8cc",
+        "heading": "10.",
+        "score": 0.2055
+      },
+      {
+        "node_id": "3db955a9-f926-4a5e-b820-768812e5c1b5",
+        "heading": "11.",
+        "score": 0.1873
+      },
+      {
+        "node_id": "5412ae76-f430-4a50-b4ac-b994a54022f1",
+        "heading": "12.",
+        "score": 0.3745
+      },
+      {
+        "node_id": "2411f3d5-68ae-48a0-8834-fc95a9111dcc",
+        "heading": "13.",
+        "score": 0.3473
+      },
+      {
+        "node_id": "fd69bdd4-b94a-4648-a349-159758d6b791",
+        "heading": "14.",
+        "score": 0.5345
+      },
+      {
+        "node_id": "149f4ed8-3707-4226-9a38-bf3cc7795ca8",
+        "heading": "15.",
+        "score": 0.3382
+      },
+      {
+        "node_id": "dbd5714c-deec-44bb-a398-97853de26810",
+        "heading": "16.",
+        "score": 0.1873
+      },
+      {
+        "node_id": "4a991620-88a8-4346-87e9-68ea1ade80a5",
+        "heading": "17.",
+        "score": 0.1964
+      },
+      {
+        "node_id": "84d34bbf-a869-4ded-b88a-d94baa9ae480",
+        "heading": "18.",
+        "score": 0.0182
+      }
+    ],
+    "selected_id": "4042f8f1-1a77-426f-8c1d-5cab4fc6f997",
+    "selected": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September.",
+    "timestamp": "2026-07-20T21:20:13.551081"
+  }
+]

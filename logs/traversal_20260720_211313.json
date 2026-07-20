@@ -1,0 +1,147 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2259afa-8e05-4673-ac88-45a942834879",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+        "heading": "United Nations System",
+        "score": 0.1125
+      },
+      {
+        "node_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.0
+      },
+      {
+        "node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+        "heading": "Chief Executives Board for Coordination",
+        "score": 0.1667
+      },
+      {
+        "node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+        "heading": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+        "score": 0.1375
+      },
+      {
+        "node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+        "heading": "IV. Other matters",
+        "score": 0.6775
+      }
+    ],
+    "selected_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+    "selected": "IV. Other matters",
+    "timestamp": "2026-07-20T21:12:58.450596"
+  },
+  {
+    "step": 2,
+    "current_node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+    "current_node": "IV. Other matters",
+    "candidates": [
+      {
+        "node_id": "9c8d8135-da28-420e-8bd5-ff51d5397c36",
+        "heading": "A. Dates and location of the fortieth session of the Committee",
+        "score": 0.1375
+      }
+    ],
+    "selected_id": "9c8d8135-da28-420e-8bd5-ff51d5397c36",
+    "selected": "A. Dates and location of the fortieth session of the Committee",
+    "timestamp": "2026-07-20T21:13:00.911750"
+  },
+  {
+    "step": 3,
+    "current_node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "current_node": "Chief Executives Board for Coordination",
+    "candidates": [
+      {
+        "node_id": "5a16c521-7925-4f7f-8790-d98039d62dc7",
+        "heading": "Distr.: General\n21 August 2020\nEnglish only",
+        "score": 0.0
+      },
+      {
+        "node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+        "heading": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+        "score": 0.1667
+      },
+      {
+        "node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+        "heading": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+        "score": 0.1417
+      }
+    ],
+    "selected_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+    "selected": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+    "timestamp": "2026-07-20T21:13:03.882206"
+  },
+  {
+    "step": 4,
+    "current_node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+    "current_node": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+        "heading": "28.",
+        "score": 0.0333
+      },
+      {
+        "node_id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+        "heading": "29.",
+        "score": 0.0125
+      },
+      {
+        "node_id": "ef4337b3-7d1d-4a61-9af7-a1dad9775590",
+        "heading": "30.",
+        "score": 0.025
+      },
+      {
+        "node_id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+        "heading": "31.",
+        "score": 0.0375
+      }
+    ],
+    "selected_id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+    "selected": "31.",
+    "timestamp": "2026-07-20T21:13:07.192967"
+  },
+  {
+    "step": 5,
+    "current_node_id": "9c8d8135-da28-420e-8bd5-ff51d5397c36",
+    "current_node": "A. Dates and location of the fortieth session of the Committee",
+    "candidates": [
+      {
+        "node_id": "f70c9f9e-4d60-4ba2-a291-9f30ef13fdd7",
+        "heading": "32.",
+        "score": 0.6733
+      }
+    ],
+    "selected_id": "f70c9f9e-4d60-4ba2-a291-9f30ef13fdd7",
+    "selected": "32.",
+    "timestamp": "2026-07-20T21:13:10.448124"
+  },
+  {
+    "step": 6,
+    "current_node_id": "f70c9f9e-4d60-4ba2-a291-9f30ef13fdd7",
+    "current_node": "32.",
+    "candidates": [
+      {
+        "node_id": "1e529bfe-0864-457e-8b47-898973185ec7",
+        "heading": "The Chair confirmed the dates of 1 and 2 October 2020 for the Committee's fortieth session, to be held at the Greentree Estate in Manhasset, New York, while continuing to take into due consideration the evolving status of the COVID-19 pandemic and prioritizing the health and well-being of Committee members.",
+        "score": 0.7817
+      },
+      {
+        "node_id": "17d1c7ea-6725-4e8d-b343-bde047fff293",
+        "heading": "See https://aiforgood.itu.int/.",
+        "score": 0.0
+      },
+      {
+        "node_id": "e0d5b963-59df-4936-8455-fe08a86c0abe",
+        "heading": "Given the still volatile and unpredictable situation due to the global COVID-19 pandemic, it was subsequently decided, in consultation with the Chair, to hold the fortieth session in a virtual format, with two half-day sessions, on 1 and 14 October.",
+        "score": 0.285
+      }
+    ],
+    "selected_id": "1e529bfe-0864-457e-8b47-898973185ec7",
+    "selected": "The Chair confirmed the dates of 1 and 2 October 2020 for the Committee's fortieth session, to be held at the Greentree Estate in Manhasset, New York, while continuing to take into due consideration the evolving status of the COVID-19 pandemic and prioritizing the health and well-being of Committee members.",
+    "timestamp": "2026-07-20T21:13:13.812774"
+  }
+]

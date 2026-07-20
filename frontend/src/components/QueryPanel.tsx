@@ -98,14 +98,14 @@ export function QueryPanel({ paperName, onQueryComplete }: QueryPanelProps) {
 
         {result && (
           <div className="animate-in fade-in slide-in-from-bottom-2 flex flex-col gap-6">
-            
+
             <div className={`p-5 rounded-xl border shadow-sm ${result.success ? "bg-green-50/50 border-green-200" : "bg-red-50/50 border-red-200"}`}>
               <h3 className="font-semibold text-gray-800 mb-2 flex items-center gap-2">
                 {result.success ? <CheckCircle className="text-green-500" size={20} /> : <XCircle className="text-red-500" size={20} />}
                 Final Answer
               </h3>
               <p className="text-sm text-gray-700 whitespace-pre-wrap leading-relaxed">{result.answer || result.reason}</p>
-              
+
               {result.limitations && (
                 <div className="mt-4 pt-3 border-t border-gray-200/50 text-xs text-gray-600">
                   <span className="font-semibold text-amber-600 flex items-center gap-1 mb-1">
@@ -114,7 +114,7 @@ export function QueryPanel({ paperName, onQueryComplete }: QueryPanelProps) {
                   {result.limitations}
                 </div>
               )}
-              
+
               <div className="mt-4 flex gap-4 text-xs font-medium text-gray-500">
                 <span className="bg-white px-2 py-1 rounded-md shadow-sm border border-gray-100">Conf: {Math.round(result.confidence * 100)}%</span>
                 <span className="bg-white px-2 py-1 rounded-md shadow-sm border border-gray-100">Attempts: {result.attempts}</span>
@@ -125,14 +125,14 @@ export function QueryPanel({ paperName, onQueryComplete }: QueryPanelProps) {
             <div className="flex flex-col gap-3">
               <h4 className="font-semibold text-sm text-gray-700 uppercase tracking-wider pl-1">Traversal Trace</h4>
               <div className="flex flex-col gap-2 relative before:absolute before:inset-y-2 before:left-3 before:w-px before:bg-gray-200">
-                
+
                 {result.trace?.map((step: any, i: number) => (
                   <div key={i} className="relative pl-8">
                     <div className="absolute left-2 top-2 w-2 h-2 rounded-full bg-blue-500 ring-4 ring-white" />
                     <div className="bg-white p-3 rounded-lg border border-gray-100 shadow-sm text-sm">
                       <div className="font-medium text-gray-800 mb-1">Step {step.step}: Evaluated {step.candidates.length} candidates</div>
                       {step.current_node && <div className="text-xs text-gray-500 mb-2">From: {step.current_node}</div>}
-                      
+
                       <div className="flex flex-col gap-1 mt-2">
                         {step.candidates.map((c: any, j: number) => (
                           <div key={j} className={`text-xs px-2 py-1.5 rounded-md flex justify-between ${c.node_id === step.selected_id ? 'bg-blue-50 text-blue-700 border border-blue-100 font-medium' : 'bg-gray-50 text-gray-600'}`}>
@@ -159,7 +159,7 @@ export function QueryPanel({ paperName, onQueryComplete }: QueryPanelProps) {
                     </div>
                   </div>
                 ))}
-                
+
                 {result.success && (
                   <div className="relative pl-8">
                     <div className="absolute left-1.5 top-2 w-3 h-3 rounded-full bg-green-500 ring-4 ring-white" />
@@ -168,7 +168,7 @@ export function QueryPanel({ paperName, onQueryComplete }: QueryPanelProps) {
                     </div>
                   </div>
                 )}
-                
+
               </div>
             </div>
 

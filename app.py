@@ -11,8 +11,10 @@ import fitz  # PyMuPDF
 from jobs import job_manager
 from complete_paper import run_tree_pipeline
 from phases.phase4.run_query import run_query_pipeline
+from routers.testing import router as testing_router
 
 app = FastAPI(title="HiPath-RAG API")
+app.include_router(testing_router, prefix="/testing")
 
 app.add_middleware(
     CORSMiddleware,

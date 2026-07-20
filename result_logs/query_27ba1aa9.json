@@ -1,0 +1,21 @@
+{
+  "query": "What is the main difference between the focus of the draft recommendation and the United Nations system's approach to artificial intelligence ethics?",
+  "final_answer": "The main difference is that the draft recommendation focuses on providing specific, acceptable definitions for terms like 'artificial intelligence' and 'ethics' to avoid ambiguity and facilitate implementation, whereas the United Nations system's approach may not have universally accepted definitions for these notions.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September."
+    }
+  ],
+  "status": "success"
+}

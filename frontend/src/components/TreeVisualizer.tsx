@@ -29,10 +29,10 @@ const CustomNode = ({ data }: any) => {
         "px-3 py-2 shadow-sm rounded-md border-2 bg-white flex flex-col text-xs transition-colors",
         data.type === "heading" ? "border-indigo-200 border-l-4 border-l-indigo-500" : "border-slate-200 border-l-4 border-l-slate-400",
         data.isFinal ? "border-green-500 shadow-green-100 ring-4 ring-green-100" :
-        data.isTaken ? "border-green-400" :
-        data.isBacktracked ? "border-amber-400" :
-        data.isExplored ? "border-blue-400" :
-        ""
+          data.isTaken ? "border-green-400" :
+            data.isBacktracked ? "border-amber-400" :
+              data.isExplored ? "border-blue-400" :
+                ""
       )}>
         <span className="font-semibold text-slate-800 truncate mb-1" title={data.text || ""}>{data.text || "(empty)"}</span>
         <span className="text-slate-500 flex justify-between">
@@ -58,8 +58,8 @@ export function TreeVisualizer({ paperName }: TreeVisualizerProps) {
 
   return (
     <div className="flex-1 w-full bg-white rounded-xl overflow-hidden border border-slate-200 shadow-inner relative min-h-[600px]">
-      <iframe 
-        src={`http://localhost:8001/tree_views/${paperName}.html`} 
+      <iframe
+        src={`http://localhost:8001/tree_views/${paperName}.html`}
         className="absolute inset-0 w-full h-full border-0"
         title="Document Tree"
       />

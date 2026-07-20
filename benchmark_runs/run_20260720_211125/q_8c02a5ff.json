@@ -1,0 +1,172 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2259afa-8e05-4673-ac88-45a942834879",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+        "heading": "United Nations System",
+        "score": 0.0
+      },
+      {
+        "node_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.0
+      },
+      {
+        "node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+        "heading": "Chief Executives Board for Coordination",
+        "score": 0.8
+      },
+      {
+        "node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+        "heading": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+        "score": 0.14
+      },
+      {
+        "node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+        "heading": "IV. Other matters",
+        "score": 0.02
+      }
+    ],
+    "selected_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "selected": "Chief Executives Board for Coordination",
+    "timestamp": "2026-07-20T21:26:46.098035"
+  },
+  {
+    "step": 2,
+    "current_node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "current_node": "Chief Executives Board for Coordination",
+    "candidates": [
+      {
+        "node_id": "5a16c521-7925-4f7f-8790-d98039d62dc7",
+        "heading": "Distr.: General\n21 August 2020\nEnglish only",
+        "score": 0.0
+      },
+      {
+        "node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+        "heading": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+        "score": 0.82
+      },
+      {
+        "node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+        "heading": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+        "score": 0.9067
+      }
+    ],
+    "selected_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+    "selected": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+    "timestamp": "2026-07-20T21:26:49.581150"
+  },
+  {
+    "step": 3,
+    "current_node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+    "current_node": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "d1d2c873-d69f-4d74-9be3-0a39e9fc2842",
+        "heading": "19.",
+        "score": 0.0267
+      },
+      {
+        "node_id": "8c910a3a-8041-4569-a150-86411aed31b7",
+        "heading": "20.",
+        "score": 0.0467
+      },
+      {
+        "node_id": "512a681a-2de6-4957-ab8d-85f246afecd8",
+        "heading": "21.",
+        "score": 0.0267
+      },
+      {
+        "node_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+        "heading": "22.",
+        "score": 0.0467
+      },
+      {
+        "node_id": "27c69caa-5bea-479e-ab09-dff2fb30b11b",
+        "heading": "23.",
+        "score": 0.22
+      },
+      {
+        "node_id": "b81506a1-e0e5-4ecb-83c3-f804466367a7",
+        "heading": "24.",
+        "score": 0.3533
+      },
+      {
+        "node_id": "82cb9b4c-d87c-4835-93f9-009470859b89",
+        "heading": "25.",
+        "score": 0.0267
+      },
+      {
+        "node_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+        "heading": "Conclusion",
+        "score": 0.52
+      }
+    ],
+    "selected_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+    "selected": "Conclusion",
+    "timestamp": "2026-07-20T21:26:52.951597"
+  },
+  {
+    "step": 4,
+    "current_node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+    "current_node": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+    "candidates": [
+      {
+        "node_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+        "heading": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+        "score": 0.9067
+      }
+    ],
+    "selected_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+    "selected": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+    "timestamp": "2026-07-20T21:26:56.204582"
+  },
+  {
+    "step": 5,
+    "current_node_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+    "current_node": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "0e27f72e-95b6-461b-946a-d17b1cf361bc",
+        "heading": "1. Introduction",
+        "score": 0.0533
+      },
+      {
+        "node_id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+        "heading": "II. Ethics of artificial intelligence",
+        "score": 0.8267
+      }
+    ],
+    "selected_id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+    "selected": "II. Ethics of artificial intelligence",
+    "timestamp": "2026-07-20T21:26:59.599379"
+  },
+  {
+    "step": 6,
+    "current_node_id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+    "current_node": "II. Ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "853f6e5a-8b1c-4d08-a1e0-0a08b1c7deb1",
+        "heading": "5. Turning to the main item, the Chair recalled that during the General Conference of UNESCO held in November 2019, member States had mandated UNESCO to support a multi-stakeholder, multicultural, multidisciplinary and pluralist consultative process of elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation, for possible adoption by the forty-first General Conference of UNESCO, to be held in 2021. A first draft version of the recommendation, prepared by an Ad Hoc Expert Group appointed by the Director-General of UNESCO, had been published in May 2020 and was undergoing extensive multi-stakeholder virtual consultations. The Chair also mentioned that UNESCO, as a Co-Champion of Recommendation 3C on artificial intelligence, had been working closely to ensure synergies with the Secretary-General's High-level Panel on Digital Cooperation.",
+        "score": 0.8133
+      },
+      {
+        "node_id": "a0bf6854-f77e-422d-9268-031e75d53cb9",
+        "heading": "6. The Chair noted that in keeping with its function as a think tank and a catalyser of ideas, and in order to ensure strong ethical and human rights guardrails for artificial intelligence, the Committee provided a platform to develop a joint United Nations Systems input on the draft recommendation. During that meeting, the Committee was to discuss and approve the United Nations system-wide contribution to the Ad Hoc Expert Group as prepared by the Committee's artificial intelligence ethics drafting group, under UNESCO leadership. The Committee would also begin to frame a discussion around United Nations system action on the ethics of artificial intelligence, based on the related proposals prepared by the drafting group, with a view to deepening its deliberations during the Committee's fortieth session.",
+        "score": 0.3067
+      },
+      {
+        "node_id": "6274afa5-f83b-43c3-a112-3686df1012b3",
+        "heading": "A. United Nations system-wide contribution to the Ad Hoc Expert Group on the Ethics of Artificial Intelligence",
+        "score": 0.6667
+      }
+    ],
+    "selected_id": "853f6e5a-8b1c-4d08-a1e0-0a08b1c7deb1",
+    "selected": "5. Turning to the main item, the Chair recalled that during the General Conference of UNESCO held in November 2019, member States had mandated UNESCO to support a multi-stakeholder, multicultural, multidisciplinary and pluralist consultative process of elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation, for possible adoption by the forty-first General Conference of UNESCO, to be held in 2021. A first draft version of the recommendation, prepared by an Ad Hoc Expert Group appointed by the Director-General of UNESCO, had been published in May 2020 and was undergoing extensive multi-stakeholder virtual consultations. The Chair also mentioned that UNESCO, as a Co-Champion of Recommendation 3C on artificial intelligence, had been working closely to ensure synergies with the Secretary-General's High-level Panel on Digital Cooperation.",
+    "timestamp": "2026-07-20T21:27:03.070401"
+  }
+]

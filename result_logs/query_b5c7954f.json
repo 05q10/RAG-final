@@ -1,0 +1,21 @@
+{
+  "query": "How does the draft recommendation aim to address digital divides and country diversity in AI technology development?",
+  "final_answer": "The draft recommendation addresses digital divides and country diversity by recognizing the specific situation of developing countries and the differences in AI development, access, and use both within and between countries. It emphasizes the need to support the capacity of these countries to regulate AI at national, regional, and global levels, highlighting an urgent need for institutional capacity-building in artificial intelligence.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "The Committee welcomed the fact that the draft included recognition of the particular situation of developing countries. While members highlighted differences within and between countries regarding digital divides, they also stressed the importance of addressing the diversity of countries in terms of development, access and use of artificial intelligence technologies and capacities, in relation to their capacity to regulate and govern artificial intelligence at the national, regional and global levels. While information and communications technology capabilities were advancing rapidly within developing countries, that was not always the case for artificial intelligence technology. In that regard, Committee members underlined the urgent need for institutional capacity-building on artificial intelligence."
+    }
+  ],
+  "status": "success"
+}
