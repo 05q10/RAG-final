@@ -1,0 +1,29 @@
+{
+  "query": "What is the Account No. of Account 6 in the portfolio overview example?",
+  "final_answer": "ILF0003347",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 2,
+  "paper_name": "BRO-GL-MMONEY",
+  "final_pages": [
+    "qasper\\BRO-GL-MMONEY\\page-1.jpg",
+    "qasper\\BRO-GL-MMONEY\\page-6.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "A graphic featuring concentric arcs in green, grey, and blue on a dark background, positioned above the title text."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "Simple, intuitive user interface"
+    }
+  ],
+  "status": "success"
+}

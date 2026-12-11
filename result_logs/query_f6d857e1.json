@@ -1,0 +1,44 @@
+{
+  "query": "Compared to MMDU, how many more QA pairs does SnapNtell have?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 3,
+  "considered_pages": [
+    12,
+    15,
+    16,
+    17,
+    18,
+    14
+  ],
+  "stop_reason": "abstained_queue_exhausted",
+  "multi_page": true,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_id": "a827b7aa-6747-4f44-9ff3-96b3adc395f8",
+      "node_type": "paragraph",
+      "page_start": 12,
+      "page_end": 12,
+      "text": "More details about the filtering process are shown in Table 8."
+    },
+    {
+      "paper_name": null,
+      "node_id": "921521f2-040b-40f3-9178-fb689c12228e",
+      "node_type": "heading",
+      "page_start": 15,
+      "page_end": 18,
+      "text": "D.2 Entity-centric Knowledge-based Answer Generation"
+    },
+    {
+      "paper_name": null,
+      "node_id": "22b2b618-dc76-4075-b882-3fc7319fe855",
+      "node_type": "heading",
+      "page_start": 14,
+      "page_end": 15,
+      "text": "Knowledge Retrieval via Multi-Source Aggregation"
+    }
+  ],
+  "status": "failed"
+}

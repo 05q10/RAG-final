@@ -1,0 +1,24 @@
+{
+  "query": "What are the baselines outperformed by this work?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 2,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "table",
+      "page_start": 9,
+      "page_end": 9,
+      "text": "A table showing an example human-human dialog in the ANTISCAM dataset, listing roles (Attacker, User, System), sentences, intents, and semantic slots, with slot values replaced by tokens."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 11,
+      "page_end": 11,
+      "text": "[Zhao, Romero, and Rudnicky 2018] Zhao, R.; Romero, O. J.; and Rudnicky, A. 2018. Sopo: a social intelligent negotiation dialogue system. In Proceedings of the 18th International Conference on Intelligent Virtual Agents, 239–246. ACM."
+    }
+  ],
+  "status": "failed"
+}

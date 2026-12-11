@@ -1,0 +1,172 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "626ee2ad-5974-4b1d-8bb2-cd9f9d7d448b",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "8b47807a-ed70-4243-96c1-879fd8f1e22b",
+        "heading": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.932
+      },
+      {
+        "node_id": "69b2e2d0-7beb-4c5c-bd30-9c5c9bd37821",
+        "heading": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.3
+      }
+    ],
+    "selected_id": "8b47807a-ed70-4243-96c1-879fd8f1e22b",
+    "selected": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "timestamp": "2026-09-08T19:21:58.955430"
+  },
+  {
+    "step": 2,
+    "current_node_id": "8b47807a-ed70-4243-96c1-879fd8f1e22b",
+    "current_node": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "candidates": [
+      {
+        "node_id": "3f0364af-1b96-4d35-b791-8775b7866afa",
+        "heading": "Patrick Lewis, Ethan Perez,",
+        "score": 0.008
+      },
+      {
+        "node_id": "8ce453d2-e9be-4dcb-9138-738f73674ec9",
+        "heading": "Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Kuttler,",
+        "score": 0.008
+      },
+      {
+        "node_id": "51840297-c507-4376-a315-c990c7e83b77",
+        "heading": "Mike Lewis, Wen-tau Yih, Tim Rocktaschel, Sebastian Riedel, Douwe Kiela",
+        "score": 0.008
+      },
+      {
+        "node_id": "5c93009d-683f-4310-9d7b-87f35c65e80c",
+        "heading": "Facebook AI Research; University College London; New York University; plewis@fb.com",
+        "score": 0.008
+      },
+      {
+        "node_id": "af2a43dd-cd45-45ae-bcfa-9518f56336ea",
+        "heading": "Abstract",
+        "score": 0.812
+      },
+      {
+        "node_id": "33e82e78-ae28-4eb1-b314-dcd8d133c28c",
+        "heading": "1 Introduction",
+        "score": 0.812
+      },
+      {
+        "node_id": "e032c37c-12f5-4a4b-87cc-e6764709f51b",
+        "heading": "2 Methods",
+        "score": 0.812
+      },
+      {
+        "node_id": "f2e23b97-9cf7-44b6-b9d5-08e481c8ba3a",
+        "heading": "4 Results",
+        "score": 0.832
+      },
+      {
+        "node_id": "6f6389ee-68e9-450d-8a6f-8a6e8cda7246",
+        "heading": "5 Related Work",
+        "score": 0.8
+      },
+      {
+        "node_id": "ee10c214-a0d0-4b21-9dd7-86c68b157b0d",
+        "heading": "References",
+        "score": 0.028
+      }
+    ],
+    "selected_id": "f2e23b97-9cf7-44b6-b9d5-08e481c8ba3a",
+    "selected": "4 Results",
+    "timestamp": "2026-09-08T19:22:02.507720"
+  },
+  {
+    "step": 3,
+    "current_node_id": "f2e23b97-9cf7-44b6-b9d5-08e481c8ba3a",
+    "current_node": "4 Results",
+    "candidates": [
+      {
+        "node_id": "eaa61275-6d42-4459-affd-399f92b8f982",
+        "heading": "4.1 Open-domain Question Answering",
+        "score": 0.08
+      },
+      {
+        "node_id": "6868966d-8cc2-42b8-a6aa-9c56b82e78ad",
+        "heading": "4.2 Question Answering",
+        "score": 0.08
+      },
+      {
+        "node_id": "93dd2af2-2db4-4516-a880-c68a07eab03f",
+        "heading": "4.3 Jeopardy Question Generation",
+        "score": 0.06
+      },
+      {
+        "node_id": "056ac0e2-f5c2-4350-a542-1de686597544",
+        "heading": "4.4 Fact Verification",
+        "score": 0.06
+      },
+      {
+        "node_id": "6a418097-f074-4b5c-a201-72e9c9010228",
+        "heading": "4.5 Additional Results",
+        "score": 0.08
+      }
+    ],
+    "selected_id": "eaa61275-6d42-4459-affd-399f92b8f982",
+    "selected": "4.1 Open-domain Question Answering",
+    "timestamp": "2026-09-08T19:22:06.132156"
+  },
+  {
+    "step": 4,
+    "current_node_id": "af2a43dd-cd45-45ae-bcfa-9518f56336ea",
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "node_id": "c944ef8c-3918-4fe7-8789-cd2240154b0b",
+        "heading": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on down-stream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge without retraining open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) - models which combine pre-trained parametric and non-parametric memory in a single language generation model. We evaluate RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, and another which can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state of the art on three open domain QA tasks. Outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+        "score": 0.932
+      }
+    ],
+    "selected_id": "c944ef8c-3918-4fe7-8789-cd2240154b0b",
+    "selected": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on down-stream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge without retraining open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) - models which combine pre-trained parametric and non-parametric memory in a single language generation model. We evaluate RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, and another which can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state of the art on three open domain QA tasks. Outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+    "timestamp": "2026-09-08T19:22:09.439159"
+  },
+  {
+    "step": 5,
+    "current_node_id": "33e82e78-ae28-4eb1-b314-dcd8d133c28c",
+    "current_node": "1 Introduction",
+    "candidates": [
+      {
+        "node_id": "e54ecb0e-3d15-4e9b-812d-e02c6ff4a5df",
+        "heading": "Pre-trained neural language models have been shown to learn a substantial amount of in-depth knowledge from data [47]. They can do so without any access to an external memory, as a parameterized implicit knowledge base [51, 52]. While this development is exciting, such models do have downsides: They cannot easily examine or revise their memory, can't straightforwardly provide insight into their predictions, and may produce \"hallucinations\" [38]. Hybrid models that combine parametric memory with non-parametric (i.e., retrieval-based) memories [20, 26, 48] can address some of these issues because knowledge can be explicitly revised and updated, and accessed knowledge can be inspected and interpreted. REALM [20] and ORQA [31], two recently introduced models that combine masked language models [8] with a differentiable retriever, have shown promising results.",
+        "score": 0.0
+      },
+      {
+        "node_id": "ab4e667d-05f4-47f6-8c69-58e9bf6fa321",
+        "heading": "Figure 1: Overview of our approach. We combine a pre-trained retriever (Query Encoder + Document Index) with a pre-trained seq2seq model (Generator) and fine-tune end-to-end. For query q, we use Maximum Inner Product Search (MIPS) to find the top-K documents z. For final prediction y, we treat z as a latent variable and marginalize over seq2seq predictions given different documents. The figure shows the flow from Query Answer Question Query through Query Encoder to Retriever and Generator, including the MIPS process and final generation.",
+        "score": 0.12
+      },
+      {
+        "node_id": "9c5de917-eab2-44f9-b981-14ab13ca83b5",
+        "heading": "but have only explored open-domain extractive question answering. Here, we bring hybrid parametric and non-parametric memory to the \"workhorse of NLP,\" i.e. sequence-to-sequence (seq2seq) models.",
+        "score": 0.0
+      },
+      {
+        "node_id": "6d2691f5-bcd4-43e4-8530-5ffca9774e36",
+        "heading": "We endow pre-trained, parametric-memory generation models with a non-parametric memory through a general-purpose fine-tuning approach which we refer to as retrieval-augmented generation (RAG). We build RAG models where the parametric memory is a pre-trained seq2seq transformer, and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We combine these components in a model that is trained end-to-end (Dense Passage Retrieval [26] then DPR) latent documents conditioned on the input, and the seq2seq model (BART [32]) then conditions on these latent documents together with the input to generate the output. We marginalize the latent documents with a top-K approximation, either on a per-document basis (assuming the same document is responsible for all tokens) or a per-token basis (where different documents may be responsible for different tokens). Like T5 [T5] or BART [32], RAG can be fine-tuned on any seq2seq task, where whereby both the generator and retriever are jointly learned.",
+        "score": 0.9
+      },
+      {
+        "node_id": "07c4e6f1-e434-42fb-a5eb-cdad9d1f939e",
+        "heading": "There has been extensive previous work proposing architectures in which synthesis systems with non-parametric memory are written from scratch for specific tasks, e.g. memory networks [64, 55], stack-augmented networks [25] and memory layers [30]. In contrast, we explore a setting where both the parametric and non-parametric components are pre-trained and pre-loaded with extensive knowledge. Crucially, by using pre-trained access mechanisms, the ability to access knowledge is present without additional training.",
+        "score": 0.12
+      },
+      {
+        "node_id": "77056775-a138-4fe5-89f8-78e06f1cac62",
+        "heading": "Our results highlight the benefits of combining parametric and non-parametric memory with gener-ation for knowledge-intensive tasks\u2014tasks that humans could not reasonably be expected to perform without access to an external knowledge source. Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTreC [2] and strongly outperform recent approaches that use specialized pre-training objectives on TriviaQA [24]. Despite these being extensive tasks, we find that the underlying mechanisms are similar to previous extractive approaches. For knowledge-intensive generation, we experiment with MS-MARCO [1] and Jeopardy question generation, and we find that our models generate responses that are more factual, specific, and diverse than a BART baseline. For FEVER [56] fact verification, we achieve results within 4.3% of state-of-the-art pipeline models which use strong retrieval supervision. Finally, we demonstrate that the non-parametric memory can be replaced to update the models' knowledge as the world changes.1",
+        "score": 0.18
+      }
+    ],
+    "selected_id": "6d2691f5-bcd4-43e4-8530-5ffca9774e36",
+    "selected": "We endow pre-trained, parametric-memory generation models with a non-parametric memory through a general-purpose fine-tuning approach which we refer to as retrieval-augmented generation (RAG). We build RAG models where the parametric memory is a pre-trained seq2seq transformer, and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We combine these components in a model that is trained end-to-end (Dense Passage Retrieval [26] then DPR) latent documents conditioned on the input, and the seq2seq model (BART [32]) then conditions on these latent documents together with the input to generate the output. We marginalize the latent documents with a top-K approximation, either on a per-document basis (assuming the same document is responsible for all tokens) or a per-token basis (where different documents may be responsible for different tokens). Like T5 [T5] or BART [32], RAG can be fine-tuned on any seq2seq task, where whereby both the generator and retriever are jointly learned.",
+    "timestamp": "2026-09-08T19:22:13.223359"
+  }
+]

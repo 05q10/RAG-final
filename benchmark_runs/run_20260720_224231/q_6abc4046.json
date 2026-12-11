@@ -1,0 +1,182 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2f2e6c4-d7dc-4532-a5ca-dc5d5c141bb9",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "efdfdefe-21dd-4e3d-af96-e6a5da8042f1",
+        "heading": "Cambridge Assessment International Education",
+        "score": 0.0
+      },
+      {
+        "node_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+        "heading": "Cambridge IGCSE",
+        "score": 0.6733
+      }
+    ],
+    "selected_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+    "selected": "Cambridge IGCSE",
+    "timestamp": "2026-07-20T22:44:54.111968"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+    "current_node": "Cambridge IGCSE",
+    "candidates": [
+      {
+        "node_id": "ed8bc78e-528b-46d1-9207-b9bc59029e09",
+        "heading": "FIRST LANGUAGE ENGLISH",
+        "score": 0.0
+      },
+      {
+        "node_id": "013f37fb-62b5-4e38-b411-1cdbe76f14d8",
+        "heading": "0500/12",
+        "score": 0.0
+      },
+      {
+        "node_id": "f987719c-a1da-48fd-98d5-4a55fc724d42",
+        "heading": "Paper 1 Reading October/November 2023",
+        "score": 0.0
+      },
+      {
+        "node_id": "9a47fb0b-5b9d-4b46-a463-c5541b5ae866",
+        "heading": "INSERT 2 hours",
+        "score": 0.0
+      },
+      {
+        "node_id": "96a8f9b5-8626-4348-997b-3f02eac1462b",
+        "heading": "INFORMATION",
+        "score": 0.0222
+      },
+      {
+        "node_id": "b5d66bbf-661d-47e7-ac13-9c6db1dc52fe",
+        "heading": "Text A: Mountain River Cave",
+        "score": 0.7622
+      },
+      {
+        "node_id": "1dbee6b2-2eb4-4723-82a5-14aa53663ba3",
+        "heading": "Text B: Visiting a cave",
+        "score": 0.7156
+      },
+      {
+        "node_id": "94157af3-21f0-486b-bdeb-c7252796c6bf",
+        "heading": "Text C: The lost cave",
+        "score": 0.1444
+      }
+    ],
+    "selected_id": "b5d66bbf-661d-47e7-ac13-9c6db1dc52fe",
+    "selected": "Text A: Mountain River Cave",
+    "timestamp": "2026-07-20T22:44:57.757760"
+  },
+  {
+    "step": 3,
+    "current_node_id": "b5d66bbf-661d-47e7-ac13-9c6db1dc52fe",
+    "current_node": "Text A: Mountain River Cave",
+    "candidates": [
+      {
+        "node_id": "c71eb761-3f17-426b-95c7-596c94a729cc",
+        "heading": "This text is about the world's largest cave, located in Vietnam.",
+        "score": 0.1444
+      },
+      {
+        "node_id": "2e5882c3-3ab9-4183-9f96-bceda7197e46",
+        "heading": "Vietnam is home to many spectacular landscapes. From cascading rice terraces to mazes of rivers with rice paddies, there are many sights to see. A little-known fact, however, is that Vietnam is also home to the world's largest cave, Mountain River Cave, located in the heart of Phong Nha-Ke Bang National Park. The cave was formed between 400 and 450 million years ago, stretches for over 5 kilometres and reaches heights of 200 metres.",
+        "score": 0.7733
+      },
+      {
+        "node_id": "2e4cd2e6-4a3e-4e2e-b9b2-1ea5e4c4b715",
+        "heading": "Mountain River Cave was first discovered in 1990 by a local called Ho Khanh who would trek the jungles of the national park in search of food and timber to sell. He saw a dark opening, and when he peered tentatively inside, he saw clouds and heard the strange gurgle of a river. He was wary about investigating further, so he went home and forgot where he'd found the cave entrance.",
+        "score": 0.7156
+      },
+      {
+        "node_id": "3bf7b217-514a-4146-b54c-e026e50eba4e",
+        "heading": "The cave was re-discovered years later in 2008, by Ho Khanh again, just before August when heavy rains would have made the cave inaccessible. This time, Ho Khanh took note of the path and led two caving experts to the cave for the first expedition. Fortunately, they were physically fit, as exploring the cave fully would have been difficult otherwise. In 2013, the cave was opened to the public, but with a two-year waiting list to visit.",
+        "score": 0.8756
+      },
+      {
+        "node_id": "af4e0d62-d4bb-404f-812c-b8dcdff6009c",
+        "heading": "The ecosystem created within the cave has its own weather system. A visitor will find a stalagmite standing at 80 metres tall, which is impressive as cave stalagmites tend to grow no more than 10 centimetres per thousand years. Collapsed ceilings have created openings above, allowing foliage to grow inside the cave. There are jungles and rivers enveloped by misty clouds, and microorganisms thriving in the darkness. Fossils date back millions of years.",
+        "score": 0.6356
+      },
+      {
+        "node_id": "6f6f5fd7-5262-4e4f-8af3-f0098664dbf0",
+        "heading": "To reach Mountain River Cave, a visitor needs to pass through the only village located inside the national park. This village is only accessible by foot, as it is surrounded by dense jungle. It is sometimes possible to buy some provisions here. It then takes two days of intense jungle trekking from the village to reach the Mountain River Cave entrance.",
+        "score": 0.4756
+      },
+      {
+        "node_id": "78852708-1b17-49f6-a51f-1022d8fc760e",
+        "heading": "\u00a9 UCLES 2023 11_0500_12_2023_1.12",
+        "score": 0.0
+      },
+      {
+        "node_id": "17932622-bf9e-4923-9243-5c98f032c695",
+        "heading": "Read Text B, and then answer Question 1(f) on the question paper.",
+        "score": 0.0222
+      }
+    ],
+    "selected_id": "3bf7b217-514a-4146-b54c-e026e50eba4e",
+    "selected": "The cave was re-discovered years later in 2008, by Ho Khanh again, just before August when heavy rains would have made the cave inaccessible. This time, Ho Khanh took note of the path and led two caving experts to the cave for the first expedition. Fortunately, they were physically fit, as exploring the cave fully would have been difficult otherwise. In 2013, the cave was opened to the public, but with a two-year waiting list to visit.",
+    "timestamp": "2026-07-20T22:45:01.646639"
+  },
+  {
+    "step": 4,
+    "current_node_id": "1dbee6b2-2eb4-4723-82a5-14aa53663ba3",
+    "current_node": "Text B: Visiting a cave",
+    "candidates": [
+      {
+        "node_id": "0e89b453-1998-4e3d-b283-5575229e188b",
+        "heading": "In this text, an experienced cave explorer gives advice to young people wanting to explore caves.",
+        "score": 0.8067
+      },
+      {
+        "node_id": "8af5b992-4cd0-4960-b4df-782b5942c2a9",
+        "heading": "I have visited caves all over the world. With their distinct smells, creatures that you rarely see outside and multiple different sounds, these magical grottos tempt you to enter them. It's easy to act on impulse when on trekking and you see an unexpected cave mouth smiling invitingly at you.",
+        "score": 0.4756
+      },
+      {
+        "node_id": "58cc10e0-340b-476b-8950-0c78dfb4d320",
+        "heading": "But please don't enter! Caves can be treacherous: no two caves are alike and, exciting though the unknown may seem, safety must come first. I sounds boring, but, wherever possible, on my first visit to a cave, I join a guided tour. After that I am better positioned to decide whether a second visit by myself is viable.",
+        "score": 0.8867
+      },
+      {
+        "node_id": "04418b78-2f2a-4c15-9d89-9305ec8e8bf3",
+        "heading": "Maybe there are no available guides, but you have been reassured that a nearby cave is totally safe and everyone goes, apparently. Some foolishly thrill-seekers even visit at night, without a torch!",
+        "score": 0.6578
+      },
+      {
+        "node_id": "cb1f1826-3af6-4b0a-9f75-977a33b4616d",
+        "heading": "That doesn't mean you should do the same. How well qualified are these people seeking to reassure you? Are they members of the area cave group or simply some local people you met in a cafe?",
+        "score": 0.5667
+      },
+      {
+        "node_id": "0bb0ef5a-88d4-41e1-9cd3-3b3d5ca7ea1c",
+        "heading": "Okay, you have made sure that your cave visit will be safe. Your responsible guide tells you to enter the cave slowly. This allows your eyes to adjust to the dark, meaning that you don't miss any interesting rock features early on. Also, you are more likely to notice any potential hazards, such as uneven or wet and slippery floor formations. You are, of course, wearing appropriate footwear.",
+        "score": 0.7156
+      },
+      {
+        "node_id": "611028ef-21ca-43a9-9276-c098d6c162a7",
+        "heading": "Switch on your torch (you didn't forget it, I hope) before daylight from the cave mouth disappears. Now comes a fun part: when you can see, what is enhanced by your artificial light? Are there any unusual colours in the rock formations? Did anything move or try to hide when your light came on?",
+        "score": 0.8178
+      },
+      {
+        "node_id": "acba0400-a433-4fa6-a323-df2e21920264",
+        "heading": "Some caves are barren and empty. Others are homes for bats, cave spiders, hibernating animals and many other life forms. Probably none of these creatures is dangerous, but do be careful not to scare them. Just remember where you are and don't get too distracted by the delights you have suddenly become aware of. If you're with a group, it could be unsafe to stray. Maybe ask the group leader to slow down if the group is moving too quickly for you, but if this isn't possible, you must do as you are told.",
+        "score": 0.8756
+      },
+      {
+        "node_id": "bf8721cb-cfc5-4da3-9d48-89424924d490",
+        "heading": "UCLES 2023 11_0500_12_2023_1.12 [Turn over",
+        "score": 0.0
+      },
+      {
+        "node_id": "899417b3-3c96-454c-9dd8-23de606b2be0",
+        "heading": "Read Text C, and then answer Questions 2(a)-(d) and Question 3 on the question paper.",
+        "score": 0.0333
+      }
+    ],
+    "selected_id": "58cc10e0-340b-476b-8950-0c78dfb4d320",
+    "selected": "But please don't enter! Caves can be treacherous: no two caves are alike and, exciting though the unknown may seem, safety must come first. I sounds boring, but, wherever possible, on my first visit to a cave, I join a guided tour. After that I am better positioned to decide whether a second visit by myself is viable.",
+    "timestamp": "2026-07-20T22:45:05.748943"
+  }
+]

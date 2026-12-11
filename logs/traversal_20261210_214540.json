@@ -1,0 +1,27 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "dfa7534c-1b98-409d-b8da-24ed5ccadc0c",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "112c7b5b-28a3-4bd0-bf4f-26860dcce34d",
+        "heading": "Figure 4: The screenshot of the QACHECK user interface showing its key annotated functions. First, users have the option to select a claim or manually input a claim that requires verification. Second, users can start the verification process by clicking the Submit button. Third, the system shows a step-by-step question-answering guided reasoning process. Each step includes the reasoning depth, the generated question, relevant retrieved evidence, and the corresponding predicted answer. Finally, it presents the final prediction label with the supporting rationale.",
+        "score": 0.1768
+      },
+      {
+        "node_id": "5a04ed08-ea82-4163-80e7-c510fc4de6ec",
+        "heading": "3.5 Reasoner",
+        "score": 0.0821
+      },
+      {
+        "node_id": "6ba90b30-e277-405e-a36a-6303b78e8cf2",
+        "heading": "4 Performance Evaluation",
+        "score": 0.1716
+      }
+    ],
+    "selected_id": "112c7b5b-28a3-4bd0-bf4f-26860dcce34d",
+    "selected": "Figure 4: The screenshot of the QACHECK user interface showing its key annotated functions. First, users have the option to select a claim or manually input a claim that requires verification. Second, users can start the verification process by clicking the Submit button. Third, the system shows a step-by-step question-answering guided reasoning process. Each step includes the reasoning depth, the generated question, relevant retrieved evidence, and the corresponding predicted answer. Finally, it presents the final prediction label with the supporting rationale.",
+    "timestamp": "2026-12-10T21:45:40.970169"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "5862821b-8238-4baa-bc9c-076cac151588",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+        "heading": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+        "score": 0.7933
+      },
+      {
+        "node_id": "53afb29b-88d4-47f9-9029-b1186636c748",
+        "heading": "4. Conclusion",
+        "score": 0.065
+      },
+      {
+        "node_id": "aeff0a53-7b71-4778-9228-8879f6cee541",
+        "heading": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+        "score": 0.7533
+      }
+    ],
+    "selected_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+    "selected": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "timestamp": "2026-09-08T19:24:22.692482"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+    "current_node": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "candidates": [
+      {
+        "node_id": "16b7d033-6e56-48fe-8ef3-5e00e065c5c5",
+        "heading": "Arpita Chowdhury\u00b9, Dipanyjoti Paul\u00b2, Zheda Mai\u00b3, Jianyang Gu\u00b9, Ziheng Zhang\u00b9, Kazi Sajeed Mehrab\u00b3, Elizabeth G. Campolongo\u00b9, Daniel Rubenstein\u2074, Charles V. Stewart\u2075, Anuj Karpatne\u00b9, Tanya Berger-Wolf\u00b9, Yu Su\u00b9, Wei-Lun Chao\u00b9\n\u00b9The Ohio State University, \u00b2University of Tsukuba, \u00b3Virginia Tech, \u2074Princeton University, \u2075Rensselaer Polytechnic Institute",
+        "score": 0.0163
+      },
+      {
+        "node_id": "8fd4f02e-78fa-4c7a-9297-dfd8a357d090",
+        "heading": "Figure 1. Illustration of PROMPT-CAM. By learning class-specific prompts for a pre-trained Vision Transformer (ViT), PROMPT-CAM enables multiple subnet functionalities. (a) PROMPT-CAM achieves fine-grained image classification using the output logits from the class-specific prompts. (b) PROMPT-CAM enables trait localization by visualizing the multi-head attention maps queried by the true-class specific prompts. (c) PROMPT-CAM identifies common traits shared between species by visualizing the attention maps queried by another-class specific prompt. (d) PROMPT-CAM can identify the most discriminative traits per species (e.g., distinctive yellow chest and black neck for \"Scott Oriole\") by systematically masking out the least important attention heads. See subsection 2.5 for details.",
+        "score": 0.3817
+      },
+      {
+        "node_id": "b192cb05-48e1-456f-849f-09831912e2db",
+        "heading": "Abstract",
+        "score": 0.1133
+      },
+      {
+        "node_id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+        "heading": "1. Introduction",
+        "score": 0.81
+      },
+      {
+        "node_id": "418e0061-50cf-43d4-bbc3-e475c430370f",
+        "heading": "2.4. Variants and Extensions",
+        "score": 0.0567
+      },
+      {
+        "node_id": "9cce66d1-5ee9-494a-9681-b556c496c46a",
+        "heading": "2.5. What is PROMPT-CAM suited for?",
+        "score": 0.065
+      },
+      {
+        "node_id": "21f0e9b4-f349-4b80-be78-5807de32d0be",
+        "heading": "3.3. Further Analysis and Discussion",
+        "score": 0.0733
+      }
+    ],
+    "selected_id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+    "selected": "1. Introduction",
+    "timestamp": "2026-09-08T19:24:27.092267"
+  },
+  {
+    "step": 3,
+    "current_node_id": "aeff0a53-7b71-4778-9228-8879f6cee541",
+    "current_node": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "candidates": [
+      {
+        "node_id": "29fbe8d3-a12f-4cc4-ae5c-2d52b20f8483",
+        "heading": "Supplementary Material",
+        "score": 0.0483
+      },
+      {
+        "node_id": "a886673b-d32d-4a6b-9461-d35bcc6dcc94",
+        "heading": "A. Related Work",
+        "score": 0.7933
+      }
+    ],
+    "selected_id": "a886673b-d32d-4a6b-9461-d35bcc6dcc94",
+    "selected": "A. Related Work",
+    "timestamp": "2026-09-08T19:24:30.629866"
+  },
+  {
+    "step": 4,
+    "current_node_id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+    "current_node": "1. Introduction",
+    "candidates": [
+      {
+        "node_id": "3178d34b-e861-4910-8f23-abf64e7a56ef",
+        "heading": "Vision Transformers (ViT) [9] pre-trained on huge datasets have greatly improved vision recognition, even for fine-",
+        "score": 0.008
+      },
+      {
+        "node_id": "e1a53c91-bb4f-45dc-b013-4a7488d7802d",
+        "heading": "Figure 3. Overview of Prompt Class Attention Map (PROMPT-CAM). We explore two variants, given a pre-trained ViT with N layers and a downstream task with C classes: (a) PROMPT-CAM-DEEP: insert C learnable \"class-specific\" tokens to the last layer's input and C learnable \"class-agnostic\" tokens to each of the other N - 1 layers' input; (b) PROMPT-CAM-SHALLOW: insert C learnable \"class-specific\" tokens to the first layer's input. During training, only the prompts and the prediction head are updated; while the ViT is frozen. The figure illustrates the architecture of these two variants showing multi-head self-attention and transformer encoder layers.",
+        "score": 0.1247
+      },
+      {
+        "node_id": "9726298e-7930-420f-8b7b-3760f81e0813",
+        "heading": "CAM-SHALLOW has two potential drawbacks. First, the class-specific prompts attend only to every layer's patch features, i.e., En = {e1, e2, ..., eN-1}. However, the features of early layers are often not informative enough but noisy for differentiating classes. Second, the prompts p1, ..., pC have a \"double duty\". Individually, each needs to highlight class-specific traits. Collectively, they need to adapt the pre-trained ViTs to downstream tasks, which is the original purpose of VPT [12]. In our case, the downstream task is a new wage of ViTs for specific fine-grained datasets.",
+        "score": 0.133
+      },
+      {
+        "node_id": "7c9ce27e-9b41-4133-87c7-d17c916a8cd5",
+        "heading": "To address these issues, we propose the ViT-DEEP's design while deliberately decoupling disjointed prompts' roles. VPT-Deep adds learnable prompts to every layer's input. Denote by PN = [p1, ..., pN-1, ..., pN] the prompts to the i-th Transformer layer, the deepest prompt ViT is formulated as:",
+        "score": 0.1163
+      },
+      {
+        "node_id": "1cd6e93d-7adf-4998-8d66-20411bb8590a",
+        "heading": "[Zi, Exi] = LN( [Pi, Exi-1], Ei-1 ), i = 1, ..., N,",
+        "score": 0.0163
+      },
+      {
+        "node_id": "717f7121-3c86-448a-826c-4bbfd5fecdd8",
+        "heading": "(3)",
+        "score": 0.008
+      },
+      {
+        "node_id": "0fb2fade-ec3e-43a1-9ad8-c7b95b66c5c8",
+        "heading": "It is worth noting that the features Z, after the i-th layer are not inputted to the next layer, and they are particularly diverse.",
+        "score": 0.1247
+      },
+      {
+        "node_id": "ff657fec-73f8-4122-acba-2689f6fe235c",
+        "heading": "In PROMPT-CAM-DEEP, we repurpose ZN for class-confidence, following Equation 1. As such, after minimizing the cross entropy loss in Equation 2, the corresponding prompts PN-1 = [p1, ..., pN-1, ..., pN-1] will be class-specific. Prompts to the other layers' inputs, i.e., Pi = [p1, ..., pN-1] for i = 1, ..., N-2 remain class-agnostic. The latter prompts do not particularly serve for the N-th class, unlike PN-1. In other words, PROMPT-CAM-DEEP learns both class-specific prompts for trait localization and class-agnostic prompts for adaptation. The class-specific prompts PN-1 only attend to the patch features EN-1 inputted to the last Transformer layer LN, further addressing the other issue in PROMPT-CAM-SHALLOW.",
+        "score": 0.133
+      },
+      {
+        "node_id": "d5fe8f56-b966-4d56-8057-2d4d0a85caa5",
+        "heading": "In the following, we focus on PROMPT-CAM-DEEP.",
+        "score": 0.1163
+      },
+      {
+        "node_id": "4082beb4-87b9-403a-ad57-a1b012d04014",
+        "heading": "2.3. Trait Identification and Localization",
+        "score": 0.8503
+      }
+    ],
+    "selected_id": "4082beb4-87b9-403a-ad57-a1b012d04014",
+    "selected": "2.3. Trait Identification and Localization",
+    "timestamp": "2026-09-08T19:24:34.929098"
+  },
+  {
+    "step": 5,
+    "current_node_id": "a886673b-d32d-4a6b-9461-d35bcc6dcc94",
+    "current_node": "A. Related Work",
+    "candidates": [
+      {
+        "node_id": "383ad3fc-8831-4a74-adb7-ca2c0b884e1f",
+        "heading": "Pre-trained Vision Transformer.",
+        "score": 0.0083
+      },
+      {
+        "node_id": "0796f3f1-6936-4613-b2a8-3f5b1ef6a596",
+        "heading": "Prompting Vision Transformer.",
+        "score": 0.0083
+      },
+      {
+        "node_id": "5484d41a-92d3-42d7-818d-f43dc618eba6",
+        "heading": "Explainable methods.",
+        "score": 0.0083
+      },
+      {
+        "node_id": "a5d5e5c3-7f30-476a-9dcd-a12ca1be7e46",
+        "heading": "Interpretable methods.",
+        "score": 0.761
+      },
+      {
+        "node_id": "1bfae690-ac8a-4f79-84dd-3dce4855f64a",
+        "heading": "Attention head vs species.",
+        "score": 0.0807
+      }
+    ],
+    "selected_id": "a5d5e5c3-7f30-476a-9dcd-a12ca1be7e46",
+    "selected": "Interpretable methods.",
+    "timestamp": "2026-09-08T19:24:39.167727"
+  },
+  {
+    "step": 6,
+    "current_node_id": "4082beb4-87b9-403a-ad57-a1b012d04014",
+    "current_node": "2.3. Trait Identification and Localization",
+    "candidates": [
+      {
+        "node_id": "fdfb49cb-1593-460b-be3d-7462c5bc5c9a",
+        "heading": "During inference, given an image I, PROMPT-CAM-DEEP extracts patch embeddings E0 = [e1, ..., eN1] and follows Equation 3 to obtain ZN and Equation 1 to obtain s[c] for c \u2208 {1, ..., C}. The predicted label y is",
+        "score": 0.165
+      },
+      {
+        "node_id": "08aecb6f-1bee-4116-bdd1-02a86399e927",
+        "heading": "y = arg max c \u2208 {1, ..., C} s[c].",
+        "score": 0.0243
+      },
+      {
+        "node_id": "742d79c6-139f-45c0-a521-37047f0052bc",
+        "heading": "(4)",
+        "score": 0.008
+      },
+      {
+        "node_id": "80372dd8-db87-48f5-8d85-09cae8b882fe",
+        "heading": "What are the traits of class c? To answer this question, one could imagine where images and true predicted labels are both classes c (i.e., correctly classified) and visualize the multi-head attention maps queried by p_c in layer LN.",
+        "score": 0.1967
+      },
+      {
+        "node_id": "b37a4b8f-7fe9-4ce1-9d22-e0ef0d09fed0",
+        "heading": "Specifically, in layer LN with R attention heads, the patch features EN-1 = [e1, ..., eN-1] are processed by R key matrices KN = [K1, ..., KR] where K_r \u2208 R^D\u00d7M, r = 1, ..., R. The j-th column corresponds to the j-th patch in the image I. Meanwhile, the prompt p_c is projected into R query vectors QN-1 = [q1, ..., qR], r = 1, ..., R. Queried by q_r, the r-th head's attention map \u03b1N-1_r \u2208 R^M is computed by:",
+        "score": 0.1567
+      },
+      {
+        "node_id": "f6dfb28a-cf77-4b15-8292-3480c1c9b605",
+        "heading": "\u03b1N-1_r = softmax ( (Kr^T q_r) / \u221aD ) \u2208 R^M.",
+        "score": 0.0243
+      },
+      {
+        "node_id": "eb366b6c-3819-4142-9ad7-ac1cedda7222",
+        "heading": "(5)",
+        "score": 0.008
+      },
+      {
+        "node_id": "c834ac75-d969-48c3-9c00-8d2d37328f98",
+        "heading": "Conceptually, from the r-th head's perspective, the result \u03b1N-1_r[j] indicates how important the j-th patch is for classifying class c, hence localizing traits in the image. Ideally, each head should attend to different (sets of) patches to look for multiple traits that together highlight class c's identity. By visualizing each attention map \u03b1N-1_r, r = 1, ..., R, instead of pooling them averagely, PROMPT-CAM can potentially identify up to R different traits for class c.",
+        "score": 0.27
+      },
+      {
+        "node_id": "1855f289-d360-40c0-a947-120a6e5db80e",
+        "heading": "Which traits are more discriminative? For categories that are so distinctive, like \"Red-winged Blackbird\", a few traits are sufficient to distinguish them from others. To automatically identify these most discriminative traits, we take a greedy approach, progressively blurring the least important attention maps until the image is unrecognizable. The remaining ones are the most important traits that are most discriminative.",
+        "score": 0.91
+      },
+      {
+        "node_id": "e55add50-a949-48f6-b1ed-9b4c49e68d50",
+        "heading": "Suppose class c is the true class and the image is correctly classified. In each greedy step, for the r-th unlabeled blurred index by s[e] in Equation 1, where I is an m-by-all one vector. Doing so blurs the r-th band for class c, preventing it from focusing. The head with the highest blurred s[e] is thus the least important, as blurring it degrades classification the least. See Supp. for details.",
+        "score": 0.8283
+      },
+      {
+        "node_id": "1298d7a5-e556-4769-8fb1-44afd8b30168",
+        "heading": "Why is an image wrongly classified? When y != y and a labeled image (1), we could visualize both (alpha_c - 1) and (alpha_y - 1) together to understand why the classifier made a prediction. For example, some traits of class y may be invisible or unclear in the image (1). If image (1) possesses class y's visual traits, for example, due to light conditions.",
+        "score": 0.1567
+      }
+    ],
+    "selected_id": "1855f289-d360-40c0-a947-120a6e5db80e",
+    "selected": "Which traits are more discriminative? For categories that are so distinctive, like \"Red-winged Blackbird\", a few traits are sufficient to distinguish them from others. To automatically identify these most discriminative traits, we take a greedy approach, progressively blurring the least important attention maps until the image is unrecognizable. The remaining ones are the most important traits that are most discriminative.",
+    "timestamp": "2026-09-08T19:24:43.531290"
+  }
+]

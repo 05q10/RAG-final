@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Trading capabilities",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MORGAN MONEY simplifies trading across multiple fund providers and currencies from almost anywhere in the tool. The platform also has the ability to combine wires and trade tickets across multiple accounts.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The portfolio overview screen allows you to trade directly from this screen. Real-time portfolio balances can be viewed on the Portfolio Overview page by clicking the See balances button, providing up-to-the-minute information.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the Portfolio Overview screen showing a list of accounts and a 'See balances' button highlighted with a blue arrow.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Short-cut trading capabilities allow you to trade across as many companies, accounts and funds as you'd like — saving you valuable time.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The patent-pending shopping cart allows you to create and save trades for future execution. Your cart will retain your trades as long as you are logged in to the platform and can be edited at any time. With a built-in aggregation tool, you can see what is in your queue before you execute trades.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of a shopping cart interface displaying a list of trades with columns for Currency, Cash, and Shares, along with buttons to Clear Cart, Review Trades, or Close.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

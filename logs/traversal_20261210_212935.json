@@ -1,0 +1,72 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "3f8d8b10-0c66-45fa-8fad-a6e74e7093d7",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "3546fe6d-db6f-48c8-b33f-146a8f654c8c",
+        "heading": "Table 3: Examples of rumours with translation",
+        "score": 0.04
+      },
+      {
+        "node_id": "aa6a914a-aef7-41db-9679-ed5737be3563",
+        "heading": "Table 4: Detection accuracy at different levels of delay; Asterisk indicates significance (p < 0.05)",
+        "score": 0.04
+      },
+      {
+        "node_id": "0e5984d0-d6d6-44eb-be91-6558c9e696e1",
+        "heading": "Figure 1: DET plot, revealing superior effectiveness of our approach for instant rumour detection for the full range of thresholds",
+        "score": 0.04
+      },
+      {
+        "node_id": "2ce3aa62-e668-4b50-8214-af65f416ff68",
+        "heading": "3.3 Rumour detection effectiveness",
+        "score": 0.7743
+      },
+      {
+        "node_id": "b7a8015e-ceac-4a15-a231-0cb6d2dc7567",
+        "heading": "4 Conclusion",
+        "score": 0.1486
+      }
+    ],
+    "selected_id": "2ce3aa62-e668-4b50-8214-af65f416ff68",
+    "selected": "3.3 Rumour detection effectiveness",
+    "timestamp": "2026-12-10T21:29:32.259076"
+  },
+  {
+    "step": 2,
+    "current_node_id": "2ce3aa62-e668-4b50-8214-af65f416ff68",
+    "current_node": "3.3 Rumour detection effectiveness",
+    "candidates": [
+      {
+        "node_id": "7d3109d3-f1e4-4e36-896b-8a8491d69448",
+        "heading": "To evaluate our new features for rumour detection, we compare them with two state-of-the-art early rumour detection baselines Liu et. al (2015) and Yang et. al (2012), which we re-implemented. We chose the algorithm by Yang et. al (2012), dubbed Yang, because they proposed a feature set for early detection tailored to Sina Weibo and were used as a state-of-the-art baseline before by Liu et. al (2015). The algorithm by Liu et. al (2015), dubbed Liu, is said to operate in real-time and outperformed Yang, when only considering features available on Twitter. Both apply various message-, user-, topic- and propagation-based features and rely on an SVM classifier which they also found to perform best. The approaches advertise themselves as suitable for early or real-time detection and performed rumour detection with the smallest latency across all published methods. Yang performs early rumour detection and operates with a delay of 24 hours. Liu is claimed to perform in real-time while, requiring a cluster of 5 repeated messages to judge them for rumours. Note that although these algorithm are state-of-the-art for detecting rumours as quickly as possible, they still require a certain delay to reach their full potential. Table 2 compares the performance of our features with the two classifiers on the 101 rumours and 101 non-rumours of the test set, when detecting rumour instantly after their publication. The table reveals comparable accuracy for Yang and Liu at around 60%. Our observed performance of Yang matches those by Liu et. al (2015). Surprisingly, the algorithm Liu does not perform significantly better than Yang when applied to instantaneous rumour detection although they claimed to operate in real-time. Liu et. al (2015) report performance",
+        "score": 0.9349
+      },
+      {
+        "node_id": "e067c238-a791-4126-9eed-00b906c7e78c",
+        "heading": "Table 2: Effectiveness in comparison with two state-of-the-art baselines for instant rumour detection using optimal thresholds",
+        "score": 0.0366
+      },
+      {
+        "node_id": "880999de-7971-48c9-82bf-0a095309fef2",
+        "heading": "Table 5: Features ablation: impact on performance when removing feature groups. Note: lower accuracy means higher impact; POS: part of speech; PF: pseudo-feedback;",
+        "score": 0.0
+      },
+      {
+        "node_id": "41148a39-fc45-4e1b-a953-66bc984e36c6",
+        "heading": "Figure 2: Throughput of our approach per second in comparison to the average Twitter (Firehose) and Sina Weibo stream",
+        "score": 0.0
+      },
+      {
+        "node_id": "a8d6d907-dcbe-4c34-b68d-b91c8b4ca9e3",
+        "heading": "ment a rumour detection system and measure its throughput when applied to 100k weibo. We implement our system in C and run it using a single core on a 2.2GHz Intel Core i7-4702HQ. We measure the throughput on an idle machine and average the observed performance over 5 runs. Figure 2 presents performance when processing more and more weibo. The average throughput of our system is around 7,000 weibo per second, which clearly exceeds the average volume of the full Twitter5 (5,700 tweets/sec.) and Sina Weibo6 (1,200 weibo/sec.) stream. Since the number of news articles is relatively small, we find no difference in terms of efficiency between computing novelty features based on kernel hashing and vector similarity. Figure 2 also illustrates that our proposed features can be computed in constant time with respect to the number of messages processed. This is crucial to keep operation in a true streaming environment feasible. Approaches, whose runtime depend on the number of documents processed become progressively slower, which is inapplicable when operating on data streams. Our experiments show that the proposed features perform effectively and their efficiency allows them to detect rumours instantly after their publication.",
+        "score": 0.0
+      }
+    ],
+    "selected_id": "7d3109d3-f1e4-4e36-896b-8a8491d69448",
+    "selected": "To evaluate our new features for rumour detection, we compare them with two state-of-the-art early rumour detection baselines Liu et. al (2015) and Yang et. al (2012), which we re-implemented. We chose the algorithm by Yang et. al (2012), dubbed Yang, because they proposed a feature set for early detection tailored to Sina Weibo and were used as a state-of-the-art baseline before by Liu et. al (2015). The algorithm by Liu et. al (2015), dubbed Liu, is said to operate in real-time and outperformed Yang, when only considering features available on Twitter. Both apply various message-, user-, topic- and propagation-based features and rely on an SVM classifier which they also found to perform best. The approaches advertise themselves as suitable for early or real-time detection and performed rumour detection with the smallest latency across all published methods. Yang performs early rumour detection and operates with a delay of 24 hours. Liu is claimed to perform in real-time while, requiring a cluster of 5 repeated messages to judge them for rumours. Note that although these algorithm are state-of-the-art for detecting rumours as quickly as possible, they still require a certain delay to reach their full potential. Table 2 compares the performance of our features with the two classifiers on the 101 rumours and 101 non-rumours of the test set, when detecting rumour instantly after their publication. The table reveals comparable accuracy for Yang and Liu at around 60%. Our observed performance of Yang matches those by Liu et. al (2015). Surprisingly, the algorithm Liu does not perform significantly better than Yang when applied to instantaneous rumour detection although they claimed to operate in real-time. Liu et. al (2015) report performance",
+    "timestamp": "2026-12-10T21:29:35.598816"
+  }
+]

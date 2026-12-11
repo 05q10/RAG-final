@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "A table showing an example human-human dialog in the ANTISCAM dataset, listing roles (Attacker, User, System), sentences, intents, and semantic slots, with slot values replaced by tokens.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We recruited two expert annotators who have linguistic training to annotate 3,044 sentences in 100 dialogs, achieving a 0.874 averaged weighted kappa value. Table 1 shows that there is a vast amount of off-task content in the dataset, which confirms the necessity of a hierarchical on-task/off-task annotation scheme. We observe that sentences from the attacker and user have different intent distributions. Compared to attackers, users produce more refusal (74 vs 19), because users are more likely to refuse to provide requested information for they have detected the attacker. Moreover, users also ask more open questions (173 vs 54) and yes_no_questions (165 vs 117) for off-task content because they are instructed to prolong the conversation after detecting the attacker. Furthermore, attackers and users both have a massive amount of social content (292 in total and 252 in total), suggesting that it is important to have social intent sentences to maintain the conversation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Training details",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MISSA is based on the generative pre-trained transformer (Radford et al. 2018). We use an Adam optimizer with a learning rate of 6.25e-5 and L2 weight decay of 0.01, we set the coefficient of language modeling loss to be 2, the coefficient of intent and slot classifiers to be 1, and the coefficient of next-utterance classifier to be 1. We first pre-train the model on the PERSONA-CHAT dataset. When fine-tuning on the ANTISCAM and the PERSUASIONFORGOOD datasets, we use 80% data for training, 10% data for validation, and 10% data for testing. Since the original PERSUASIONFORGOOD dataset is annotated with intents, we separate the original on-task and off-task intents, which are shown in Table 1. To deal with the words out of the vocabulary, we conduct delexicalization to replace slot values with corresponding slot tokens during the training phase, and replace the slot tokens with pre-defined information during testing.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

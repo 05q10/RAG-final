@@ -80,7 +80,7 @@ def llm_judge_score(question: str, expected_answer: str, actual_answer: str) -> 
     raw = call_llama(
         system_prompt="You are a JSON-only response bot.",
         user_prompt=prompt,
-        model="llama-3.3-70b-versatile"
+        model="openai/gpt-oss-20b"
     )
     
     cleaned = clean_json_output(raw)
@@ -138,7 +138,7 @@ def run_benchmark(benchmark_path: str, run_id: str, out_dir: str = "benchmark_ru
     for q in questions:
         print(f"[{q['id']}] {q['question'][:60]}...")
 
-        p_name = q.get("paper_name") or paper_name_from_file
+        p_name = paper_name_from_file
         q["paper_name"] = p_name  # ensure it's populated for the result obj
 
         start = time.time()

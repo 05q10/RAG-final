@@ -1,0 +1,38 @@
+{
+  "query": "What are the four Lines of Effort in the 2026 NDS Strategic Approach?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 4,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 24,
+      "page_end": 24,
+      "text": "2. Deter China in the Indo-Pacific Through Strength, Not Confrontation"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 30,
+      "page_end": 30,
+      "text": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 29,
+      "page_end": 29,
+      "text": "Our fighting force depends on the DIB to produce, deliver, and sustain critical munitions, systems, and platforms. Our readiness, lethality, range, and survivability-and, ultimately, the military options we provide-are directly linked to the DIB's ability to securely develop, field, sustain, resupply, and transport the equipment and materiel that affords us our warfighting advantage. We will therefore bolster our organic sustainment capabilities, grow nontraditional vendors, and partner with traditional DIB vendors, Congress, our allies and partners, and other federal departments and agencies to reinvigorate and mobilize our great nation's unrivaled creativity and ingenuity, re-spark our innovative spirit, and restore our industrial capacity. Making the DIB great again requires clear vision, strong relationships, and a solid commitment to rebuild the ultimate foundation of our military strength."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 26,
+      "page_end": 26,
+      "text": "The Department of War will follow President Trump's lead in engaging our PLA counterparts through a wide range of formats. As we do so, our focus will be on supporting strategic stability and on deconfliction and de-escalation more broadly. At the same time, President Trump has made clear his desire for a decent peace in the Indo-Pacific, where trade flows openly and fairly, we can all prosper, and our interests are respected. DoW will use these engagements to help communicate that vision and intent to Chinese authorities, while also demonstrating through our behavior that own sincere desire to achieve and sustain such a peaceful and prosperous future."
+    }
+  ],
+  "status": "failed"
+}

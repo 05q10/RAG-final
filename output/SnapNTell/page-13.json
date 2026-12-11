@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 8: Filtering statistics of the entity dataset, showing original entity counts and counts after 1st Wiki filtering, 2nd Google filtering, and 3rd Wiki filtering for various main categories such as landmark, painting, sculpture, food, fruit, vegetable, mammal, fish, bird, and celebrity.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 6: Collecting images for building the evaluation dataset. The diagram illustrates a process starting with an entity name query (e.g., Eiffel Tower) sent to the Google image search API to find images with CC license, followed by human filtering of the results. The caption lists licenses: CC Publicdomain, CC Attribute, AA Sharelike, CC Noncommercial, or CC Nonderived license, and mentions metadata including image URLs, source page URLs, renamed image names, and corresponding Wikipedia page URL.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Knowledge retrieval via multi-source aggregation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Semantic Region Extraction via Language-Guided Object Detection",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Due to the presence of entities within the image that occupy only a portion of the available space, employing a comprehensive image-level entity recognition approach may lead to a decrease in recognition performance. Instead, we opt to initially extract the image region containing the entity and utilize this specific region in subsequent recognition processes to enhance accuracy. During this phase, we leverage a language-guided object detection model, i.e., GLIP (Li et al., 2021), to extract meaningful regions from complex images. This approach helps precisely identify and extract image regions directly relevant to specific textual queries. It accomplishes this by understanding the context of the query and adjusting its object detection method to find the most",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

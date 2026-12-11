@@ -1,0 +1,37 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2259afa-8e05-4673-ac88-45a942834879",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+        "heading": "United Nations System",
+        "score": 0.04
+      },
+      {
+        "node_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.64
+      },
+      {
+        "node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+        "heading": "Chief Executives Board for Coordination",
+        "score": 0.0753
+      },
+      {
+        "node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+        "heading": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+        "score": 0.1753
+      },
+      {
+        "node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+        "heading": "IV. Other matters",
+        "score": 0.0576
+      }
+    ],
+    "selected_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+    "selected": "CEB/2020/6/Add.1",
+    "timestamp": "2026-09-08T18:34:25.209800"
+  }
+]

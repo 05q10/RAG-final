@@ -1,0 +1,2 @@
+{"question_id": "397a1e851aab41c455c2b284f5e4947500d797f0", "predicted_answer": "The ANTISCAM dataset consists of 100 dialogs containing 3,044 sentences.", "predicted_evidence": []}
+{"question_id": "cc8b4ed3985f9bfbe1b5d7761b31d9bd6a965444", "predicted_answer": "Intent is annotated by two expert annotators with linguistic training who labeled 3,044 sentences in 100 dialogues, achieving an averaged weighted kappa value of 0.874.", "predicted_evidence": []}

@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Analytics",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MORGAN MONEY offers robust risk and analytics tools, allowing you to take a deeper look into your exposures, understand how trades might impact your portfolio and compare funds available on the platform.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Risk analytics display",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "A granular risk analytics tool — built within a stem-and-leaf series of graphs — allows you to analyze exposures by instrument type, issuer, maturity, country and rating, right down to the individual holding level. You can filter at the account, company or full entity level.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "On the risk analytics screen, you can also utilize our unique drilldown feature to create views across multiple factors. Each filter or selection on a drilldown is applied to all subsets below, allowing you to adjust your view to understand specific country, issuer, maturity or rating exposures. All holdings information is exportable at a CUSIP level, providing further granularity and transparency on what you actually hold.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the risk analytics interface showing a dashboard with a pie chart, bar charts, and a world map visualization.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

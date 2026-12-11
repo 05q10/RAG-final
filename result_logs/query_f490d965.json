@@ -1,0 +1,21 @@
+{
+  "query": "What is the main topic discussed in the content?",
+  "final_answer": "The content describes a character named Rohaan discovering a large cavern containing the remains of animals, including what appear to be deer antlers, and his initial reactions to the find.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "0500_w23_in_12",
+  "final_pages": [
+    "qasper\\0500_w23_in_12\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "'Hello,' sang out Rohaan and was greeted with a gratifying echo. He laughed out loud then stood in awe at his find. The bright spotlight shone down on animal bones, though which animals they belonged to was a mystery. It didn't take a genius to realise that the remains of these creatures had once been animals that had run into the cave to escape a predator, only to fall headlong to their death. He spotted deer antlers, which solved one puzzle. Maybe Shaima could identify the other, old, maybe even extinct species? Would this be their new project? Could they hope to make money?"
+    }
+  ],
+  "status": "success"
+}

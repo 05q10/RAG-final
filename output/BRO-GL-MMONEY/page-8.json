@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Trading capabilities continued",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the J.P. Morgan Money platform's 'New Trade' screen, showing a list of available trades and a trade details panel.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The trade screen allows you to easily search for an account and execute trades for any entitled position across your entire portfolio — all from one screen.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Bulk trading allows you to export your set of entitlements with the click of a button and trade across all of your accounts by importing your trades. Entitlement validation, pre-trade checks and built-in reconciliation allow for convenient and safe trading.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Multiple settlement options",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to the intuitive trading approach offered via the platform, J.P. Morgan Asset Management is committed to providing cutting-edge technology that allows for connectivity to various systems, allowing you to trade in a way that is most convenient for you. MORGAN MONEY is designed to improve efficiency without sacrificing quality or cybersecurity.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Circular diagram featuring currency symbols for the Euro, Pound Sterling, and US Dollar, illustrating international settlement capabilities.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "SWIFT: We support SWIFT messaging, allowing you to trade through the front end of the tool or through the SWIFT network and maintain a trade audit history for up to two years — all from one screen.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Direct Debit: Payment security and efficiency are critical to cash management. As such, you can take advantage of our direct debit capability. Through secure electronic messaging and identity verification, your purchases can be settled automatically when you place your trades via the platform.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

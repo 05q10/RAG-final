@@ -1,0 +1,53 @@
+{
+  "query": "What is the relationship between forward propagation and backpropagation through time in training an RNN?",
+  "final_answer": "Forward propagation computes the activations and predictions at each time step using the current input and the previous hidden state. Backpropagation through time uses the loss calculated from these predictions to compute gradients by applying the chain rule backward through the unrolled network, allowing the weights to be updated based on the error at each time step.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 5,
+  "paper_name": "rnn",
+  "final_pages": [
+    "qasper\\rnn\\page-7.jpg",
+    "qasper\\rnn\\page-6.jpg",
+    "qasper\\rnn\\page-10.jpg",
+    "qasper\\rnn\\page-13.jpg",
+    "qasper\\rnn\\page-12.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 7,
+      "page_end": 7,
+      "text": "RNN Approach: Construct representations of words using one-hot encoding, train using back propagation through time"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "RNN ARCHITECTURE"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 10,
+      "page_end": 10,
+      "text": "RNN ARCHITECTURE"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 13,
+      "page_end": 13,
+      "text": "RNN: BACKPROPAGATION THROUGH TIME"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 12,
+      "page_end": 12,
+      "text": "RNN: FORWARD PROPAGATION"
+    }
+  ],
+  "status": "success"
+}

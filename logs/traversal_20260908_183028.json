@@ -1,0 +1,302 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2259afa-8e05-4673-ac88-45a942834879",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+        "heading": "United Nations System",
+        "score": 0.1183
+      },
+      {
+        "node_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.008
+      },
+      {
+        "node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+        "heading": "Chief Executives Board for Coordination",
+        "score": 0.929
+      },
+      {
+        "node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+        "heading": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+        "score": 0.1779
+      },
+      {
+        "node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+        "heading": "IV. Other matters",
+        "score": 0.0252
+      }
+    ],
+    "selected_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "selected": "Chief Executives Board for Coordination",
+    "timestamp": "2026-09-08T18:29:53.503051"
+  },
+  {
+    "step": 2,
+    "current_node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "current_node": "Chief Executives Board for Coordination",
+    "candidates": [
+      {
+        "node_id": "5a16c521-7925-4f7f-8790-d98039d62dc7",
+        "heading": "Distr.: General\n21 August 2020\nEnglish only",
+        "score": 0.04
+      },
+      {
+        "node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+        "heading": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+        "score": 0.929
+      },
+      {
+        "node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+        "heading": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+        "score": 0.2648
+      }
+    ],
+    "selected_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+    "selected": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+    "timestamp": "2026-09-08T18:29:56.733340"
+  },
+  {
+    "step": 3,
+    "current_node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+    "current_node": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+    "candidates": [
+      {
+        "node_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+        "heading": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+        "score": 0.2524
+      }
+    ],
+    "selected_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+    "selected": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+    "timestamp": "2026-09-08T18:29:59.730478"
+  },
+  {
+    "step": 4,
+    "current_node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+    "current_node": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "d1d2c873-d69f-4d74-9be3-0a39e9fc2842",
+        "heading": "19.",
+        "score": 0.791
+      },
+      {
+        "node_id": "8c910a3a-8041-4569-a150-86411aed31b7",
+        "heading": "20.",
+        "score": 0.791
+      },
+      {
+        "node_id": "512a681a-2de6-4957-ab8d-85f246afecd8",
+        "heading": "21.",
+        "score": 0.7841
+      },
+      {
+        "node_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+        "heading": "22.",
+        "score": 0.7979
+      },
+      {
+        "node_id": "27c69caa-5bea-479e-ab09-dff2fb30b11b",
+        "heading": "23.",
+        "score": 0.7841
+      },
+      {
+        "node_id": "b81506a1-e0e5-4ecb-83c3-f804466367a7",
+        "heading": "24.",
+        "score": 0.7807
+      },
+      {
+        "node_id": "82cb9b4c-d87c-4835-93f9-009470859b89",
+        "heading": "25.",
+        "score": 0.7876
+      },
+      {
+        "node_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+        "heading": "Conclusion",
+        "score": 0.7979
+      }
+    ],
+    "selected_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+    "selected": "22.",
+    "timestamp": "2026-09-08T18:30:04.802087"
+  },
+  {
+    "step": 5,
+    "current_node_id": "5bf00381-02ee-490f-b23e-53123498b8da",
+    "current_node": "Report of the High-level Committee on Programmes on its virtual consultation on the ethics of artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "0e27f72e-95b6-461b-946a-d17b1cf361bc",
+        "heading": "1. Introduction",
+        "score": 0.8359
+      },
+      {
+        "node_id": "cbe1f07d-511f-488c-a7aa-e7ac23f7f030",
+        "heading": "II. Ethics of artificial intelligence",
+        "score": 0.1779
+      }
+    ],
+    "selected_id": "0e27f72e-95b6-461b-946a-d17b1cf361bc",
+    "selected": "1. Introduction",
+    "timestamp": "2026-09-08T18:30:08.445973"
+  },
+  {
+    "step": 6,
+    "current_node_id": "182c1475-3d8e-45de-818d-12a58a4412dc",
+    "current_node": "Conclusion",
+    "candidates": [
+      {
+        "node_id": "813018b6-58d3-49b6-b799-86065038a70b",
+        "heading": "26.",
+        "score": 0.7076
+      },
+      {
+        "node_id": "9aa95426-541d-4c94-a791-36577d4e9cef",
+        "heading": "27.",
+        "score": 0.7145
+      }
+    ],
+    "selected_id": "9aa95426-541d-4c94-a791-36577d4e9cef",
+    "selected": "27.",
+    "timestamp": "2026-09-08T18:30:12.502215"
+  },
+  {
+    "step": 7,
+    "current_node_id": "81490887-21e2-442f-a167-17c5a0fa54fa",
+    "current_node": "22.",
+    "candidates": [
+      {
+        "node_id": "341342f5-f331-42a2-aca3-e00fbcea46cc",
+        "heading": "The Committee was regarded as a unique forum in the United Nations system that could deepen a coherent system-wide understanding of artificial intelligence and other frontier technologies, as evidenced by its past work. The United Nations system",
+        "score": 0.451
+      },
+      {
+        "node_id": "38bdc543-6264-4602-8e4e-f3be71edd9a1",
+        "heading": "20-16126",
+        "score": 0.0
+      },
+      {
+        "node_id": "322e7e88-81d8-4ffe-bcf2-4cc6a66d9f6f",
+        "heading": "5/7",
+        "score": 0.0
+      },
+      {
+        "node_id": "2b7166b4-35e5-4751-b54c-9b4198ef8f9c",
+        "heading": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles.",
+        "score": 0.8545
+      }
+    ],
+    "selected_id": "2b7166b4-35e5-4751-b54c-9b4198ef8f9c",
+    "selected": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles.",
+    "timestamp": "2026-09-08T18:30:16.378531"
+  },
+  {
+    "step": 8,
+    "current_node_id": "d1d2c873-d69f-4d74-9be3-0a39e9fc2842",
+    "current_node": "19.",
+    "candidates": [
+      {
+        "node_id": "feefca9b-5c74-49b2-ba57-f52079df18c7",
+        "heading": "The moderator then invited the Committee to reflect on United Nations system actions on the ethics of artificial intelligence as introduced in the related discussion paper, developed by the Committee's artificial intelligence ethics drafting group. She noted that the proposals contained therein related to a variety of related initiatives, including the CEB-approved United Nations system-wide strategic approach and road map for supporting capacity development on artificial intelligence, and the Secretary-General's Road Map for Digital Cooperation.",
+        "score": 0.3014
+      }
+    ],
+    "selected_id": "feefca9b-5c74-49b2-ba57-f52079df18c7",
+    "selected": "The moderator then invited the Committee to reflect on United Nations system actions on the ethics of artificial intelligence as introduced in the related discussion paper, developed by the Committee's artificial intelligence ethics drafting group. She noted that the proposals contained therein related to a variety of related initiatives, including the CEB-approved United Nations system-wide strategic approach and road map for supporting capacity development on artificial intelligence, and the Secretary-General's Road Map for Digital Cooperation.",
+    "timestamp": "2026-09-08T18:30:19.759021"
+  },
+  {
+    "step": 9,
+    "current_node_id": "0e27f72e-95b6-461b-946a-d17b1cf361bc",
+    "current_node": "1. Introduction",
+    "candidates": [
+      {
+        "node_id": "3505e034-fa88-45c6-9d5b-c5d2cd97daf1",
+        "heading": "1. The thirty-ninth session of the High-level Committee on Programmes of the United Nations System Chief Executives Board for Coordination (CEB), which had been scheduled to be held on 6 and 7 April 2020 at the headquarters of the United Nations Educational, Scientific and Cultural Organization (UNESCO) in Paris, was cancelled as a result of the coronavirus disease (COVID-19) pandemic. The envisaged agenda for the session had been structured to advance the Committee's work in support of the decade of action and delivery for sustainable development Goals to 2030, including a discussion on the ethics of artificial intelligence to be led by UNESCO. In view of the cancellation, the Chair of the Committee, Guy Ryder, Director-General of the International Labour Organization, requested the Secretary of the Committee to support the respective lead entities in continuing the individual workstreams in a virtual format. Subsequently, the Chair, in consultation with UNESCO, decided that the workstream on the ethics of artificial intelligence would be the focus of a virtual intersessional Committee meeting prior to the fortieth session.",
+        "score": 0.9324
+      },
+      {
+        "node_id": "56f75c19-92e4-43ff-b63e-cae3e658a1b9",
+        "heading": "2. Accordingly, the Committee's consultation on the ethics of artificial intelligence was convened by UNESCO on 29 July 2020 in a virtual format. During the meeting the Committee also received a brief update on the follow-up to the CEB-endorsed United Nations system-wide strategic approach and road map for supporting capacity development on artificial intelligence to promote synergies and coherence between the workstreams.",
+        "score": 0.8717
+      },
+      {
+        "node_id": "1d5617b9-86fe-4709-a897-171836a41cca",
+        "heading": "3. In his opening remarks, the Chair welcomed participants to the first all-virtual Committee meeting, held between regular sessions, on the topic of the ethics of artificial intelligence. He noted that the global pandemic had forced the Committee, and the wider United Nations system, to adapt rapidly to new ways of working. He recalled that, along with the future of work and the future of learning and education, artificial intelligence was an area in which the Committee had shown leadership and forward thinking through its system-wide strategic approach and road map for",
+        "score": 0.3083
+      },
+      {
+        "node_id": "53d3ddc4-8ec8-4d57-abd5-9993588031e7",
+        "heading": "1 See CEB/2019/1/Add.2 and CEB/2019/1/Add.4.",
+        "score": 0.0
+      },
+      {
+        "node_id": "9beb4d18-5d75-469a-ad16-30f4e40fc8c7",
+        "heading": "20-16126 (E) 211220",
+        "score": 0.0
+      },
+      {
+        "node_id": "a3279b41-35db-4e37-aaaf-6ce16cbbd0f1",
+        "heading": "Please recycle",
+        "score": 0.0
+      },
+      {
+        "node_id": "9d057d54-4018-4f08-8781-322b428a23ea",
+        "heading": "QR code located at the bottom right of the page.",
+        "score": 0.1138
+      },
+      {
+        "node_id": "9bdac99e-5b48-41ac-a003-7e31bbc818ec",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.0
+      },
+      {
+        "node_id": "3462c7a4-1d5f-43e6-9092-17788ac226ea",
+        "heading": "supporting capacity development on artificial intelligence, which had been endorsed by CEB in 2019.",
+        "score": 0.1276
+      },
+      {
+        "node_id": "ba7162d2-7639-49a9-8881-fe4ad83050a9",
+        "heading": "4. Underscoring that the primary purpose of the virtual meeting was to advance the Committee's work on the ethics of artificial intelligence, the Chair noted that in the COVID-19 context, artificial intelligence was being deployed by countries in response to the pandemic, as well as in many other applications. While artificial intelligence systems could be of great service to humanity in responding to the crisis and beyond, they would not be value neutral and raised fundamental ethical and human rights concerns.",
+        "score": 0.2945
+      }
+    ],
+    "selected_id": "3505e034-fa88-45c6-9d5b-c5d2cd97daf1",
+    "selected": "1. The thirty-ninth session of the High-level Committee on Programmes of the United Nations System Chief Executives Board for Coordination (CEB), which had been scheduled to be held on 6 and 7 April 2020 at the headquarters of the United Nations Educational, Scientific and Cultural Organization (UNESCO) in Paris, was cancelled as a result of the coronavirus disease (COVID-19) pandemic. The envisaged agenda for the session had been structured to advance the Committee's work in support of the decade of action and delivery for sustainable development Goals to 2030, including a discussion on the ethics of artificial intelligence to be led by UNESCO. In view of the cancellation, the Chair of the Committee, Guy Ryder, Director-General of the International Labour Organization, requested the Secretary of the Committee to support the respective lead entities in continuing the individual workstreams in a virtual format. Subsequently, the Chair, in consultation with UNESCO, decided that the workstream on the ethics of artificial intelligence would be the focus of a virtual intersessional Committee meeting prior to the fortieth session.",
+    "timestamp": "2026-09-08T18:30:24.955837"
+  },
+  {
+    "step": 10,
+    "current_node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+    "current_node": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+        "heading": "28.",
+        "score": 0.1145
+      },
+      {
+        "node_id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+        "heading": "29.",
+        "score": 0.6538
+      },
+      {
+        "node_id": "ef4337b3-7d1d-4a61-9af7-a1dad9775590",
+        "heading": "30.",
+        "score": 0.0676
+      },
+      {
+        "node_id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+        "heading": "31.",
+        "score": 0.0676
+      }
+    ],
+    "selected_id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+    "selected": "29.",
+    "timestamp": "2026-09-08T18:30:28.972195"
+  }
+]

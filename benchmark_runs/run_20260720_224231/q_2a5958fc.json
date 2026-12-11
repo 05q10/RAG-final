@@ -1,0 +1,232 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2f2e6c4-d7dc-4532-a5ca-dc5d5c141bb9",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "efdfdefe-21dd-4e3d-af96-e6a5da8042f1",
+        "heading": "Cambridge Assessment International Education",
+        "score": 0.0
+      },
+      {
+        "node_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+        "heading": "Cambridge IGCSE",
+        "score": 0.0316
+      }
+    ],
+    "selected_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+    "selected": "Cambridge IGCSE",
+    "timestamp": "2026-07-20T22:48:13.239222"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+    "current_node": "Cambridge IGCSE",
+    "candidates": [
+      {
+        "node_id": "ed8bc78e-528b-46d1-9207-b9bc59029e09",
+        "heading": "FIRST LANGUAGE ENGLISH",
+        "score": 0.0
+      },
+      {
+        "node_id": "013f37fb-62b5-4e38-b411-1cdbe76f14d8",
+        "heading": "0500/12",
+        "score": 0.0
+      },
+      {
+        "node_id": "f987719c-a1da-48fd-98d5-4a55fc724d42",
+        "heading": "Paper 1 Reading October/November 2023",
+        "score": 0.0
+      },
+      {
+        "node_id": "9a47fb0b-5b9d-4b46-a463-c5541b5ae866",
+        "heading": "INSERT 2 hours",
+        "score": 0.0
+      },
+      {
+        "node_id": "96a8f9b5-8626-4348-997b-3f02eac1462b",
+        "heading": "INFORMATION",
+        "score": 0.0316
+      },
+      {
+        "node_id": "b5d66bbf-661d-47e7-ac13-9c6db1dc52fe",
+        "heading": "Text A: Mountain River Cave",
+        "score": 0.0316
+      },
+      {
+        "node_id": "1dbee6b2-2eb4-4723-82a5-14aa53663ba3",
+        "heading": "Text B: Visiting a cave",
+        "score": 0.0263
+      },
+      {
+        "node_id": "94157af3-21f0-486b-bdeb-c7252796c6bf",
+        "heading": "Text C: The lost cave",
+        "score": 0.7926
+      }
+    ],
+    "selected_id": "94157af3-21f0-486b-bdeb-c7252796c6bf",
+    "selected": "Text C: The lost cave",
+    "timestamp": "2026-07-20T22:48:17.040877"
+  },
+  {
+    "step": 3,
+    "current_node_id": "94157af3-21f0-486b-bdeb-c7252796c6bf",
+    "current_node": "Text C: The lost cave",
+    "candidates": [
+      {
+        "node_id": "7718bf60-8842-47a7-acea-ede958d9fa0d",
+        "heading": "Rohaan wants to start up his own building company called RS Buildings Works. He has decided to build an office in the garden to work in and to meet his clients.",
+        "score": 0.1316
+      },
+      {
+        "node_id": "f6fe392f-2cca-4352-aadf-64cdcca4a7ab",
+        "heading": "Rohaan was tugging at the thick green ivy plant smothering the three-metre rock face at the bottom of the garden.",
+        "score": 0.1474
+      },
+      {
+        "node_id": "934580e9-2a33-49a9-b942-9d8356b25429",
+        "heading": "Shaima looked at the ivy cascading down, curtain-like, over the natural wall. 'It softens that overhanging rock,' she commented.",
+        "score": 0.1211
+      },
+      {
+        "node_id": "cd7aaafa-baea-4f4e-90b0-3606894ac53b",
+        "heading": "'It's all in the way. I'm afraid, and I'm not sure what's behind it,' said Rohaan. 'If RS Buildings Works is going to be successful, I need space to work in. We have to make some sacrifices if we are going to earn money together.' 5",
+        "score": 0.1263
+      },
+      {
+        "node_id": "4e989ae8-cbaf-43ed-8daf-492889aead36",
+        "heading": "'I understand,' said Shaima. She returned to the house. She was working on an important assignment for her college archaeology course. 'One day, I will go on a real archaeological dig,' she mused, 'rather than just writing about other people's discoveries.' She smiled at an idea that they had neither the opportunity nor money for now. 10",
+        "score": 0.1526
+      },
+      {
+        "node_id": "0d493bff-6a48-44ce-9f99-60aaadce82fb",
+        "heading": "In the garden, things had taken a more violent turn. Surrendering to one last mighty heave, the roots of the ivy suddenly collapsed away above the rock face with the completeness of a breaking crystals shell. Rohaan topped heavily backwards, as eager green ivy tendrils sprang towards him. Taken by surprise, he writhed around under many stringy choking fingers for several seconds, before ripping his mischievous assailants away. 15",
+        "score": 0.1421
+      },
+      {
+        "node_id": "b8f6d363-d2c3-4674-9b21-247564734323",
+        "heading": "Unaware of events outside, Shaima paused at her laptop, thinking about the bees and the butterflies that the intrusive ivy attracted. She realised that she had mixed feelings about the building project.",
+        "score": 0.1421
+      },
+      {
+        "node_id": "f844e0d1-4f51-4e00-b3e0-cbc513446793",
+        "heading": "Rohaan lifted himself to his elbows. He hadn't broken, twisted or pulled anything important, and he freed himself from the remaining foliage. 20",
+        "score": 0.1474
+      },
+      {
+        "node_id": "305e9b12-3275-44c3-a91a-4bf741668ba7",
+        "heading": "He looked at what was left of the rock face. A gaping hole stared defiantly back at him, as if inviting a stand-off. Rohaan dropped his eyes to break the gaze and received an immense surprise. Half a metre from the base was the floor of a cave entrance. It was surely inviting him to look inside. 25",
+        "score": 0.1526
+      },
+      {
+        "node_id": "5bfcd887-07e7-4b84-9160-889c9829ae0a",
+        "heading": "... 30",
+        "score": 0.0
+      },
+      {
+        "node_id": "aef0d751-015b-4b5f-99a8-ed0fe2565bc8",
+        "heading": "Armed now with a torch, Rohaan advanced into the cave. At first, it was dry and vaguely warm. As he travelled deeper, Rohaan found himself contouring his shoulders and lowering his head to navigate an increasingly confined space. He walked down a gentle slope with caution, trying to avoid treacherously loose stones underfoot. The walls swallowed the light. He flashed the torch up to the ceiling then right and left ahead of his feet. 35",
+        "score": 0.1526
+      },
+      {
+        "node_id": "4f573275-a2e2-4ae0-8dfe-0385da798239",
+        "heading": "\u00a9 UCLES 2023 11_0500_12_2023_1_12",
+        "score": 0.0
+      },
+      {
+        "node_id": "6bec8c3e-96ef-454f-a8d8-d208baa948cb",
+        "heading": "5",
+        "score": 0.0
+      },
+      {
+        "node_id": "898c5622-3a24-4693-8fd2-bc4f404662f6",
+        "heading": "In front of him, the path suddenly ended. Rohaan could hardly believe what he had found. A huge cavern had appeared, dropping perhaps 10 metres below. The height looked to be the same. In the dim distance was the cavern wall.",
+        "score": 0.1474
+      },
+      {
+        "node_id": "0ac167e9-1d5a-4be3-b213-5d08033fca15",
+        "heading": "'Hello,' sang out Rohaan and was greeted with a gratifying echo. He laughed out loud then stood in awe at his find. The bright spotlight shone down on animal bones, though which animals they belonged to was a mystery. It didn't take a genius to realise that the remains of these creatures had once been animals that had run into the cave to escape a predator, only to fall headlong to their death. He spotted deer antlers, which solved one puzzle. Maybe Shaima could identify the other, old, maybe even extinct species? Would this be their new project? Could they hope to make money?",
+        "score": 0.1579
+      },
+      {
+        "node_id": "3dbbca96-352a-46cc-937a-365053f8f585",
+        "heading": "Slowly Rohaan moved the beam around the cavern. He realised he had stopped breathing, and took in a large lungful of air. It was air that must have lingered in this place for thousands of years, and it left a dry ash-like taste on his tongue.",
+        "score": 0.1526
+      },
+      {
+        "node_id": "99ceee0a-375f-459c-80b0-3c60b3d411f4",
+        "heading": "Suddenly he heard movement behind him. He turned quickly. 'Oh, my goodness!' he heard Shaima call out.",
+        "score": 0.0474
+      },
+      {
+        "node_id": "c5e8c087-b717-4616-81d2-12c5843d2c8f",
+        "heading": "\u00a9 UCLES 2023 11_0500_12_2023_1.12",
+        "score": 0.0
+      },
+      {
+        "node_id": "387157bc-710f-4781-99ef-89c63d551777",
+        "heading": "6",
+        "score": 0.0
+      },
+      {
+        "node_id": "b53f0176-85b6-4fea-870e-ad997b4333dd",
+        "heading": "BLANK PAGE",
+        "score": 0.0
+      },
+      {
+        "node_id": "3c532c11-962e-4cde-b61e-b887018dd274",
+        "heading": "UCLES 2023 11_0500_12_2023_1.12",
+        "score": 0.0
+      },
+      {
+        "node_id": "177c65da-be7b-447c-8551-dfef2c6d5009",
+        "heading": "7",
+        "score": 0.0
+      },
+      {
+        "node_id": "849fe66c-de01-4ca7-a45a-5fb5a5d7c9db",
+        "heading": "BLANK PAGE",
+        "score": 0.0
+      },
+      {
+        "node_id": "b34bcf50-26bd-4b7d-a50a-b914a78cf659",
+        "heading": "\u00a9 UCLES 2023 11_0500_12_2023_1.12",
+        "score": 0.0
+      },
+      {
+        "node_id": "19180409-e839-493d-be59-deabe936ebcd",
+        "heading": "8",
+        "score": 0.0
+      },
+      {
+        "node_id": "92e1c9b5-b417-44ca-a878-6bda2e72ce1e",
+        "heading": "BLANK PAGE",
+        "score": 0.0
+      },
+      {
+        "node_id": "52058121-65dd-4b28-a068-899cdd276867",
+        "heading": "Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the publisher will be pleased to make amends at the earliest possible opportunity.",
+        "score": 0.9737
+      },
+      {
+        "node_id": "5f2cfacf-9f17-475a-9d8f-95b99337ec78",
+        "heading": "To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced online in the Cambridge Assessment International Education Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download at www.cambridgeinternational.org after the live examination series.",
+        "score": 0.9579
+      },
+      {
+        "node_id": "46154251-eed2-48d1-bc80-76fe5297a86b",
+        "heading": "Cambridge Assessment International Education is part of Cambridge Assessment. Cambridge Assessment is the brand name of the University of Cambridge Local Examinations Syndicate (UCLES), which is a department of the University of Cambridge.",
+        "score": 0.1105
+      },
+      {
+        "node_id": "167e383e-bd58-42f5-8a34-82019d0dc3a4",
+        "heading": "\u00a9 UCLES 2023 11_0500_12_2023_1.12",
+        "score": 0.0
+      }
+    ],
+    "selected_id": "52058121-65dd-4b28-a068-899cdd276867",
+    "selected": "Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the publisher will be pleased to make amends at the earliest possible opportunity.",
+    "timestamp": "2026-07-20T22:48:23.204622"
+  }
+]

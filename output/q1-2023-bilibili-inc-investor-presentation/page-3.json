@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "A collage of images featuring Bilibili content, including virtual avatars, live events, and gaming, with the text 'Enrich the everyday life of young generations in China' overlaid."
+    },
+    {
+      "type": "table",
+      "text": "A summary of key performance indicators including 94mn DAUs, 315mn MAUs, 30% DAU/MAU ratio, 29mn MPUs, and 96mins average daily time spent."
+    },
+    {
+      "type": "paragraph",
+      "text": "Notes:\n(1) In 2022, we calculate active users on mobile apps based on the number of mobile devices (including smart TV and other small devices) that have launched our mobile apps during a given period. Active users on the PC ends refer to the sum of valid logged-in users who visit our PC website at www.bilibili.com and engage in PC application during a given period.\n(2) The paying users refer to users who make payments for various products and services on our platform, including purchases in games and payment for VAS (excluding purchases on our e-commerce platform). A user who makes payments across different products and services during a given period is counted as one paying user. We do not count the number of paying users without eliminating duplicates. Starting from the second quarter of 2022, we add the number of paying users of smart TV. This metric counts paying users without eliminating duplicates. Starting from the second quarter of 2022, we add the number of paying users of smart TV. This metric counts paying users without eliminating duplicates.\n(3) DAU/MAU is calculated by dividing the number of daily active users by the number of monthly active users during the specified period.\n(4) Avg. daily time spent is calculated by dividing the total time spent on our mobile apps during the specified period (excluding time spent on Bilibili operating games, Bilibili Comic and Maoyan) by the average number of active users per day during such period. Further, divided by the number of days during the specified period."
+    }
+  ]
+}

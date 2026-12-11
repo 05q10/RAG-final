@@ -1,0 +1,29 @@
+{
+  "query": "What are the applications of RNN?",
+  "final_answer": "Based on the provided documents, the applications of RNNs (Recurrent Neural Networks) include: Sentiment Analysis, Video Activity Recognition, Machine Translation, Speech Recognition, Music Composition, Text Generation, Handwriting Generation, and Text Summarization.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 2,
+  "paper_name": "rnn",
+  "final_pages": [
+    "qasper\\rnn\\page-4.jpg",
+    "qasper\\rnn\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "Given an audio signal of a person speaking, can we recognize what the person is speaking? --> Speech Recognition"
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "Musical notation showing a sequence of notes on a staff, illustrating music composition using RNNs."
+    }
+  ],
+  "status": "success"
+}

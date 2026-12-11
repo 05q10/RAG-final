@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Florida Health logo featuring a stylized sun rising over a blue horizon with the text 'Florida HEALTH' in orange and teal.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Florida Department of Health",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Division of Medical Quality Assurance Strategic Plan",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "2016-2018",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rick Scott GOVERNOR",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Celeste Philip, MD, MPH State Surgeon General and Secretary",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

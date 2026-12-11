@@ -68,7 +68,7 @@ def format_natural_output(result):
     )
 
 
-def run_query_pipeline(paper_name, query, is_json=False, reason=False):
+def run_query_pipeline(paper_name, query, is_json=False, reason=False, multi_page=False, min_evidence_pages=2):
 
     tree_path = f"trees/{paper_name}.json"
 
@@ -102,26 +102,30 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
     verifier = Verifier()
 
     all_images = []
+    considered_pages = []
     best_verification = None
     best_confidence = -1
     best_node = None
     best_images = []
     backtracking_trace = []
+    stop_reason = None
 
     while backtracker.can_continue():
 
         node = result.best_node
+        if node is None:
+            print("No node available.")
+            stop_reason = "no_candidate_node"
+            break
+
         visited_nodes_data.append({
             "paper_name": node.paper_name,
+            "node_id": node.id,
             "node_type": node.type,
             "page_start": node.page_start,
             "page_end": node.page_end,
             "text": node.text
         })
-
-        if node is None:
-            print("No node available.")
-            break
 
         backtracker.register_visit(node)
 
@@ -129,6 +133,10 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
 
         page_start = result.page_start
         page_end = result.page_end
+        if page_start is not None and page_end is not None:
+            for p in range(page_start, page_end + 1):
+                if p not in considered_pages:
+                    considered_pages.append(p)
 
         print(f"\nAttempt {attempt_number}")
         print(f"Paper: {paper_name}")
@@ -145,8 +153,11 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
 
         images = all_images
 
-        # Verify
-        verification = verifier.verify(query, images)
+        # Verify (batched when multi_page=True so >2 pages are not silently dropped)
+        if multi_page:
+            verification = verifier.verify_batched(query, images, max_images_per_call=2)
+        else:
+            verification = verifier.verify(query, images)
 
         print("Verification:", verification)
         
@@ -155,19 +166,25 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
             "node_id": node.id if node else None,
             "page_start": page_start,
             "page_end": page_end,
+            "considered_pages": list(considered_pages),
+            "accumulated_images": list(images),
+            "verified_images": verification.get("verified_images", images[-2:]),
+            "batches_verified": verification.get("batches_verified", 1),
             "verification": verification
         })
 
         # Track best partial
         if verification.get("useful", False):
-            if verification.get("confidence", 0) > best_confidence:
+            if verification.get("confidence", 0) >= best_confidence:
                 best_confidence = verification.get("confidence", 0)
                 best_verification = verification
                 best_node = node
                 best_images = list(images)
 
         # ✅ SUCCESS
-        if not verification["need_more_context"]:
+        enough_pages_gathered = (not multi_page) or (len(all_images) >= min_evidence_pages) or (not backtracker.can_continue())
+        if not verification["need_more_context"] and enough_pages_gathered:
+            stop_reason = "verified_sufficient_multi_page" if multi_page else "verified_sufficient_single_leaf"
 
             os.makedirs("result_logs", exist_ok=True)
 
@@ -182,6 +199,10 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
                 "attempts": attempt_number,
                 "paper_name": paper_name,
                 "final_pages": images,
+                "considered_pages": considered_pages,
+                "used_in_final_answer": verification.get("verified_images", images[-2:]),
+                "stop_reason": stop_reason,
+                "multi_page": multi_page,
                 "visited_nodes": visited_nodes_data,
                 "status": "success"
             }
@@ -200,6 +221,10 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
                 "node_id": node.id,
                 "page_start": page_start,
                 "page_end": page_end,
+                "considered_pages": considered_pages,
+                "accumulated_pages": list(images),
+                "used_in_final_answer": verification.get("verified_images", images[-2:]),
+                "stop_reason": stop_reason,
                 "attempts": attempt_number,
                 "log_path": log_path,
                 "trace": traversal_engine.logger.logs,
@@ -220,6 +245,7 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
 
         if next_path is None:
             print("No more paths available.")
+            stop_reason = "queue_exhausted"
             break
 
         next_node = next_path.node
@@ -227,6 +253,9 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
         result.best_node = next_node
         result.page_start = next_node.page_start
         result.page_end = next_node.page_end
+
+    if stop_reason is None:
+        stop_reason = "max_attempts_reached"
 
     # ===============================
     # PARTIAL SUCCESS
@@ -247,6 +276,10 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
             "attempts": backtracker.attempts,
             "paper_name": paper_name,
             "final_pages": best_images,
+            "considered_pages": considered_pages,
+            "used_in_final_answer": best_verification.get("verified_images", best_images[-2:]),
+            "stop_reason": f"partial_{stop_reason}",
+            "multi_page": multi_page,
             "visited_nodes": visited_nodes_data,
             "status": "partial_success"
         }
@@ -263,6 +296,10 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
             "node_id": best_node.id,
             "page_start": best_node.page_start,
             "page_end": best_node.page_end,
+            "considered_pages": considered_pages,
+            "accumulated_pages": list(best_images),
+            "used_in_final_answer": best_verification.get("verified_images", best_images[-2:]),
+            "stop_reason": f"partial_{stop_reason}",
             "attempts": backtracker.attempts,
             "log_path": log_path,
             "trace": traversal_engine.logger.logs,
@@ -291,6 +328,9 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
         "confidence": 0.0,
         "limitations": "No useful information found",
         "attempts": backtracker.attempts,
+        "considered_pages": considered_pages,
+        "stop_reason": f"abstained_{stop_reason}",
+        "multi_page": multi_page,
         "visited_nodes": visited_nodes_data,
         "status": "failed"
     }
@@ -303,6 +343,10 @@ def run_query_pipeline(paper_name, query, is_json=False, reason=False):
         "answer": "",
         "confidence": 0.0,
         "reason": "No answer found in document",
+        "considered_pages": considered_pages,
+        "accumulated_pages": list(all_images),
+        "used_in_final_answer": [],
+        "stop_reason": f"abstained_{stop_reason}",
         "attempts": backtracker.attempts,
         "log_path": log_path,
         "trace": traversal_engine.logger.logs,

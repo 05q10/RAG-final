@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "A table showing F1 scores on test datasets for two different datasets, AIDA-CoNLL Microprops 2016 and 15TEX-1000 RSS-500, comparing the performance of various NER systems including AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca across Micro, Macro, and other metrics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "of Twitter identifiers directly in Wikidata helps us to reach acceptable performance in this domain. The accuracy degrades on longer texts which require relying more on the ambient topical context. In future work, we would like to explore the use of entity embeddings to improve our approach in this regard.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

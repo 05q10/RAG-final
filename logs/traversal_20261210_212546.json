@@ -1,0 +1,57 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "13e199f4-1daa-488e-be22-d106b3b83efe",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "4cf38663-dbbb-4e1d-bd29-b427add2711a",
+        "heading": "Figure 1. Example of an annotated sentence. The figure displays a diagram with nodes labeled 'employer (P108)', 'Associated Press (Q40469)', 'Associated Press contributed from (Washington D.C. (Q61))', and 'Julie Pace (Q34666768)', connected by arrows to illustrate relationships.",
+        "score": 0.146
+      },
+      {
+        "node_id": "4c40ff39-425f-4c12-9ac8-21a42d57d803",
+        "heading": "2 Particularities of Wikidata",
+        "score": 0.196
+      }
+    ],
+    "selected_id": "4c40ff39-425f-4c12-9ac8-21a42d57d803",
+    "selected": "2 Particularities of Wikidata",
+    "timestamp": "2026-12-10T21:25:42.913748"
+  },
+  {
+    "step": 2,
+    "current_node_id": "4c40ff39-425f-4c12-9ac8-21a42d57d803",
+    "current_node": "2 Particularities of Wikidata",
+    "candidates": [
+      {
+        "node_id": "bc3bbf56-35ea-4ded-847a-4b812b3e065b",
+        "heading": "Wikidata is a wiki itself, meaning that it can be edited by anyone, but differs from usual wikis by its data model: information about an entity can only be input as structured data, in a format that is similar to RDF.",
+        "score": 0.17
+      },
+      {
+        "node_id": "223aaff9-903c-4d2c-9e70-0532ebb9a191",
+        "heading": "Wikidata stores information about the world in a collection of items, which are structured wiki pages. Items are identified by their Q-id, such as Q40469, and they are made of several data fields. The label stores the preferred name for the entity. It is supported by a description, a short phrase describing the item to disambiguate it from namesakes, and aliases are alternate names for the entity. These three fields are stored separately for each language supported by Wikidata. Items also hold a collection of statements: these are RDF-style claims which have the item as subject. They can be made more precise with qualifiers, which all rely on a controlled vocabulary of properties (similar to RDF predicates). Finally, items can have site links, connecting them to the corresponding page for the entity in other Wikimedia projects (such as Wikipedia). Note that Wikidata items do not need to be associated with any Wikipedia page: in fact, Wikidata's policy on the notability of the subjects it covers is much more permissive than in Wikipedia. For a more detailed introduction to Wikidata's data model we refer the reader to Vrande\u010di\u0107 and Kr\u00f6tzsch (2014); Gei\u03b2 et al. (2017).",
+        "score": 0.19
+      },
+      {
+        "node_id": "4ef4c245-2958-436c-a850-d350930d0d33",
+        "heading": "Our goal is to evaluate the usefulness of this crowdsourced structured data for entity linking. We will therefore refrain from augmenting it with any external data (such as phrases and topical information extracted from Wikipedia pages), as is generally done when working with DBpedia or YAGO. By avoiding a complex mash-up of data coming from disparate sources, our entity linking system is also simpler and easier to reproduce. Finally, it is possible keep OntoTaipio in real-time synchronization with the live version of Wikidata, with a lag of a few seconds only. This means that users are able to fix or improve the knowledge graph, for instance by adding a missing alias on an item, and immediately see the benefits on their entity linking task. This contrasts with all other systems we are aware of, where the user either cannot directly intervene on the underlying data, or there is a significant delay in propagating these updates to the entity linking system.",
+        "score": 0.23
+      },
+      {
+        "node_id": "6aec3d8e-5ded-4505-b633-b147ae25278b",
+        "heading": "A table showing F1 scores on test datasets for two different datasets, AIDA-CoNLL Microprops 2016 and 15TEX-1000 RSS-500, comparing the performance of various NER systems including AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca across Micro, Macro, and other metrics.",
+        "score": 0.85
+      },
+      {
+        "node_id": "88bcd2a4-9c3e-4247-b96b-d28385cfa356",
+        "heading": "of Twitter identifiers directly in Wikidata helps us to reach acceptable performance in this domain. The accuracy degrades on longer texts which require relying more on the ambient topical context. In future work, we would like to explore the use of entity embeddings to improve our approach in this regard.",
+        "score": 0.27
+      }
+    ],
+    "selected_id": "6aec3d8e-5ded-4505-b633-b147ae25278b",
+    "selected": "A table showing F1 scores on test datasets for two different datasets, AIDA-CoNLL Microprops 2016 and 15TEX-1000 RSS-500, comparing the performance of various NER systems including AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca across Micro, Macro, and other metrics.",
+    "timestamp": "2026-12-10T21:25:46.411949"
+  }
+]

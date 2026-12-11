@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Tree — ROOT</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Inter',sans-serif; background:#fff; color:#1a1a1a; font-size:13px; line-height:1.5; }
+.layout { display:flex; height:100vh; overflow:hidden; }
+
+/* ── LEFT ── */
+.left { width:380px; flex-shrink:0; border-right:1px solid #e5e7eb; display:flex; flex-direction:column; background:#fafafa; }
+.left-header { padding:16px 16px 12px; border-bottom:1px solid #e5e7eb; background:#fff; }
+.left-header h1 { font-size:14px; font-weight:600; color:#111; letter-spacing:-0.01em; }
+.left-header p { font-size:11px; color:#9ca3af; margin-top:2px; }
+.toolbar { display:flex; gap:6px; padding:10px 12px; border-bottom:1px solid #e5e7eb; background:#fff; align-items:center; }
+.search { flex:1; border:1px solid #e5e7eb; border-radius:6px; padding:5px 10px; font-size:12px; font-family:'Inter',sans-serif; outline:none; color:#111; background:#f9fafb; transition:border-color 0.15s; }
+.search:focus { border-color:#6b7280; background:#fff; }
+.search::placeholder { color:#c4c9d4; }
+.tbtn { padding:5px 10px; border:1px solid #e5e7eb; border-radius:6px; background:#fff; font-size:11px; font-family:'Inter',sans-serif; color:#6b7280; cursor:pointer; white-space:nowrap; transition:all 0.12s; }
+.tbtn:hover { border-color:#9ca3af; color:#111; }
+.filters { display:flex; gap:5px; padding:8px 12px; border-bottom:1px solid #e5e7eb; background:#fff; flex-wrap:wrap; }
+.fpill { display:flex; align-items:center; gap:4px; padding:2px 8px; border-radius:20px; border:1px solid #e5e7eb; font-size:10px; font-weight:500; cursor:pointer; color:#6b7280; transition:opacity 0.12s; user-select:none; }
+.fpill .dot { width:6px; height:6px; border-radius:50%; }
+.fpill[data-t="heading"] .dot  { background:#3b82f6; }
+.fpill[data-t="paragraph"] .dot { background:#8b5cf6; }
+.fpill[data-t="table"] .dot    { background:#f59e0b; }
+.fpill[data-t="figure"] .dot   { background:#ec4899; }
+.fpill.off { opacity:0.3; }
+.tree-scroll { flex:1; overflow-y:auto; padding:8px 0; }
+.tree-scroll::-webkit-scrollbar { width:4px; }
+.tree-scroll::-webkit-scrollbar-thumb { background:#e5e7eb; border-radius:2px; }
+
+/* ── TREE ROWS ── */
+.trow { display:flex; align-items:center; padding:0 10px; height:28px; cursor:pointer; transition:background 0.08s; gap:2px; }
+.trow:hover { background:#f3f4f6; }
+.trow.active { background:#eff6ff !important; }
+.trow.filtered-out { display:none; }
+.connectors { display:flex; align-items:stretch; height:28px; flex-shrink:0; }
+.conn { width:16px; flex-shrink:0; position:relative; }
+.conn.vline::before { content:''; position:absolute; left:7px; top:0; bottom:0; width:1px; background:#d1d5db; }
+.conn.elbow::before { content:''; position:absolute; left:7px; top:0; bottom:14px; width:1px; background:#d1d5db; }
+.conn.elbow::after  { content:''; position:absolute; left:7px; top:14px; width:9px; height:1px; background:#d1d5db; }
+.expander { width:16px; height:16px; flex-shrink:0; display:flex; align-items:center; justify-content:center; border-radius:3px; border:1px solid #e5e7eb; background:#fff; font-size:9px; color:#9ca3af; cursor:pointer; margin-right:5px; font-weight:600; line-height:1; transition:all 0.1s; }
+.expander:hover { border-color:#9ca3af; color:#374151; }
+.expander.leaf { border-color:transparent; background:transparent; color:transparent; cursor:default; }
+.badge { font-size:8.5px; font-weight:600; padding:1px 5px; border-radius:3px; margin-right:6px; flex-shrink:0; letter-spacing:0.03em; }
+.b-heading   { background:#eff6ff; color:#2563eb; }
+.b-paragraph { background:#f5f3ff; color:#7c3aed; }
+.b-table     { background:#fffbeb; color:#d97706; }
+.b-figure    { background:#fdf2f8; color:#db2777; }
+.trow-label { font-size:11.5px; color:#374151; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
+.trow-label.is-heading { font-weight:600; color:#111; }
+.trow-label.is-root    { font-weight:700; color:#111; }
+.trow-pg { font-size:10px; color:#c4c9d4; flex-shrink:0; margin-left:6px; font-family:'Fira Mono',monospace; }
+
+/* ── RIGHT ── */
+.right { flex:1; display:flex; flex-direction:column; overflow:hidden; background:#fff; }
+.breadcrumb { padding:10px 20px; border-bottom:1px solid #e5e7eb; display:flex; align-items:center; gap:4px; flex-wrap:wrap; min-height:40px; }
+.bc-item { font-size:11px; color:#9ca3af; cursor:pointer; white-space:nowrap; }
+.bc-item:hover { color:#374151; }
+.bc-item.cur { color:#111; font-weight:500; }
+.bc-sep { color:#d1d5db; font-size:11px; }
+.detail { flex:1; overflow-y:auto; padding:24px; }
+.detail::-webkit-scrollbar { width:4px; }
+.detail::-webkit-scrollbar-thumb { background:#e5e7eb; border-radius:2px; }
+.empty { display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; gap:8px; }
+.empty svg { width:40px; height:40px; opacity:0.2; }
+.empty p { font-size:13px; color:#9ca3af; }
+.empty small { font-size:11px; color:#c4c9d4; }
+.card { max-width:700px; border:1px solid #e5e7eb; border-radius:10px; overflow:hidden; animation:fadeUp 0.15s ease; }
+@keyframes fadeUp { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+.card-top { padding:18px 20px 14px; border-bottom:1px solid #f3f4f6; position:relative; }
+.card-accent { position:absolute; top:0; left:0; right:0; height:3px; border-radius:10px 10px 0 0; }
+.acc-heading   { background:#3b82f6; }
+.acc-paragraph { background:#8b5cf6; }
+.acc-table     { background:#f59e0b; }
+.acc-figure    { background:#ec4899; }
+.card-type-row { display:flex; align-items:center; gap:8px; margin-bottom:8px; margin-top:4px; }
+.card-type-tag { font-size:10px; font-weight:600; padding:2px 8px; border-radius:20px; letter-spacing:0.04em; text-transform:uppercase; }
+.card-id { font-size:10px; color:#9ca3af; font-family:'Fira Mono',monospace; }
+.card-title { font-size:15px; font-weight:600; color:#111; line-height:1.4; margin-bottom:12px; }
+.meta-row { display:flex; gap:8px; flex-wrap:wrap; }
+.meta-pill { display:flex; align-items:center; gap:4px; font-size:10.5px; color:#6b7280; background:#f9fafb; border:1px solid #e5e7eb; padding:2px 8px; border-radius:5px; }
+.meta-pill b { color:#111; font-weight:500; }
+.meta-pill.clickable { cursor:pointer; }
+.meta-pill.clickable:hover { border-color:#9ca3af; }
+.card-body { padding:16px 20px; display:flex; flex-direction:column; gap:14px; }
+.section-head { font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:0.07em; color:#9ca3af; margin-bottom:7px; display:flex; align-items:center; gap:8px; }
+.section-head::after { content:''; flex:1; height:1px; background:#f3f4f6; }
+.summary-box { background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:12px 14px; font-size:12px; color:#166534; line-height:1.7; }
+.text-box { background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px; padding:12px 14px; font-size:12px; color:#374151; line-height:1.75; white-space:pre-wrap; word-break:break-word; font-family:'Fira Mono',monospace; max-height:280px; overflow-y:auto; }
+.text-box::-webkit-scrollbar { width:3px; }
+.text-box::-webkit-scrollbar-thumb { background:#e5e7eb; }
+.children-list { display:flex; flex-direction:column; gap:4px; }
+.child-row { display:flex; align-items:center; gap:8px; padding:7px 10px; border:1px solid #e5e7eb; border-radius:6px; cursor:pointer; transition:all 0.1s; background:#fff; }
+.child-row:hover { background:#f9fafb; border-color:#d1d5db; }
+.child-label { font-size:11.5px; color:#374151; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
+.child-arrow { color:#d1d5db; font-size:13px; }
+.child-pg { font-size:10px; color:#c4c9d4; font-family:'Fira Mono',monospace; flex-shrink:0; }
+</style>
+</head>
+<body>
+<div class="layout">
+  <div class="left">
+    <div class="left-header">
+      <h1>Document Tree</h1>
+      <p>ROOT</p>
+    </div>
+    <div class="toolbar">
+      <input class="search" id="search" placeholder="Search…" autocomplete="off">
+      <button class="tbtn" onclick="expandAll()">Expand</button>
+      <button class="tbtn" onclick="collapseAll()">Collapse</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="tree-scroll" id="tree-scroll"></div>
+  </div>
+  <div class="right">
+    <div class="breadcrumb" id="breadcrumb">
+      <span style="font-size:11px;color:#d1d5db">Select a node to inspect</span>
+    </div>
+    <div class="detail" id="detail">
+      <div class="empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 7h18M3 12h18M3 17h10"/>
+        </svg>
+        <p>No node selected</p>
+        <small>Click any node in the tree on the left</small>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const TREE={"id": "91c337e8-b468-40a9-8601-8b6be50f3533", "type": "heading", "text": "ROOT", "level": 0, "page_start": 12, "page_end": 20, "summary": "The SnapNTell dataset is built by extracting Wikipedia introductions, toponyms, and location data for each entity, then filtering the results (Table 8) and categorizing questions into C‑types (Table 9). SnapNTell uses GLIP to locate query‑aligned regions, CLIP ViT‑B/32 with Faiss for k‑NN entity retrieval, and multi‑source knowledge aggregation (knowledge graph links and web searches) to enrich missing details, before fusing the retrieved knowledge with the image and question via lightweight adapters and a Perceiver Resampler to generate answers for 22 categories and 7,568 entities, with the celebrity category dominating engagement. Comparative evaluations (Table 11) show SnapNTell’s performance against BLIP‑2, MiniGPT‑4, Open‑Flamingo, Instruct‑BLIP, and LLaVA, highlighting its strengths and weaknesses through human‑rated accuracy and context‑appropriateness.", "embedding": null, "paper_name": null, "children": [{"id": "a1247e61-9a2b-42c8-a98c-19eb74b15471", "type": "heading", "text": "A More Details about the Dataset Building", "level": 1, "page_start": 12, "page_end": 12, "summary": "The dataset construction process is detailed in Figure 5, which shows the key data extracted from Wikipedia for each entity. This includes general introduction summaries, toponyms, and location information. These elements form the core of the dataset’s entity representation.", "embedding": null, "paper_name": null, "children": [{"id": "8fc7ef26-2934-42c6-bad1-d325e2bcf70f", "type": "paragraph", "text": "More details about the dataset building process are shown in Figure 5.", "level": null, "page_start": 12, "page_end": 12, "summary": "The text notes that further information on the dataset construction process is illustrated in Figure 5.", "embedding": null, "paper_name": null, "children": []}, {"id": "683922b2-1b0f-48db-9510-5d630a86562b", "type": "figure", "text": "Figure 5: The pertinent information collected during dataset building, i.e., from Wikipedia for each entity, which includes the summary of the general introduction, toponym, location information, and so on.", "level": null, "page_start": 12, "page_end": 12, "summary": "Figure 5 illustrates the key data extracted from Wikipedia for each entity during dataset construction, including general introduction summaries, toponyms, and location information.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "d095e81c-2257-4d97-8766-72c944ab32f7", "type": "heading", "text": "B More Details about the Filtering Process", "level": 1, "page_start": 12, "page_end": 12, "summary": "The text provides additional details about the filtering process, which are outlined in Table 8. These details elaborate on the methodology used to filter data.", "embedding": null, "paper_name": null, "children": [{"id": "a827b7aa-6747-4f44-9ff3-96b3adc395f8", "type": "paragraph", "text": "More details about the filtering process are shown in Table 8.", "level": null, "page_start": 12, "page_end": 12, "summary": "The text notes that additional details on the filtering process are provided in Table 8.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "74dc6f9b-9e6d-46c7-a6eb-b5af1495b818", "type": "heading", "text": "C Types of Questions", "level": 1, "page_start": 12, "page_end": 12, "summary": "The text discusses the C Types of Questions in the SnapNTell dataset. It notes that Table 9 offers an expanded overview of the various question types included.", "embedding": null, "paper_name": null, "children": [{"id": "903dfb91-4ef1-41e4-b3f2-c27a198c5b12", "type": "paragraph", "text": "More introduction of different types of question in the SnapNTell dataset are shown Table 9.", "level": null, "page_start": 12, "page_end": 12, "summary": "The text indicates that Table 9 provides an expanded overview of the various question types included in the SnapNTell dataset.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "edb34969-d390-4301-87c6-e4f80742eae2", "type": "heading", "text": "D Method", "level": 1, "page_start": 12, "page_end": 18, "summary": "The SnapNTell system is a retrieval‑augmented multimodal LLM that first extracts a query‑aligned semantic region with GLIP, identifies entities through image retrieval and successive filtering (Wiki, Google, Wiki), and then fuses the retrieved entity‑centric knowledge with the image and question to generate an answer; the evaluation set is built from Creative Commons photos manually curated and linked to Wikipedia. A CLIP ViT‑B/32 similarity index built on the WIT dataset and Faiss performs k‑NN retrieval to locate the entity, while multi‑source knowledge aggregation (knowledge graph links plus web searches) supplies missing details such as dates and descriptions that are injected into the SnapNTell model. The final answer generation uses multimodal integration with lightweight adapters and a Perceiver Resampler, trained on the SnapNTell dataset of 22 categories and 7,568 entities, where the “celebrity” category dominates pageviews and engagement metrics.", "embedding": null, "paper_name": null, "children": [{"id": "e8f94f55-e7fa-4522-9f60-93991c854409", "type": "paragraph", "text": "In this section, we will introduce the details of our proposed retrieval-augmented multimodal LLM model. The architecture of our model is shown in Figure 7. Our model can be considered twofold: (1) Retrieval augmentation. Given the input image-question pair, we retrieve useful entity-centric information within knowledge sources. (2) Entity-centric knowledge-based answer generation. The retrieved information will be combined with the image and question together to generate the answer. More details are introduced in the following sections.", "level": null, "page_start": 12, "page_end": 12, "summary": "The section outlines a retrieval‑augmented multimodal LLM that first retrieves entity‑centric information from knowledge sources for an image‑question pair, then combines this data with the image and question to generate an answer. The architecture, depicted in Figure 7, is described as twofold: retrieval augmentation and entity‑centric knowledge‑based answer generation.", "embedding": null, "paper_name": null, "children": []}, {"id": "14861397-7779-413e-9c1f-6a0d45f213af", "type": "heading", "text": "D.1 Retrieval Augmentation", "level": 2, "page_start": 12, "page_end": 13, "summary": "The retrieval augmentation pipeline consists of three stages: extracting semantic regions with language‑guided object detection, identifying entities through image retrieval, and a final unspecified step, aiming to fuse visual grounding with entity recognition. Table 8 shows how successive 1st Wiki, 2nd Google, and 3rd Wiki filtering progressively reduce entity counts across categories such as landmarks, paintings, and animals. Figure 6 outlines the creation of an evaluation image set by querying Creative Commons‑licensed photos via the Google Image Search API, manually filtering them, and recording URLs, renamed filenames, and corresponding Wikipedia links. The approach also incorporates multi‑source knowledge retrieval to aggregate information.", "embedding": null, "paper_name": null, "children": [{"id": "4b75a209-a8c7-4a35-8b8f-f81f99719652", "type": "paragraph", "text": "The retrieval augmentation process can be subdivided into three distinct steps: (i) Semantic region extraction via language-guided object detection, (ii) Entity recognition via image retrieval, and (iii)", "level": null, "page_start": 12, "page_end": 12, "summary": "The retrieval augmentation process is described as a three‑step pipeline: first, semantic regions are extracted using language‑guided object detection; second, entities are identified through image retrieval; and a third, unspecified step completes the sequence. This framework aims to enhance retrieval by combining visual grounding with entity recognition.", "embedding": null, "paper_name": null, "children": []}, {"id": "962a5c7f-e65d-4e57-a8ad-1a83d281ebb9", "type": "table", "text": "Table 8: Filtering statistics of the entity dataset, showing original entity counts and counts after 1st Wiki filtering, 2nd Google filtering, and 3rd Wiki filtering for various main categories such as landmark, painting, sculpture, food, fruit, vegetable, mammal, fish, bird, and celebrity.", "level": null, "page_start": 13, "page_end": 13, "summary": "Table 8 reports filtering statistics for an entity dataset, listing original counts and the remaining counts after successive 1st Wiki, 2nd Google, and 3rd Wiki filtering steps. The categories covered include landmark, painting, sculpture, food, fruit, vegetable, mammal, fish, bird, and celebrity. The table demonstrates how each filtering stage reduces the number of entities in these domains.", "embedding": null, "paper_name": null, "children": []}, {"id": "758b2668-fc50-4b04-b190-a41e488ca2ba", "type": "figure", "text": "Figure 6: Collecting images for building the evaluation dataset. The diagram illustrates a process starting with an entity name query (e.g., Eiffel Tower) sent to the Google image search API to find images with CC license, followed by human filtering of the results. The caption lists licenses: CC Publicdomain, CC Attribute, AA Sharelike, CC Noncommercial, or CC Nonderived license, and mentions metadata including image URLs, source page URLs, renamed image names, and corresponding Wikipedia page URL.", "level": null, "page_start": 13, "page_end": 13, "summary": "Figure 6 depicts the workflow for assembling an evaluation image dataset: an entity name (e.g., “Eiffel Tower”) is queried via the Google Image Search API for Creative Commons‑licensed photos, which are then manually filtered. The caption lists the CC license types (Public Domain, Attribution, Share‑Alike, Non‑Commercial, Non‑Derivatives) and notes that each image record includes URLs, a renamed file name, and the corresponding Wikipedia page URL.", "embedding": null, "paper_name": null, "children": []}, {"id": "0d46217b-6e04-446a-9d01-2a513062aba6", "type": "paragraph", "text": "Knowledge retrieval via multi-source aggregation.", "level": null, "page_start": 13, "page_end": 13, "summary": "Knowledge retrieval via multi-source aggregation.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "f1bf8a34-aa28-43d4-909f-ec4fde70e3de", "type": "heading", "text": "Semantic Region Extraction via Language-Guided Object Detection", "level": 2, "page_start": 13, "page_end": 14, "summary": "Semantic Region Extraction via Language‑Guided Object Detection (GLIP) improves entity recognition by isolating the image region most relevant to a textual query, thereby enhancing accuracy over full‑image approaches. The text also presents a taxonomy of questions—Static, Narrative, Dynamic, Procedural, and Subjective—defining each type with examples to clarify factual, temporal, procedural, and opinion‑based inquiries. By identifying key image areas that align with the query’s context, the system achieves more accurate and contextually meaningful region extraction.", "embedding": null, "paper_name": null, "children": [{"id": "54894e04-840a-4d82-8019-f75354e1de0c", "type": "paragraph", "text": "Due to the presence of entities within the image that occupy only a portion of the available space, employing a comprehensive image-level entity recognition approach may lead to a decrease in recognition performance. Instead, we opt to initially extract the image region containing the entity and utilize this specific region in subsequent recognition processes to enhance accuracy. During this phase, we leverage a language-guided object detection model, i.e., GLIP (Li et al., 2021), to extract meaningful regions from complex images. This approach helps precisely identify and extract image regions directly relevant to specific textual queries. It accomplishes this by understanding the context of the query and adjusting its object detection method to find the most", "level": null, "page_start": 13, "page_end": 13, "summary": "The text proposes improving entity recognition in images by first extracting the specific image region that contains the entity, rather than applying a full image‑level recognition approach that can miss partially occupying objects. This is achieved with a language‑guided object detection model (GLIP), which uses the context of a textual query to identify and isolate the most relevant regions, thereby enhancing recognition accuracy.", "embedding": null, "paper_name": null, "children": []}, {"id": "b1447b5e-4ca1-416d-8b02-13176e6d9a74", "type": "table", "text": "Table 9: Types of questions. A table defining different categories of questions, including Static facts, Narrative facts, Dynamic facts, Procedural facts, and Subjective facts, with their respective definitions and examples.", "level": null, "page_start": 14, "page_end": 14, "summary": "The text outlines a table that categorizes question types into five categories—Static facts, Narrative facts, Dynamic facts, Procedural facts, and Subjective facts—each with a definition and example. It serves to clarify the taxonomy of questions by distinguishing factual, temporal, procedural, and opinion-based inquiries.", "embedding": null, "paper_name": null, "children": []}, {"id": "128d75f2-cb49-4ea0-9e3f-2267fb80a248", "type": "paragraph", "text": "important image areas. This step enables the system to better understand the query's context, resulting in more accurate and contextually meaningful region extraction.", "level": null, "page_start": 14, "page_end": 14, "summary": "Identifying important image areas helps the system better understand the query’s context, leading to more accurate and contextually meaningful region extraction.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "1cfb0144-712a-4e62-a98f-df3fb2a03752", "type": "heading", "text": "Entity Recognition via Image Retrieval", "level": 2, "page_start": 14, "page_end": 14, "summary": "A similarity index is constructed with CLIP ViT‑B/32 embeddings and indexed by Faiss, using the WIT dataset to store key‑value pairs of image embeddings and their text descriptions for efficient similarity search. The pre‑built database is queried with an image region, performing k‑nearest‑neighbor retrieval via cosine similarity to return the nearest images and their captions. By comparing these retrieved results to the query region, the system identifies the entity present, enabling image‑level entity recognition.", "embedding": null, "paper_name": null, "children": [{"id": "1e8ef676-93ef-47ad-a6d6-15c956319bee", "type": "paragraph", "text": "To accomplish this goal, we begin by constructing a similarity index using CLIP embeddings, specifically employing Faiss (Johnson et al., 2017) as our indexing tool. Our indexing database is established based on the WIT dataset (Srinivasan et al., 2021). This database follows a key-value mapping structure, where the keys represent CLIP ViT-B/32 image embeddings, and the corresponding text descriptions serve as the values. Faiss, known for its efficiency in similarity search, is utilized for indexing (Johnson et al., 2017).", "level": null, "page_start": 14, "page_end": 14, "summary": "A similarity index is built using CLIP ViT‑B/32 embeddings and indexed with Faiss, leveraging the WIT dataset. The database stores key‑value pairs where keys are image embeddings and values are their text descriptions, enabling efficient similarity search. This setup supports retrieval tasks by mapping visual features to textual content.", "embedding": null, "paper_name": null, "children": []}, {"id": "a90e5e4c-c322-41f0-ba9d-a81298ea93db", "type": "paragraph", "text": "Once the indexing database is set up, we are ready to proceed with the query process. Given an input query image, denoted as I (which is the entity image region extracted in the preceding step), we perform a k-nearest neighbor retrieval based on cosine similarity between the embeddings of the query image and those of the database images. The retrieval outcomes are represented as R(I) = {(i1, c1), ..., (ik, ck)}, where for each j within the range of 1 to k, ij and cj correspond to the retrieved image and its associated caption, respectively. Subsequently, by using the extracted image region as input for a search in the indexing database, we identify the entity within the extracted image area by comparing it with the most similar images retrieved from the indexing database, ultimately resulting in image-level entity recognition.", "level": null, "page_start": 14, "page_end": 14, "summary": "A pre‑built indexing database of image embeddings is queried with a given image region, performing k‑nearest‑neighbor retrieval using cosine similarity to produce a set of nearest images and their captions. The retrieved results are then compared to the query region to identify the entity present, achieving image‑level entity recognition.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "22b2b618-dc76-4075-b882-3fc7319fe855", "type": "heading", "text": "Knowledge Retrieval via Multi-Source Aggregation", "level": 2, "page_start": 14, "page_end": 15, "summary": "Knowledge Retrieval via Multi‑Source Aggregation combines knowledge graph links with web searches to fill gaps in user queries, gathering details such as year built and description to enrich image‑region understanding. The SnapNTell model augments an image–question pair with this retrieved data, then feeds the combined input to a large language model that generates an informed answer. This architecture integrates external knowledge into the LLM’s generation process to produce more accurate, knowledgeable responses.", "embedding": null, "paper_name": null, "children": [{"id": "a78c4c23-9dc0-4526-8e3b-ec4c620866b9", "type": "paragraph", "text": "Given the wide array of questions users may pose, we need to obtain additional information to compile the necessary resources for crafting accurate responses. Furthermore, certain queries may demand the latest information, which is not readily available within pre-existing databases or knowledge graphs. In such cases, we rely on external sources of knowledge, such as online references, to gather essential data, encompassing elements like \"year built,\" \"description,\" and other pertinent details. To accomplish this, we leverage Knowledge Graph (KG) and conduct web searches to access relevant knowledge connections. This approach enables us to acquire a wealth of information concerning the specified image region, thereby bolstering our capacity to grasp and contextualize the extracted content effectively.", "level": null, "page_start": 14, "page_end": 14, "summary": "The text explains how to gather missing or up‑to‑date information for user queries that cannot be answered from existing knowledge graphs, by combining KG connections with web searches. It highlights collecting details such as “year built” and “description” from external sources to enrich understanding of a specified image region and improve response accuracy.", "embedding": null, "paper_name": null, "children": []}, {"id": "1d3d15ce-3c96-4732-a970-aa91311c8976", "type": "figure", "text": "Figure 7: The architecture of our SnapNTell model. The input to the model is an image-question pair, and our model first uses retrieval augmentation to retrieve useful information regarding the entity in the image. Then, the retrieved information is combined with the question as input to LLM, which finally generates a knowledgeable answer as the output.", "level": null, "page_start": 15, "page_end": 15, "summary": "The SnapNTell model processes an image–question pair by first performing retrieval augmentation to gather relevant information about the image’s entity. This retrieved data is then combined with the question and fed to a large language model, which generates an informed answer. The architecture aims to produce knowledgeable responses by integrating external knowledge into the LLM’s generation process.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "921521f2-040b-40f3-9178-fb689c12228e", "type": "heading", "text": "D.2 Entity-centric Knowledge-based Answer Generation", "level": 2, "page_start": 15, "page_end": 18, "summary": "Entity‑centric knowledge‑based answer generation fuses an input image, a question, and retrieved data through multimodal integration, with a pre‑training approach that maps image and text tokens into a shared embedding space using lightweight adapters and a projection module such as a Perceiver Resampler to align modalities while preserving reasoning. The SnapNTell dataset supplies 22 categories, 7,568 entities, and example Q&A pairs, and its figures illustrate category distribution, with a donut chart and horizontal bar chart showing that the “celebrity” category dominates pageviews and average pageviews per entity (≈4,000), followed by “landmark” and “sculpture.” A per‑entity engagement metric, calculated by dividing total pageviews by the number of entities, enables cross‑category comparison of user interaction.", "embedding": null, "paper_name": null, "children": [{"id": "0a09d9b5-8449-4e95-9f6b-dfb6a4b674ba", "type": "paragraph", "text": "Following the preceding step, where we've gathered insightful information from diverse sources, we now proceed to the second phase: determining how to integrate the input image, the question, and the retrieved information in order to produce a knowledge-driven response.", "level": null, "page_start": 15, "page_end": 15, "summary": "The text outlines the next step after gathering information: deciding how to combine an input image, a question, and retrieved data to generate a knowledge-driven answer. It focuses on integration methods that fuse visual, textual, and external knowledge sources for response generation.", "embedding": null, "paper_name": null, "children": []}, {"id": "2dbee839-019a-4edf-b80d-bfe09bf05b39", "type": "paragraph", "text": "Our approach is illustrated in Figure 7. Our strategy for improving the model's multimodal comprehension entails pre-training a LLM using paired multimodal data, which comprises images alongside corresponding textual descriptions. To achieve this, we draw inspiration from Moon et al. (2023) and create lightweight adapters for each modality. These adapters facilitate the transformation of inputs into the text token embedding space of a designated LLM.", "level": null, "page_start": 15, "page_end": 15, "summary": "The text outlines a method to boost multimodal comprehension by pre‑training a large language model on paired image–text data, employing lightweight adapters inspired by Moon et al. (2023) that map each modality’s inputs into the LLM’s text token embedding space.", "embedding": null, "paper_name": null, "children": []}, {"id": "9aabf1d5-a577-4b4d-8e0d-c9871ba73014", "type": "paragraph", "text": "Our approach transforms the text token embedding space of the LLM into a unified token embedding space, where tokens can represent either textual or image content. The number of token embeddings allocated to each input modality is predetermined for each adapter, ranging from 64 to 256. Throughout the alignment training process, we keep the model parameters of the underlying LLM frozen. This approach not only accelerates convergence compared to training the model from scratch but also allows the model to inherit the reasoning capabilities of the LLM during inference. Additionally, to maximize feature compatibility, we employ an encoder denoted as g(.) for the image modality. This encoder has previously been aligned with a text embedding space, for instance, in the case of CLIP (Radford et al., 2021; Schuhmann et al., 2022). For each pair of text and image, represented as (Xtext, Ximage), we align them using specific objectives along with a projection module, such as the Perceiver Resampler (Alayrac et al., 2022) for the vision encoder:", "level": null, "page_start": 15, "page_end": 15, "summary": "The text describes a method that maps both text and image tokens into a shared embedding space for a language model, allocating a fixed number of token embeddings per modality and keeping the base LLM frozen during alignment training to preserve reasoning abilities. It uses a pre‑aligned image encoder (e.g., CLIP) and a projection module such as the Perceiver Resampler to align image and text pairs via specific objectives.", "embedding": null, "paper_name": null, "children": []}, {"id": "00f5dd55-f6b7-4123-aa59-ae63910f586b", "type": "paragraph", "text": "p(Xtext|Ximage) = ∏ p(Xtext[i]|Zimage, Ztext[i-1]) (3)", "level": null, "page_start": 15, "page_end": 15, "summary": "p(Xtext|Ximage) = ∏ p(Xtext[i]|Zimage, Ztext[i-1]) (3)", "embedding": null, "paper_name": null, "children": []}, {"id": "3523c831-9652-45d2-bc09-108a0aefae69", "type": "paragraph", "text": "Zimage = Proj(g(Ximage)) (4)", "level": null, "page_start": 15, "page_end": 15, "summary": "Zimage = Proj(g(Ximage)) (4)", "embedding": null, "paper_name": null, "children": []}, {"id": "fe981563-06f5-4c48-85ce-f7fe2d2009b0", "type": "table", "text": "A table with columns for Image, Question, and Answer, showing three examples from the SnapNTell dataset. The examples include questions about the location of Abel Tasman National Park, the opening date of the Acropolis Museum, and the architectural style of the Saint Alexander Nevsky Cathedral.", "level": null, "page_start": 17, "page_end": 17, "summary": "The text describes a table from the SnapNTell dataset that lists Image, Question, and Answer columns. It provides three example Q&A pairs: the location of Abel Tasman National Park, the opening date of the Acropolis Museum, and the architectural style of Saint Alexander Nevsky Cathedral. The purpose is to illustrate sample entries in the dataset.", "embedding": null, "paper_name": null, "children": []}, {"id": "cc8ca975-0086-4757-bbb9-834352b64cbf", "type": "paragraph", "text": "Figure 8: Examples from our SnapNTell dataset.", "level": null, "page_start": 17, "page_end": 17, "summary": "Figure 8: Examples from our SnapNTell dataset.", "embedding": null, "paper_name": null, "children": []}, {"id": "564d03fe-2741-4551-b65c-c0eeafeed8c1", "type": "table", "text": "Table 10: Category statistics of the SnapNTell dataset. The table lists 22 categories (such as landmark, painting, sculpture, insect, food, etc.) with their corresponding number of entities, totaling 7568.", "level": null, "page_start": 17, "page_end": 17, "summary": "The table presents category statistics for the SnapNTell dataset, listing 22 distinct categories (e.g., landmark, painting, sculpture, insect, food) along with the number of entities in each. It shows that the dataset contains a total of 7,568 entities, providing a quantitative overview of its composition.", "embedding": null, "paper_name": null, "children": []}, {"id": "c58c42ee-8c18-48f9-a897-3ff3aa0ae511", "type": "figure", "text": "A donut chart displaying the distribution of entries across various categories, including landmark, sculpture, painting, food, fruit, vegetable, mammal, insect, fish, and bird, with corresponding percentage values for each segment.", "level": null, "page_start": 18, "page_end": 18, "summary": "A donut chart visualizes the distribution of entries across categories such as landmark, sculpture, painting, food, fruit, vegetable, mammal, insect, fish, and bird, each represented by a percentage segment. The chart’s purpose is to illustrate how entries are proportionally allocated among these diverse categories.", "embedding": null, "paper_name": null, "children": []}, {"id": "9d286841-4842-4406-b752-06c5f49af3ff", "type": "paragraph", "text": "Figure 9: Statistics of number of entries in each category.", "level": null, "page_start": 18, "page_end": 18, "summary": "Figure 9 presents statistics on the number of entries per category, illustrating how entries are distributed across the various categories.", "embedding": null, "paper_name": null, "children": []}, {"id": "ee5acf68-f343-484e-947d-01bd9b0936ec", "type": "figure", "text": "A donut chart illustrating the statistics of all pageviews for different categories, with a prominent blue segment representing the 'celebrity' category and smaller segments for book, sport, transportation, plant, and car.", "level": null, "page_start": 18, "page_end": 18, "summary": "The donut chart displays pageview statistics across several categories, highlighting a large blue segment for the “celebrity” category. Smaller segments represent book, sport, transportation, plant, and car categories, illustrating their relative share of total pageviews.", "embedding": null, "paper_name": null, "children": []}, {"id": "bbf05d17-1297-4baa-8c54-6655635aa3bd", "type": "paragraph", "text": "Figure 10: Statistics of all pageviews for all categories.", "level": null, "page_start": 18, "page_end": 18, "summary": "Figure 10: Statistics of all pageviews for all categories.", "embedding": null, "paper_name": null, "children": []}, {"id": "7ab6243f-f874-4364-9844-bae9af7af125", "type": "figure", "text": "A horizontal bar chart showing the average pageview per entity for each category, with 'celebrity' having the highest value extending to approximately 4000, followed by 'landmark' and 'sculpture'.", "level": null, "page_start": 18, "page_end": 18, "summary": "A horizontal bar chart displays the average pageviews per entity across categories, with “celebrity” leading at about 4,000, followed by “landmark” and “sculpture.”", "embedding": null, "paper_name": null, "children": []}, {"id": "90532287-9505-4057-8f17-080e30df6899", "type": "paragraph", "text": "Figure 11: Average pageview per entity within each category, where average pageview is defined as the sum of pageviews/ number of entity.", "level": null, "page_start": 18, "page_end": 18, "summary": "Figure 11 displays the average pageviews per entity for each category, calculated as the total pageviews divided by the number of entities. This metric provides a per‑entity engagement comparison across categories.", "embedding": null, "paper_name": null, "children": []}]}]}, {"id": "ceffb63b-46d5-40c9-957c-84184387e90e", "type": "heading", "text": "G Some Result Examples and Human Evaluation", "level": 1, "page_start": 19, "page_end": 20, "summary": "Table 11 presents example responses from several vision‑language models (BLIP‑2, MiniGPT‑4, Open‑Flamingo, Instruct‑BLIP, LLaVA, SnapNTell) alongside the ground‑truth answer (M0) and human evaluation scores, illustrating each model’s output quality. Additional comparison tables evaluate the same six AI systems on specific visual questions—a lake‑scene query and a building‑age query—listing their responses and human ratings to assess accuracy and overall performance relative to the ground truth. These tables collectively highlight the models’ strengths and weaknesses in generating accurate, context‑appropriate answers, with human judgments providing a benchmark for quality assessment.", "embedding": null, "paper_name": null, "children": [{"id": "bfe488d9-99d3-4114-8cdc-ef487b6165b9", "type": "paragraph", "text": "In Table 11, we showed several example result by different models, and the corresponding human evaluation results.", "level": null, "page_start": 19, "page_end": 19, "summary": "Table 11 presents example outputs from various models alongside the corresponding human evaluation results.", "embedding": null, "paper_name": null, "children": []}, {"id": "1c543dc7-92f5-4759-b18c-8aaa53994fef", "type": "table", "text": "Table 11: Examples of answers generated by different models, where Ground-truth, BLIP2, MiniGPT4, Open-Flamingo, InstructBLIP, LLaVA, SnapNTell are assigned as M0, M1, ..., M6 in rating.", "level": null, "page_start": 19, "page_end": 19, "summary": "Table 11 presents example responses from several vision‑language models, with the ground‑truth answer labeled M0 and the models BLIP2 (M1), MiniGPT4 (M2), Open‑Flamingo (M3), InstructBLIP (M4), LLaVA (M5), and SnapNTell (M6). The table is intended to illustrate and compare the quality and characteristics of each model’s generated answers.", "embedding": null, "paper_name": null, "children": []}, {"id": "3145e6a4-52b7-4fea-a9c7-9aae9079ff94", "type": "table", "text": "A table comparing model outputs for a visual question about a lake scene. It lists responses from Ground-truth (M0), BLIP-2 (M1), Mini-GPT4 (M2), Open-Flamingo (M3), Instruct-BLIP (M4), LLaVA (M5), and SnapNTell (M6), along with a human rating of their performance.", "level": null, "page_start": 20, "page_end": 20, "summary": "A comparison table evaluates visual question‑answering models on a lake‑scene query, listing responses from Ground‑truth (M0) and six AI systems (BLIP‑2, Mini‑GPT4, Open‑Flamingo, Instruct‑BLIP, LLaVA, SnapNTell). Human ratings are provided to assess each model’s performance relative to the ground truth.", "embedding": null, "paper_name": null, "children": []}, {"id": "45b75a1c-c043-4537-9583-37221ed525ce", "type": "table", "text": "A table comparing model outputs for a visual question about the age of a building. It lists responses from Ground-truth (M0), BLIP-2 (M1), Mini-GPT4 (M2), Open-Flamingo (M3), Instruct-BLIP (M4), LLaVA (M5), and SnapNTell (M6), along with a human rating of their performance.", "level": null, "page_start": 20, "page_end": 20, "summary": "A comparison table evaluates model outputs for a visual question on building age, listing responses from Ground‑truth (M0) and six AI models (BLIP‑2, Mini‑GPT4, Open‑Flamingo, Instruct‑BLIP, LLaVA, SnapNTell) alongside human performance ratings. The focus is on assessing each model’s accuracy and quality in answering the visual question.", "embedding": null, "paper_name": null, "children": []}]}]};
+const nodeMap={},nodeParent={};
+function index(n,p=null,d=0){n._depth=d;nodeMap[n.id]=n;nodeParent[n.id]=p;(n.children||[]).forEach(c=>index(c,n,d+1));}
+index(TREE);
+const TC={
+  heading:  {label:'HDG', badge:'b-heading',   dot:'#3b82f6',tag:'#eff6ff',tagc:'#2563eb',acc:'acc-heading'},
+  paragraph:{label:'PARA',badge:'b-paragraph',dot:'#8b5cf6',tag:'#f5f3ff',tagc:'#7c3aed',acc:'acc-paragraph'},
+  table:    {label:'TBL', badge:'b-table',     dot:'#f59e0b',tag:'#fffbeb',tagc:'#d97706',acc:'acc-table'},
+  figure:   {label:'FIG', badge:'b-figure',    dot:'#ec4899',tag:'#fdf2f8',tagc:'#db2777',acc:'acc-figure'},
+};
+function tc(t){return TC[t]||TC.paragraph;}
+const counts={};
+Object.values(nodeMap).forEach(n=>counts[n.type]=(counts[n.type]||0)+1);
+const hiddenTypes=new Set();
+const filtersEl=document.getElementById('filters');
+Object.keys(TC).forEach(type=>{
+  if(!counts[type])return;
+  const p=document.createElement('div');
+  p.className='fpill';p.dataset.t=type;
+  p.innerHTML=`<div class="dot"></div>${type} <span style="color:#c4c9d4;margin-left:2px">${counts[type]}</span>`;
+  p.onclick=()=>{hiddenTypes.has(type)?(hiddenTypes.delete(type),p.classList.remove('off')):(hiddenTypes.add(type),p.classList.add('off'));applyFilter();};
+  filtersEl.appendChild(p);
+});
+const expanded=new Set([TREE.id]);
+function expandAll(){Object.keys(nodeMap).forEach(id=>expanded.add(id));renderTree();applyFilter();}
+function collapseAll(){expanded.clear();expanded.add(TREE.id);renderTree();applyFilter();}
+function renderTree(){const s=document.getElementById('tree-scroll');s.innerHTML='';walk(TREE,[],s);}
+function walk(node,ancestors,container){
+  const hasKids=(node.children||[]).length>0;
+  const row=document.createElement('div');
+  row.className='trow';row.dataset.id=node.id;row.dataset.type=node.type;
+  const conn=document.createElement('div');conn.className='connectors';
+  ancestors.forEach((isLast,i)=>{
+    const seg=document.createElement('div');
+    seg.className=i===ancestors.length-1?'conn elbow':(isLast?'conn':'conn vline');
+    conn.appendChild(seg);
+  });
+  row.appendChild(conn);
+  const exp=document.createElement('div');
+  exp.className='expander'+(hasKids?'':' leaf');
+  exp.textContent=hasKids?(expanded.has(node.id)?'−':'+'):'';
+  if(hasKids){exp.onclick=e=>{e.stopPropagation();expanded.has(node.id)?expanded.delete(node.id):expanded.add(node.id);renderTree();applyFilter();};}
+  row.appendChild(exp);
+  const cfg=tc(node.type);
+  const badge=document.createElement('span');badge.className=`badge ${cfg.badge}`;badge.textContent=cfg.label;
+  row.appendChild(badge);
+  const lbl=document.createElement('span');
+  const depth=ancestors.length;
+  lbl.className='trow-label'+(depth===0?' is-root':node.type==='heading'?' is-heading':'');
+  lbl.textContent=(node.text||'').slice(0,80)||'—';
+  row.appendChild(lbl);
+  if(node.page_start){const pg=document.createElement('span');pg.className='trow-pg';pg.textContent=node.page_start===node.page_end?`${node.page_start}`:`${node.page_start}–${node.page_end}`;row.appendChild(pg);}
+  row.onclick=()=>select(node.id);
+  container.appendChild(row);
+  if(hasKids&&expanded.has(node.id)){node.children.forEach((c,i)=>walk(c,[...ancestors,i===node.children.length-1],container));}
+}
+let query='';
+document.getElementById('search').addEventListener('input',function(){
+  query=this.value.trim().toLowerCase();
+  if(query){Object.values(nodeMap).forEach(n=>{if((n.text||'').toLowerCase().includes(query)||(n.summary||'').toLowerCase().includes(query)){let c=nodeParent[n.id];while(c){expanded.add(c.id);c=nodeParent[c.id];}}});renderTree();}
+  applyFilter();
+});
+function applyFilter(){
+  const matchIds=new Set();
+  if(query)Object.values(nodeMap).forEach(n=>{if((n.text||'').toLowerCase().includes(query)||(n.summary||'').toLowerCase().includes(query))matchIds.add(n.id);});
+  document.querySelectorAll('.trow').forEach(row=>{
+    let hide=hiddenTypes.has(row.dataset.type);
+    if(!hide&&query&&!matchIds.has(row.dataset.id))hide=true;
+    row.classList.toggle('filtered-out',hide);
+  });
+}
+function select(id){
+  document.querySelectorAll('.trow.active').forEach(r=>r.classList.remove('active'));
+  const row=document.querySelector(`.trow[data-id="${id}"]`);
+  if(row)row.classList.add('active');
+  renderDetail(nodeMap[id]);renderBreadcrumb(nodeMap[id]);
+}
+function jumpTo(id){
+  let c=nodeParent[id];while(c){expanded.add(c.id);c=nodeParent[c.id];}
+  renderTree();applyFilter();select(id);
+  const row=document.querySelector(`.trow[data-id="${id}"]`);
+  if(row)row.scrollIntoView({block:'center',behavior:'smooth'});
+}
+function renderBreadcrumb(node){
+  const chain=[];let cur=node;while(cur){chain.unshift(cur);cur=nodeParent[cur.id];}
+  document.getElementById('breadcrumb').innerHTML=chain.map((n,i)=>{
+    const lbl=esc((n.text||n.type).slice(0,28));
+    const isCur=i===chain.length-1;
+    return `<span class="bc-item${isCur?' cur':''}" onclick="jumpTo('${n.id}')">${lbl}</span>${isCur?'':'<span class="bc-sep">›</span>'}`
+  }).join('');
+}
+function renderDetail(node){
+  const cfg=tc(node.type);
+  const parent=nodeParent[node.id];
+  const children=node.children||[];
+  const summaryHtml=node.summary?`<div><div class="section-head">Summary</div><div class="summary-box">${esc(node.summary)}</div></div>`:'';
+  const textHtml=node.text?`<div><div class="section-head">Full Text</div><div class="text-box">${esc(node.text)}</div></div>`:'';
+  const childrenHtml=children.length?`<div><div class="section-head">Children (${children.length})</div><div class="children-list">${children.map(c=>{const cc=tc(c.type);const pg=c.page_start?(c.page_start===c.page_end?`p${c.page_start}`:`p${c.page_start}–${c.page_end}`):'';;return `<div class="child-row" onclick="jumpTo('${c.id}')"><span class="badge ${cc.badge}">${cc.label}</span><span class="child-label">${esc((c.text||'').slice(0,80)||'—')}</span><span class="child-pg">${pg}</span><span class="child-arrow">›</span></div>`;}).join('')}</div></div>`:'';
+  const parentChip=parent?`<div class="meta-pill clickable" onclick="jumpTo('${parent.id}')">Parent <b>${esc((parent.text||parent.type).slice(0,24))}</b> ›</div>`:'';
+  document.getElementById('detail').innerHTML=`
+    <div class="card">
+      <div class="card-top">
+        <div class="card-accent ${cfg.acc}"></div>
+        <div class="card-type-row">
+          <span class="card-type-tag" style="background:${cfg.tag};color:${cfg.tagc}">${node.type.toUpperCase()}</span>
+          <span class="card-id">${node.id}</span>
+        </div>
+        <div class="card-title">${esc((node.text||'').slice(0,200)||'—')}</div>
+        <div class="meta-row">
+          <div class="meta-pill">Level <b>${node.level??'—'}</b></div>
+          <div class="meta-pill">Pages <b>${node.page_start??'?'}–${node.page_end??'?'}</b></div>
+          <div class="meta-pill">Children <b>${children.length}</b></div>
+          <div class="meta-pill">Depth <b>${node._depth}</b></div>
+          ${node.embedding?`<div class="meta-pill">Embedding <b>${node.embedding.length}d</b></div>`:''}
+          ${parentChip}
+        </div>
+      </div>
+      <div class="card-body">${summaryHtml}${textHtml}${childrenHtml}</div>
+    </div>`;
+}
+function esc(s){return(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+renderTree();
+setTimeout(()=>select(TREE.id),30);
+</script>
+</body>
+</html>

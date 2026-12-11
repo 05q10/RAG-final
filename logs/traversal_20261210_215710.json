@@ -1,0 +1,57 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "8f1df135-ddfd-4c22-b06c-6b3c3c6cbffd",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "71370f3e-e529-4b89-8d28-13c98d965ae2",
+        "heading": "Cover page of the ISEP Student Guide 2020, featuring a colorful abstract background with circular inset photos of students, the NUS Graduate School logo, and the text 'Integrative Sciences & Engineering Programme'.",
+        "score": 0.1285
+      },
+      {
+        "node_id": "23d6cf82-bd07-4602-a088-c17f420a3e0f",
+        "heading": "Coursework Requirements",
+        "score": 0.7725
+      },
+      {
+        "node_id": "973b27d0-8309-4aa8-ab62-ba29dea8ea86",
+        "heading": "Graduate Assistantship Programme",
+        "score": 0.0285
+      },
+      {
+        "node_id": "f4c0eae1-8ba1-4f62-ad61-88387e4e95d1",
+        "heading": "Thesis Advisory Committee (TAC)",
+        "score": 0.0205
+      }
+    ],
+    "selected_id": "23d6cf82-bd07-4602-a088-c17f420a3e0f",
+    "selected": "Coursework Requirements",
+    "timestamp": "2026-12-10T21:57:07.321545"
+  },
+  {
+    "step": 2,
+    "current_node_id": "23d6cf82-bd07-4602-a088-c17f420a3e0f",
+    "current_node": "Coursework Requirements",
+    "candidates": [
+      {
+        "node_id": "15c689f9-8d89-481d-ba44-d816d365ec47",
+        "heading": "A table detailing coursework requirements, including areas such as coursework conducted by NUS faculty and lab rotations, with specific requirements and descriptions for compulsory courses and other modules.",
+        "score": 0.765
+      },
+      {
+        "node_id": "0c14845f-b309-41be-bac9-7a29cf3aa440",
+        "heading": "A table listing coursework requirements with columns for item number, activity name, hours required, and detailed descriptions. It includes items such as ISEP Student Ambassador Scheme, ISEP Buddy Scheme, Attendance of ISEP PhD Oral Defence Seminars, Giving a seminar or Conducting a workshop, and Conference Organization.",
+        "score": 0.1325
+      },
+      {
+        "node_id": "b068adc0-d0c4-4f13-9a3f-e06aaa46cd5b",
+        "heading": "Note for (4) \u2013 (6), up to 5 teaching hours could be claimed for any of the above approved academic/educational activities. Any claim of number of teaching hours exceeding the 5-hour cap for any of the activities above is subject to review and approval by the ISEP Director.",
+        "score": 0.1525
+      }
+    ],
+    "selected_id": "15c689f9-8d89-481d-ba44-d816d365ec47",
+    "selected": "A table detailing coursework requirements, including areas such as coursework conducted by NUS faculty and lab rotations, with specific requirements and descriptions for compulsory courses and other modules.",
+    "timestamp": "2026-12-10T21:57:10.402613"
+  }
+]

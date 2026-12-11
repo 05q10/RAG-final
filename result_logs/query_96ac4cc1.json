@@ -1,0 +1,21 @@
+{
+  "query": "What is the color of the model rectangle in the figure of page 4 that appears both in QA model and Reasone moduler in the paper?",
+  "final_answer": "Red",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "2310.07609v1",
+  "final_pages": [
+    "qasper\\2310.07609v1\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "Figure 4: The screenshot of the QACHECK user interface showing its key annotated functions. First, users have the option to select a claim or manually input a claim that requires verification. Second, users can start the verification process by clicking the Submit button. Third, the system shows a step-by-step question-answering guided reasoning process. Each step includes the reasoning depth, the generated question, relevant retrieved evidence, and the corresponding predicted answer. Finally, it presents the final prediction label with the supporting rationale."
+    }
+  ],
+  "status": "success"
+}

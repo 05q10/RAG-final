@@ -1,0 +1,21 @@
+{
+  "query": "What are the main applications of RNNs?",
+  "final_answer": "The main applications of RNNs include Sentiment Analysis, Video Activity Recognition, Machine Translation, and Speech Recognition.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "rnn",
+  "final_pages": [
+    "qasper\\rnn\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "Given an audio signal of a person speaking, can we recognize what the person is speaking? --> Speech Recognition"
+    }
+  ],
+  "status": "success"
+}

@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Coursework Requirements",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "table",
+      "text": "A table detailing coursework requirements, including areas such as coursework conducted by NUS faculty and lab rotations, with specific requirements and descriptions for compulsory courses and other modules.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

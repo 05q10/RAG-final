@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "STRATEGY MAP",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "table",
+      "text": "A three-column strategy map table with headers 'STRATEGIC PRIORITY AREAS', 'STRATEGIES', and 'OBJECTIVES'. The table lists four priority areas: 'LONG, HEALTHY LIFE', 'READINESS FOR EMERGING HEALTH THREATS', 'EFFECTIVE AGENCY PROCESSES', and 'REGULATORY EFFICIENCY'. Each area includes a goal statement, associated strategies, and specific measurable objectives with target dates and metrics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "NOTE: Priority 1. Healthy Moms and Babies is not applicable.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Version 1.3",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "2",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Table of Contents",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Executive Summary ....................................................1",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Mission, Vision and Values ....................................................1",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Strategy Map ....................................................2",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Strategic Priorities ....................................................3",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendices",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix A: Strategic Planning Participants ....................................................4",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix B: Planning and Monitoring Summary ....................................................8",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix C: SWOT Analysis ....................................................10",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix D: Alignment ....................................................13",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Appendix E: Environmental Scan Resources ....................................................14",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

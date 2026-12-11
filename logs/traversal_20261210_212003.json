@@ -1,0 +1,27 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "ca9ba432-7072-4242-bd23-b632d39abadc",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "cd745fcf-7850-428e-b0f9-701ac107802b",
+        "heading": "A table showing an example human-human dialog in the ANTISCAM dataset, listing roles (Attacker, User, System), sentences, intents, and semantic slots, with slot values replaced by tokens.",
+        "score": 0.72
+      },
+      {
+        "node_id": "0f32c782-f82f-419b-820d-f978b6becf4c",
+        "heading": "We recruited two expert annotators who have linguistic training to annotate 3,044 sentences in 100 dialogs, achieving a 0.874 averaged weighted kappa value. Table 1 shows that there is a vast amount of off-task content in the dataset, which confirms the necessity of a hierarchical on-task/off-task annotation scheme. We observe that sentences from the attacker and user have different intent distributions. Compared to attackers, users produce more refusal (74 vs 19), because users are more likely to refuse to provide requested information for they have detected the attacker. Moreover, users also ask more open questions (173 vs 54) and yes_no_questions (165 vs 117) for off-task content because they are instructed to prolong the conversation after detecting the attacker. Furthermore, attackers and users both have a massive amount of social content (292 in total and 252 in total), suggesting that it is important to have social intent sentences to maintain the conversation.",
+        "score": 0.735
+      },
+      {
+        "node_id": "fce385ab-ce04-4753-b562-ba20d776e1b8",
+        "heading": "Training details",
+        "score": 0.13
+      }
+    ],
+    "selected_id": "0f32c782-f82f-419b-820d-f978b6becf4c",
+    "selected": "We recruited two expert annotators who have linguistic training to annotate 3,044 sentences in 100 dialogs, achieving a 0.874 averaged weighted kappa value. Table 1 shows that there is a vast amount of off-task content in the dataset, which confirms the necessity of a hierarchical on-task/off-task annotation scheme. We observe that sentences from the attacker and user have different intent distributions. Compared to attackers, users produce more refusal (74 vs 19), because users are more likely to refuse to provide requested information for they have detected the attacker. Moreover, users also ask more open questions (173 vs 54) and yes_no_questions (165 vs 117) for off-task content because they are instructed to prolong the conversation after detecting the attacker. Furthermore, attackers and users both have a massive amount of social content (292 in total and 252 in total), suggesting that it is important to have social intent sentences to maintain the conversation.",
+    "timestamp": "2026-12-10T21:20:03.886206"
+  }
+]

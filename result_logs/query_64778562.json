@@ -1,0 +1,31 @@
+{
+  "query": "What is the total size of the U.S. defense budget requested for fiscal year 2026?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 3,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 29,
+      "page_end": 29,
+      "text": "The U.S. DIB is the foundation to rebuilding and adapting our military so that it remains the strongest in the world. President Trump has succeeded in working with Congress to deliver and lead a once-in-a-century revival of American industry and a generational investment in our nation's defense, and we must be good stewards of those precious resources. Doing so is vital to ensuring that U.S. forces have the weapons, equipment, and transportation and distribution capability needed to implement this Strategy. It is also critical to ensuring that the United States can help arm allies and partners as they take on a greater share of the burden of our collective defense, including by leading efforts to deter or defend against other, lesser threats. The DIB thus undergirds the other key pillars of this Strategy. We will therefore take urgent action to mobilize, renew, and secure the it-to supercharge American defense industry so that it is ready to meet the challenges of our era as effectively as it did those of the last century."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 25,
+      "page_end": 25,
+      "text": "Defend America's Skies with President Trump's Golden Dome for America and Other, Drone-Specific Measures."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 3,
+      "page_end": 7,
+      "text": "2026NDS"
+    }
+  ],
+  "status": "failed"
+}

@@ -1,0 +1,45 @@
+{
+  "query": "How does the draft recommendation compare to the Convention on the Rights of the Child in terms of protecting children's rights?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 5,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Distr.: General\n21 August 2020\nEnglish only"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 7,
+      "page_end": 7,
+      "text": "Following from discussions across the United Nations system, ITU was conducting a mapping exercise of existing artificial intelligence initiatives corresponding to the plan of action as set out in the strategic approach and would identify any gaps to drive and prioritize further action. He noted that ITU with the United Nations Environment Programme and other partners were also undertaking a stocktaking exercise of the various artificial intelligence resources within and outside the United Nations system, as well as identifying external resources that the system could utilize and leverage for the implementation of the strategic approach. Finally, he highlighted that the third compendium of United Nations system activities on artificial intelligence was under development, with the aim of producing an artificial intelligence capability catalogue, including information on artificial intelligence tools and data sets."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "In introducing the informational item, the Chair noted that the Committee, in 2019, had approved the United Nations system-wide strategic approach and roadmap for supporting capacity development on artificial intelligence, which was subsequently endorsed by CEB, and invited the speaker from the International Telecommunications Union (ITU), the lead agency, to provide an update on its implementation."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 5,
+      "page_end": 6,
+      "text": "22."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 2,
+      "page_end": 5,
+      "text": "II. Ethics of artificial intelligence"
+    }
+  ],
+  "status": "failed"
+}

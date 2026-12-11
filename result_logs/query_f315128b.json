@@ -1,0 +1,21 @@
+{
+  "query": "What are some key concepts related to cave exploration?",
+  "final_answer": "Key concepts related to cave exploration include the physical fitness required to fully explore a cave, the impact of weather (such as heavy rains making caves inaccessible), and the presence of unique internal ecosystems, which can include their own weather systems, stalagmites, and microorganisms.",
+  "confidence": 0.95,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "0500_w23_in_12",
+  "final_pages": [
+    "qasper\\0500_w23_in_12\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "The cave was re-discovered years later in 2008, by Ho Khanh again, just before August when heavy rains would have made the cave inaccessible. This time, Ho Khanh took note of the path and led two caving experts to the cave for the first expedition. Fortunately, they were physically fit, as exploring the cave fully would have been difficult otherwise. In 2013, the cave was opened to the public, but with a two-year waiting list to visit."
+    }
+  ],
+  "status": "success"
+}

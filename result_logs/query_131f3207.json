@@ -1,0 +1,21 @@
+{
+  "query": "How does the method identify the most discriminative traits after extracting patch embeddings?",
+  "final_answer": "The method identifies the most discriminative traits using a greedy approach that progressively blurs the least important attention maps until the image is misclassified. In each greedy step, the method iteratively replaces the attention weights of unblurred heads with an all-one vector (effectively blurring them) and recalculates the classification score. The head that causes the highest degradation in the classification score when blurred is identified as the least important and is permanently blurred. This process continues until the image is misclassified, leaving the remaining unblurred attention maps to highlight the traits sufficient for classification.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "promptcam",
+  "final_pages": [
+    "qasper\\promptcam\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "Which traits are more discriminative? For categories that are so distinctive, like \"Red-winged Blackbird\", a few traits are sufficient to distinguish them from others. To automatically identify these most discriminative traits, we take a greedy approach, progressively blurring the least important attention maps until the image is unrecognizable. The remaining ones are the most important traits that are most discriminative."
+    }
+  ],
+  "status": "success"
+}

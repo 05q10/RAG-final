@@ -1,0 +1,21 @@
+{
+  "query": "explain why the journey to Mountain\nRiver Cave might be seen as difficult.\n",
+  "final_answer": "The journey to Mountain River Cave is difficult because visitors must first travel through the only village in the national park, which is accessible only by foot due to being surrounded by dense jungle. From that village, it requires two days of intense jungle trekking to reach the cave entrance.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "0500_w23_in_12",
+  "final_pages": [
+    "qasper\\0500_w23_in_12\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "To reach Mountain River Cave, a visitor needs to pass through the only village located inside the national park. This village is only accessible by foot, as it is surrounded by dense jungle. It is sometimes possible to buy some provisions here. It then takes two days of intense jungle trekking from the village to reach the Mountain River Cave entrance."
+    }
+  ],
+  "status": "success"
+}

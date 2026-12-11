@@ -1,0 +1,57 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "ca9ba432-7072-4242-bd23-b632d39abadc",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "cd745fcf-7850-428e-b0f9-701ac107802b",
+        "heading": "A table showing an example human-human dialog in the ANTISCAM dataset, listing roles (Attacker, User, System), sentences, intents, and semantic slots, with slot values replaced by tokens.",
+        "score": 0.1775
+      },
+      {
+        "node_id": "0f32c782-f82f-419b-820d-f978b6becf4c",
+        "heading": "We recruited two expert annotators who have linguistic training to annotate 3,044 sentences in 100 dialogs, achieving a 0.874 averaged weighted kappa value. Table 1 shows that there is a vast amount of off-task content in the dataset, which confirms the necessity of a hierarchical on-task/off-task annotation scheme. We observe that sentences from the attacker and user have different intent distributions. Compared to attackers, users produce more refusal (74 vs 19), because users are more likely to refuse to provide requested information for they have detected the attacker. Moreover, users also ask more open questions (173 vs 54) and yes_no_questions (165 vs 117) for off-task content because they are instructed to prolong the conversation after detecting the attacker. Furthermore, attackers and users both have a massive amount of social content (292 in total and 252 in total), suggesting that it is important to have social intent sentences to maintain the conversation.",
+        "score": 0.165
+      },
+      {
+        "node_id": "fce385ab-ce04-4753-b562-ba20d776e1b8",
+        "heading": "Training details",
+        "score": 0.185
+      }
+    ],
+    "selected_id": "fce385ab-ce04-4753-b562-ba20d776e1b8",
+    "selected": "Training details",
+    "timestamp": "2026-12-10T21:20:35.530629"
+  },
+  {
+    "step": 2,
+    "current_node_id": "fce385ab-ce04-4753-b562-ba20d776e1b8",
+    "current_node": "Training details",
+    "candidates": [
+      {
+        "node_id": "d842cebe-2b27-4192-bd29-5261a1ff8246",
+        "heading": "MISSA is based on the generative pre-trained transformer (Radford et al. 2018). We use an Adam optimizer with a learning rate of 6.25e-5 and L2 weight decay of 0.01, we set the coefficient of language modeling loss to be 2, the coefficient of intent and slot classifiers to be 1, and the coefficient of next-utterance classifier to be 1. We first pre-train the model on the PERSONA-CHAT dataset. When fine-tuning on the ANTISCAM and the PERSUASIONFORGOOD datasets, we use 80% data for training, 10% data for validation, and 10% data for testing. Since the original PERSUASIONFORGOOD dataset is annotated with intents, we separate the original on-task and off-task intents, which are shown in Table 1. To deal with the words out of the vocabulary, we conduct delexicalization to replace slot values with corresponding slot tokens during the training phase, and replace the slot tokens with pre-defined information during testing.",
+        "score": 0.861
+      },
+      {
+        "node_id": "0aecaf7d-a781-48a6-818e-9b982c79cdf1",
+        "heading": "[Zhang et al. 2018] Zhang, S.; Dinan, E.; Urbanek, J.; Szlam, A.; Kiela, D.; and Weston, J. 2018. Personalizing dialogue agents: I have a dog, do you have pets too? arXiv preprint arXiv:1801.07245.",
+        "score": 0.057
+      },
+      {
+        "node_id": "b400c892-aa78-42f2-a8e0-82fc0425272f",
+        "heading": "[Zhao, Romero, and Rudnicky 2018] Zhao, R.; Romero, O. J.; and Rudnicky, A. 2018. Sopo: a social intelligent negotiation dialogue system. In Proceedings of the 18th International Conference on Intelligent Virtual Agents, 239\u2013246. ACM.",
+        "score": 0.1285
+      },
+      {
+        "node_id": "8eb32127-35dd-4850-a5aa-88290248a4e0",
+        "heading": "[Zhao, Zhao, and Ekenazi 2017] Zhao, T.; Zhao, R.; and Ekenazi, M. 2017. Learning discourse-level diversity for neural dialog models using conditional variational autoencoders. arXiv preprint arXiv:1703.10960.",
+        "score": 0.041
+      }
+    ],
+    "selected_id": "d842cebe-2b27-4192-bd29-5261a1ff8246",
+    "selected": "MISSA is based on the generative pre-trained transformer (Radford et al. 2018). We use an Adam optimizer with a learning rate of 6.25e-5 and L2 weight decay of 0.01, we set the coefficient of language modeling loss to be 2, the coefficient of intent and slot classifiers to be 1, and the coefficient of next-utterance classifier to be 1. We first pre-train the model on the PERSONA-CHAT dataset. When fine-tuning on the ANTISCAM and the PERSUASIONFORGOOD datasets, we use 80% data for training, 10% data for validation, and 10% data for testing. Since the original PERSUASIONFORGOOD dataset is annotated with intents, we separate the original on-task and off-task intents, which are shown in Table 1. To deal with the words out of the vocabulary, we conduct delexicalization to replace slot values with corresponding slot tokens during the training phase, and replace the slot tokens with pre-defined information during testing.",
+    "timestamp": "2026-12-10T21:20:39.194964"
+  }
+]

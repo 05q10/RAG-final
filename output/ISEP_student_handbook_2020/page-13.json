@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "Workflow diagram for the Nomination of Supervisor and TAC, detailing timelines for Aug and Jan intakes and consequences for missing deadlines.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Thesis Advisory Committee (TAC)",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Thesis Advisory Committee must be formed within 2 months after the student has confirmed his/her supervisor. For students enrolled in the Aug intake, it is 01 Mar (of the following year); For students in the Jan intake, it is 01 Aug of the same year.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Composition of TAC",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "1. The TAC should consist of the supervisor, co-supervisor (if any) and at least two other non-supervisory members (capped at 5 persons in the TAC).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The possible compositions of a TAC are listed in the table below.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table listing possible compositions of a TAC with columns for Main Supervisor, Co-supervisor (1), Co-supervisor (2), Non-supervisory member (1), Non-supervisory member 2, and Total no. in the TAC.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "2. At least one member of the TAC should be from a different Faculty/School to that of the student/supervisor.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Both the supervisor and student are jointly responsible for the timely formation of the TAC.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "4. No-one directly involved in supervising the student shall act as the Chair of the TAC. ISEP would review and appoint the Chair of the TAC. The Chair should be appointed before the first formal meeting with the student.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "5. The Chair of the TAC should be nominated by the supervisor and the Chairperson has to be an ISEP supervisor.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

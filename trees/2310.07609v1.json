@@ -1,0 +1,75 @@
+{
+  "id": "dfa7534c-1b98-409d-b8da-24ed5ccadc0c",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 5,
+  "page_end": 5,
+  "summary": "QACHECK lets users submit a claim and then follows a step‑by‑step question‑answering reasoning process that displays reasoning depth, generated questions, retrieved evidence, and predicted answers, ending with a final prediction label and supporting rationale. The reasoner, invoked when the verifier deems the context sufficient or after five iterations, is a QA model that outputs true/false with rationale, available as an end‑to‑end FLAN‑T5 or an InstructGPT implementation. Evaluated on the complex, multi‑step reasoning datasets HOVER and FEVEROUS, QACHECK demonstrates transparent, evidence‑based claim verification across diverse claims.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "112c7b5b-28a3-4bd0-bf4f-26860dcce34d",
+      "type": "figure",
+      "text": "Figure 4: The screenshot of the QACHECK user interface showing its key annotated functions. First, users have the option to select a claim or manually input a claim that requires verification. Second, users can start the verification process by clicking the Submit button. Third, the system shows a step-by-step question-answering guided reasoning process. Each step includes the reasoning depth, the generated question, relevant retrieved evidence, and the corresponding predicted answer. Finally, it presents the final prediction label with the supporting rationale.",
+      "level": null,
+      "page_start": 5,
+      "page_end": 5,
+      "summary": "The QACHECK interface allows users to select or input a claim, submit it for verification, and then follows a step‑by‑step question‑answering reasoning process. Each step displays the reasoning depth, generated question, retrieved evidence, and predicted answer, culminating in a final prediction label with supporting rationale. This design supports transparent, evidence‑based claim verification.",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "5a04ed08-ea82-4163-80e7-c510fc4de6ec",
+      "type": "heading",
+      "text": "3.5 Reasoner",
+      "level": 2,
+      "page_start": 5,
+      "page_end": 5,
+      "summary": "The reasoner is invoked when the claim verifier deems the context sufficient or after five iterations. It functions as a question‑answering model that receives the context \\(C\\) and claim \\(c\\) and outputs whether the claim is true or false along with a rationale. Two implementations are available: an end‑to‑end QA model based on FLAN‑T5 and an InstructGPT model that follows prompts described in Appendix A.4.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "870edf99-3033-4f7f-9b37-88f4e36dc07d",
+          "type": "paragraph",
+          "text": "The reasoner is called when the claim verifier determines that the context C is sufficient to verify the claim or the system hits the maximum allowed iterations, set to 5 by default. The reasoner is a special question-answering model which takes the context C and the claim c as inputs and then answers the question \"Is the claim true or false?\". The model is also requested to output the rationale with the prediction. We provide two different implementations for the reasoner: 1) the end-to-end QA model based on FLAN-T5, and 2) the InstructGPT model with the prompts given in Appendix A.4.",
+          "level": null,
+          "page_start": 5,
+          "page_end": 5,
+          "summary": "The reasoner is invoked when the claim verifier deems the context sufficient or the maximum of five iterations is reached; it is a question‑answering model that takes the context \\(C\\) and claim \\(c\\) and outputs whether the claim is true or false along with a rationale. Two implementations are provided: an end‑to‑end QA model based on FLAN‑T5 and an InstructGPT model using prompts described in Appendix A.4.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "6ba90b30-e277-405e-a36a-6303b78e8cf2",
+      "type": "heading",
+      "text": "4 Performance Evaluation",
+      "level": 1,
+      "page_start": 5,
+      "page_end": 5,
+      "summary": "The authors evaluate the QACHECK system using two fact‑checking datasets—HOVER (Jiang et al., 2020) and FEVEROUS (Aly et al., 2021)—both of which contain complex claims that require multi‑step reasoning. This evaluation demonstrates QACHECK’s capability to handle intricate, multi‑step reasoning tasks across diverse datasets.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "a7f9a238-2c7d-4f5a-a5e0-7d3eaed30834",
+          "type": "paragraph",
+          "text": "To evaluate the performance of our QACHECK, we use two fact-checking datasets that contain complex claims requiring multi-step reasoning: HOVER (Jiang et al., 2020) and FEVEROUS (Aly et al., 2021), following the same experimental set-",
+          "level": null,
+          "page_start": 5,
+          "page_end": 5,
+          "summary": "The authors evaluate the QACHECK system using two fact‑checking datasets—HOVER (Jiang et al., 2020) and FEVEROUS (Aly et al., 2021)—both of which contain complex claims that require multi‑step reasoning.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

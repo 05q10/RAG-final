@@ -1,0 +1,252 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "ca5f0ac2-1815-4303-9f35-d1edeb1ffbcb",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "e186acd3-6d98-4ce4-b396-7715a785fd9d",
+        "heading": "Abstract digital background showing binary code, data graphs, and neural network patterns in blue and red tones.",
+        "score": 0.008
+      },
+      {
+        "node_id": "e5ba1818-0baa-451b-8e50-5243d60e52d5",
+        "heading": "Natural Language Processing",
+        "score": 0.8074
+      },
+      {
+        "node_id": "09ab4056-7e48-4a63-90d0-d525a4bc6a23",
+        "heading": "RNN: SEQUENCE DATA",
+        "score": 0.7469
+      },
+      {
+        "node_id": "9b530da0-c891-40ae-98a0-5f119a5d4e67",
+        "heading": "RNN APPLICATION AREAS",
+        "score": 0.7149
+      },
+      {
+        "node_id": "cd2ef154-5b42-4545-82e9-70933b909b77",
+        "heading": "RNN ARCHITECTURE",
+        "score": 0.0303
+      },
+      {
+        "node_id": "eee04ad6-61c2-464a-bd04-edfd5b601a1e",
+        "heading": "CASE STUDY: NAMED ENTITY RECOGNITION",
+        "score": 0.2846
+      },
+      {
+        "node_id": "ad9bc968-6f4c-4522-88a8-6d4ebccd41b9",
+        "heading": "NER EXAMPLE: RNN ARCHITECTURE",
+        "score": 0.1583
+      },
+      {
+        "node_id": "ca982689-86cc-4023-810a-bb0335e1d54e",
+        "heading": "Thank You",
+        "score": 0.0143
+      }
+    ],
+    "selected_id": "e5ba1818-0baa-451b-8e50-5243d60e52d5",
+    "selected": "Natural Language Processing",
+    "timestamp": "2026-09-07T00:39:07.881862"
+  },
+  {
+    "step": 2,
+    "current_node_id": "e5ba1818-0baa-451b-8e50-5243d60e52d5",
+    "current_node": "Natural Language Processing",
+    "candidates": [
+      {
+        "node_id": "4e1c364d-2b36-4f4f-8f5f-ecc01a03662c",
+        "heading": "Module IV: DEEP LEARNING: RECURRENT NEURAL NETWORKS",
+        "score": 0.8314
+      }
+    ],
+    "selected_id": "4e1c364d-2b36-4f4f-8f5f-ecc01a03662c",
+    "selected": "Module IV: DEEP LEARNING: RECURRENT NEURAL NETWORKS",
+    "timestamp": "2026-09-07T00:39:10.685209"
+  },
+  {
+    "step": 3,
+    "current_node_id": "09ab4056-7e48-4a63-90d0-d525a4bc6a23",
+    "current_node": "RNN: SEQUENCE DATA",
+    "candidates": [
+      {
+        "node_id": "fa54d54d-38ed-484e-82cc-bd8d8a53d205",
+        "heading": "\u2022 Time Dependent Data (stock)\n\u2022 Sentences\n\u2022 Audio\n\u2022 Music ...\n(sequences)",
+        "score": 0.0686
+      },
+      {
+        "node_id": "47fd5d20-120b-4f6d-9a94-f3d640b7b0da",
+        "heading": "\u2022 Order matters\n\u2022 One/more elements related to some previous elements",
+        "score": 0.0303
+      },
+      {
+        "node_id": "c042951d-53d1-4c6b-9b26-7836b1a1a93a",
+        "heading": "PROBLEMS THAT REQUIRE SEQUENCES",
+        "score": 0.7886
+      }
+    ],
+    "selected_id": "c042951d-53d1-4c6b-9b26-7836b1a1a93a",
+    "selected": "PROBLEMS THAT REQUIRE SEQUENCES",
+    "timestamp": "2026-09-07T00:39:14.067419"
+  },
+  {
+    "step": 4,
+    "current_node_id": "9b530da0-c891-40ae-98a0-5f119a5d4e67",
+    "current_node": "RNN APPLICATION AREAS",
+    "candidates": [
+      {
+        "node_id": "37a89891-ba92-4926-9082-c92242d96621",
+        "heading": "Music Composition",
+        "score": 0.8029
+      },
+      {
+        "node_id": "7a1576ba-82dd-4353-a3ec-149113472419",
+        "heading": "Handwriting Generation",
+        "score": 0.7743
+      },
+      {
+        "node_id": "d3a00c30-e4d1-4d1b-8f5d-1e5038520567",
+        "heading": "Text Generation",
+        "score": 0.7886
+      },
+      {
+        "node_id": "e64aa852-5ef6-4022-a222-bcb90e81125e",
+        "heading": "Text Summarization",
+        "score": 0.7886
+      }
+    ],
+    "selected_id": "37a89891-ba92-4926-9082-c92242d96621",
+    "selected": "Music Composition",
+    "timestamp": "2026-09-07T00:39:17.165804"
+  },
+  {
+    "step": 5,
+    "current_node_id": "4e1c364d-2b36-4f4f-8f5f-ecc01a03662c",
+    "current_node": "Module IV: DEEP LEARNING: RECURRENT NEURAL NETWORKS",
+    "candidates": [
+      {
+        "node_id": "a7616ff7-f16b-428a-b789-ebef6c14c70a",
+        "heading": "OUTLINE",
+        "score": 0.8171
+      }
+    ],
+    "selected_id": "a7616ff7-f16b-428a-b789-ebef6c14c70a",
+    "selected": "OUTLINE",
+    "timestamp": "2026-09-07T00:39:20.067630"
+  },
+  {
+    "step": 6,
+    "current_node_id": "c042951d-53d1-4c6b-9b26-7836b1a1a93a",
+    "current_node": "PROBLEMS THAT REQUIRE SEQUENCES",
+    "candidates": [
+      {
+        "node_id": "cf5576b9-efcc-4da4-a407-a2f7c96bb2d4",
+        "heading": "Given a review about a movie, can we predict its rating/sentiment? --> Sentiment Analysis",
+        "score": 0.7886
+      },
+      {
+        "node_id": "a7d44f81-c5b9-44b0-9ec1-d7ff18871d14",
+        "heading": "Given a video, can we identify the activity in it? --> Video Activity Recognition",
+        "score": 0.8486
+      },
+      {
+        "node_id": "e45b8866-ac89-4af0-befb-ed586950cd97",
+        "heading": "Given a sentence in French, can we translate it to English? --> MachineTranslation",
+        "score": 0.7646
+      },
+      {
+        "node_id": "d8b73dfb-ee33-4a2a-9e3d-d8a086b47013",
+        "heading": "Given an audio signal of a person speaking, can we recognize what the person is speaking? --> Speech Recognition",
+        "score": 0.8869
+      },
+      {
+        "node_id": "b3dd4d4a-a3a9-4c44-b429-ee8d89afdc59",
+        "heading": ".....",
+        "score": 0.08
+      }
+    ],
+    "selected_id": "d8b73dfb-ee33-4a2a-9e3d-d8a086b47013",
+    "selected": "Given an audio signal of a person speaking, can we recognize what the person is speaking? --> Speech Recognition",
+    "timestamp": "2026-09-07T00:39:23.545549"
+  },
+  {
+    "step": 7,
+    "current_node_id": "37a89891-ba92-4926-9082-c92242d96621",
+    "current_node": "Music Composition",
+    "candidates": [
+      {
+        "node_id": "d03f8eec-4858-4db4-8554-aa5ee26d4e3a",
+        "heading": "Musical notation showing a sequence of notes on a staff, illustrating music composition using RNNs.",
+        "score": 0.2486
+      }
+    ],
+    "selected_id": "d03f8eec-4858-4db4-8554-aa5ee26d4e3a",
+    "selected": "Musical notation showing a sequence of notes on a staff, illustrating music composition using RNNs.",
+    "timestamp": "2026-09-07T00:39:27.354108"
+  },
+  {
+    "step": 8,
+    "current_node_id": "d3a00c30-e4d1-4d1b-8f5d-1e5038520567",
+    "current_node": "Text Generation",
+    "candidates": [
+      {
+        "node_id": "eebe581d-e092-4837-adcb-fd3d1061eedc",
+        "heading": "Example of Shakespearean text generated by a model, starting with 'PANDARUS:' and continuing with early modern English dialogue.",
+        "score": 0.1286
+      }
+    ],
+    "selected_id": "eebe581d-e092-4837-adcb-fd3d1061eedc",
+    "selected": "Example of Shakespearean text generated by a model, starting with 'PANDARUS:' and continuing with early modern English dialogue.",
+    "timestamp": "2026-09-07T00:39:30.961881"
+  },
+  {
+    "step": 9,
+    "current_node_id": "e64aa852-5ef6-4022-a222-bcb90e81125e",
+    "current_node": "Text Summarization",
+    "candidates": [
+      {
+        "node_id": "42bb1382-b436-4aad-964b-e590dc28e89d",
+        "heading": "A diagram showing a full 'Document' on the left being processed (indicated by an arrow) into a shorter 'Summary' on the right, illustrating text summarization.",
+        "score": 0.4486
+      }
+    ],
+    "selected_id": "42bb1382-b436-4aad-964b-e590dc28e89d",
+    "selected": "A diagram showing a full 'Document' on the left being processed (indicated by an arrow) into a shorter 'Summary' on the right, illustrating text summarization.",
+    "timestamp": "2026-09-07T00:39:34.657695"
+  },
+  {
+    "step": 10,
+    "current_node_id": "a7616ff7-f16b-428a-b789-ebef6c14c70a",
+    "current_node": "OUTLINE",
+    "candidates": [
+      {
+        "node_id": "fe50a258-855a-4321-85e3-a92e71f25c25",
+        "heading": "Sequence Data",
+        "score": 0.08
+      },
+      {
+        "node_id": "10e06f9f-bc4a-4529-894b-3c607ca46730",
+        "heading": "Types of Applications of RNN",
+        "score": 0.8886
+      },
+      {
+        "node_id": "a3fc717e-ee32-4486-b299-da2c1b5d02eb",
+        "heading": "RNN Architecture",
+        "score": 0.04
+      },
+      {
+        "node_id": "0ab0aa68-122b-4b80-a5ff-b97b7bebf2ea",
+        "heading": "RNN with an example",
+        "score": 0.04
+      },
+      {
+        "node_id": "ea9da0b9-5315-4019-b0ca-e94c68896fa8",
+        "heading": "Types of RNN",
+        "score": 0.1543
+      }
+    ],
+    "selected_id": "10e06f9f-bc4a-4529-894b-3c607ca46730",
+    "selected": "Types of Applications of RNN",
+    "timestamp": "2026-09-07T00:39:38.633392"
+  }
+]

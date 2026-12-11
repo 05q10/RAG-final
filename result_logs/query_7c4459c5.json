@@ -1,0 +1,49 @@
+{
+  "query": "How does the draft recommendation aim to address gender bias in AI and automation?",
+  "final_answer": "The draft recommendation addresses gender bias by identifying it as a key ethical concern alongside privacy, data protection, and racial biases. It aims to provide a framework to mitigate these risks and ensure the protection of human rights in the digital age. Additionally, it highlights the importance of addressing challenges faced by vulnerable groups, including women, and emphasizes the need to ensure that AI tools are used to protect people's rights.",
+  "confidence": 0.85,
+  "limitations": "Need specific details on the proposed mechanisms or strategies for mitigating gender bias beyond the general framework mention.",
+  "attempts": 5,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Conference of UNESCO in 2021, it would be the first global normative instrument to address the ethical developments and applications of artificial intelligence. She noted that the recommendation was only a starting point and provided a framework in which to address ethical concerns related to artificial intelligence - including privacy and data protection, gender and racial biases, increased digital exposure by populations at risk and the increase of disinformation - and stressed the importance of capacity-building and policy support to ensure its effective implementation. The moderator reiterated that the contribution, which represented the collective expertise of the United Nations system on the issue of artificial intelligence, was expected to provide input for the UNESCO Ad Hoc Expert Group to consider when revising the first draft text of the recommendation in September."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 7,
+      "text": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "6. The Chair noted that in keeping with its function as a think tank and a catalyser of ideas, and in order to ensure strong ethical and human rights guardrails for artificial intelligence, the Committee provided a platform to develop a joint United Nations Systems input on the draft recommendation. During that meeting, the Committee was to discuss and approve the United Nations system-wide contribution to the Ad Hoc Expert Group as prepared by the Committee's artificial intelligence ethics drafting group, under UNESCO leadership. The Committee would also begin to frame a discussion around United Nations system action on the ethics of artificial intelligence, based on the related proposals prepared by the drafting group, with a view to deepening its deliberations during the Committee's fortieth session."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 2,
+      "text": "1. Introduction"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 5,
+      "page_end": 6,
+      "text": "22."
+    }
+  ],
+  "status": "partial_success"
+}

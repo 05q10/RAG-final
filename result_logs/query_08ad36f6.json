@@ -1,0 +1,21 @@
+{
+  "query": "How does the COVID-19 pandemic impact the 39th session of the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes?",
+  "final_answer": "The 39th session of the High-level Committee on Programmes was cancelled due to the COVID-19 pandemic. As a result, the Committee convened a virtual intersessional meeting on 29 July 2020 to continue its workstreams, specifically focusing on the ethics of artificial intelligence.",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "United Nations System"
+    }
+  ],
+  "status": "success"
+}

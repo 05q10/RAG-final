@@ -1,0 +1,32 @@
+{
+  "vision_model": "qwen/qwen3.8-27b",
+  "text_model": "openai/gpt-oss-20b",
+  "respect_30_page_cap": true,
+  "total_selected": 6,
+  "evaluated_count": 6,
+  "unevaluated_count": 0,
+  "answer_quality": {
+    "overall_acc": 0.1667,
+    "single_page_acc": null,
+    "cross_page_acc": 0.0,
+    "unanswerable_acc": 0.3333
+  },
+  "page_localization": {
+    "final_page_hit_rate": 1.0,
+    "any_visited_page_hit_rate": 1.0,
+    "mean_page_recall": 0.3889,
+    "mean_page_f1": 0.5556
+  },
+  "avg_latency_s": 7.0333,
+  "avg_attempts": 1.1667,
+  "full_benchmark_estimate": {
+    "total_documents": 135,
+    "total_questions": 1082,
+    "assumed_avg_pages_per_doc": 47.5,
+    "estimated_phase1_vlm_calls": 6412,
+    "estimated_phase2_llm_calls": 16200,
+    "estimated_phase3_llm_calls": 8656,
+    "estimated_phase4_vlm_calls": 2164,
+    "estimated_total_calls": 33432
+  }
+}

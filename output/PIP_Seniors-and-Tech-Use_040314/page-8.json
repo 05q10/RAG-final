@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "College graduates—87% of seniors with a college degree go online, and 76% are broadband adopters.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "On the other hand, other subgroups of older adults—in particular, those 80 years of age or older, those with low household incomes, and those who have not attended college—tend to be much more removed from online life. For example, slightly more than one third of those 80 years of age or older (37%) use the internet, and just one in five members of this age group—21%—have a broadband connection at home. Overall adoption levels are similar among seniors who have not attended college, as well as among those with an annual household income of less than $30,000 per year.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table titled 'Internet and broadband adoption among seniors' showing the percentage of seniors (ages 65 and older) who go online and have broadband at home, broken down by age group, education level, and household income.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Mobile adoption: A substantial majority of seniors now own cell phones, but smartphones remain rare within the 65-and-older population",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fully 77% of seniors are now cell phone owners. This trails the national average—91% of all Americans own a cell phone—but represents a significant year-to-year increase over the 69% of seniors who owned a cell phone in April 2012. More notably, cell phones are now owned by a majority of seniors in every major demographic subcategory. Even among the oldest seniors (those 80 years of age or older, just 37% of whom use the internet), cell phone adoption sits at 61%.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "But even as cell phones are becoming more common among seniors, smartphones have yet to catch on with all but small pockets of the older adult population. Just 18% of seniors are smartphone adopters (this is well below the national adoption rate of 55%) and their rate of smartphone adoption has been growing at a relatively modest pace. Since the Pew Research Center first began tracking data on smartphone ownership in May 2011, smartphone adoption nationally",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

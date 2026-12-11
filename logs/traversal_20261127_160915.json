@@ -1,0 +1,242 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "b6b5b132-78e7-4d9f-8c05-fcfdf8d17869",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "80ffe9c6-1ccd-48c6-a9c1-55de1b0f8c29",
+        "heading": "UNCLASSIFIED",
+        "score": 0.025
+      },
+      {
+        "node_id": "af106fc4-7530-4cae-ac96-130835731e03",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.115
+      },
+      {
+        "node_id": "b8df6236-a6c8-4f19-bfd4-0ca0c34cde60",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.12
+      },
+      {
+        "node_id": "0af9ffd1-8e8a-4604-b8a8-1420e9a90143",
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.12
+      },
+      {
+        "node_id": "4d04b158-6e12-48bb-81b3-4caac2d972d3",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.125
+      },
+      {
+        "node_id": "a9abda0f-2a07-4842-b21e-bfd79fcdada6",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.13
+      },
+      {
+        "node_id": "10da1990-322c-4ac9-a3c9-32a31ab58ffa",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.01
+      },
+      {
+        "node_id": "3ae7e642-5bc5-422e-95ee-f8db64e05b5b",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.02
+      },
+      {
+        "node_id": "b3000a6c-2d8d-40aa-b6be-583b33372bba",
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.12
+      },
+      {
+        "node_id": "08c7dfaa-75d6-4a8d-8ab7-ac388e3742d8",
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.12
+      },
+      {
+        "node_id": "25b71599-f544-432a-9361-0469c2d4f14b",
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.125
+      },
+      {
+        "node_id": "dcd09dd7-0de1-4a95-9a7e-9cc23058a80c",
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.125
+      },
+      {
+        "node_id": "9c2f0258-e5e5-4741-9bb6-e41026d0dbf7",
+        "heading": "CONCLUSION",
+        "score": 0.025
+      },
+      {
+        "node_id": "32a532f7-e2df-4e63-a0f1-8bf346a363e3",
+        "heading": "CONCLUSION",
+        "score": 0.02
+      }
+    ],
+    "selected_id": "a9abda0f-2a07-4842-b21e-bfd79fcdada6",
+    "selected": "THE SECURITY ENVIRONMENT",
+    "timestamp": "2026-11-27T16:09:02.706673"
+  },
+  {
+    "step": 2,
+    "current_node_id": "a9abda0f-2a07-4842-b21e-bfd79fcdada6",
+    "current_node": "THE SECURITY ENVIRONMENT",
+    "candidates": [
+      {
+        "node_id": "1e4125a7-71f9-4665-8be4-034bae55396b",
+        "heading": "At its heart, as the NSS lays out, an America First strategy must evaluate, sort, and prioritize. It must practically correlate ends, ways, and means in a realistic fashion. Consistent with this approach, this Strategy is defined by a realistic, practical approach to clearly understanding the threats Americans care about and how realistically and pragmatically those threats can be addressed in ways consistent with American interests.",
+        "score": 0.125
+      },
+      {
+        "node_id": "c83b90cd-b980-4ca7-adb9-bd12c5e2c912",
+        "heading": "This Strategy is fundamentally different from the grandiose strategies of the past post-Cold War administrations, untethered as they were from a concrete focus on Americans' practical interests. It does not conflate Americans' interests with those of the rest of the world\u2014that a threat to a person halfway around the world is the same as to an American. Nor does it see implanting our way of life by force as necessary. It does not seek to solve all the world's problems. Rather, it focuses in practical ways on real, credible threats to Americans' security, freedom, and prosperity. As it does so, it recognizes that some threats\u2014like to our Homeland\u2014are more direct and visceral than others. Yet it also acknowledges that even those that may feel distant\u2014like the importance of maintaining U.S. access to the Indo-Pacific, the world's largest market area\u2014still have exceptionally real\u2014indeed, fundamental\u2014implications for our nation's vital interests.",
+        "score": 0.135
+      },
+      {
+        "node_id": "4688604c-982e-479e-96b9-18cb920610d5",
+        "heading": "As the NSS directs, this Strategy recognizes very clearly that not all threats are of equal severity, gravity, and consequence. But even those of lesser salience still matter and must not be ignored. Therefore, even as this Strategy prioritizes those threats of gravest consequence to our nation's security, freedom, and prosperity, it also positions our nation and our allies and partners to counter the others in an effective, sustainable manner. In doing so, it sets conditions for peace through strength not just over the remainder of the President's term but for many years to come.",
+        "score": 0.125
+      },
+      {
+        "node_id": "0c5cc213-698c-4811-b64d-ff138dc53569",
+        "heading": "HOMELAND AND HEMISPHERE",
+        "score": 0.125
+      },
+      {
+        "node_id": "41e89aa7-7050-4070-a157-04c58a285a30",
+        "heading": "PEOPLE'S REPUBLIC OF CHINA (PRC)",
+        "score": 0.125
+      },
+      {
+        "node_id": "a5de3019-1719-46a1-81f5-d7d4af722b76",
+        "heading": "RUSSIA",
+        "score": 0.12
+      },
+      {
+        "node_id": "29ecf3a2-c541-4a45-8ce6-7815d728066b",
+        "heading": "IRAN",
+        "score": 0.01
+      },
+      {
+        "node_id": "aff9cb2e-5a22-47bd-8cf1-d85fd943beb5",
+        "heading": "DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA (DPRK)",
+        "score": 0.125
+      },
+      {
+        "node_id": "fc1745da-2ebc-4021-849c-655731369a75",
+        "heading": "THE SIMULTANEITY PROBLEM AND IMPLICATIONS FOR ALLIED BURDEN-SHARING",
+        "score": 0.12
+      }
+    ],
+    "selected_id": "c83b90cd-b980-4ca7-adb9-bd12c5e2c912",
+    "selected": "This Strategy is fundamentally different from the grandiose strategies of the past post-Cold War administrations, untethered as they were from a concrete focus on Americans' practical interests. It does not conflate Americans' interests with those of the rest of the world\u2014that a threat to a person halfway around the world is the same as to an American. Nor does it see implanting our way of life by force as necessary. It does not seek to solve all the world's problems. Rather, it focuses in practical ways on real, credible threats to Americans' security, freedom, and prosperity. As it does so, it recognizes that some threats\u2014like to our Homeland\u2014are more direct and visceral than others. Yet it also acknowledges that even those that may feel distant\u2014like the importance of maintaining U.S. access to the Indo-Pacific, the world's largest market area\u2014still have exceptionally real\u2014indeed, fundamental\u2014implications for our nation's vital interests.",
+    "timestamp": "2026-11-27T16:09:07.344040"
+  },
+  {
+    "step": 3,
+    "current_node_id": "4d04b158-6e12-48bb-81b3-4caac2d972d3",
+    "current_node": "THE SECURITY ENVIRONMENT",
+    "candidates": [
+      {
+        "node_id": "8a904211-dc29-4f30-bcf6-d295dbb5f8de",
+        "heading": "An antique-style map of the Americas, showing North and South America with vintage cartographic details and ocean labels.",
+        "score": 0.115
+      },
+      {
+        "node_id": "3f8bb746-e439-474b-bca8-1624bd782208",
+        "heading": "7",
+        "score": 0.005
+      },
+      {
+        "node_id": "a7e673fd-c5e8-411a-8c5a-2ce30ea2eb1e",
+        "heading": "UNCLASSIFIED",
+        "score": 0.02
+      },
+      {
+        "node_id": "c4e8f31d-0ebd-4d4b-9ee7-5cdc8af7f67e",
+        "heading": "UNCLASSIFIED",
+        "score": 0.025
+      },
+      {
+        "node_id": "2d76fbeb-b63b-4d85-b603-14a84e757662",
+        "heading": "NATIONAL DEFENSE STRATEGY",
+        "score": 0.825
+      }
+    ],
+    "selected_id": "2d76fbeb-b63b-4d85-b603-14a84e757662",
+    "selected": "NATIONAL DEFENSE STRATEGY",
+    "timestamp": "2026-11-27T16:09:10.948017"
+  },
+  {
+    "step": 4,
+    "current_node_id": "25b71599-f544-432a-9361-0469c2d4f14b",
+    "current_node": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+    "candidates": [
+      {
+        "node_id": "4502f383-7700-4b1e-badd-02d4a68e3f1e",
+        "heading": "Consistent with the President's approach as detailed in the NSS, this Strategy prioritizes dealing with the greatest threats to Americans' interests. But it does not neglect the other threats. Rather, building on the President's approach, this Strategy relies on sensibly and prudently pressing and thus enabling U.S. allies and partners to take primary responsibility for defending against those other",
+        "score": 0.17
+      },
+      {
+        "node_id": "76ff56a8-3d91-4c18-bdc6-0fa206b7be28",
+        "heading": "18\nUNCLASSIFIED",
+        "score": 0.026
+      },
+      {
+        "node_id": "65eb9947-c649-4e3a-8fb0-145c5798985b",
+        "heading": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+        "score": 0.756
+      },
+      {
+        "node_id": "19dd2c56-b999-460b-86e9-95804decea38",
+        "heading": "threats, with critical but more limited U.S. support. In doing so, it sets the conditions for lasting peace through strength across all theaters.",
+        "score": 0.144
+      },
+      {
+        "node_id": "396b65d2-f8dd-4a7c-a6f8-2d60503262f7",
+        "heading": "To that end, the Department will prioritize strengthening incentives for allies and partners to take primary responsibility for their own defense in Europe, the Middle East, and on the Korean Peninsula, with critical but limited support from U.S. forces. At the same time, we will seek to make it as easy as possible for allies and partners to take on a greater share of the burden of our collective defense, including through close collaboration on force and operational planning and working closely to bolster their forces' readiness for key missions.",
+        "score": 0.162
+      },
+      {
+        "node_id": "80d6af87-b564-4a33-ac44-84e9f67a08a4",
+        "heading": "As President Trump has shown, there must be clear accountability. Incentives work and will be a critical part of our alliance policy. We will therefore prioritize cooperation and engagements with model allies-those who are spending as they need to and visibly doing more against threats in their regions, with critical but limited U.S. support-including through arms sales, defense industrial collaboration, intelligence-sharing, and other activities that leave our nations better off.",
+        "score": 0.149
+      },
+      {
+        "node_id": "5716d835-8e86-4132-9d91-15d05ebdcb59",
+        "heading": "In practical terms, DoW will proceed as follows:",
+        "score": 0.136
+      },
+      {
+        "node_id": "12cdb9b4-a985-4856-9222-70cf7bfa7bff",
+        "heading": "Western Hemisphere",
+        "score": 0.031
+      },
+      {
+        "node_id": "cf5c4cfb-f996-4fda-803a-51fd29aac28b",
+        "heading": "Europe",
+        "score": 0.057
+      },
+      {
+        "node_id": "c815832a-9ab2-45eb-ab9f-cd901abde1ac",
+        "heading": "Middle East.",
+        "score": 0.031
+      },
+      {
+        "node_id": "018f2a6c-d8ba-49eb-934b-9943c90e28e7",
+        "heading": "Africa.",
+        "score": 0.031
+      },
+      {
+        "node_id": "f7ff326a-b881-4826-8c9d-1c2dd813256f",
+        "heading": "Korean Peninsula.",
+        "score": 0.041
+      }
+    ],
+    "selected_id": "65eb9947-c649-4e3a-8fb0-145c5798985b",
+    "selected": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+    "timestamp": "2026-11-27T16:09:15.110559"
+  }
+]

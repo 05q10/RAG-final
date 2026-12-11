@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Simple, intuitive user interface",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MORGAN MONEY’s enhanced design provides you with a simple, aggregated view of your entire company’s holdings on one screen. Pre-trade compliance checks allow you to avoid investing more than your investment policy concentration limits through soft-blocks. So, before you even place a trade, you can see expected fund concentrations.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the Morgan Money portfolio overview dashboard showing a table of account balances and transaction details, accompanied by a caption describing the screen as offering a firmwide view of money market fund and separately managed account balances, risk exposures, transaction history, and upcoming dividend dates.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the Portfolio Overview screen displaying a Balance Summary with color-coded trade indicators (green, red, orange) next to account names, accompanied by a caption explaining that the indicators display transactions awaiting final submission for execution or approval.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

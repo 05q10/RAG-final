@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "[Zhang et al. 2018] Zhang, S.; Dinan, E.; Urbanek, J.; Szlam, A.; Kiela, D.; and Weston, J. 2018. Personalizing dialogue agents: I have a dog, do you have pets too? arXiv preprint arXiv:1801.07245.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Zhao, Romero, and Rudnicky 2018] Zhao, R.; Romero, O. J.; and Rudnicky, A. 2018. Sopo: a social intelligent negotiation dialogue system. In Proceedings of the 18th International Conference on Intelligent Virtual Agents, 239–246. ACM.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[Zhao, Zhao, and Ekenazi 2017] Zhao, T.; Zhao, R.; and Ekenazi, M. 2017. Learning discourse-level diversity for neural dialog models using conditional variational autoencoders. arXiv preprint arXiv:1703.10960.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

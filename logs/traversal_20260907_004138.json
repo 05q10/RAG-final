@@ -1,0 +1,102 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "626ee2ad-5974-4b1d-8bb2-cd9f9d7d448b",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "8b47807a-ed70-4243-96c1-879fd8f1e22b",
+        "heading": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.1069
+      },
+      {
+        "node_id": "69b2e2d0-7beb-4c5c-bd30-9c5c9bd37821",
+        "heading": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "score": 0.7717
+      }
+    ],
+    "selected_id": "69b2e2d0-7beb-4c5c-bd30-9c5c9bd37821",
+    "selected": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "timestamp": "2026-09-07T00:41:29.349880"
+  },
+  {
+    "step": 2,
+    "current_node_id": "69b2e2d0-7beb-4c5c-bd30-9c5c9bd37821",
+    "current_node": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "candidates": [
+      {
+        "node_id": "cab8884d-7dd2-4181-a02e-4b73dbf4496c",
+        "heading": "A Implementation Details",
+        "score": 0.0614
+      },
+      {
+        "node_id": "5aa5ee5b-93d3-4fba-bdc8-78eaa17a3e2a",
+        "heading": "B Human Evaluation",
+        "score": 0.0374
+      },
+      {
+        "node_id": "9ac56f82-a359-4a21-8b74-d55b2978efe7",
+        "heading": "C Training setup Details",
+        "score": 0.4614
+      },
+      {
+        "node_id": "cfa75395-b40d-473d-a44f-2c64dec7cbf2",
+        "heading": "D Further Details on Open-Domain QA",
+        "score": 0.0454
+      },
+      {
+        "node_id": "dc970763-8dd8-43b5-892a-73414057aab7",
+        "heading": "E Further Details on FEVER",
+        "score": 0.0374
+      },
+      {
+        "node_id": "5ad63703-1678-45f6-9b8c-a4cd2acdef1c",
+        "heading": "F Null Document Probabilities",
+        "score": 0.0366
+      },
+      {
+        "node_id": "e285807b-1fc2-4c1d-80c7-c1492bbee3c4",
+        "heading": "G Parameters",
+        "score": 0.7157
+      },
+      {
+        "node_id": "ebedab6a-6b67-47b7-8852-8aad0e3f0a20",
+        "heading": "H Retrieval Collapse",
+        "score": 0.0437
+      },
+      {
+        "node_id": "acefa02a-64cc-40fb-9446-457ea9b16613",
+        "heading": "I Number of instances per dataset",
+        "score": 0.0223
+      }
+    ],
+    "selected_id": "e285807b-1fc2-4c1d-80c7-c1492bbee3c4",
+    "selected": "G Parameters",
+    "timestamp": "2026-09-07T00:41:33.905448"
+  },
+  {
+    "step": 3,
+    "current_node_id": "e285807b-1fc2-4c1d-80c7-c1492bbee3c4",
+    "current_node": "G Parameters",
+    "candidates": [
+      {
+        "node_id": "37b32387-2cb1-4ab4-b453-0707c0f052bb",
+        "heading": "Our RAG models contain the trainable parameters for the BERT-base query and document encoder of DPR, with 110M parameters each (although we do not train the document encoder ourselves) and 406M trainable parameters from BART-large, 406M parameters, making a total of 626M trainable",
+        "score": 0.8646
+      },
+      {
+        "node_id": "fb807717-795b-4941-aa57-f127c8f905de",
+        "heading": "Table 7: Number of instances in the datasets used. *A hidden subset of this data is used for evaluation. The table lists the number of Train, Development, and Test instances for tasks including Natural Questions, TriviaQA, WebQuestions, CuratedTrue, Jeopardy Question Generation, MS-MARCO, FEVER-1-way, and FEVER-2-way.",
+        "score": 0.1374
+      },
+      {
+        "node_id": "1c33fada-db2c-43bf-a6c8-4176658bd3aa",
+        "heading": "parameters. The best performing \"closed-book\" (parametric only) open-domain QA model is T5-11B with 11 Billion trainable parameters. The T5 model with the closest number of parameters to our models is T5-large (770M parameters), which achieves a score of 28.9 EM on Natural Questions [52], substantially below the 44.5 that RAG-Sequence achieves, indicating that hybrid parametric/non-parametric models require far fewer trainable parameters for strong open-domain QA performance. The non-parametric memory index does not consist of trainable parameters, but does consists of 21M 728 dimensional vectors, consisting of 15.3B values. These can be easily stored at 8-bit floating point precision to manage memory and disk footprints.",
+        "score": 0.1589
+      }
+    ],
+    "selected_id": "37b32387-2cb1-4ab4-b453-0707c0f052bb",
+    "selected": "Our RAG models contain the trainable parameters for the BERT-base query and document encoder of DPR, with 110M parameters each (although we do not train the document encoder ourselves) and 406M trainable parameters from BART-large, 406M parameters, making a total of 626M trainable",
+    "timestamp": "2026-09-07T00:41:38.071471"
+  }
+]

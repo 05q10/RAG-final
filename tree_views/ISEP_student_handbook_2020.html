@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Tree — ROOT</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Inter',sans-serif; background:#fff; color:#1a1a1a; font-size:13px; line-height:1.5; }
+.layout { display:flex; height:100vh; overflow:hidden; }
+
+/* ── LEFT ── */
+.left { width:380px; flex-shrink:0; border-right:1px solid #e5e7eb; display:flex; flex-direction:column; background:#fafafa; }
+.left-header { padding:16px 16px 12px; border-bottom:1px solid #e5e7eb; background:#fff; }
+.left-header h1 { font-size:14px; font-weight:600; color:#111; letter-spacing:-0.01em; }
+.left-header p { font-size:11px; color:#9ca3af; margin-top:2px; }
+.toolbar { display:flex; gap:6px; padding:10px 12px; border-bottom:1px solid #e5e7eb; background:#fff; align-items:center; }
+.search { flex:1; border:1px solid #e5e7eb; border-radius:6px; padding:5px 10px; font-size:12px; font-family:'Inter',sans-serif; outline:none; color:#111; background:#f9fafb; transition:border-color 0.15s; }
+.search:focus { border-color:#6b7280; background:#fff; }
+.search::placeholder { color:#c4c9d4; }
+.tbtn { padding:5px 10px; border:1px solid #e5e7eb; border-radius:6px; background:#fff; font-size:11px; font-family:'Inter',sans-serif; color:#6b7280; cursor:pointer; white-space:nowrap; transition:all 0.12s; }
+.tbtn:hover { border-color:#9ca3af; color:#111; }
+.filters { display:flex; gap:5px; padding:8px 12px; border-bottom:1px solid #e5e7eb; background:#fff; flex-wrap:wrap; }
+.fpill { display:flex; align-items:center; gap:4px; padding:2px 8px; border-radius:20px; border:1px solid #e5e7eb; font-size:10px; font-weight:500; cursor:pointer; color:#6b7280; transition:opacity 0.12s; user-select:none; }
+.fpill .dot { width:6px; height:6px; border-radius:50%; }
+.fpill[data-t="heading"] .dot  { background:#3b82f6; }
+.fpill[data-t="paragraph"] .dot { background:#8b5cf6; }
+.fpill[data-t="table"] .dot    { background:#f59e0b; }
+.fpill[data-t="figure"] .dot   { background:#ec4899; }
+.fpill.off { opacity:0.3; }
+.tree-scroll { flex:1; overflow-y:auto; padding:8px 0; }
+.tree-scroll::-webkit-scrollbar { width:4px; }
+.tree-scroll::-webkit-scrollbar-thumb { background:#e5e7eb; border-radius:2px; }
+
+/* ── TREE ROWS ── */
+.trow { display:flex; align-items:center; padding:0 10px; height:28px; cursor:pointer; transition:background 0.08s; gap:2px; }
+.trow:hover { background:#f3f4f6; }
+.trow.active { background:#eff6ff !important; }
+.trow.filtered-out { display:none; }
+.connectors { display:flex; align-items:stretch; height:28px; flex-shrink:0; }
+.conn { width:16px; flex-shrink:0; position:relative; }
+.conn.vline::before { content:''; position:absolute; left:7px; top:0; bottom:0; width:1px; background:#d1d5db; }
+.conn.elbow::before { content:''; position:absolute; left:7px; top:0; bottom:14px; width:1px; background:#d1d5db; }
+.conn.elbow::after  { content:''; position:absolute; left:7px; top:14px; width:9px; height:1px; background:#d1d5db; }
+.expander { width:16px; height:16px; flex-shrink:0; display:flex; align-items:center; justify-content:center; border-radius:3px; border:1px solid #e5e7eb; background:#fff; font-size:9px; color:#9ca3af; cursor:pointer; margin-right:5px; font-weight:600; line-height:1; transition:all 0.1s; }
+.expander:hover { border-color:#9ca3af; color:#374151; }
+.expander.leaf { border-color:transparent; background:transparent; color:transparent; cursor:default; }
+.badge { font-size:8.5px; font-weight:600; padding:1px 5px; border-radius:3px; margin-right:6px; flex-shrink:0; letter-spacing:0.03em; }
+.b-heading   { background:#eff6ff; color:#2563eb; }
+.b-paragraph { background:#f5f3ff; color:#7c3aed; }
+.b-table     { background:#fffbeb; color:#d97706; }
+.b-figure    { background:#fdf2f8; color:#db2777; }
+.trow-label { font-size:11.5px; color:#374151; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
+.trow-label.is-heading { font-weight:600; color:#111; }
+.trow-label.is-root    { font-weight:700; color:#111; }
+.trow-pg { font-size:10px; color:#c4c9d4; flex-shrink:0; margin-left:6px; font-family:'Fira Mono',monospace; }
+
+/* ── RIGHT ── */
+.right { flex:1; display:flex; flex-direction:column; overflow:hidden; background:#fff; }
+.breadcrumb { padding:10px 20px; border-bottom:1px solid #e5e7eb; display:flex; align-items:center; gap:4px; flex-wrap:wrap; min-height:40px; }
+.bc-item { font-size:11px; color:#9ca3af; cursor:pointer; white-space:nowrap; }
+.bc-item:hover { color:#374151; }
+.bc-item.cur { color:#111; font-weight:500; }
+.bc-sep { color:#d1d5db; font-size:11px; }
+.detail { flex:1; overflow-y:auto; padding:24px; }
+.detail::-webkit-scrollbar { width:4px; }
+.detail::-webkit-scrollbar-thumb { background:#e5e7eb; border-radius:2px; }
+.empty { display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; gap:8px; }
+.empty svg { width:40px; height:40px; opacity:0.2; }
+.empty p { font-size:13px; color:#9ca3af; }
+.empty small { font-size:11px; color:#c4c9d4; }
+.card { max-width:700px; border:1px solid #e5e7eb; border-radius:10px; overflow:hidden; animation:fadeUp 0.15s ease; }
+@keyframes fadeUp { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+.card-top { padding:18px 20px 14px; border-bottom:1px solid #f3f4f6; position:relative; }
+.card-accent { position:absolute; top:0; left:0; right:0; height:3px; border-radius:10px 10px 0 0; }
+.acc-heading   { background:#3b82f6; }
+.acc-paragraph { background:#8b5cf6; }
+.acc-table     { background:#f59e0b; }
+.acc-figure    { background:#ec4899; }
+.card-type-row { display:flex; align-items:center; gap:8px; margin-bottom:8px; margin-top:4px; }
+.card-type-tag { font-size:10px; font-weight:600; padding:2px 8px; border-radius:20px; letter-spacing:0.04em; text-transform:uppercase; }
+.card-id { font-size:10px; color:#9ca3af; font-family:'Fira Mono',monospace; }
+.card-title { font-size:15px; font-weight:600; color:#111; line-height:1.4; margin-bottom:12px; }
+.meta-row { display:flex; gap:8px; flex-wrap:wrap; }
+.meta-pill { display:flex; align-items:center; gap:4px; font-size:10.5px; color:#6b7280; background:#f9fafb; border:1px solid #e5e7eb; padding:2px 8px; border-radius:5px; }
+.meta-pill b { color:#111; font-weight:500; }
+.meta-pill.clickable { cursor:pointer; }
+.meta-pill.clickable:hover { border-color:#9ca3af; }
+.card-body { padding:16px 20px; display:flex; flex-direction:column; gap:14px; }
+.section-head { font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:0.07em; color:#9ca3af; margin-bottom:7px; display:flex; align-items:center; gap:8px; }
+.section-head::after { content:''; flex:1; height:1px; background:#f3f4f6; }
+.summary-box { background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:12px 14px; font-size:12px; color:#166534; line-height:1.7; }
+.text-box { background:#f9fafb; border:1px solid #e5e7eb; border-radius:6px; padding:12px 14px; font-size:12px; color:#374151; line-height:1.75; white-space:pre-wrap; word-break:break-word; font-family:'Fira Mono',monospace; max-height:280px; overflow-y:auto; }
+.text-box::-webkit-scrollbar { width:3px; }
+.text-box::-webkit-scrollbar-thumb { background:#e5e7eb; }
+.children-list { display:flex; flex-direction:column; gap:4px; }
+.child-row { display:flex; align-items:center; gap:8px; padding:7px 10px; border:1px solid #e5e7eb; border-radius:6px; cursor:pointer; transition:all 0.1s; background:#fff; }
+.child-row:hover { background:#f9fafb; border-color:#d1d5db; }
+.child-label { font-size:11.5px; color:#374151; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; }
+.child-arrow { color:#d1d5db; font-size:13px; }
+.child-pg { font-size:10px; color:#c4c9d4; font-family:'Fira Mono',monospace; flex-shrink:0; }
+</style>
+</head>
+<body>
+<div class="layout">
+  <div class="left">
+    <div class="left-header">
+      <h1>Document Tree</h1>
+      <p>ROOT</p>
+    </div>
+    <div class="toolbar">
+      <input class="search" id="search" placeholder="Search…" autocomplete="off">
+      <button class="tbtn" onclick="expandAll()">Expand</button>
+      <button class="tbtn" onclick="collapseAll()">Collapse</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="tree-scroll" id="tree-scroll"></div>
+  </div>
+  <div class="right">
+    <div class="breadcrumb" id="breadcrumb">
+      <span style="font-size:11px;color:#d1d5db">Select a node to inspect</span>
+    </div>
+    <div class="detail" id="detail">
+      <div class="empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 7h18M3 12h18M3 17h10"/>
+        </svg>
+        <p>No node selected</p>
+        <small>Click any node in the tree on the left</small>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const TREE={"id": "8f1df135-ddfd-4c22-b06c-6b3c3c6cbffd", "type": "heading", "text": "ROOT", "level": 0, "page_start": 1, "page_end": 24, "summary": "The ISEP Student Guide 2020 cover showcases a vibrant abstract background, student photos, the NUS Graduate School logo, and the title “Integrative Sciences & Engineering Programme,” while the guide’s table lists faculty‑taught courses, lab rotations, compulsory modules, and required activities such as the Student Ambassador and Buddy Schemes, PhD Oral Defence Seminars, seminars, workshops, and conference organization, with teaching‑hour limits and review procedures. International scholarship recipients must complete 312 hours of Graduate Assistantship service—recorded for teaching, lab supervision, research, and development—within specified August and January intake deadlines, and a Thesis Advisory Committee (TAC) must be formed within two months of supervisor confirmation, including a supervisor, optional co‑supervisor, and at least two non‑supervisory members from other faculties, with a chair nominated by the supervisor. The PhD qualifying examination requires a 30‑page report and a recommendation to ISEP, which also offers counseling, a 24‑hour hotline, and wellness resources; the GS6889B module trains students in academic writing, presentation, publication, IP, and ethics, while a disciplinary performance review flowchart outlines escalating actions for CAPs below 3.80, from warnings to potential termination, with an exit review for reinstatement.", "embedding": null, "paper_name": null, "children": [{"id": "71370f3e-e529-4b89-8d28-13c98d965ae2", "type": "figure", "text": "Cover page of the ISEP Student Guide 2020, featuring a colorful abstract background with circular inset photos of students, the NUS Graduate School logo, and the text 'Integrative Sciences & Engineering Programme'.", "level": null, "page_start": 1, "page_end": 1, "summary": "The cover of the ISEP Student Guide 2020 features a vibrant abstract background, circular inset photos of students, the NUS Graduate School logo, and the title “Integrative Sciences & Engineering Programme,” serving as an introductory visual for the guide.", "embedding": null, "paper_name": null, "children": []}, {"id": "23d6cf82-bd07-4602-a088-c17f420a3e0f", "type": "heading", "text": "Coursework Requirements", "level": 1, "page_start": 3, "page_end": 11, "summary": "The table outlines NUS‑faculty taught courses, lab rotations, and other modules, listing compulsory courses with descriptions and specific requirements. It also details required coursework activities such as the ISEP Student Ambassador and Buddy Schemes, attendance of PhD Oral Defence Seminars, giving seminars or workshops, and conference organization, each with item numbers, required hours, and descriptions. For items (4)–(6) a maximum of 5 teaching hours may be claimed, with any excess requiring review and approval by the ISEP Director.", "embedding": null, "paper_name": null, "children": [{"id": "15c689f9-8d89-481d-ba44-d816d365ec47", "type": "table", "text": "A table detailing coursework requirements, including areas such as coursework conducted by NUS faculty and lab rotations, with specific requirements and descriptions for compulsory courses and other modules.", "level": null, "page_start": 3, "page_end": 3, "summary": "The table outlines the coursework requirements for students, covering courses taught by NUS faculty, lab rotations, and other modules. It specifies compulsory courses and provides descriptions and specific requirements for each. The purpose is to give a comprehensive overview of the academic curriculum.", "embedding": null, "paper_name": null, "children": []}, {"id": "0c14845f-b309-41be-bac9-7a29cf3aa440", "type": "table", "text": "A table listing coursework requirements with columns for item number, activity name, hours required, and detailed descriptions. It includes items such as ISEP Student Ambassador Scheme, ISEP Buddy Scheme, Attendance of ISEP PhD Oral Defence Seminars, Giving a seminar or Conducting a workshop, and Conference Organization.", "level": null, "page_start": 10, "page_end": 10, "summary": "The text describes a coursework requirements table that lists various academic activities, each with an item number, activity name, required hours, and detailed descriptions. Key items include the ISEP Student Ambassador Scheme, ISEP Buddy Scheme, attendance of ISEP PhD Oral Defence Seminars, giving a seminar or conducting a workshop, and conference organization. The purpose is to outline the required coursework activities and their specifications for students.", "embedding": null, "paper_name": null, "children": []}, {"id": "b068adc0-d0c4-4f13-9a3f-e06aaa46cd5b", "type": "paragraph", "text": "Note for (4) – (6), up to 5 teaching hours could be claimed for any of the above approved academic/educational activities. Any claim of number of teaching hours exceeding the 5-hour cap for any of the activities above is subject to review and approval by the ISEP Director.", "level": null, "page_start": 11, "page_end": 11, "summary": "The note specifies that for items (4)–(6), a maximum of 5 teaching hours may be claimed for any approved academic or educational activity. Claims exceeding this 5‑hour cap must be reviewed and approved by the ISEP Director.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "973b27d0-8309-4aa8-ab62-ba29dea8ea86", "type": "heading", "text": "Graduate Assistantship Programme", "level": 1, "page_start": 11, "page_end": 13, "summary": "International students receiving the ISEP Scholarship must complete 312 hours of service under the Graduate Assistantship Programme, which records teaching/lab supervision, research duties, and developmental assignments with specified limits and clocking methods, and awardees receive no remuneration. They must plan the required annual hours with supervisors and adhere to the nomination process diagram that outlines steps and deadlines for August and January intakes. Meeting these deadlines is essential to avoid consequences.", "embedding": null, "paper_name": null, "children": [{"id": "63196ac8-3ef1-4dbd-86f3-b78b829070fc", "type": "paragraph", "text": "Since AY2014/2015, all international students awarded the ISEP Scholarship are required to perform duties under the Graduate Assistantship Programme as set out in the table below.", "level": null, "page_start": 11, "page_end": 11, "summary": "International students awarded the ISEP Scholarship must fulfill duties under the Graduate Assistantship Programme, a requirement that has been in effect since the 2014/2015 academic year.", "embedding": null, "paper_name": null, "children": []}, {"id": "673b2026-98e1-472a-bb27-6f2cf339ff1e", "type": "table", "text": "A summary box indicating the total hours required to serve during candidature is 312 hours.", "level": null, "page_start": 11, "page_end": 11, "summary": "The summary box specifies that 312 hours of service are required during the candidature period.", "embedding": null, "paper_name": null, "children": []}, {"id": "f62b14fa-a5ec-4610-885f-6280487ac653", "type": "paragraph", "text": "The below table sets out the maximum hours that can be clocked under the respective categories:", "level": null, "page_start": 11, "page_end": 11, "summary": "The table outlines the maximum hours that may be recorded for each category.", "embedding": null, "paper_name": null, "children": []}, {"id": "5fe9f479-7654-43d9-8490-e2cbfad1e27d", "type": "heading", "text": "TABLE 2", "level": 2, "page_start": 11, "page_end": 13, "summary": "The Graduate Assistantship Programme records hours for teaching/lab supervision, research duties, and developmental assignments, specifying limits and clocking methods, while awardees receive no remuneration and must plan required annual hours with supervisors. A diagram details the nomination process for Supervisors and TAC members, outlining steps and deadlines for August and January intakes and stressing the importance of meeting these deadlines to avoid consequences.", "embedding": null, "paper_name": null, "children": [{"id": "1357878d-3c35-4984-aeae-9cd8f40153cd", "type": "table", "text": "A table detailing the modes of clocking Graduate Assistantship Programme hours, including hours limits and remarks for Teaching/Laboratory Supervision, Research Assistant duties, and Other developmental assignments.", "level": null, "page_start": 11, "page_end": 11, "summary": "The text describes a table that outlines how Graduate Assistantship Programme hours are recorded, specifying hour limits and remarks for each category. It covers teaching/laboratory supervision, research assistant duties, and other developmental assignments, providing guidance on the appropriate clocking methods for each type of activity.", "embedding": null, "paper_name": null, "children": []}, {"id": "bc7bd2dd-e57f-4927-af3a-fc4d4bdcb270", "type": "paragraph", "text": "1. The awardee will not be paid any remuneration for the hours clocked under the Graduate Assistantship Programme.\n2. The awardee should work with the supervisor(s) on the plan to fulfil the required hours on a yearly (Academic Year) basis.", "level": null, "page_start": 11, "page_end": 11, "summary": "The Graduate Assistantship Programme specifies that awardees receive no remuneration for logged hours and must collaborate with supervisors to plan and meet the required annual hours.", "embedding": null, "paper_name": null, "children": []}, {"id": "32224e3a-b63b-4625-9eb1-affa83d7353a", "type": "figure", "text": "Workflow diagram for the Nomination of Supervisor and TAC, detailing timelines for Aug and Jan intakes and consequences for missing deadlines.", "level": null, "page_start": 13, "page_end": 13, "summary": "The diagram outlines the nomination process for Supervisors and TAC members, specifying the required steps and deadlines for the August and January intake periods. It highlights the consequences of missing these deadlines, emphasizing the importance of timely completion.", "embedding": null, "paper_name": null, "children": []}]}]}, {"id": "f4c0eae1-8ba1-4f62-ad61-88387e4e95d1", "type": "heading", "text": "Thesis Advisory Committee (TAC)", "level": 1, "page_start": 13, "page_end": 24, "summary": "The TAC must be formed within two months of supervisor confirmation, with specific deadlines for August and January intakes, and must include a supervisor, optional co‑supervisor, at least two non‑supervisory members (max five) with at least one from another faculty; the supervisor nominates a chair who must be an ISEP supervisor and is appointed before the first formal meeting. The PhD qualifying examination requires a 30‑page report and a form, after which the TAC/Supervisor forwards a recommendation to ISEP for approval, while ISEP provides counseling, a 24‑hour hotline, and encourages professional and social engagement through senior‑led activities and campus wellness resources. The GS6889B module equips graduate students with academic writing, presentation, publication, IP guidance, and a two‑day ethics workshop covering mentoring, authorship, conflicts of interest, and sensitive research, whereas the disciplinary performance review flowchart outlines escalating actions for students with a CAP below 3.80, including warnings, allowance suspensions, mandatory modules, stipend reductions, and potential termination, with an exit review allowing reinstatement if performance improves.", "embedding": null, "paper_name": null, "children": [{"id": "78a5b6d5-a34b-4b73-a1ee-eb4bf0541495", "type": "paragraph", "text": "The Thesis Advisory Committee must be formed within 2 months after the student has confirmed his/her supervisor. For students enrolled in the Aug intake, it is 01 Mar (of the following year); For students in the Jan intake, it is 01 Aug of the same year.", "level": null, "page_start": 13, "page_end": 13, "summary": "The thesis advisory committee must be established within two months after a student confirms a supervisor. For August intake students, the deadline is March 1 of the following year; for January intake students, it is August 1 of the same year. This sets the timeline for committee formation.", "embedding": null, "paper_name": null, "children": []}, {"id": "513de7db-bfc7-45d3-848d-0df0601d1a4c", "type": "heading", "text": "Composition of TAC", "level": 2, "page_start": 13, "page_end": 13, "summary": "The TAC must consist of a supervisor, an optional co‑supervisor, and at least two non‑supervisory members, with a maximum of five people, and must include at least one member from a different faculty to ensure cross‑disciplinary representation. A table in the policy lists possible role combinations and total member counts, outlining the various configurations of Main Supervisor, Co‑supervisors, and Non‑supervisory members. The supervisor and student are jointly responsible for forming the TAC promptly, but the supervisor cannot chair it; instead, the Chair is nominated by the supervisor, must be an ISEP supervisor, and is appointed by ISEP before the student’s first formal meeting to provide independent oversight.", "embedding": null, "paper_name": null, "children": [{"id": "7fba9709-5c5a-4e10-9652-932de8e56d4d", "type": "paragraph", "text": "1. The TAC should consist of the supervisor, co-supervisor (if any) and at least two other non-supervisory members (capped at 5 persons in the TAC).", "level": null, "page_start": 13, "page_end": 13, "summary": "The TAC must include the supervisor, a co‑supervisor if applicable, and at least two additional non‑supervisory members, with a maximum of five people in total.", "embedding": null, "paper_name": null, "children": []}, {"id": "55f3f161-637a-44f9-bf1d-0fa59907243f", "type": "paragraph", "text": "The possible compositions of a TAC are listed in the table below.", "level": null, "page_start": 13, "page_end": 13, "summary": "The text indicates that a table lists the possible compositions of a TAC.", "embedding": null, "paper_name": null, "children": []}, {"id": "b46c2929-7f53-423d-8319-c06012f201b2", "type": "table", "text": "Table listing possible compositions of a TAC with columns for Main Supervisor, Co-supervisor (1), Co-supervisor (2), Non-supervisory member (1), Non-supervisory member 2, and Total no. in the TAC.", "level": null, "page_start": 13, "page_end": 13, "summary": "The text describes a table that enumerates possible compositions of a Technical Advisory Committee (TAC). It lists columns for a Main Supervisor, two Co‑supervisors, two Non‑supervisory members, and the total number of members in the TAC. The purpose is to outline the various role combinations and overall committee size.", "embedding": null, "paper_name": null, "children": []}, {"id": "f280d142-6df7-4ddc-83cc-5b20eaa5e12f", "type": "paragraph", "text": "2. At least one member of the TAC should be from a different Faculty/School to that of the student/supervisor.", "level": null, "page_start": 13, "page_end": 13, "summary": "The rule mandates that the Technical Advisory Committee (TAC) must include at least one member from a faculty or school different from that of the student or supervisor, ensuring cross‑disciplinary representation.", "embedding": null, "paper_name": null, "children": []}, {"id": "e3b56f4f-f794-4f49-87e0-64a8bda92e82", "type": "paragraph", "text": "3. Both the supervisor and student are jointly responsible for the timely formation of the TAC.", "level": null, "page_start": 13, "page_end": 13, "summary": "Supervisor and student jointly bear responsibility for forming the TAC in a timely manner.", "embedding": null, "paper_name": null, "children": []}, {"id": "0ad26475-dfa9-44c1-97d3-d7a49fa8ea4a", "type": "paragraph", "text": "4. No-one directly involved in supervising the student shall act as the Chair of the TAC. ISEP would review and appoint the Chair of the TAC. The Chair should be appointed before the first formal meeting with the student.", "level": null, "page_start": 13, "page_end": 13, "summary": "The policy prohibits any supervisor from chairing the TAC. ISEP reviews and appoints the Chair, who must be named before the student’s first formal meeting. This ensures independent oversight of the student’s progress.", "embedding": null, "paper_name": null, "children": []}, {"id": "761633cd-e13c-4d93-beb4-95a03d93b88c", "type": "paragraph", "text": "5. The Chair of the TAC should be nominated by the supervisor and the Chairperson has to be an ISEP supervisor.", "level": null, "page_start": 13, "page_end": 13, "summary": "The Chair of the TAC must be nominated by the supervisor and must be an ISEP supervisor.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "90812ce8-90e3-4cbb-8d29-6249d81160fe", "type": "heading", "text": "Procedures", "level": 2, "page_start": 16, "page_end": 21, "summary": "The PhD Qualifying Examination process requires students to submit a form and a 30‑page report, after which the TAC/Supervisor evaluates and forwards the recommendation to ISEP, which then approves or disapproves the candidacy and notifies all parties. UCS provides individual counseling, crisis intervention, and a 24‑hour hotline (LifeLine NUS) for students in distress, located on level 2 of the UHC. ISEP students are encouraged to build professional and social connections through senior‑led activities such as research updates, book clubs, informal meetings, and ad‑hoc events like Movie Night and Community Engagement Day, while the university also offers campus sports facilities, wellness activities, and career enhancement workshops.", "embedding": null, "paper_name": null, "children": [{"id": "eeb3b679-84dc-41e5-8799-0b4c892d7305", "type": "table", "text": "A table detailing the procedures for the PhD Qualifying Examination, divided by roles (Student, TAC/Supervisor, ISEP). It specifies that the Student must submit a PhD Qualifying Examination Form and a detailed written report of up to 30 pages (including abstract, general field, literature review, preliminary results, research plan, and expected outcome) to the supervisor and TAC members before the oral examination. The Student also schedules the examination date and time. The TAC/Supervisor conducts the examination, recommends continuation or termination of candidacy, and forwards the completed form to the ISEP office no later than one week after the examination. The ISEP reviews the comments, approves or disapproves the continuation of the Student's candidature, and notifies the Student and TAC members via email.", "level": null, "page_start": 16, "page_end": 16, "summary": "The table outlines the PhD Qualifying Examination process, detailing responsibilities for Students, TAC/Supervisors, and ISEP. Students submit a form and a 30‑page report, schedule the exam, and the TAC/Supervisor evaluates and recommends continuation or termination, forwarding the form to ISEP. ISEP reviews the recommendation, approves or disapproves the candidacy, and notifies all parties by email.", "embedding": null, "paper_name": null, "children": []}, {"id": "fbc196ae-ba88-4950-9b1b-7a6cff6e83a4", "type": "paragraph", "text": "The University Counselling Services (UCS) offers a wide range of services such as individual counselling and crisis intervention. It is located at level 2 of the UHC. A 24-hour hotline is available for students in extreme distress and cannot wait for a scheduled appointment. Students can call LifeLine NUS at 6516 7777 for immediate assistance or contact Dr Joan Lee at ngslscj@nus.edu.sg.", "level": null, "page_start": 21, "page_end": 21, "summary": "The University Counselling Services (UCS) offers individual counselling, crisis intervention, and a 24‑hour hotline for students in extreme distress. Located on level 2 of the UHC, students can call LifeLine NUS at 6516 7777 or email Dr Joan Lee (ngslscj@nus.edu.sg) for immediate assistance.", "embedding": null, "paper_name": null, "children": []}, {"id": "1060284c-0616-4704-b21c-7fa074898dad", "type": "paragraph", "text": "Students are welcome to use the sports facilities on campus. More information can be found at https://uci.nus.edu.sg/suu/facilities/about-suu-sports-facilities/.", "level": null, "page_start": 21, "page_end": 21, "summary": "Students can use campus sports facilities, with additional details available at the provided UCI NUS SUU website.", "embedding": null, "paper_name": null, "children": []}, {"id": "e00d84c1-4f4d-4918-9113-ba02786c40e0", "type": "heading", "text": "Activities for ISEP students", "level": 3, "page_start": 21, "page_end": 21, "summary": "ISEP students are encouraged to build professional and social connections through senior‑led activities such as research updates, book clubs, and informal meetings. They can join research communities, support groups, and interest groups, while the program also supports ad‑hoc events like Movie Night and Community Engagement Day. Additionally, the university offers wellness activities and career enhancement workshops to support the student body.", "embedding": null, "paper_name": null, "children": [{"id": "0046f292-1f3e-43e0-8afa-e320a25feca0", "type": "paragraph", "text": "ISEP students are encouraged to foster professional and social connections with each other. Senior students are expected to guide the juniors and take a leadership role in organizing and running various activities for students. Activities include research updates, book clubs and regular online/physical informal meetings. Students can join one of the Student Research Communities, Student Support Groups and interest groups e.g. sports, performing arts etc. to forge meaningful ties with other students. Throughout the year, the program will support ad-hoc events such as Movie Night and Community Engagement Day. The University also organizes wellness activities and career enhancement workshops for the student body.", "level": null, "page_start": 21, "page_end": 21, "summary": "ISEP students are encouraged to build professional and social connections, with seniors leading activities such as research updates, book clubs, and informal meetings. Students can join research communities, support groups, and interest groups, while the program supports ad‑hoc events like Movie Night and Community Engagement Day. The university also offers wellness activities and career enhancement workshops to support the student body.", "embedding": null, "paper_name": null, "children": []}]}]}, {"id": "998bad04-c542-4ece-ba21-b4e6e5ab0453", "type": "heading", "text": "GS6889B Academic Skills and Research Ethics (2 MCs, CS/CU) (ONLY for SCELSE/IDS/MBI students)", "level": 2, "page_start": 23, "page_end": 23, "summary": "The GS6889B module equips graduate students with essential academic skills, covering writing, presentation, publication processes, and intellectual property/patent guidance. It also offers a two‑day ethics workshop that explores mentoring, authorship, conflicts of interest, and the handling of ethically sensitive research subjects. Designed for SCELSE/IDS/MBI students, the course provides a comprehensive foundation in both practical research skills and ethical considerations.", "embedding": null, "paper_name": null, "children": [{"id": "fef291e5-ab6d-4b48-b519-020b0a0c62eb", "type": "paragraph", "text": "The module equips students with the academic know-how to succeed in graduate school. Students shall be coached by university experts on their academic writing and presentation skills and receive guidance on the process of scientific publication, as well as to intellectual property and patent issues. Students shall participate in a two-day ethics workshop, where they will analyze ethical issues and dilemmas associated with mentoring, authorship, conflicts of interest and dealing with ethically sensitive research subjects.", "level": null, "page_start": 23, "page_end": 23, "summary": "The module equips graduate students with academic skills, including writing, presentation, publication processes, and intellectual property/patent guidance. It also includes a two‑day ethics workshop that examines mentoring, authorship, conflicts of interest, and handling ethically sensitive research subjects.", "embedding": null, "paper_name": null, "children": []}]}, {"id": "2aff72ce-aadf-4ff0-bf0f-16b21d5c9e35", "type": "heading", "text": "Annex 2", "level": 2, "page_start": 23, "page_end": 24, "summary": "The flowchart outlines a disciplinary performance review for students whose CAP falls below 3.80, detailing escalating actions such as warning letters, suspension of educational allowances, mandatory module completion, and possible stipend reductions or termination. An exit review allows reinstatement if the CAP improves above 3.80 at any stage, otherwise the student may face continued suspension and stipend adjustments. The accompanying description features a swirling orange, yellow, and red background with a white rectangle displaying the NUS Graduate School logo, the title “Integrative Sciences & Engineering Programme,” and the program’s address at University Hall, Tan Chin Tuan Wing.", "embedding": null, "paper_name": null, "children": [{"id": "05013e87-44da-4c4d-aaf1-1a3fecace096", "type": "heading", "text": "Flowchart for Performance Review:", "level": 3, "page_start": 23, "page_end": 24, "summary": "The flowchart outlines a disciplinary performance review for students whose CAP falls below 3.80, detailing escalating actions such as warning letters, suspension of educational allowances, mandatory module completion, and possible stipend reductions or termination. The process allows for an exit review if the CAP improves above 3.80 at any stage, leading to either continued suspension and stipend adjustments or reinstatement. The accompanying description features an abstract background of swirling orange, yellow, and red patterns, overlaid with a white rectangle displaying the NUS Graduate School logo, the title “Integrative Sciences & Engineering Programme,” and the program’s address at University Hall, Tan Chin Tuan Wing.", "embedding": null, "paper_name": null, "children": [{"id": "0db7f87a-c2b7-4e22-bbeb-756fcc02c050", "type": "figure", "text": "A flowchart illustrating the performance review process. It begins with 'CAP below 3.80'. If 'Yes', a 'First time: Warning letter' is issued. The student must then 'Read at least 1 module'. If 'CAP below 3.80' is still 'Yes', a 'Second time' action occurs: 'a) Warning letter' and 'b) Suspend educational allowances (EA)'. The student must 'Read at least 1 module' again. If 'CAP below 3.80' is 'Yes' a third time, the 'Third time' actions are: 'a) Warning letter', 'b) Continue to suspend EA', and 'c) Students with CAP between 3.50 - 3.79 (reduction of research scholarship (RS) stipend to faculty level, until CAP recovers / research performance is excellent)' or 'CAP below 3.50 (advise to withdraw; termination of RS and candidature)'. If 'CAP below 3.80' is 'No' at any stage, the process leads to 'Exit Review'.", "level": null, "page_start": 23, "page_end": 23, "summary": "The flowchart outlines a disciplinary performance review process for students whose CAP falls below 3.80, detailing escalating actions—warning letters, suspension of educational allowances, mandatory module completion, and potential reduction or termination of research scholarship stipends—based on repeated low CAP scores. The process culminates in either continued suspension and stipend adjustments or an exit review if the CAP improves above 3.80 at any stage.", "embedding": null, "paper_name": null, "children": []}, {"id": "c5fa4dca-f41e-49c8-91a1-41a9c0b1aec8", "type": "figure", "text": "A colorful abstract background featuring swirling orange, yellow, and red patterns with a white rectangular overlay containing the NUS Graduate School logo and the text 'Integrative Sciences & Engineering Programme' along with the address 'University Hall, #05-03, Tan Chin Tuan Wing Level 5, 21 Lower Kent Ridge Road, Singapore 119077'.", "level": null, "page_start": 24, "page_end": 24, "summary": "The description details an abstract background image with swirling orange, yellow, and red patterns. It includes a white rectangular overlay that displays the NUS Graduate School logo, the title “Integrative Sciences & Engineering Programme,” and the program’s address at University Hall, Tan Chin Tuan Wing.", "embedding": null, "paper_name": null, "children": []}]}]}]}]};
+const nodeMap={},nodeParent={};
+function index(n,p=null,d=0){n._depth=d;nodeMap[n.id]=n;nodeParent[n.id]=p;(n.children||[]).forEach(c=>index(c,n,d+1));}
+index(TREE);
+const TC={
+  heading:  {label:'HDG', badge:'b-heading',   dot:'#3b82f6',tag:'#eff6ff',tagc:'#2563eb',acc:'acc-heading'},
+  paragraph:{label:'PARA',badge:'b-paragraph',dot:'#8b5cf6',tag:'#f5f3ff',tagc:'#7c3aed',acc:'acc-paragraph'},
+  table:    {label:'TBL', badge:'b-table',     dot:'#f59e0b',tag:'#fffbeb',tagc:'#d97706',acc:'acc-table'},
+  figure:   {label:'FIG', badge:'b-figure',    dot:'#ec4899',tag:'#fdf2f8',tagc:'#db2777',acc:'acc-figure'},
+};
+function tc(t){return TC[t]||TC.paragraph;}
+const counts={};
+Object.values(nodeMap).forEach(n=>counts[n.type]=(counts[n.type]||0)+1);
+const hiddenTypes=new Set();
+const filtersEl=document.getElementById('filters');
+Object.keys(TC).forEach(type=>{
+  if(!counts[type])return;
+  const p=document.createElement('div');
+  p.className='fpill';p.dataset.t=type;
+  p.innerHTML=`<div class="dot"></div>${type} <span style="color:#c4c9d4;margin-left:2px">${counts[type]}</span>`;
+  p.onclick=()=>{hiddenTypes.has(type)?(hiddenTypes.delete(type),p.classList.remove('off')):(hiddenTypes.add(type),p.classList.add('off'));applyFilter();};
+  filtersEl.appendChild(p);
+});
+const expanded=new Set([TREE.id]);
+function expandAll(){Object.keys(nodeMap).forEach(id=>expanded.add(id));renderTree();applyFilter();}
+function collapseAll(){expanded.clear();expanded.add(TREE.id);renderTree();applyFilter();}
+function renderTree(){const s=document.getElementById('tree-scroll');s.innerHTML='';walk(TREE,[],s);}
+function walk(node,ancestors,container){
+  const hasKids=(node.children||[]).length>0;
+  const row=document.createElement('div');
+  row.className='trow';row.dataset.id=node.id;row.dataset.type=node.type;
+  const conn=document.createElement('div');conn.className='connectors';
+  ancestors.forEach((isLast,i)=>{
+    const seg=document.createElement('div');
+    seg.className=i===ancestors.length-1?'conn elbow':(isLast?'conn':'conn vline');
+    conn.appendChild(seg);
+  });
+  row.appendChild(conn);
+  const exp=document.createElement('div');
+  exp.className='expander'+(hasKids?'':' leaf');
+  exp.textContent=hasKids?(expanded.has(node.id)?'−':'+'):'';
+  if(hasKids){exp.onclick=e=>{e.stopPropagation();expanded.has(node.id)?expanded.delete(node.id):expanded.add(node.id);renderTree();applyFilter();};}
+  row.appendChild(exp);
+  const cfg=tc(node.type);
+  const badge=document.createElement('span');badge.className=`badge ${cfg.badge}`;badge.textContent=cfg.label;
+  row.appendChild(badge);
+  const lbl=document.createElement('span');
+  const depth=ancestors.length;
+  lbl.className='trow-label'+(depth===0?' is-root':node.type==='heading'?' is-heading':'');
+  lbl.textContent=(node.text||'').slice(0,80)||'—';
+  row.appendChild(lbl);
+  if(node.page_start){const pg=document.createElement('span');pg.className='trow-pg';pg.textContent=node.page_start===node.page_end?`${node.page_start}`:`${node.page_start}–${node.page_end}`;row.appendChild(pg);}
+  row.onclick=()=>select(node.id);
+  container.appendChild(row);
+  if(hasKids&&expanded.has(node.id)){node.children.forEach((c,i)=>walk(c,[...ancestors,i===node.children.length-1],container));}
+}
+let query='';
+document.getElementById('search').addEventListener('input',function(){
+  query=this.value.trim().toLowerCase();
+  if(query){Object.values(nodeMap).forEach(n=>{if((n.text||'').toLowerCase().includes(query)||(n.summary||'').toLowerCase().includes(query)){let c=nodeParent[n.id];while(c){expanded.add(c.id);c=nodeParent[c.id];}}});renderTree();}
+  applyFilter();
+});
+function applyFilter(){
+  const matchIds=new Set();
+  if(query)Object.values(nodeMap).forEach(n=>{if((n.text||'').toLowerCase().includes(query)||(n.summary||'').toLowerCase().includes(query))matchIds.add(n.id);});
+  document.querySelectorAll('.trow').forEach(row=>{
+    let hide=hiddenTypes.has(row.dataset.type);
+    if(!hide&&query&&!matchIds.has(row.dataset.id))hide=true;
+    row.classList.toggle('filtered-out',hide);
+  });
+}
+function select(id){
+  document.querySelectorAll('.trow.active').forEach(r=>r.classList.remove('active'));
+  const row=document.querySelector(`.trow[data-id="${id}"]`);
+  if(row)row.classList.add('active');
+  renderDetail(nodeMap[id]);renderBreadcrumb(nodeMap[id]);
+}
+function jumpTo(id){
+  let c=nodeParent[id];while(c){expanded.add(c.id);c=nodeParent[c.id];}
+  renderTree();applyFilter();select(id);
+  const row=document.querySelector(`.trow[data-id="${id}"]`);
+  if(row)row.scrollIntoView({block:'center',behavior:'smooth'});
+}
+function renderBreadcrumb(node){
+  const chain=[];let cur=node;while(cur){chain.unshift(cur);cur=nodeParent[cur.id];}
+  document.getElementById('breadcrumb').innerHTML=chain.map((n,i)=>{
+    const lbl=esc((n.text||n.type).slice(0,28));
+    const isCur=i===chain.length-1;
+    return `<span class="bc-item${isCur?' cur':''}" onclick="jumpTo('${n.id}')">${lbl}</span>${isCur?'':'<span class="bc-sep">›</span>'}`
+  }).join('');
+}
+function renderDetail(node){
+  const cfg=tc(node.type);
+  const parent=nodeParent[node.id];
+  const children=node.children||[];
+  const summaryHtml=node.summary?`<div><div class="section-head">Summary</div><div class="summary-box">${esc(node.summary)}</div></div>`:'';
+  const textHtml=node.text?`<div><div class="section-head">Full Text</div><div class="text-box">${esc(node.text)}</div></div>`:'';
+  const childrenHtml=children.length?`<div><div class="section-head">Children (${children.length})</div><div class="children-list">${children.map(c=>{const cc=tc(c.type);const pg=c.page_start?(c.page_start===c.page_end?`p${c.page_start}`:`p${c.page_start}–${c.page_end}`):'';;return `<div class="child-row" onclick="jumpTo('${c.id}')"><span class="badge ${cc.badge}">${cc.label}</span><span class="child-label">${esc((c.text||'').slice(0,80)||'—')}</span><span class="child-pg">${pg}</span><span class="child-arrow">›</span></div>`;}).join('')}</div></div>`:'';
+  const parentChip=parent?`<div class="meta-pill clickable" onclick="jumpTo('${parent.id}')">Parent <b>${esc((parent.text||parent.type).slice(0,24))}</b> ›</div>`:'';
+  document.getElementById('detail').innerHTML=`
+    <div class="card">
+      <div class="card-top">
+        <div class="card-accent ${cfg.acc}"></div>
+        <div class="card-type-row">
+          <span class="card-type-tag" style="background:${cfg.tag};color:${cfg.tagc}">${node.type.toUpperCase()}</span>
+          <span class="card-id">${node.id}</span>
+        </div>
+        <div class="card-title">${esc((node.text||'').slice(0,200)||'—')}</div>
+        <div class="meta-row">
+          <div class="meta-pill">Level <b>${node.level??'—'}</b></div>
+          <div class="meta-pill">Pages <b>${node.page_start??'?'}–${node.page_end??'?'}</b></div>
+          <div class="meta-pill">Children <b>${children.length}</b></div>
+          <div class="meta-pill">Depth <b>${node._depth}</b></div>
+          ${node.embedding?`<div class="meta-pill">Embedding <b>${node.embedding.length}d</b></div>`:''}
+          ${parentChip}
+        </div>
+      </div>
+      <div class="card-body">${summaryHtml}${textHtml}${childrenHtml}</div>
+    </div>`;
+}
+function esc(s){return(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+renderTree();
+setTimeout(()=>select(TREE.id),30);
+</script>
+</body>
+</html>

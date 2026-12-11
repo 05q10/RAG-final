@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Highly Sticky Community With a Strong Sense of Belonging",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "Bar chart showing official members in millions from 21Q1 to 23Q1, increasing from 112 to 205, with a callout indicating 29% year-over-year growth.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Line chart showing 12-month retention rate over 12 months, with lines representing different months from April 2021 to March 2022, hovering around 80%.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

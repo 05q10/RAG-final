@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "pdf_sha256": "11fc8671985f4a810ed635ba2df7ae29c2fc0632de230b2a02386b2fbad08103",
+    "vision_model": "qwen/qwen3.8-27b",
+    "prompt_version": "v1.1-repair"
+  },
+  "vision_model": "qwen/qwen3.8-27b",
+  "prompt_version": "v1.1-repair",
+  "total_pages": 27,
+  "tokens_used_in_doc": 29860,
+  "quota_stopped": true,
+  "pages": {
+    "1": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2843,
+      "completion_tokens": 545,
+      "total_tokens": 3388,
+      "error": null
+    },
+    "2": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2890,
+      "completion_tokens": 819,
+      "total_tokens": 3709,
+      "error": null
+    },
+    "3": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2942,
+      "completion_tokens": 793,
+      "total_tokens": 3735,
+      "error": null
+    },
+    "4": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2975,
+      "completion_tokens": 898,
+      "total_tokens": 3873,
+      "error": null
+    },
+    "5": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2997,
+      "completion_tokens": 620,
+      "total_tokens": 3617,
+      "error": null
+    },
+    "6": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 3185,
+      "completion_tokens": 840,
+      "total_tokens": 4025,
+      "error": null
+    },
+    "7": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2998,
+      "completion_tokens": 840,
+      "total_tokens": 3838,
+      "error": null
+    },
+    "8": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 3005,
+      "completion_tokens": 670,
+      "total_tokens": 3675,
+      "error": null
+    },
+    "9": {
+      "status": "quota_stopped",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jev19mwmekbtqztx007bkmnc` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199857, Requested 3299. Please try again in 22m43.391999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  }
+}

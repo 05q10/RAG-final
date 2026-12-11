@@ -1,0 +1,29 @@
+{
+  "query": "How do the virtual consultations on AI ethics convened by the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes compare in terms of their focus?",
+  "final_answer": "The virtual consultation convened by the High-level Committee on Programmes (HLCM) focused specifically on the ethics of artificial intelligence. This focus was chosen to advance the Committee's work in support of the Sustainable Development Goals by 2030 and to continue the workstream originally led by UNESCO, which had been structured to advance this specific topic.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 2,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg",
+    "qasper\\CEB_2020_6_Add.1-EN\\page-6.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "1. The thirty-ninth session of the High-level Committee on Programmes of the United Nations System Chief Executives Board for Coordination (CEB), which had been scheduled to be held on 6 and 7 April 2020 at the headquarters of the United Nations Educational, Scientific and Cultural Organization (UNESCO) in Paris, was cancelled as a result of the coronavirus disease (COVID-19) pandemic. The envisaged agenda for the session had been structured to advance the Committee's work in support of the decade of action and delivery for sustainable development Goals to 2030, including a discussion on the ethics of artificial intelligence to be led by UNESCO. In view of the cancellation, the Chair of the Committee, Guy Ryder, Director-General of the International Labour Organization, requested the Secretary of the Committee to support the respective lead entities in continuing the individual workstreams in a virtual format. Subsequently, the Chair, in consultation with UNESCO, decided that the workstream on the ethics of artificial intelligence would be the focus of a virtual intersessional Committee meeting prior to the fortieth session."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "was well positioned to both support Member States in developing their artificial intelligence capacities and serve as a platform for a wide range of stakeholders, including the private sector, academia and youth, to discuss norms around artificial intelligence and frontier technologies. In that context, the need to avoid duplication and ensure alignment with existing initiatives was stressed. At the same time, it was emphasized that the United Nations system would need to further strengthen its internal capacity to benefit from artificial intelligence and other technologies, anchored in the human rights based approach and other guiding principles."
+    }
+  ],
+  "status": "success"
+}

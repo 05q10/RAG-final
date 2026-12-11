@@ -1,9 +1,77 @@
 import re
-from models.gemma import call_gemma
+import inspect
+from models.groq import call_llama_vision, get_usage_events
 import os
 import json
 import time
 from PIL import Image
+
+PHASE1_PROMPT_VERSION = "v1.1-repair"
+
+
+class QuotaExceededStop(Exception):
+    """Raised when token budget or API rate limit is reached so work stops cleanly."""
+    pass
+
+
+def repair_truncated_json(raw_output):
+    """
+    Recover complete block objects from truncated JSON output of the form
+    {"blocks": [ {...}, {...}, <truncated> }.
+    Returns parsed dict {"blocks": [...]} or None if nothing salvageable.
+    """
+    cleaned = clean_json_output(raw_output)
+    if not cleaned:
+        return None
+    try:
+        parsed = json.loads(cleaned)
+        if isinstance(parsed, dict) and isinstance(parsed.get("blocks"), list):
+            return parsed
+    except Exception:
+        pass
+
+    idx = cleaned.find("[")
+    if idx == -1:
+        return None
+
+    blocks = []
+    in_str = False
+    escape = False
+    depth = 0
+    obj_start = None
+    for i in range(idx + 1, len(cleaned)):
+        ch = cleaned[i]
+        if escape:
+            escape = False
+            continue
+        if ch == "\\" and in_str:
+            escape = True
+            continue
+        if ch == '"':
+            in_str = not in_str
+            continue
+        if in_str:
+            continue
+        if ch == "{":
+            if depth == 0:
+                obj_start = i
+            depth += 1
+        elif ch == "}":
+            if depth > 0:
+                depth -= 1
+                if depth == 0 and obj_start is not None:
+                    snippet = cleaned[obj_start:i + 1]
+                    try:
+                        obj = json.loads(snippet)
+                        if isinstance(obj, dict) and "type" in obj and "text" in obj:
+                            blocks.append(obj)
+                    except Exception:
+                        pass
+                    obj_start = None
+
+    if blocks:
+        return {"blocks": blocks}
+    return None
 
 
 def clean_json_output(text):
@@ -234,49 +302,133 @@ def is_524_error(output):
     return "524" in str(output) and "timeout" in str(output).lower()
 
 
+def is_rate_limit_error(err_or_output):
+    s = str(err_or_output).lower()
+    return "429" in s or "rate_limit_exceeded" in s or "tokens per day" in s or "tpd" in s
+
+
 def call_with_retry(system_prompt, user_prompt, image_path):
     compressed_path = compress_image(image_path)
+    last_raw = None
+    last_err = None
+    ev_start = len(get_usage_events())
 
-    for attempt in range(3):
-        print(f"--- Attempt {attempt + 1} ---")
-        raw_output = call_gemma(system_prompt, user_prompt, compressed_path)
+    try:
+        for attempt in range(3):
+            print(f"--- Attempt {attempt + 1} ---")
+            try:
+                raw_output = call_llama_vision(SYSTEM_PROMPT, user_prompt, [compressed_path], max_tokens=1600)
+            except Exception as e:
+                last_err = str(e)
+                if is_rate_limit_error(e):
+                    raise QuotaExceededStop(str(e))
+                print(f"⚠️ API error: {e} → retrying in 5s...")
+                time.sleep(5)
+                continue
 
-        if is_valid_json_output(raw_output):
-            if compressed_path != image_path and os.path.exists(compressed_path):
-                os.remove(compressed_path)
-            return raw_output
+            last_raw = raw_output
+            if is_rate_limit_error(raw_output):
+                raise QuotaExceededStop(str(raw_output))
 
-        print(raw_output)
-        
-        if is_524_error(raw_output):
-            print(f"⏳ 524 timeout → waiting {30 * (attempt + 1)}s before retry...")
-            time.sleep(30 * (attempt + 1))
-        elif "-1" in str(raw_output) or "Internal Server Error" in str(raw_output):
-            print(f"⚠️ Internal Server Error → waiting {10 * (attempt + 1)}s before retry...")
-            time.sleep(10 * (attempt + 1))
-        else:
-            print("⚠️ JSON error → retrying in 5s...")
-            time.sleep(5)
+            if is_valid_json_output(raw_output):
+                parsed = json.loads(clean_json_output(raw_output))
+                events = get_usage_events()[ev_start:]
+                return parsed, {
+                    "status": "parsed",
+                    "attempts": attempt + 1,
+                    "repaired": False,
+                    "prompt_tokens": sum(e["prompt_tokens"] for e in events),
+                    "completion_tokens": sum(e["completion_tokens"] for e in events),
+                    "total_tokens": sum(e["total_tokens"] for e in events),
+                    "error": None,
+                }
 
-    print("❌ Failed after retries")
-    if compressed_path != image_path and os.path.exists(compressed_path):
-        os.remove(compressed_path)
+            print(raw_output)
+            if is_524_error(raw_output):
+                print(f"⏳ 524 timeout → waiting {30 * (attempt + 1)}s before retry...")
+                time.sleep(30 * (attempt + 1))
+            elif "-1" in str(raw_output) or "Internal Server Error" in str(raw_output):
+                print(f"⚠️ Internal Server Error → waiting {10 * (attempt + 1)}s before retry...")
+                time.sleep(10 * (attempt + 1))
+            else:
+                print("⚠️ JSON error → retrying in 5s...")
+                time.sleep(5)
+
+        # Attempt truncated JSON repair before giving up
+        if last_raw:
+            repaired = repair_truncated_json(last_raw)
+            if repaired is not None:
+                print(f"🩹 Repaired truncated JSON ({len(repaired.get('blocks', []))} blocks recovered)")
+                events = get_usage_events()[ev_start:]
+                return repaired, {
+                    "status": "repaired",
+                    "attempts": 3,
+                    "repaired": True,
+                    "prompt_tokens": sum(e["prompt_tokens"] for e in events),
+                    "completion_tokens": sum(e["completion_tokens"] for e in events),
+                    "total_tokens": sum(e["total_tokens"] for e in events),
+                    "error": "truncated_json_repaired",
+                }
+
+        print("❌ Failed after retries")
+        events = get_usage_events()[ev_start:]
+        return None, {
+            "status": "failed",
+            "attempts": 3,
+            "repaired": False,
+            "prompt_tokens": sum(e["prompt_tokens"] for e in events),
+            "completion_tokens": sum(e["completion_tokens"] for e in events),
+            "total_tokens": sum(e["total_tokens"] for e in events),
+            "error": last_err or "invalid_json_after_retries",
+        }
+    finally:
+        if compressed_path != image_path and os.path.exists(compressed_path):
+            os.remove(compressed_path)
+
+
+def _load_manifest(manifest_path):
+    if os.path.exists(manifest_path):
+        try:
+            with open(manifest_path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
     return None
 
-def process_pages(input_folder, output_folder):
 
+def _save_manifest(manifest_path, manifest):
+    with open(manifest_path, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, indent=2, ensure_ascii=False)
+
+
+def process_pages(input_folder, output_folder, cache_key=None, quota_budget=None, est_tokens_per_page=3500):
     os.makedirs(output_folder, exist_ok=True)
+    vision_model = inspect.signature(call_llama_vision).parameters["model"].default
+    manifest_path = os.path.join(output_folder, "phase1_manifest.json")
 
     pages = sorted(
         [f for f in os.listdir(input_folder) if f.endswith(".jpg")],
         key=lambda x: int(re.search(r"page-(\d+)", x).group(1))
     )
 
+    manifest = _load_manifest(manifest_path)
+    if manifest is None or (cache_key and manifest.get("cache_key") != cache_key):
+        manifest = {
+            "cache_key": cache_key,
+            "vision_model": vision_model,
+            "prompt_version": PHASE1_PROMPT_VERSION,
+            "total_pages": len(pages),
+            "tokens_used_in_doc": 0,
+            "quota_stopped": False,
+            "pages": {},
+        }
+        _save_manifest(manifest_path, manifest)
+
     last_headings = []
+    session_vision_tokens = 0
 
     for page in pages:
         page_path = os.path.join(input_folder, page)
-
         page_num = re.search(r"page-(\d+)", page).group(1)
         output_path = os.path.join(output_folder, f"page-{page_num}.json")
 
@@ -285,23 +437,41 @@ def process_pages(input_folder, output_folder):
         # ------------------ ✅ SKIP IF EXISTS ------------------ #
         if os.path.exists(output_path):
             print("⏩ JSON already exists → skipping API call")
-
             try:
                 with open(output_path, "r", encoding="utf-8") as f:
                     parsed = json.load(f)
-
-                # Extract headings from existing JSON
                 new_headings = extract_headings(parsed)
-
                 if new_headings:
                     last_headings = new_headings
-
-                print(f"Loaded headings: {last_headings}\n")
-
+                if page_num not in manifest["pages"]:
+                    manifest["pages"][page_num] = {
+                        "status": "parsed_cached",
+                        "attempts": 0,
+                        "repaired": False,
+                        "prompt_tokens": 0,
+                        "completion_tokens": 0,
+                        "total_tokens": 0,
+                        "error": None,
+                    }
+                    _save_manifest(manifest_path, manifest)
             except Exception as e:
                 print(f"⚠️ Failed to load existing JSON: {e}")
+            continue
 
-            continue  # 🚀 skip API call completely
+        # ------------------ QUOTA CHECK ------------------ #
+        if quota_budget is not None and (session_vision_tokens + est_tokens_per_page > quota_budget):
+            manifest["quota_stopped"] = True
+            manifest["pages"][page_num] = {
+                "status": "quota_stopped",
+                "attempts": 0,
+                "repaired": False,
+                "prompt_tokens": 0,
+                "completion_tokens": 0,
+                "total_tokens": 0,
+                "error": f"Stopped cleanly before exceeding budget ({session_vision_tokens}/{quota_budget})",
+            }
+            _save_manifest(manifest_path, manifest)
+            raise QuotaExceededStop(f"Quota budget reached cleanly at {page} ({session_vision_tokens}/{quota_budget} tokens)")
 
         # ------------------ NORMAL FLOW ------------------ #
         prev_context = (
@@ -317,32 +487,42 @@ def process_pages(input_folder, output_folder):
     Analyze this page and extract structured blocks in JSON.
     """
 
-        # ---- CALL WITH RETRY ---- #
-        raw_output = call_with_retry(SYSTEM_PROMPT, user_prompt, page_path)
+        try:
+            parsed, meta = call_with_retry(SYSTEM_PROMPT, user_prompt, page_path)
+        except QuotaExceededStop as qerr:
+            manifest["quota_stopped"] = True
+            manifest["pages"][page_num] = {
+                "status": "quota_stopped",
+                "attempts": 1,
+                "repaired": False,
+                "prompt_tokens": 0,
+                "completion_tokens": 0,
+                "total_tokens": 0,
+                "error": str(qerr),
+            }
+            _save_manifest(manifest_path, manifest)
+            raise
 
-        if raw_output is None:
+        session_vision_tokens += meta.get("total_tokens", 0)
+        manifest["tokens_used_in_doc"] = manifest.get("tokens_used_in_doc", 0) + meta.get("total_tokens", 0)
+        manifest["pages"][page_num] = meta
+
+        if parsed is None:
+            _save_manifest(manifest_path, manifest)
             print(f"Skipping {page} due to repeated failure\n")
             continue
 
-        # ---- Clean JSON ---- #
-        cleaned = clean_json_output(raw_output)
-
-        try:
-            parsed = json.loads(cleaned)
-        except Exception as e:
-            print(f"JSON error on {page}: {e}")
-            continue
-
-        # ---- Save JSON ---- #
+        # ---- Save JSON immediately ---- #
         with open(output_path, "w", encoding="utf-8") as f:
             json.dump(parsed, f, indent=2, ensure_ascii=False)
+        _save_manifest(manifest_path, manifest)
 
-        # ---- Extract headings ---- #
         new_headings = extract_headings(parsed)
-
         if new_headings:
             last_headings = new_headings
 
         print(f"Updated headings: {last_headings}\n")
-
         time.sleep(1)
+
+    manifest["quota_stopped"] = False
+    _save_manifest(manifest_path, manifest)

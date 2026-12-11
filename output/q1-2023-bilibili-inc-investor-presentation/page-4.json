@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Rapid Growth of DAUs and User Engagement",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A bar chart titled 'Rapid Growth of DAUs and User Engagement' displaying two sets of data. The left section shows 'DAUs (mn)' with a 'YOY Growth' of 18%, featuring bars for quarters from 21Q1 to 23Q1 with values ranging from 60 to 94. The right section shows 'DAU/MAU' percentages for the same period, with values ranging from 26.9% to 29.7%. The 23Q1 bar is highlighted in pink in both sections.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

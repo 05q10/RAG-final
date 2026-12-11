@@ -1,0 +1,21 @@
+{
+  "query": "Which two pre-trained components does RAG combine?",
+  "final_answer": "RAG combines a pre-trained retriever (Query Encoder + Document Index) and a pre-trained seq2seq model (Generator).",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "rag",
+  "final_pages": [
+    "qasper\\rag\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "We explore RAG models, which use the input sequence z to retrieve text documents z and use them as additional context when generating the target sequence y. As shown in Figure 1, our models leverage two components: (i) a retriever p(z|x) with parameters θ that returns (top-K truncated) distributions over text passages given a query x and (ii) a generator p(y|x, z, y₁...y₀) parametrized"
+    }
+  ],
+  "status": "success"
+}

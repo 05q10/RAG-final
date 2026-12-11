@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Reporting",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MORGAN MONEY provides a variety of reporting capabilities, including:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Downloading custom, real-time reports. Reports can be customized to your preferences, covering transaction activity, balances and account performance. Risk analytics allows for customizable, exportable information that provides a more detailed view into fund exposures.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Historical reporting. Audit trails are available with up to two years of history including time stamps (across each step of the trade), input and validation information.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Export statements, trade history, confirmations and risk analytics information into PDF, Excel or CSV files for your convenience.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Schedule reports on a daily, weekly, monthly or quarterly basis and have them automatically generated and sent to you via email.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of a 'New Report' interface showing fields for report information and scheduling options.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Confirmations",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Real-time confirmations are available directly from the transfer agent and fund providers, retrievable in the system and exportable in Excel or PDF.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of a data table displaying account details and transaction history.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Statements",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can retrieve historical monthly account statements providing income accrual and balance information (going back two years) for all of your investments.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Dividends",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Daily, monthly and total accrual calculations are available with export functionality.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

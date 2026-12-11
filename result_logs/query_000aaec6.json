@@ -1,0 +1,21 @@
+{
+  "query": "How does PROMPT-CAM-DEEP differ from PROMPT-CAM-SHALLOW in terms of where prompts are injected?",
+  "final_answer": "PROMPT-CAM-DEEP injects prompts into every layer's input, whereas PROMPT-CAM-SHALLOW injects prompts only into the first layer's input.",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "promptcam",
+  "final_pages": [
+    "qasper\\promptcam\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "Figure 3. Overview of Prompt Class Attention Map (PROMPT-CAM). We explore two variants, given a pre-trained ViT with N layers and a downstream task with C classes: (a) PROMPT-CAM-DEEP: insert C learnable \"class-specific\" tokens to the last layer's input and C learnable \"class-agnostic\" tokens to each of the other N - 1 layers' input; (b) PROMPT-CAM-SHALLOW: insert C learnable \"class-specific\" tokens to the first layer's input. During training, only the prompts and the prediction head are updated; while the ViT is frozen. The figure illustrates the architecture of these two variants showing multi-head self-attention and transformer encoder layers."
+    }
+  ],
+  "status": "success"
+}

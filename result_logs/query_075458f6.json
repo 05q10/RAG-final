@@ -1,0 +1,21 @@
+{
+  "query": "What is Shaima's main aspiration?",
+  "final_answer": "Shaima's main aspiration is to one day go on a real archaeological dig herself, rather than simply writing about the discoveries of others.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "0500_w23_in_12",
+  "final_pages": [
+    "qasper\\0500_w23_in_12\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "'I understand,' said Shaima. She returned to the house. She was working on an important assignment for her college archaeology course. 'One day, I will go on a real archaeological dig,' she mused, 'rather than just writing about other people's discoveries.' She smiled at an idea that they had neither the opportunity nor money for now. 10"
+    }
+  ],
+  "status": "success"
+}

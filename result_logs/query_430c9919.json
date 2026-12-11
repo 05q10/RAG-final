@@ -1,0 +1,21 @@
+{
+  "query": "How long is the world's largest cave, Mountain River Cave, and where is it located?",
+  "final_answer": "Mountain River Cave is located in Vietnam, in the heart of Phong Nha-Ke Bang National Park, and it stretches for over 5 kilometres.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "0500_w23_in_12",
+  "final_pages": [
+    "qasper\\0500_w23_in_12\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "Vietnam is home to many spectacular landscapes. From cascading rice terraces to mazes of rivers with rice paddies, there are many sights to see. A little-known fact, however, is that Vietnam is also home to the world's largest cave, Mountain River Cave, located in the heart of Phong Nha-Ke Bang National Park. The cave was formed between 400 and 450 million years ago, stretches for over 5 kilometres and reaches heights of 200 metres."
+    }
+  ],
+  "status": "success"
+}

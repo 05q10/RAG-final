@@ -1,0 +1,355 @@
+{
+  "seed": 42,
+  "count": 25,
+  "items": [
+    {
+      "eval_id": "CEB::q_fca35740",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "What is the main focus of the virtual consultation on AI ethics convened by the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes?",
+      "gold_answer": "The future of work, learning, and education",
+      "gold_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "answer_type": "factual",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "CEB::q_a66f634e",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "How does the COVID-19 pandemic impact the 39th session of the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes?",
+      "gold_answer": "The session was impacted, leading to a virtual format, and some plans were cancelled",
+      "gold_pages": [
+        1,
+        2
+      ],
+      "answer_type": "multi-hop",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "CEB::q_7883a35c",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "Which organization is mandated to develop a global standard-setting instrument on AI ethics?",
+      "gold_answer": "UNESCO",
+      "gold_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "answer_type": "factual",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "CEB::q_0f930453",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "What is the purpose of the global standard-setting instrument on AI ethics being developed by the United Nations system?",
+      "gold_answer": "To establish guidelines for responsible AI use, strengthen the international legal framework for digital justice and human rights, and promote inclusive governance",
+      "gold_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "answer_type": "factual",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "CEB::q_8b7e5892",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "How do the virtual consultations on AI ethics convened by the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes compare in terms of their focus?",
+      "gold_answer": "They have a similar focus on the future of work, learning, and education, but some also emphasize addressing gender bias, promoting inclusive governance, and supporting the 2030 sustainable development Goals",
+      "gold_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "answer_type": "comparative",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "CEB::q_426fcc7f",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "What is the main goal of the draft recommendation on AI ethics?",
+      "gold_answer": "to establish guidelines for responsible AI use",
+      "gold_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "answer_type": "factual",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "CEB::q_920a04a0",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "How does the draft recommendation aim to address gender bias in AI and automation?",
+      "gold_answer": "by promoting gender equality and diversity in technology development, and ensuring inclusive design and deployment of AI tools",
+      "gold_pages": [
+        4
+      ],
+      "answer_type": "multi-hop",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "CEB::q_9c761b25",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "What are the key concepts included in the draft recommendation to strengthen the international legal framework for digital justice and human rights?",
+      "gold_answer": "social dialogue, ethics, artificial intelligence, and addressing ambiguity in terminology",
+      "gold_pages": [
+        3
+      ],
+      "answer_type": "factual",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "CEB::q_95515938",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "How does the draft recommendation compare to the Convention on the Rights of the Child in terms of protecting children's rights?",
+      "gold_answer": "the draft recommendation incorporates concrete suggestions and references based on the Convention on the Rights of the Child to strengthen protection for children's rights",
+      "gold_pages": [
+        4
+      ],
+      "answer_type": "comparative",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "CEB::q_8c02a5ff",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "What is the role of UNESCO in the development of the global standard-setting instrument on AI ethics?",
+      "gold_answer": "UNESCO is leading the effort, with Gabriela Ramos, Assistant Director-General, as moderator",
+      "gold_pages": [
+        2
+      ],
+      "answer_type": "factual",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "CEB::q_bc13666b",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "How does the draft recommendation aim to address digital divides and country diversity in AI technology development?",
+      "gold_answer": "by emphasizing the importance of addressing digital divides and country diversity, and promoting capacity-building on AI in developing countries",
+      "gold_pages": [
+        3
+      ],
+      "answer_type": "multi-hop",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "CEB::q_ad97b1ef",
+      "source": "CEB_2020_6_Add.1-EN",
+      "paper_name": "CEB_2020_6_Add.1-EN",
+      "question": "What are the key concepts emphasized in the draft United Nations system input note?",
+      "gold_answer": "accountability, transparency, and legal frameworks for AI and new technologies",
+      "gold_pages": [
+        4
+      ],
+      "answer_type": "factual",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::BRO-GL-MMONEY.pdf::q793",
+      "source": "MMLongBench-Doc",
+      "paper_name": "BRO-GL-MMONEY",
+      "question": "What is the Account No. of Account 6 in the portfolio overview example?",
+      "gold_answer": "Not answerable",
+      "gold_pages": [],
+      "answer_type": "None",
+      "is_unanswerable": true,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::BRO-GL-MMONEY.pdf::q795",
+      "source": "MMLongBench-Doc",
+      "paper_name": "BRO-GL-MMONEY",
+      "question": "How many images are shown in the section of trading capabilities?",
+      "gold_answer": "6",
+      "gold_pages": [
+        7,
+        8
+      ],
+      "answer_type": "Int",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "MMLB::BRO-GL-MMONEY.pdf::q796",
+      "source": "MMLongBench-Doc",
+      "paper_name": "BRO-GL-MMONEY",
+      "question": "What is the button to click for up-to-the-minute portfolio balances?",
+      "gold_answer": "Live Balances",
+      "gold_pages": [
+        7
+      ],
+      "answer_type": "Str",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::BRO-GL-MMONEY.pdf::q794",
+      "source": "MMLongBench-Doc",
+      "paper_name": "BRO-GL-MMONEY",
+      "question": "What are the currencies shown in Multiple settlement options?",
+      "gold_answer": "['US Dollar', 'Euro', 'Pound']",
+      "gold_pages": [
+        8
+      ],
+      "answer_type": "List",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::BRO-GL-MMONEY.pdf::q797",
+      "source": "MMLongBench-Doc",
+      "paper_name": "BRO-GL-MMONEY",
+      "question": "Which type of chart is shown in the what-if analysis?",
+      "gold_answer": "pie chart",
+      "gold_pages": [
+        10
+      ],
+      "answer_type": "Str",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::ISEP_student_handbook_2020.pdf::q678",
+      "source": "MMLongBench-Doc",
+      "paper_name": "ISEP_student_handbook_2020",
+      "question": "What is the first date for January intake students to start the second FYP project?",
+      "gold_answer": "Not answerable",
+      "gold_pages": [],
+      "answer_type": "None",
+      "is_unanswerable": true,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::ISEP_student_handbook_2020.pdf::q680",
+      "source": "MMLongBench-Doc",
+      "paper_name": "ISEP_student_handbook_2020",
+      "question": "What is the maximum hours of ISEP buddy scheme does a Singaporean ISEP students require to do?",
+      "gold_answer": "10",
+      "gold_pages": [
+        9,
+        10
+      ],
+      "answer_type": "Int",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "MMLB::ISEP_student_handbook_2020.pdf::q679",
+      "source": "MMLongBench-Doc",
+      "paper_name": "ISEP_student_handbook_2020",
+      "question": "How many areas do the course requiremnt have?",
+      "gold_answer": "4",
+      "gold_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_type": "Int",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "MMLB::ISEP_student_handbook_2020.pdf::q681",
+      "source": "MMLongBench-Doc",
+      "paper_name": "ISEP_student_handbook_2020",
+      "question": "What is the deadline  month of the January intake ISEP students need to nominate supervisors and nominations of tac? Write the answer in list format, e.g., [\"Jan\",\"Feb\"]",
+      "gold_answer": "['Jun', 'Aug']",
+      "gold_pages": [
+        13
+      ],
+      "answer_type": "List",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::2310.07609v1.pdf::q284",
+      "source": "MMLongBench-Doc",
+      "paper_name": "2310.07609v1",
+      "question": "In the proposed system, how many modules are implemented with BERT's backbone?",
+      "gold_answer": "Not answerable",
+      "gold_pages": [],
+      "answer_type": "None",
+      "is_unanswerable": true,
+      "is_cross_page": false
+    },
+    {
+      "eval_id": "MMLB::2310.07609v1.pdf::q287",
+      "source": "MMLongBench-Doc",
+      "paper_name": "2310.07609v1",
+      "question": "How many prompts instruction examples are listed in the main body of the paper? Please writhe down the answer in integer format.",
+      "gold_answer": "4",
+      "gold_pages": [
+        3,
+        4
+      ],
+      "answer_type": "Int",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "MMLB::2310.07609v1.pdf::q286",
+      "source": "MMLongBench-Doc",
+      "paper_name": "2310.07609v1",
+      "question": "What is the color of the model rectangle in the figure of page 4 that appears both in QA model and Reasone moduler in the paper?",
+      "gold_answer": "Yellow",
+      "gold_pages": [
+        2,
+        4,
+        5
+      ],
+      "answer_type": "Str",
+      "is_unanswerable": false,
+      "is_cross_page": true
+    },
+    {
+      "eval_id": "MMLB::2310.07609v1.pdf::q285",
+      "source": "MMLongBench-Doc",
+      "paper_name": "2310.07609v1",
+      "question": "In the figure that locates at the top of page 5, what is the final step? Please write down the answer in string format.",
+      "gold_answer": "4. The final prediction result with rationale.",
+      "gold_pages": [
+        5
+      ],
+      "answer_type": "Str",
+      "is_unanswerable": false,
+      "is_cross_page": false
+    }
+  ]
+}

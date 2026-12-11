@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Main Findings",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "America's seniors have historically been late adopters to the world of technology compared to their younger compatriots, but their movement into digital life continues to deepen, according to newly released data from the Pew Research Center. In this report, we take advantage of a particularly large survey to conduct a unique exploration not only of technology use between Americans ages 65 or older and the rest of the population, but within the senior population as well.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Two different groups of older Americans emerge. The first group (which leans toward younger, more highly educated, or more affluent seniors) has relatively substantial technology assets, and also has a positive view toward the benefits of online platforms. The other (which tends to be older and less affluent, often with significant challenges with health or disability) is largely disconnected from the world of digital tools and services, both physically and psychologically.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "As the internet plays an increasingly central role in connecting Americans of all ages to news and information, government services, health resources, and opportunities for social support, these divisions are noteworthy—particularly for the many organizations and individual caregivers who serve the older adult population. Among the key findings of this research:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Six in ten seniors now go online, and just under half are broadband adopters",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "In April 2012 the Pew Research Center found for the first time that more than half of older adults (defined as those ages 65 or older) were internet users. Today, 59% of seniors report they go online—a six-percentage point increase in the course of a year—and 47% say they have a high-speed broadband connection at home. In addition, 77% of older adults have a cell phone, up from 69% in April 2012.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "But despite these gains, seniors continue to lag behind younger Americans when it comes to tech adoption. And many seniors remain largely unattached from online and mobile life—41% do not use the internet at all, 53% do not have broadband access at home, and 23% do not use cell phones.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Seniors continue to lag in tech adoption. A bar chart comparing technology adoption rates between all American adults 18+ and seniors 65+. Categories include Cell phone (91% vs 77%), Internet (86% vs 59%), and Broadband (70% vs 47%). Source: Pew Research Center's Internet Project July 18-September 30, 2013 tracking survey.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

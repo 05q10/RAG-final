@@ -1,0 +1,1247 @@
+{
+  "id": "5862821b-8238-4baa-bc9c-076cac151588",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 15,
+  "summary": "PROMPT‑CAM injects class‑specific prompts into Vision Transformers, offering shallow and deep variants that decouple adaptation from discrimination and enable fine‑grained classification and interpretable, class‑specific attention maps that outperform saliency methods such as Grad‑CAM across domains like birds, insects, fungi, food, and cars. By iteratively masking the least important attention heads, building hierarchical decision trees, and tracking head importance across correctly classified images, the method localizes discriminative traits, reveals misclassifications, and demonstrates robustness on ViT backbones (DINO, DINOv2, BioCLIP) and datasets (CUB, Dog, Pet, Flower, Car, Moth, fish taxonomy), with counterfactual experiments confirming reliance on specific visual cues for biological and ecological research. Complementary approaches—Proptformer, deep‑learning localization, open‑set retrieval, and prompt‑learning for vision‑language models—alongside the IP102 insect‑pest benchmark, leverage pre‑trained ViT models (CLIP‑MLT, BioCLIP, RemotoCLIP) and Visual Prompt Tuning, and are compared to explainable AI tools (CAM, Grad‑CAM, Score‑CAM, Egan‑CAM) and prototype‑based models, with supplementary material detailing datasets, visualization methods, and additional results.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "9780c8e5-d6db-40d8-b582-08741a900882",
+      "type": "heading",
+      "text": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 8,
+      "summary": "PROMPT‑CAM, developed by a multi‑institutional team from Ohio State, Tsukuba, Virginia Tech, Princeton, and Rensselaer, injects class‑specific prompts into pre‑trained Vision Transformers to enable fine‑grained image classification and interpretability by visualizing multi‑head attention maps, outperforming saliency methods such as Grad‑CAM across domains like birds, fishes, insects, fungi, flowers, food, and cars. The method offers a shallow variant that adds prompts only at a chosen layer and a deep variant (PROMPT‑CAM‑DEEP) that places class‑agnostic prompts in early layers and class‑specific prompts in later layers, decoupling adaptation from discrimination and allowing efficient training of hierarchical decision trees for taxonomy key discovery. By iteratively masking the least important attention heads, the approach localizes discriminative traits, reveals misclassifications, and demonstrates robustness across multiple ViT backbones (DINO, DinoV2, BioCLIP) and datasets (CUB, Dog, Pet, Flower, Car, Moth, fish taxonomy). Counterfactual experiments confirm that PROMPT‑CAM relies on specific visual cues, making it a valuable tool for biological and ecological research.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "16b7d033-6e56-48fe-8ef3-5e00e065c5c5",
+          "type": "paragraph",
+          "text": "Arpita Chowdhury¹, Dipanyjoti Paul², Zheda Mai³, Jianyang Gu¹, Ziheng Zhang¹, Kazi Sajeed Mehrab³, Elizabeth G. Campolongo¹, Daniel Rubenstein⁴, Charles V. Stewart⁵, Anuj Karpatne¹, Tanya Berger-Wolf¹, Yu Su¹, Wei-Lun Chao¹\n¹The Ohio State University, ²University of Tsukuba, ³Virginia Tech, ⁴Princeton University, ⁵Rensselaer Polytechnic Institute",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The text lists authors Arpita Chowdhury, Dipanyjoti Paul, Zheda Mai, Jianyang Gu, Ziheng Zhang, Kazi Sajeed Mehrab, Elizabeth G. Campolongo, Daniel Rubenstein, Charles V. Stewart, Anuj Karpatne, Tanya Berger‑Wolf, Yu Su, and Wei‑Lun Chao, and their affiliations: The Ohio State University, University of Tsukuba, Virginia Tech, Princeton University, and Rensselaer Polytechnic Institute.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "8fd4f02e-78fa-4c7a-9297-dfd8a357d090",
+          "type": "figure",
+          "text": "Figure 1. Illustration of PROMPT-CAM. By learning class-specific prompts for a pre-trained Vision Transformer (ViT), PROMPT-CAM enables multiple subnet functionalities. (a) PROMPT-CAM achieves fine-grained image classification using the output logits from the class-specific prompts. (b) PROMPT-CAM enables trait localization by visualizing the multi-head attention maps queried by the true-class specific prompts. (c) PROMPT-CAM identifies common traits shared between species by visualizing the attention maps queried by another-class specific prompt. (d) PROMPT-CAM can identify the most discriminative traits per species (e.g., distinctive yellow chest and black neck for \"Scott Oriole\") by systematically masking out the least important attention heads. See subsection 2.5 for details.",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "PROMPT‑CAM learns class‑specific prompts for a pre‑trained Vision Transformer, enabling fine‑grained image classification through prompt‑derived logits. It localizes traits by visualizing multi‑head attention maps for the true class, identifies shared traits across species by querying other class prompts, and highlights the most discriminative traits per species by systematically masking the least important attention heads.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "b192cb05-48e1-456f-849f-09831912e2db",
+          "type": "heading",
+          "text": "Abstract",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "PROMPT‑CAM is a plug‑and‑play approach that injects class‑specific prompts into a pre‑trained Vision Transformer (e.g., DINO) and leverages the resulting multi‑head attention maps to localize fine‑grained discriminative traits, thereby overcoming the coarse saliency produced by Grad‑CAM. The method only modifies the prediction head of Visual Prompt Tuning, making it lightweight and easy to train while remaining applicable across diverse domains such as birds, fishes, insects, fungi, flowers, food, and cars. Across these varied settings, PROMPT‑CAM delivers superior interpretability compared to existing saliency‑based techniques.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "add19320-e2e4-4392-bf64-c40f0bad1059",
+              "type": "paragraph",
+              "text": "We present a simple approach to make pre-trained Vision Transformers (ViTs) interpretable for fine-grained analysis, aiming to identify and localize the traits that distinguish visually similar categories, such as bird species. Pre-trained ViTs, such as DINO, have demonstrated remarkable capabilities in extracting localized, discriminative features. However, saliency maps like Grad-CAM often fail to identify these traits, producing blurry coarse heatmaps that highlight object regions only. We propose an easy approach, Prompt Class Attention Map (PROMPT-CAM), to address this limitation. PROMPT-CAM learns class-specific prompts for a pre-trained ViT and uses the corresponding outputs for classification. To correctly classify an image, the true-class prompt must attend to unique image patches not present in other classes' images (i.e., traits). As a result, the true class's multi-head attention map reveals traits and their locations. Implementation-wise, PROMPT-CAM is almost a \"plug-and-play,\" requiring only a modification to the prediction head of Visual Prompt Tuning (VPT). This makes PROMPT-CAM easy to train and apply, and in stark contrast to other interpretable methods that require designing specific models and training processes. Extensive empirical studies on a dozen datasets from various domains (e.g., birds, fishes, insects, fungi, flowers, food, and cars) validate the superior interpretation capability of PROMPT-CAM. The source code and demo are available at https://github.com/imageomics/Prompt_CAM.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The paper introduces PROMPT‑CAM, a plug‑and‑play method that adds class‑specific prompts to a pre‑trained Vision Transformer (e.g., DINO) and uses the resulting multi‑head attention maps to localize fine‑grained discriminative traits, overcoming the coarse saliency produced by Grad‑CAM. By requiring only a modification to the prediction head of Visual Prompt Tuning, PROMPT‑CAM is easy to train and applies across diverse domains such as birds, fishes, insects, fungi, flowers, food, and cars, demonstrating superior interpretability compared to existing methods.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+          "type": "heading",
+          "text": "1. Introduction",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 5,
+          "summary": "Vision Transformers pre‑trained on large datasets boost recognition, and PROMPT‑CAM augments a frozen ViT with learnable prompt tokens; the shallow variant inserts class‑specific prompts only at the first layer, causing noisy early‑layer features and a dual role that hampers performance, motivating the ViT‑DEEP design that adds prompts to every Transformer layer and decouples adaptation from class‑specific roles. PROMPT‑CAM‑DEEP then uses the deepest prompt to generate class‑confidence features via cross‑entropy while keeping earlier prompts class‑agnostic for adaptation, localizing class traits and preserving general adaptation. During inference, the method extracts patch embeddings, computes class scores, visualizes multi‑head attention maps from layer LN, and iteratively blurs the least important maps to uncover up to R discriminative traits, with a greedy blurring procedure identifying the least critical head; misclassifications are revealed by comparing α_c and α_y visualizations, showing that invisible or unclear class‑specific cues—such as poor lighting—can mislead the model and link feature importance to classification robustness.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "3178d34b-e861-4910-8f23-abf64e7a56ef",
+              "type": "paragraph",
+              "text": "Vision Transformers (ViT) [9] pre-trained on huge datasets have greatly improved vision recognition, even for fine-",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Vision Transformers (ViT) pre‑trained on large datasets have significantly enhanced vision recognition capabilities, even for fine‑grained tasks.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "e1a53c91-bb4f-45dc-b013-4a7488d7802d",
+              "type": "figure",
+              "text": "Figure 3. Overview of Prompt Class Attention Map (PROMPT-CAM). We explore two variants, given a pre-trained ViT with N layers and a downstream task with C classes: (a) PROMPT-CAM-DEEP: insert C learnable \"class-specific\" tokens to the last layer's input and C learnable \"class-agnostic\" tokens to each of the other N - 1 layers' input; (b) PROMPT-CAM-SHALLOW: insert C learnable \"class-specific\" tokens to the first layer's input. During training, only the prompts and the prediction head are updated; while the ViT is frozen. The figure illustrates the architecture of these two variants showing multi-head self-attention and transformer encoder layers.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Figure 3 illustrates PROMPT‑CAM, a method that augments a frozen Vision Transformer with learnable prompt tokens for a downstream classification task. Two variants are shown: PROMPT‑CAM‑DEEP inserts class‑specific tokens at the final layer and class‑agnostic tokens at all preceding layers, while PROMPT‑CAM‑SHALLOW inserts class‑specific tokens only at the first layer; only the prompts and prediction head are trained, preserving the ViT weights.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "9726298e-7930-420f-8b7b-3760f81e0813",
+              "type": "paragraph",
+              "text": "CAM-SHALLOW has two potential drawbacks. First, the class-specific prompts attend only to every layer's patch features, i.e., En = {e1, e2, ..., eN-1}. However, the features of early layers are often not informative enough but noisy for differentiating classes. Second, the prompts p1, ..., pC have a \"double duty\". Individually, each needs to highlight class-specific traits. Collectively, they need to adapt the pre-trained ViTs to downstream tasks, which is the original purpose of VPT [12]. In our case, the downstream task is a new wage of ViTs for specific fine-grained datasets.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "CAM‑SHALLOW suffers from two main drawbacks: its class‑specific prompts only attend to patch features from every layer, yet early‑layer features are often noisy and uninformative for class discrimination; and the prompts must simultaneously highlight class traits and adapt pre‑trained ViTs to downstream tasks, a dual role that can compromise performance. This highlights challenges in applying VPT‑style prompt tuning to fine‑grained datasets.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "7c9ce27e-9b41-4133-87c7-d17c916a8cd5",
+              "type": "paragraph",
+              "text": "To address these issues, we propose the ViT-DEEP's design while deliberately decoupling disjointed prompts' roles. VPT-Deep adds learnable prompts to every layer's input. Denote by PN = [p1, ..., pN-1, ..., pN] the prompts to the i-th Transformer layer, the deepest prompt ViT is formulated as:",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The text introduces ViT‑DEEP, a design that decouples disjointed prompt roles to address existing issues. It describes VPT‑Deep, which adds learnable prompts to every Transformer layer, denoting the prompts for the i‑th layer as \\(P_N=[p_1,\\dots,p_{N-1},p_N]\\). The deepest prompt ViT is then formulated based on this prompt set.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "1cd6e93d-7adf-4998-8d66-20411bb8590a",
+              "type": "paragraph",
+              "text": "[Zi, Exi] = LN( [Pi, Exi-1], Ei-1 ), i = 1, ..., N,",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The equation defines a recursive update for the variables Zi and Exi using a function LN that takes the current Pi and the previous values Exi‑1 and Ei‑1. This process is repeated for indices i = 1 to N, generating a sequence of Zi and Exi values.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "717f7121-3c86-448a-826c-4bbfd5fecdd8",
+              "type": "paragraph",
+              "text": "(3)",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "(3)",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "0fb2fade-ec3e-43a1-9ad8-c7b95b66c5c8",
+              "type": "paragraph",
+              "text": "It is worth noting that the features Z, after the i-th layer are not inputted to the next layer, and they are particularly diverse.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The passage notes that after the i‑th layer, the features Z are not forwarded to the next layer. It emphasizes that these features are particularly diverse.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "ff657fec-73f8-4122-acba-2689f6fe235c",
+              "type": "paragraph",
+              "text": "In PROMPT-CAM-DEEP, we repurpose ZN for class-confidence, following Equation 1. As such, after minimizing the cross entropy loss in Equation 2, the corresponding prompts PN-1 = [p1, ..., pN-1, ..., pN-1] will be class-specific. Prompts to the other layers' inputs, i.e., Pi = [p1, ..., pN-1] for i = 1, ..., N-2 remain class-agnostic. The latter prompts do not particularly serve for the N-th class, unlike PN-1. In other words, PROMPT-CAM-DEEP learns both class-specific prompts for trait localization and class-agnostic prompts for adaptation. The class-specific prompts PN-1 only attend to the patch features EN-1 inputted to the last Transformer layer LN, further addressing the other issue in PROMPT-CAM-SHALLOW.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "PROMPT‑CAM‑DEEP repurposes ZN for class‑confidence, using cross‑entropy minimization to generate class‑specific prompts PN‑1 for the last Transformer layer while keeping earlier layer prompts class‑agnostic for adaptation. This design enables trait localization with class‑specific prompts and general adaptation with class‑agnostic prompts, addressing limitations of PROMPT‑CAM‑SHALLOW.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "d5fe8f56-b966-4d56-8057-2d4d0a85caa5",
+              "type": "paragraph",
+              "text": "In the following, we focus on PROMPT-CAM-DEEP.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "In the following, we focus on PROMPT-CAM-DEEP.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "4082beb4-87b9-403a-ad57-a1b012d04014",
+              "type": "heading",
+              "text": "2.3. Trait Identification and Localization",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 5,
+              "summary": "During inference, PROMPT‑CAM‑DEEP extracts patch embeddings, computes class scores, and selects the predicted label, then visualizes multi‑head attention maps from layer LN to highlight patch importance for the target class. By examining each head separately and iteratively blurring the least important maps, the method uncovers up to R discriminative traits that define the class, while a greedy procedure blurs the r‑th band of the true class and identifies the least critical head as the one whose blurring causes the smallest accuracy drop. When misclassifications occur, comparing the visualizations of α_c and α_y shows that errors often stem from invisible or unclear class‑specific traits—such as poor lighting—linking feature importance to classification robustness and illustrating how subtle cues can mislead the model.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "fdfb49cb-1593-460b-be3d-7462c5bc5c9a",
+                  "type": "paragraph",
+                  "text": "During inference, given an image I, PROMPT-CAM-DEEP extracts patch embeddings E0 = [e1, ..., eN1] and follows Equation 3 to obtain ZN and Equation 1 to obtain s[c] for c ∈ {1, ..., C}. The predicted label y is",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "During inference, PROMPT‑CAM‑DEEP extracts patch embeddings \\(E_0=[e_1,\\dots,e_{N_1}]\\) from an input image \\(I\\), then applies Equation 3 to compute \\(Z_N\\) and Equation 1 to obtain class scores \\(s[c]\\) for each class \\(c\\in\\{1,\\dots,C\\}\\). The predicted label \\(y\\) is selected based on these scores.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "08aecb6f-1bee-4116-bdd1-02a86399e927",
+                  "type": "paragraph",
+                  "text": "y = arg max c ∈ {1, ..., C} s[c].",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The expression defines the predicted label \\(y\\) as the class index \\(c\\) (from 1 to \\(C\\)) that maximizes the score \\(s[c]\\).",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "742d79c6-139f-45c0-a521-37047f0052bc",
+                  "type": "paragraph",
+                  "text": "(4)",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "(4)",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "80372dd8-db87-48f5-8d85-09cae8b882fe",
+                  "type": "paragraph",
+                  "text": "What are the traits of class c? To answer this question, one could imagine where images and true predicted labels are both classes c (i.e., correctly classified) and visualize the multi-head attention maps queried by p_c in layer LN.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The text proposes analyzing the characteristics of a specific class c by examining images that are correctly classified as class c and visualizing the multi‑head attention maps queried by the probability vector p_c in layer LN. It focuses on using attention visualizations to uncover traits of the target class.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "b37a4b8f-7fe9-4ce1-9d22-e0ef0d09fed0",
+                  "type": "paragraph",
+                  "text": "Specifically, in layer LN with R attention heads, the patch features EN-1 = [e1, ..., eN-1] are processed by R key matrices KN = [K1, ..., KR] where K_r ∈ R^D×M, r = 1, ..., R. The j-th column corresponds to the j-th patch in the image I. Meanwhile, the prompt p_c is projected into R query vectors QN-1 = [q1, ..., qR], r = 1, ..., R. Queried by q_r, the r-th head's attention map αN-1_r ∈ R^M is computed by:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Layer LN uses R attention heads to process patch features EN‑1 with key matrices KN and prompt‑derived query vectors QN‑1. Each head computes an attention map αN‑1_r by projecting the prompt into queries and applying them to the corresponding keys. The passage describes the mathematical formulation of this attention mechanism.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "f6dfb28a-cf77-4b15-8292-3480c1c9b605",
+                  "type": "paragraph",
+                  "text": "αN-1_r = softmax ( (Kr^T q_r) / √D ) ∈ R^M.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Defines αN‑1_r as the softmax of the scaled dot product between the transpose of Kr and q_r, yielding an M‑dimensional vector: αN‑1_r = softmax((Kr^T q_r)/√D) ∈ ℝ^M.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "eb366b6c-3819-4142-9ad7-ac1cedda7222",
+                  "type": "paragraph",
+                  "text": "(5)",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "(5)",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "c834ac75-d969-48c3-9c00-8d2d37328f98",
+                  "type": "paragraph",
+                  "text": "Conceptually, from the r-th head's perspective, the result αN-1_r[j] indicates how important the j-th patch is for classifying class c, hence localizing traits in the image. Ideally, each head should attend to different (sets of) patches to look for multiple traits that together highlight class c's identity. By visualizing each attention map αN-1_r, r = 1, ..., R, instead of pooling them averagely, PROMPT-CAM can potentially identify up to R different traits for class c.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "PROMPT-CAM visualizes the attention maps αN‑1_r[j] from each of the R heads, where each head’s map indicates the importance of the j‑th patch for classifying class c. By examining each head separately rather than averaging, the method can reveal up to R distinct traits that collectively define the class. This approach highlights how different heads focus on different image patches to localize class‑specific features.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "1855f289-d360-40c0-a947-120a6e5db80e",
+                  "type": "paragraph",
+                  "text": "Which traits are more discriminative? For categories that are so distinctive, like \"Red-winged Blackbird\", a few traits are sufficient to distinguish them from others. To automatically identify these most discriminative traits, we take a greedy approach, progressively blurring the least important attention maps until the image is unrecognizable. The remaining ones are the most important traits that are most discriminative.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text explains a method for automatically identifying the most discriminative traits of distinctive categories, such as the “Red‑winged Blackbird.” By greedily blurring the least important attention maps until the image becomes unrecognizable, the remaining unblurred maps reveal the key traits that best distinguish the category.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "e55add50-a949-48f6-b1ed-9b4c49e68d50",
+                  "type": "paragraph",
+                  "text": "Suppose class c is the true class and the image is correctly classified. In each greedy step, for the r-th unlabeled blurred index by s[e] in Equation 1, where I is an m-by-all one vector. Doing so blurs the r-th band for class c, preventing it from focusing. The head with the highest blurred s[e] is thus the least important, as blurring it degrades classification the least. See Supp. for details.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The passage describes a greedy procedure for identifying the least important feature head in a correctly classified image. By iteratively blurring the r‑th band associated with the true class \\(c\\) using the index \\(s[e]\\) from Equation 1 (with \\(I\\) as an \\(m\\)-by‑all one vector), the head with the highest blurred score \\(s[e]\\) is deemed least critical because its blurring causes the smallest drop in classification accuracy.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "1298d7a5-e556-4769-8fb1-44afd8b30168",
+                  "type": "paragraph",
+                  "text": "Why is an image wrongly classified? When y != y and a labeled image (1), we could visualize both (alpha_c - 1) and (alpha_y - 1) together to understand why the classifier made a prediction. For example, some traits of class y may be invisible or unclear in the image (1). If image (1) possesses class y's visual traits, for example, due to light conditions.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text discusses why a classifier may misclassify an image, noting that when the true label y differs from the predicted label, visualizing both alpha_c and alpha_y can reveal the decision rationale. It highlights that misclassifications can arise when class‑specific visual traits are invisible or unclear—such as due to lighting conditions—despite the image containing those traits.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "418e0061-50cf-43d4-bbc3-e475c430370f",
+          "type": "heading",
+          "text": "2.4. Variants and Extensions",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 5,
+          "summary": "PROMPT‑CAM offers shallow class‑specific prompts at a chosen layer and deep class‑agnostic prompts in earlier layers, enabling efficient training of prompt sets for each node in a hierarchical decision tree that discovers taxonomy keys and simplifies manual classification. By replacing the shared fully‑connected layer with class‑specific prompts and a binary attention‑based question, it imposes constraints to prevent shortcut learning, trading some accuracy for finer‑grained interpretability and stable predictions while using a simplified single‑head Transformer that highlights linearity and maintains stability through class‑specific weights summed under a softmax. The model predicts a class by a weighted linear combination of feature vectors \\(v^j\\) with weights \\(w^T v^j\\) scaled by coefficients \\(\\alpha^j[j]\\); changing from Equation 6 to Equation 7 alters the shared binary classifier \\(w\\) and reduces the channels \\(w^j\\)’s ability to encode class‑discriminative signals, directly impacting the model’s discriminative capacity.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "37d7a391-8b27-4e2b-8e57-48f46ce4dd02",
+              "type": "paragraph",
+              "text": "Other PROMPT-CAM designs. Besides injecting class-specific prompts to the first layer (i.e., PROMPT-CAM-SHALLOW) or the last (i.e., PROMPT-CAM-DEEP), we also explore their interpolation. We introduce class-specific prompts like PROMPT-CAM-SHALLOW to the i-th layer and class-agnostic prompts like PROMPT-CAM-DEEP to the first i - 1 layers. See the Supp. for a comparison.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The passage discusses alternative PROMPT‑CAM designs, specifically interpolating class‑specific prompts (PROMPT‑CAM‑SHALLOW) and class‑agnostic prompts (PROMPT‑CAM‑DEEP) across network layers. Class‑specific prompts are applied at the i‑th layer while class‑agnostic prompts are inserted into the first i − 1 layers, with a comparison provided in the supplementary material.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "43d3b4cc-2a86-46da-841d-423b0b413f09",
+              "type": "paragraph",
+              "text": "PROMPT-CAM for discovering taxonomy keys. So far, we have focused on a \"flat\" comparison over all the categories. In domains like biology that are full of fine-grained categories, researchers often have built hierarchical decision trees to ease manual categorization, such as taxonomy. The role of each intermediate \"tree node\" is to dichotomize a subset of categories into multiple groups, each consisting of some certain group-level characteristics (e.g., taxonomy keys).",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "PROMPT‑CAM is being used to discover taxonomy keys, moving beyond flat category comparisons toward hierarchical decision trees that reflect fine‑grained biological categories. In these trees, intermediate nodes dichotomize subsets of categories into groups defined by group‑level characteristics, thereby simplifying manual classification.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "b885b572-9caa-4e61-8dc6-5653f144d146",
+              "type": "paragraph",
+              "text": "The simplicity of PROMPT-CAM allows us to efficiently train multiple sets of prompts, one for each intermediate tree node, potentially (re-discovering the taxonomy keys. One just needs to relabel the categories of the same group by a single label, before training. In expectation, along the path from the root to a leaf node, each of the intermediate tree nodes should look for different group-level traits on the same image of that leaf node. See Figure 5 for a preliminary result.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "PROMPT‑CAM’s simplicity enables efficient training of separate prompt sets for each intermediate tree node, allowing the model to potentially rediscover taxonomy keys by relabeling group categories with a single label. Along a root‑to‑leaf path, each node is expected to focus on distinct group‑level traits of the same leaf image. Figure 5 illustrates preliminary results of this approach.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "b90659c2-c69e-4d72-b0fc-9c33e978f1c8",
+              "type": "paragraph",
+              "text": "in fine-grained classification accuracy. Modern neural networks easily have millions if not billions of parameters. How a model predicts is thus still an unanswered question, at least, not fully. It is known if a model is trained mainly to chase accuracies with no constraints, it will inevitably discover \"shortcuts\" in the collected data that are useful for classification but not analysis [8, 11]. We thus argue:",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The passage discusses the difficulty of interpreting predictions from modern neural networks, which can contain millions or billions of parameters. It notes that when models are trained solely to maximize accuracy without constraints, they tend to discover shortcuts in the data that help classification but do not support deeper analysis. The authors argue for the need to impose constraints to prevent such shortcut learning.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "84a97652-b1ca-4182-aa65-4c99312744b9",
+              "type": "paragraph",
+              "text": "To make a model suitable for fine-grained analysis, one must constrain its capacity, while knowing that doing so would unavoidably hurt its classification accuracy.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "Constraining a model’s capacity is necessary for fine‑grained analysis, but this inevitably reduces its classification accuracy.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "e0ebdc22-58fb-4c36-b23b-e20e7e783161",
+              "type": "paragraph",
+              "text": "PROMPT-CAM is designed with this mindset. Unlike conventional classifiers that employ a fully connected layer to learn a shared W[cls] from CAM followers [11] and learn a shared bias vector u in Equation 1. The goal of W is to capture class-specific information BUT to answer a \"binary\" question: Based on where a class-specific prompt attends, does the class recognize itself in the input image?",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "PROMPT‑CAM departs from conventional classifiers that use a shared fully connected layer \\(W_{\\text{cls}}\\) and bias vector \\(u\\) to learn class‑specific information. Instead, it employs class‑specific prompts and asks a binary question—whether the prompt’s attention focus indicates that the class recognizes itself in the input image.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "fd8c0bb4-e539-4402-b0b9-66f057bee885",
+              "type": "paragraph",
+              "text": "To elucidate the difference, let us consider a simplified single-head attention Transformer layer with no layer normalization, residual connection, MLP block, and other non-linear operations. Given input v = [v1, ..., vn] and W = R^d x R^d be the image patches' value features, alpha^c in R^m be the attention weights of class c, and alpha^y in R^m be the attention weights of the [cls] token. A conventional model predicts class y by:",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The passage describes a simplified single‑head attention Transformer layer that omits layer normalization, residual connections, MLP blocks, and other nonlinearities. It defines the input value features \\(v=[v_1,\\dots,v_n]\\), the weight matrix \\(W\\in\\mathbb{R}^{d\\times d}\\), and the attention weight vectors \\(\\alpha^c\\) for class \\(c\\) and \\(\\alpha^y\\) for the \\([cls]\\) token. The text sets up a conventional model’s class‑prediction mechanism based on these attention weights.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "97ac83b5-5eb5-420b-88ab-a3e52ddd414b",
+              "type": "paragraph",
+              "text": "y = arg max_c w^T [ sum_j (alpha^j [j] x v^j) ], (6) = arg max_c sum_j alpha^j [j] x (w^T v^j),",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The expression defines a maximization problem: \\(y = \\arg\\max_c w^T \\sum_j (\\alpha^j[j] \\times v^j)\\). It is equivalently rewritten as \\(\\arg\\max_c \\sum_j \\alpha^j[j] \\times (w^T v^j)\\), showing that the dot product with \\(w\\) can be distributed over the weighted sum of vectors \\(v^j\\). This highlights the linearity of the objective function in the context of selecting the optimal class \\(c\\).",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "91667b61-ef86-4d1a-9862-d1da230b1e09",
+              "type": "paragraph",
+              "text": "where w, v, are the slowly functions with weights for class c. We argue that this formulation allows for a potential \"detour\", enabling the model to correctly classify an image I of class y even without meaningful attention weights. In essence, the model can choose to produce holistically discriminative value features from I without preserving spatial resolution, such that w^T align with v^j, but v^j != v^k for j != k. Regardless of the specific values of alpha^c, as long as they sum to one - as is default in the softmax formulation-the prediction remains unaffected.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The text discusses a model formulation using slowly varying functions \\(w\\) and \\(v\\) with class‑specific weights, which permits a “detour” that allows correct classification of an image \\(I\\) even when attention weights are not meaningful. By generating holistically discriminative value features that preserve alignment \\(w^{\\top}\\) with \\(v^j\\) while keeping \\(v^j \\neq v^k\\) for \\(j \\neq k\\), the model’s predictions remain stable as long as the class weights \\(\\alpha^c\\) sum to one under a softmax.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "10ab26c5-1b97-4272-adc9-7880a7cb6822",
+              "type": "paragraph",
+              "text": "In contrast, PROMPT-CAM predicts classes by:",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "In contrast, PROMPT-CAM predicts classes by:",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "8f18e3d3-fa34-4b66-b437-fc65d59bbddb",
+              "type": "paragraph",
+              "text": "y = arg max_c w^T [ sum_j (alpha^j [j] x v^j) ], (7) = arg max_c sum_j alpha^j [j] x (w^T v^j),",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The expression defines \\(y\\) as the class \\(c\\) that maximizes a weighted linear combination of feature vectors \\(v^j\\). The weights are the inner products \\(w^T v^j\\) scaled by coefficients \\(\\alpha^j[j]\\), and the two forms shown are algebraically equivalent representations of the same argmax operation. This highlights how the decision rule can be expressed either as a weighted sum inside the dot product or as a sum of weighted dot products.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "08f41575-3ae2-4cc0-833d-579269be4c82",
+              "type": "paragraph",
+              "text": "where w is the shared binary classifier. (For brevity, we assume no self-attention among the prompts.) While the difference between Equation 7 and Equation 6 is subtle at first glance, it fundamentally changes the model's behavior. In essence, it becomes less effective to store class discriminative information in the channels of w^j, because there is no",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The passage explains how changing from Equation 6 to Equation 7 alters the behavior of a shared binary classifier \\(w\\). It notes that, under the assumption of no self‑attention among prompts, this change reduces the ability to encode class‑discriminative information in the channels of \\(w^j\\). The focus is on the impact of the equation modification on the model’s capacity to store discriminative signals.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "9cce66d1-5ee9-494a-9681-b556c496c46a",
+          "type": "heading",
+          "text": "2.5. What is PROMPT-CAM suited for?",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 7,
+          "summary": "PROMPT‑CAM is designed for fine‑grained analysis, aiming to identify and localize traits that differentiate categories, though this focus does not guarantee superiority in all evaluation aspects. Visualizations across diverse datasets (CUB, Dog, Pet, Flower, Car, Moth) show its attention maps correctly classifying examples, while misclassified images reveal that species‑specific traits are often barely visible, contrasting with linear probing’s reliance on global features such as body shape, pose, and background. Compared to other interpretable models (ProtoPformer, INTR, TesNet, Protoconcepts), PROMPT‑CAM uniquely captures a broader, fine‑grained set of distinct traits, enabling more comprehensive identification and localization of category‑defining attributes.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "e8a5002a-9985-4a14-9077-00db041d1f2b",
+              "type": "paragraph",
+              "text": "As our paper is titled, PROMPT-CAM is dedicated to fine-grained analysis, aiming to identify and, more importantly, localize traits useful for differentiating categories. This, however, does not mean that PROMPT-CAM would excel",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "PROMPT‑CAM focuses on fine‑grained analysis, aiming to identify and localize traits that differentiate categories. However, this focus does not guarantee that PROMPT‑CAM will excel in all evaluation aspects.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "5e0a245a-dd60-4464-bb08-7c9bb996255b",
+              "type": "figure",
+              "text": "Figure 4. Visualization of PROMPT-CAM on different datasets. We show the top four attention maps (from left to right) per correctly classified text example triggered by the ground-truth classes. The figure displays attention maps for classes such as CUB (Rose breasted grosbeak), Dog (Boston Terrier), Pet (Bengal), Flower (King protea), Car (Aston Martin DB12), and Moth (Eudryas Unna).",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The figure visualizes PROMPT‑CAM attention maps across multiple datasets, displaying the top four maps for each correctly classified text example triggered by the ground‑truth class. It showcases how the model focuses on image regions for diverse categories such as CUB (Rose breasted grosbeak), Dog (Boston Terrier), Pet (Bengal), Flower (King protea), Car (Aston Martin DB12), and Moth (Eudryas Unna). The purpose is to illustrate the model’s attention behavior and confirm accurate classification across varied classes.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "cf91729f-249f-4bba-8b3e-7f003fa62fda",
+              "type": "figure",
+              "text": "Figure 5. Images misclassified by PROMPT-CAM but correctly classified by Linear Probing. Species-specific traits—such as the red breast of \"Red-breasted Grosbeak\"—are barely visible in misclassified images while Linear Probing uses global features such as body shapes, poses, and backgrounds for correct predictions. The figure shows comparative analysis across classes like Red Breasted Grosbeak and Layman Albatross.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The figure contrasts images misclassified by PROMPT‑CAM with those correctly classified by Linear Probing, highlighting that species‑specific traits (e.g., the red breast of a Red‑breasted Grosbeak) are often barely visible in misclassified images. Linear Probing relies on global features such as body shape, pose, and background to achieve accurate predictions, as demonstrated across classes like Red‑Breasted Grosbeak and Layman Albatross.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "bda99ddd-cbdc-4322-9612-60461152a69b",
+              "type": "figure",
+              "text": "Figure 6. Comparison of interpretable models. Visual demonstration (heatmaps and bounding boxes) of the four most responsive attention heads (PROMPT-CAM and INTR) or prototypes of each model on a \"Lazuli Bunting\" example image. Models compared include Prompt-CAM, INTR, ProtoPformer, TesNet, and Protoconcepts.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Figure 6 presents a visual comparison of interpretable vision models, showing heatmaps and bounding boxes for the four most responsive attention heads (PROMPT‑CAM and INTR) or prototypes on a Lazuli Bunting image. The models compared are Prompt‑CAM, INTR, ProtoPformer, TesNet, and Protoconcepts.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "7bcc8b61-74fd-4834-a718-b069b2ddcee3",
+              "type": "paragraph",
+              "text": "shapes and backgrounds. Please see more analysis in Suppl.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "shapes and backgrounds. Please see more analysis in Suppl.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "4df772ee-30ec-455d-b946-0eb7aef2e7e1",
+              "type": "heading",
+              "text": "Comparison to interpretable models.",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Comparison to interpretable models. Qualitative analysis compares PROMPT‑CAM to interpretable methods ProtoPformer, INTR, TesNet, and Protoconcepts, with Figure 6 illustrating their top attention heads or prototypes. PROMPT‑CAM uniquely captures a broader, fine‑grained set of distinct traits, enabling more comprehensive identification and localization of category‑defining attributes.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "82c06e0b-2eb0-46f9-901a-41eef3f09104",
+                  "type": "paragraph",
+                  "text": "We conduct a qualitative analysis to compare PROMPT-CAM with other interpretable methods—ProtoPformer, INTR, TesNet, and Protoconcepts. Figure 6 shows the top-ranked attention heads or prototypes generated by each model. PROMPT-CAM can capture a more extensive range of distinct, fine-grained traits, in contrast to other methods that often focus on a narrower or repetitive set of attributes (for example, ProtoConcepts in the first three rows of the first thing). By this, we highlight PROMPT-CAM’s ability to identify and localize different traits that collectively define a category’s identity.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Qualitative analysis compares PROMPT‑CAM to interpretable methods ProtoPformer, INTR, TesNet, and Protoconcepts, with Figure 6 illustrating their top attention heads or prototypes. PROMPT‑CAM uniquely captures a broader, fine‑grained set of distinct traits, enabling more comprehensive identification and localization of category‑defining attributes.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "21f0e9b4-f349-4b80-be78-5807de32d0be",
+          "type": "heading",
+          "text": "3.3. Further Analysis and Discussion",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 8,
+          "summary": "PROMPT‑CAM is compatible with multiple ViT backbones (e.g., DINO, DinoV2, BioCLIP) and consistently highlights species‑recognition traits across these models, demonstrating robustness and generalizability across diverse datasets of animals, plants, and objects. Counterfactual trait manipulation experiments show that the method relies on specific visual cues—such as a red‑wing patch—to drive predictions, with removal of such traits causing reclassification and revealing its sensitivity and interpretability in fine‑grained recognition. Trained within a hierarchical framework spanning Order, Family, Genus, and Species on a fish dataset, PROMPT‑CAM progressively shifts from coarse‑grained to fine‑grained taxonomy keys, automatically identifying and localizing taxonomically meaningful traits, making it a valuable tool for biological and ecological research.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "421a85c4-65dd-4f01-9ee8-53db235a2ac3",
+              "type": "heading",
+              "text": "PROMPT-CAM on different backbones.",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "PROMPT‑CAM is compatible with multiple Vision Transformer (ViT) backbones, as shown in Figure 7. The top three attention maps generated on an image of a Scot Oreiole consistently highlight species‑recognition traits across these different backbones. This consistency demonstrates the method’s robustness in identifying key visual features.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "e31ada79-c5aa-48cb-955c-896e8f864c0a",
+                  "type": "paragraph",
+                  "text": "Figure 7 illustrates that PROMPT-CAM is compatible with different ViT backbones. We show the top three attention maps generated by PROMPT-CAM using different ViT backbones on an image of Scot Oreiole, highlighting consistent identification of traits for species recognition, irrespective of the backbones. Please see the caption and Suppl. for details.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "PROMPT‑CAM is shown to be compatible with multiple Vision Transformer (ViT) backbones, as illustrated in Figure 7. The top three attention maps generated on an image of a Scot Oreiole consistently highlight species‑recognition traits across different backbones, demonstrating the method’s robustness.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "47f2381b-870a-470d-94de-62a5ac805fef",
+              "type": "heading",
+              "text": "PROMPT-CAM on different datasets.",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 8,
+              "summary": "PROMPT‑CAM produces attention maps that highlight salient traits across diverse datasets—animals, plants, and objects—showing strong generalizability. Visualizations with backbones DINO, DinoV2, and BioCLIP reveal attention heads focusing on species‑specific features such as the Scott Oriole’s yellow belly and black head, and trait‑manipulation experiments demonstrate how removing a red spot can shift classification from Red‑winged Blackbird to Boat‑tailed Grackle. The method also maps trait relevance across taxonomic levels (Order, Family, Genus, Species) and, through progressive masking and cross‑class prompting, uncovers both key and shared visual characteristics that drive accurate identification.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "c18cb5bd-b753-4824-a534-b79e3f7a26c3",
+                  "type": "paragraph",
+                  "text": "Figure 4 presents the top four attention maps generated by PROMPT-CAM across various datasets spanning diverse domains, including animals, plants, and objects. PROMPT-CAM effectively captures the most important traits in each case to accurately identify species, demonstrating its remarkable generalizability and wide applicability.",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "Figure 4 displays the top four attention maps produced by PROMPT‑CAM across diverse datasets—including animals, plants, and objects—illustrating how the method highlights the most salient traits for accurate species identification. This demonstrates PROMPT‑CAM’s strong generalizability and wide applicability across multiple domains.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "c8652c21-2324-484a-8d6a-e3e5074c924a",
+                  "type": "paragraph",
+                  "text": "PROMPT-CAM can detect biologically meaningful",
+                  "level": null,
+                  "page_start": 7,
+                  "page_end": 7,
+                  "summary": "PROMPT-CAM can detect biologically meaningful",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "d428b8e7-3682-4138-ad33-e498fcef15df",
+                  "type": "figure",
+                  "text": "Figure 7. PROMPT-CAM on different backbones. (a) DINO, (b) DinoV2, and (c) BioCLIP backbone. Shows attention heads pointing to key traits of 'Scott Oriole' (yellow belly, black head, black and black chest).",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "Figure 7 shows PROMPT‑CAM visualizations for three backbones—DINO, DinoV2, and BioCLIP—highlighting attention heads that focus on key traits of the Scott Oriole (yellow belly, black head, and black chest). The figure demonstrates how each model localizes species‑specific features.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "0b346355-bac6-4738-85c9-69314ee14437",
+                  "type": "figure",
+                  "text": "Figure 8. Trait Manipulation. Shows how the top rows attention maps for 'Red-winged Blackbird' change when the red spot is removed, resulting in a classification as 'Boat-tailed Grackle'.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "Figure 8 illustrates trait manipulation, showing how removing the red spot from a Red‑winged Blackbird image alters the top‑row attention maps and causes the model to classify the bird as a Boat‑tailed Grackle. This demonstrates the influence of specific visual traits on model attention and classification decisions.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "cca10b79-1343-4463-8241-b61fa6ee1346",
+                  "type": "figure",
+                  "text": "Figure 9. PROMPT-CAM can detect taxonomically meaningful traits. Visualizes how PROMPT-CAM identifies traits at different taxonomic levels: Order, Family, Genus, and Species for 'Amphipodrian Clarkii'.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "PROMPT‑CAM is shown to detect taxonomically meaningful traits, with a visualization illustrating how it identifies traits at multiple taxonomic levels—Order, Family, Genus, and Species—for the species *Amphipodrian Clarkii*. The figure demonstrates the model’s ability to map trait relevance across the taxonomic hierarchy.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "6a321d4e-0ccf-4316-8963-21e39a1ccf87",
+                  "type": "paragraph",
+                  "text": "traits. As shown in Figure 4, PROMPT-CAM consistently identifies traits from images of the same species (e.g., the red breast and white belly for Rose-breasted Grosbeaks). This is further demonstrated in Figure 1 (d), where we progressively mask attention heads (detailed in subsection 2.3) until the model can no longer generate high-confidence predictions for correctly classifying images of Scott Oriole. The remains in Figure 1 (d) highlight the essential traits, i.e., the black head and yellow belly. PROMPT-CAM also enables the discovery of common traits among species. This is achieved by visualizing the image of one class (e.g., Scott Oriole) using other classes' prompts (e.g., Brewer Blackbird or Baltimore Oriole). As shown in Figure 1 (c), Brewer Blackbird shares the neck and head color with Scott Oriole. These results demonstrate PROMPT-CAM's ability to recognize species in a biologically meaningful way.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "PROMPT‑CAM identifies biologically meaningful traits in species images by visualizing attention heads and progressively masking them until key features (e.g., black head, yellow belly) are revealed. It also uncovers shared traits across species by applying prompts from other classes to an image, demonstrating its ability to recognize and compare essential visual characteristics.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "dceb613b-fa85-4c98-acf4-0b42e8c26565",
+              "type": "heading",
+              "text": "PROMPT-CAM can identify and interpret trait manipulation.",
+              "level": 3,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "PROMPT‑CAM can identify and interpret trait manipulation. By performing counterfactual modifications, the study shows that PROMPT‑CAM relies on specific traits—such as the red‑wing patch for the Red‑winged Blackbird—to make predictions. Removing the trait causes the model to shift its attention and reclassify the bird as a Boat‑tailed Grackle, demonstrating the method’s sensitivity to trait differences and its interpretability in fine‑grained recognition.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "c2d47d8e-207d-4044-8f5f-651d69dd0b89",
+                  "type": "paragraph",
+                  "text": "We conduct a counterfactual-style analysis to investigate whether PROMPT-CAM truly relies on the identified traits for making predictions. For instance, to correctly classify the Red-winged Blackbird, it highlights the red-wing patch (the first row of Figure 8), consistent with the field guide provided by the Cornell Lab of Ornithology. When we remove this red spot from the image to resemble a Boat-tailed Grackle, the model no longer highlights the original position of the red patch. As a result, it does not predict the image as a Red-winged Blackbird but a Boat-tailed Grackle (the second row of Figure 8). These shows that PROMPT-CAM's sensitivity to trait differences, showcasing its interpretability in fine-grained recognition.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "By performing counterfactual modifications, the study shows that PROMPT‑CAM relies on specific traits—such as the red‑wing patch for the Red‑winged Blackbird—to make predictions. Removing the trait causes the model to shift its attention and reclassify the bird as a Boat‑tailed Grackle, demonstrating the method’s sensitivity to trait differences and its interpretability in fine‑grained recognition.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "f3b8be69-435d-49ca-8fc9-dac51aeb750c",
+              "type": "heading",
+              "text": "PROMPT-CAM can detect taxonomically meaningful traits.",
+              "level": 3,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "PROMPT‑CAM detects taxonomically meaningful traits by training within a hierarchical framework that spans four levels—Order, Family, Genus, and Species—on a fish dataset. It progressively shifts from coarse‑grained Family traits to fine‑grained Species traits, enabling automatic identification and localization of taxonomy keys. This capability makes it a valuable tool for biological and ecological research.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "3f76264f-e871-4812-9a89-54ba9417acfe",
+                  "type": "paragraph",
+                  "text": "We train PROMPT-CAM based on a hierarchical framework, considering four levels of taxonomic hierarchy: Order -> Family -> Genus -> Species of Fish Dataset. In this setup, PROMPT-CAM progressively shifts its focus from coarse-grained traits at the Family level to fine-grained traits at the Species level to distinguish categories (shown in Figure 9). This progression suggests PROMPT-CAM's potential to automatically identify and localize taxonomy keys to aid in biological and ecological research domains. We provide more details in Suppl.",
+                  "level": null,
+                  "page_start": 8,
+                  "page_end": 8,
+                  "summary": "PROMPT‑CAM is trained within a hierarchical framework that spans four taxonomic levels—Order, Family, Genus, and Species—on a fish dataset, progressively shifting from coarse‑grained Family traits to fine‑grained Species traits to differentiate categories. This approach enables the model to automatically identify and localize taxonomy keys, offering a tool for biological and ecological research.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53afb29b-88d4-47f9-9029-b1186636c748",
+      "type": "heading",
+      "text": "4. Conclusion",
+      "level": 1,
+      "page_start": 8,
+      "page_end": 11,
+      "summary": "PROMPT‑CAM, Proptformer, and a deep‑learning approach all use Vision Transformers to locate discriminative or prototypical image parts, improving fine‑grained classification, weakly supervised segmentation, and object localization while keeping the decision process interpretable. An open‑set retrieval framework and a prompt‑learning method for vision‑language models further enhance image‑text similarity assessment and model adaptability, especially for unseen categories. The IP102 dataset supplies a large‑scale benchmark of insect pest images to support these advances in computer‑vision research.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "131cf00b-afc2-474d-b5cc-f3948819e003",
+          "type": "paragraph",
+          "text": "We present Prompt Class Attention Map (PROMPT-CAM), a simple yet effective interpretable approach that leverages pre-trained ViTs to identify and localize discriminative traits for fine-grained classification. PROMPT-CAM is easy to implement and train. Extensive empirical studies highlight both the strong performance of PROMPT-CAM and the promise of repurposing standard models for interpretability.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "PROMPT‑CAM is an interpretable method that uses pre‑trained Vision Transformers to locate discriminative traits for fine‑grained classification. It is simple to implement and train, and empirical studies show strong performance while highlighting the potential of repurposing standard models for interpretability.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "a3ad83bd-240d-4874-8e90-01bd4398ff71",
+          "type": "paragraph",
+          "text": "[48] Shijie Wang, Jianlong Chang, Haojie Li, Zhihui Wang, Wanli Ouyang, and Qi Tian. Open-set fine-grained retrieval via prompting vision-language evaluator. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 19381-19391, 2023. 7",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "The paper presents an open‑set fine‑grained image retrieval framework that uses prompting of a vision‑language evaluator to assess image–text similarity. It introduces a novel evaluation strategy to improve retrieval accuracy when encountering unseen categories, and reports results on standard benchmarks at CVPR 2023.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "0b9950cd-6af7-46ec-bd32-2c7ef31ffce2",
+          "type": "paragraph",
+          "text": "[49] Xiaoping Wu, Chi Zhan, Yu-Kun Lai, Ming-Ming Cheng, and Jufeng Yang. Ip102: A large-scale benchmark dataset for insect pest recognition. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 5896-5906, 2019. 2, 6",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "The paper introduces IP102, a large‑scale benchmark dataset for insect pest recognition, presented at CVPR 2019. It provides extensive labeled images to support computer‑vision research in identifying and classifying insect pests.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "4834f877-d6e8-429b-af64-e61aa9b85e03",
+          "type": "paragraph",
+          "text": "[50] Lian Xu, Wanli Ouyang, Mohammed Bennamoun, Farid Boussaid, and Dan Xu. Multi-class token transformer for weakly supervised semantic segmentation. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 4310-4319, 2022. 2, 3",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "The paper introduces a multi‑class token transformer designed to improve weakly supervised semantic segmentation. It proposes a transformer‑based architecture that learns class‑specific token representations, enabling more accurate segmentation from limited or weak annotations.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "4afc4c50-5dc6-40f2-9226-0920eacfb7dc",
+          "type": "paragraph",
+          "text": "[51] Mengyi Xue, Qhan Huang, Haofei Zhang, Lechao Cheng, Jie Song, Minghui Wu, and Mingli Song. Proptformer: Concentrating on prototypical parts in vision transformers for interpretable image recognition. arXiv preprint arXiv:2203.04143, 2022. 6, 8",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "Proptformer is a vision‑transformer architecture that focuses on prototypical parts of images to improve interpretability in image recognition. The paper introduces techniques for identifying and concentrating on these prototypical components within transformer models, aiming to make the decision process more transparent while maintaining or enhancing recognition performance.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "b3ada196-0684-4c6c-8df3-eebb26385180",
+          "type": "paragraph",
+          "text": "[52] Bole Zhou, Aditya Khosla, Agata Lapedriza, Aude Oliva, and Antonio Torralba. Learning deep features for discriminative localization. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 2921-2929, 2016. 2, 3",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "The paper introduces a deep learning approach for learning discriminative features that enable precise localization of salient image regions. It presents a method that improves object localization accuracy by identifying and focusing on the most informative parts of an image.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "e9660940-052a-4e92-a1c6-392244785337",
+          "type": "paragraph",
+          "text": "[53] Kaiyang Zhou, Jingkang Yang, Chen Change Loy, and Ziwei Liu. Learning to prompt for vision-language models. International Journal of Computer Vision, 130(9):2337-2348, 2022. 2, 3",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "The paper introduces a method for learning prompts to enhance vision‑language models, focusing on how prompt design can improve model performance and adaptability. It explores prompt learning techniques within the context of vision‑language tasks, aiming to optimize the interaction between visual and textual modalities.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "cda353c4-6663-4ce5-8ecf-bca77e3e93d1",
+          "type": "paragraph",
+          "text": "[54] Haowei Zhu, Wenjing Ke, Dong Li, Ji Liu, Lu Tian, and Yi Shan. Dual cross-attention learning for fine-grained visual categorization and object re-identification. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 4692-4702, 2022. 2",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "The paper introduces a dual cross‑attention learning framework aimed at improving fine‑grained visual categorization and object re‑identification. It focuses on leveraging cross‑attention mechanisms to capture subtle visual distinctions and enhance re‑identification accuracy.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "23a2497a-0e6a-4d7d-8b7f-7e5ac3ddaeec",
+          "type": "paragraph",
+          "text": "11",
+          "level": null,
+          "page_start": 11,
+          "page_end": 11,
+          "summary": "11",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "aeff0a53-7b71-4778-9228-8879f6cee541",
+      "type": "heading",
+      "text": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+      "level": 1,
+      "page_start": 12,
+      "page_end": 15,
+      "summary": "The supplementary material is organized into seven appendices that detail related work, an architecture variant, datasets, visualization methods, experimental settings, additional results, and extra dataset visualizations, providing a comprehensive documentation of the study’s methodology and findings. The work leverages Vision Transformers pre‑trained on large image‑text datasets such as CLIP‑MLT and domain‑specific CLIP variants (BioCLIP, RemotoCLIP) as well as self‑supervised models (DINO, DINOv2) for strong zero‑shot performance and fine‑grained analysis, employs Visual Prompt Tuning to keep backbones frozen while adding learnable embeddings, and compares explainable AI tools (CAM, Grad‑CAM, Score‑CAM, Egan‑CAM) that produce coarse heatmaps with prototype‑based and concept‑bottleneck models that require architectural changes. PROMPT‑CAM enhances interpretability by generating class‑specific attention maps on Vision Transformers, applying a greedy head‑blurring procedure on a DINO backbone to iteratively remove non‑discriminative heads while preserving key visual traits, and extends this analysis to species‑level by tracking attention head importance across correctly classified images.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "29fbe8d3-a12f-4cc4-ae5c-2d52b20f8483",
+          "type": "heading",
+          "text": "Supplementary Material",
+          "level": 2,
+          "page_start": 12,
+          "page_end": 12,
+          "summary": "The supplementary material is organized into seven appendices that reinforce the main paper’s methodology, experimental design, and findings. Appendix A reviews related work, while Appendices B–G provide detailed support: B describes an architecture variant (subsection 2.4), C lists datasets (subsection 3.1), D explains the visualization component (subsection 2.3), E details experimental settings (subsection 3.1), F presents additional experimental results (subsection 3.2), and G offers extra dataset visualizations supplementing Figure 4. Together, these sections comprehensively document the study’s approach and outcomes.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "3258c7d5-81a3-4028-a6c6-37f89bf1f515",
+              "type": "paragraph",
+              "text": "The supplementary is organized as follows.",
+              "level": null,
+              "page_start": 12,
+              "page_end": 12,
+              "summary": "The supplementary is organized as follows.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "f848e0b2-63d4-43b1-836d-021471100bf7",
+              "type": "heading",
+              "text": "Appendix A: Related Work",
+              "level": 3,
+              "page_start": 12,
+              "page_end": 12,
+              "summary": "Appendix A summarizes related work. Appendices B–G provide detailed support for the main paper: Appendix B describes an architecture variant (subsection 2.4), Appendix C lists the datasets used (subsection 3.1), Appendix D explains the visualization component (subsection 2.3), Appendix E details experimental settings (subsection 3.1), Appendix F presents supplementary experimental results (subsection 3.2), and Appendix G offers additional dataset visualizations supplementing Figure 4. Together, these appendices reinforce the methodology, experimental design, and findings of the study.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "ba696452-60bf-458e-a5c1-2ee58a26caf1",
+                  "type": "paragraph",
+                  "text": "Appendix B: Details of Architecture Variant (cf. subsection 2.4 of the main paper)",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Appendix B supplies detailed information on an architecture variant referenced in subsection 2.4 of the main paper.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "cfa80fb2-0ca3-41da-92e2-ea8885e26554",
+                  "type": "paragraph",
+                  "text": "Appendix C: Dataset Details (cf. subsection 3.1 of the main paper)",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Appendix C contains detailed information on the datasets used, as referenced in subsection 3.1 of the main paper.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "5e8331f4-59d2-488e-9280-db4ac8c7eea7",
+                  "type": "paragraph",
+                  "text": "Appendix D: Inner Workings of Visualization (cf. subsection 2.3 of the main paper)",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Appendix D details the inner workings of the visualization component referenced in subsection 2.3 of the main paper, outlining its key mechanisms and design choices.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "489c812f-e686-4201-a2a2-73817ef848b6",
+                  "type": "paragraph",
+                  "text": "Appendix E: Additional Experimental Settings (cf. subsection 3.1 of the main paper)",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Appendix E outlines additional experimental settings, referencing subsection 3.1 of the main paper.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "7da3221f-f3bd-4aff-945e-ff256c50fc15",
+                  "type": "paragraph",
+                  "text": "Appendix F: Additional Experiment Results and Analysis (cf. subsection 3.2 of the main paper)",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Appendix F presents supplementary experimental results and analysis, referencing subsection 3.2 of the main paper.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "5c2a7b5e-f316-48d1-8e7c-b672ded13dd7",
+                  "type": "paragraph",
+                  "text": "Appendix G: More visualizations of different dataset (cf. Figure 4 of the main paper)",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Appendix G provides additional visualizations of various datasets, serving as a supplement to Figure 4 in the main paper.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a886673b-d32d-4a6b-9461-d35bcc6dcc94",
+          "type": "heading",
+          "text": "A. Related Work",
+          "level": 2,
+          "page_start": 12,
+          "page_end": 15,
+          "summary": "Vision Transformers pre‑trained on large image‑text datasets (CLIP‑MLT) and domain‑specific CLIP variants (BioCLIP, RemotoCLIP) as well as self‑supervised ViTs (DINO, DINOv2) provide strong zero‑shot performance and serve as encoders for generative models, with DINO, DINOv2, and BioCLIP chosen for fine‑grained analysis. Prompting techniques such as Visual Prompt Tuning keep the backbone frozen while adding learnable embeddings, and explainable AI tools (CAM, Grad‑CAM, Score‑CAM, Egan‑CAM) reveal class‑specific contributions but often produce coarse heatmaps, whereas prototype‑based and concept‑bottleneck models offer fine‑grained explanations but require architectural changes. PROMPT‑CAM improves interpretability by generating class‑specific attention maps on Vision Transformers and uses a greedy head‑blurring procedure on a DINO backbone to iteratively remove non‑discriminative heads while preserving key visual traits, and the study extends this analysis to species‑level by tracking attention head importance across correctly classified images.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "383ad3fc-8831-4a74-adb7-ca2c0b884e1f",
+              "type": "heading",
+              "text": "Pre-trained Vision Transformer.",
+              "level": 3,
+              "page_start": 12,
+              "page_end": 12,
+              "summary": "Vision Transformers pre‑trained on large image‑text datasets such as CLIP‑MLT deliver strong zero‑shot performance and act as encoders for generative models like Stable Diffusion and LLaVA. Domain‑specific CLIP variants—BioCLIP, RemotoCLIP—trained on millions of specialized pairs outperform generic CLIP models, while self‑supervised ViTs (DINO, DINOv2) excel at fine‑grained localization of objects and parts. These backbones—DINO, DINOv2, and BioCLIP—are chosen for the paper’s focus on fine‑grained analysis.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "c8cad6d3-618c-4033-9abe-8ce502f65929",
+                  "type": "paragraph",
+                  "text": "Vision Transformers (ViT) [9], pre-trained on massive amounts of data, has become indispensable to modern AI development. For example, ViTs pre-trained with millions of image-text pairs via a contrastive objective (e.g., a CLIP-MLT model) show an impressive zero-shot capability, robustness to distributions shifts and serve as the encoders for various powerful generative models (e.g. Stable Diffusion [35] and LLaVA [19]). Domain-specific CLIP-based models like BioCLIP [38] and RemotoCLIP [18], trained on millions of specialized image-text pairs, outperform general-purpose CLIP models within their respective domains. More-over, ViTs pre-trained with self-supervised objectives, such as DINOv2 [4, 29], effectively capture fine-grained localization features that explicitly reveal object and part boundaries. We employ DINO, DINOv2, and BioCLIP as backbone models in lights of our focus on fine-grained analysis.",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Vision Transformers (ViT) pre‑trained on large image‑text datasets, such as CLIP‑MLT, enable strong zero‑shot performance and serve as encoders for generative models like Stable Diffusion and LLaVA. Domain‑specific CLIP variants (BioCLIP, RemotoCLIP) trained on millions of specialized pairs outperform generic CLIP models, while self‑supervised ViTs (DINO, DINOv2) capture fine‑grained localization of objects and parts. These models—DINO, DINOv2, and BioCLIP—are chosen as backbones for the paper’s focus on fine‑grained analysis.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "0796f3f1-6936-4613-b2a8-3f5b1ef6a596",
+              "type": "heading",
+              "text": "Prompting Vision Transformer.",
+              "level": 3,
+              "page_start": 12,
+              "page_end": 12,
+              "summary": "Prompting Vision Transformers adapts large pre‑trained models to new tasks by adding task‑specific instructions, mirroring successful NLP zero‑shot and few‑shot methods and avoiding the high cost and overfitting of full fine‑tuning or linear probing. Visual Prompt Tuning (VPT) introduces learnable embedding vectors that serve as prompts within transformer layers while keeping the backbone frozen, providing a lightweight alternative that retains pre‑trained features and achieves competitive performance across diverse tasks.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "c90c3083-08fd-450d-9fa2-fbb723a9e549",
+                  "type": "paragraph",
+                  "text": "Traditional approaches to adapt pre-trained transformers—full fine-tuning and linear probing—face challenges: the former is computationally intensive and prone to overfitting, while the latter struggles with task-specific adaptation [25, 33]. Inspired by popularized natural language processing (NLP), addressed such challenges by prepending task-specific instructions to input text, enabling large language models like GPT-3 to perform zero-shot and few-shot learning effectively [3].",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Traditional transformer adaptation methods—full fine‑tuning and linear probing—suffer from high computational cost, overfitting, and limited task adaptation. Inspired by NLP, the approach adds task‑specific instructions to the input, allowing large language models such as GPT‑3 to perform zero‑shot and few‑shot learning effectively.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "507591a3-b9e7-4daa-a7f4-7303cdad9643",
+                  "type": "paragraph",
+                  "text": "Recently, prompting has been introduced in vision transformers (ViTs) to enable efficient adaptation while leveraging the vast capabilities of pre-trained ViTs [12, 42, 53].",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "The text discusses the recent introduction of prompting techniques in vision transformers (ViTs) to enable efficient adaptation while leveraging the extensive capabilities of pre‑trained ViTs.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "1aa38c9f-95f1-4d60-90a6-b739a2712669",
+                  "type": "paragraph",
+                  "text": "Visual Prompt Tuning (VPT) [12] introduces learnable embedding vectors, either in the first transformer layer or across layers, which serve as \"prompts\" while keeping the backbone frozen. This offers a lightweight and sustainable alternative to full fine-tuning, achieving competitive performance on a diverse range of tasks while preserving the pre-trained features.",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "Visual Prompt Tuning (VPT) introduces learnable embedding vectors that act as prompts in transformer layers while keeping the backbone frozen, offering a lightweight alternative to full fine‑tuning. It achieves competitive performance across a diverse range of tasks while preserving the pre‑trained features.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "5484d41a-92d3-42d7-818d-f43dc618eba6",
+              "type": "heading",
+              "text": "Explainable methods.",
+              "level": 3,
+              "page_start": 12,
+              "page_end": 12,
+              "summary": "Explainable AI (XAI) is increasingly vital for neural network transparency, with post‑hoc techniques such as CAM, Grad‑CAM, Score‑CAM, and Egan‑CAM visualizing class‑specific contributions by mapping gradients to feature maps. These methods aim to reveal model decision processes, yet they often generate coarse, low‑resolution heatmaps that lack the precision required for fine‑grained tasks. Consequently, while XAI tools provide valuable insights, their spatial resolution limits their effectiveness in detailed image analysis.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "afb495f9-e64a-46dc-9661-c5f018a4942d",
+                  "type": "paragraph",
+                  "text": "Understanding the decision-making process of neural networks has gained significant traction, particularly in tasks where model transparency is critical. Explainable methods (XAI) focus on post-hoc analysis to provide insights into pre-trained models without altering their structure. Methods like Class Activation Mapping (CAM) [52] and Gradient-weighted CAM (Grad-CAM) [37] visualize class-specific contributions by projecting gradients onto feature maps. Subsequent improvements, such as Score-CAM [46] and Egan-CAM [23], generate global feature contributions per principal component and integrate solely to generate more detailed explanations. Despite these advancements, many XAI methods produce coarse, low-resolution heatmaps, which can be imprecise for the fine-grained task the model's decision-making process.",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "The passage discusses the growing importance of explainable AI (XAI) for neural network transparency, highlighting post‑hoc techniques such as CAM, Grad‑CAM, Score‑CAM, and Egan‑CAM that visualize class‑specific contributions by mapping gradients to feature maps. These methods aim to reveal model decision processes, but often produce coarse, low‑resolution heatmaps that lack precision for fine‑grained tasks.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "a5d5e5c3-7f30-476a-9dcd-a12ca1be7e46",
+              "type": "heading",
+              "text": "Interpretable methods.",
+              "level": 3,
+              "page_start": 12,
+              "page_end": 15,
+              "summary": "Interpretable deep‑learning methods such as prototype‑based models (ProtoPNet, ProtoConcepts, ProtoFormer, TesNet) and concept bottleneck approaches (Concept Transformers, INR) offer fine‑grained explanations but typically demand extensive architectural changes. PROMPT‑CAM enhances interpretability by generating class‑specific attention maps through a modified query on pre‑trained Vision Transformers, and its greedy head‑blurring procedure on a DINO backbone progressively removes non‑discriminative attention heads while preserving essential visual traits, as shown on a Ruby Throated Hummingbird image. The algorithm iteratively replaces each head’s attention vector with a uniform distribution, recomputes the classification score, and selects the head whose blurring yields the highest correct‑class probability until further blurring would alter the prediction.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "62eb505e-4bf6-4c10-b79c-441bceb21f4d",
+                  "type": "paragraph",
+                  "text": "In contrast, interpretable methods look for objective ways to provide a direct understanding of predictions by aligning intermediate representations with human-interpretable concepts. For instance, models such as ProtoPNet [6] utilized \"learnable prototypes\" to represent class-specific features, revealing existing visual comparison between input features and prototypical examples. Extensions like ProtoConcepts [21], ProtoFormer [51], and TesNet [47] have refined this approach, integrating prototypes into transformer-based architectures to achieve higher accuracy and interpretability. Moreover, some researchers leverage Concept Bottleneck Architectures to enable interpretable decision-making. For example, Concept Transformers utilize a query-based encoder-decoder design to discover meaningful concepts [34], while methods like INR [31] employ competing query mechanisms to elucidate how the model arrives at specific predictions. While these approaches offer fine-grained interpretability, they require substantial modifications to the backbone, leading to increased training complexity and longer computational times for new datasets.",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "The passage discusses interpretable deep‑learning methods that align model representations with human‑interpretable concepts, highlighting prototype‑based models such as ProtoPNet and its transformer extensions (ProtoConcepts, ProtoFormer, TesNet) and concept bottleneck approaches like Concept Transformers and INR. These techniques aim to provide direct, fine‑grained explanations of predictions by using learnable prototypes or query‑based concept discovery, but they typically require substantial architectural changes, increasing training complexity and computational time.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "51f0da39-7ece-479e-a4c2-6dbc5eedac7c",
+                  "type": "paragraph",
+                  "text": "PROMPT-CAM aims to overcome the shortcomings of both approaches. The special prediction mechanism enhances explainable, class-specific attention that is aligned well with model predictions. Simultaneously, we leverage pre-trained ViTs by simply modifying the query using the task of",
+                  "level": null,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "PROMPT‑CAM addresses limitations of existing methods by introducing a special prediction mechanism that produces explainable, class‑specific attention closely aligned with model outputs. It also exploits pre‑trained Vision Transformers (ViTs) by simply altering the query for the task, thereby enhancing interpretability and performance. The goal is to combine the strengths of both approaches into a unified, more transparent framework.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "510fd1f1-73b4-4dca-b484-4495cc2d8bd4",
+                  "type": "figure",
+                  "text": "Figure 13. Greedy approach to identify and rank important traits for species classification. For the species \"Ruby Throated Hummingbird\", we progressively blur attention heads (from top to bottom), retaining only the traits necessary for correct classification, using the PROMPT-CAM on the DINO backbone. The blurred attention heads are shown in solid blue color. The figure shows a series of input images and their corresponding attention heads (1 to 12) being progressively blurred to isolate important traits.",
+                  "level": null,
+                  "page_start": 15,
+                  "page_end": 15,
+                  "summary": "The figure illustrates a greedy method for ranking essential visual traits in species classification, applied to the Ruby Throated Hummingbird. By progressively blurring attention heads (1–12) in the PROMPT‑CAM visualizer on a DINO backbone, only the traits necessary for correct classification remain highlighted, with blurred heads shown in solid blue.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "30240568-d6d2-4a55-b313-bbe836e36107",
+                  "type": "paragraph",
+                  "text": "r = 1, ..., R (R attention heads), we iteratively replace the attention vector alpha_{r-1} with a uniform distribution:",
+                  "level": null,
+                  "page_start": 15,
+                  "page_end": 15,
+                  "summary": "The passage describes an iterative procedure over R attention heads (indexed by r = 1,…,R) in which the attention vector α_{r‑1} is progressively replaced by a uniform distribution. This highlights a method for adjusting or regularizing attention weights within a multi‑head attention framework.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "6b02d375-d16f-4c46-b8cc-6636cd7f1b0b",
+                  "type": "paragraph",
+                  "text": "alpha_{r-1} <- 1/M.",
+                  "level": null,
+                  "page_start": 15,
+                  "page_end": 15,
+                  "summary": "alpha_{r-1} <- 1/M.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "90e577fc-6cf1-4fb3-a772-7789bf863d61",
+                  "type": "paragraph",
+                  "text": "where 1 in R^M is a vector of all ones, and M is the number of patches. This replacement effectively assigns equal importance to all patches, in the attention weights, thereby \"blurring\" the r-th head's contribution to class c. After this modification, we recalculate the score s[e] in Equation 1.",
+                  "level": null,
+                  "page_start": 15,
+                  "page_end": 15,
+                  "summary": "The passage explains replacing a vector with a vector of all ones (dimension M, the number of patches) to give equal importance to every patch in the attention weights, thereby “blurring” the contribution of the r‑th head to class c. After this modification, the score \\(s[e]\\) is recomputed according to Equation 1. This procedure is used to neutralize a specific attention head’s influence before recalculating the classification score.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "9f641622-f30b-4e22-8341-379d6da41da3",
+                  "type": "paragraph",
+                  "text": "For each iteration, we select the attention head r* that, when blurred, results in the highest probability for the correct class c. This head r* is then added to B_c (set of blurred attention heads), as the blurred head with the highest s[e] is the least important and contributes the least discriminative information for class c. We repeat this process, iteratively blurring additional heads and updating B_c, until blurring any remaining head not in B_c changes the model's prediction. In Figure 13, for an image of \"Ruby Throated Hummingbird\" we show this greedy approach, by progressively blurring out the attention heads in each step, retaining only necessary traits.",
+                  "level": null,
+                  "page_start": 15,
+                  "page_end": 15,
+                  "summary": "The text describes a greedy algorithm that iteratively selects and blurs the least discriminative attention heads for a given class. At each step, the head whose blurring yields the highest probability for the correct class is added to a set of blurred heads, and the process continues until any remaining unblurred head would alter the model’s prediction. An example with a “Ruby Throated Hummingbird” image illustrates how the method progressively removes unnecessary attention heads while preserving essential traits.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "1bfae690-ac8a-4f79-84dd-3dce4855f64a",
+              "type": "heading",
+              "text": "Attention head vs species.",
+              "level": 3,
+              "page_start": 15,
+              "page_end": 15,
+              "summary": "The study investigates whether particular attention heads consistently capture key traits across all images of a species, extending analysis from image‑level to species‑level. A greedy approach is used: for each correctly classified image, the attention head whose removal causes the smallest drop in correct class probability is identified. The probability changes are then tracked as attention heads are progressively blurred, revealing the relative importance of each head for species recognition.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "964bbd17-ab1a-49da-9f92-4e63f67e1f4a",
+                  "type": "paragraph",
+                  "text": "In addition to image-level analysis, we conduct a species-level investigation to determine whether certain attention heads consistently focus on important traits across all images of a species. Using the greedy approach discussed in the above paragraph, we analyze each correctly classified image of a species e to iteratively select the attention head r* that minimally impacts the probability of the correct class e. We then examine how the probability s[e] changes as attention heads are progressively blurred",
+                  "level": null,
+                  "page_start": 15,
+                  "page_end": 15,
+                  "summary": "The study extends image‑level analysis to a species‑level investigation, examining whether specific attention heads consistently capture key traits across all images of a species. Using a greedy method, each correctly classified image is processed to identify the attention head whose removal minimally reduces the correct class probability, and the resulting probability changes are tracked as attention heads are progressively blurred.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

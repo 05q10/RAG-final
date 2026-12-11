@@ -1,0 +1,21 @@
+{
+  "query": "What is the main focus of the virtual consultation on AI ethics convened by the United Nations System Chief Executives Board for Coordination's High-level Committee on Programmes?",
+  "final_answer": "The main focus of the virtual consultation was the ethics of artificial intelligence.",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "2. Accordingly, the Committee's consultation on the ethics of artificial intelligence was convened by UNESCO on 29 July 2020 in a virtual format. During the meeting the Committee also received a brief update on the follow-up to the CEB-endorsed United Nations system-wide strategic approach and road map for supporting capacity development on artificial intelligence to promote synergies and coherence between the workstreams."
+    }
+  ],
+  "status": "success"
+}

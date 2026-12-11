@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Usage and Adoption",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Internet and broadband adoption rates among seniors are steadily increasing, but still well below the national average",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Six in ten seniors—59%—report using the internet. This is a six percentage point year-over-year increase from the 53% of older adults who went online at a similar point in 2012. Five years ago in May 2008, just 35% of older adults were internet users.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "However, usage rates among seniors still trail the population as a whole by a substantial margin, as some 86% of all U.S. adults now go online.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Line chart titled 'Internet adoption over time, seniors vs. all adults' showing the percentage of seniors and all adults who go online from 2000 to 2013. The chart displays two lines: one for 'All Adults 18+' which rises from 52% to 86%, and one for '65+' which rises from 14% to 59%.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The story with broadband adoption is similar. Today 47% of seniors have a high-speed internet connection at home, up from the 39% of seniors with broadband in May 2012, but significantly below the current national broadband adoption rate of 70%. At the same time, broadband adoption among older adults has more than doubled over a five-year period: in May 2008 just 19% of seniors were broadband adopters.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Younger, higher-income, and more highly educated seniors use the internet and broadband at rates approaching the general population",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite these low overall levels of usage as a group, certain portions of the senior population have internet and broadband adoption rates that are equal to—or in some cases greater than—rates among the general public. Three particular types of seniors tend to stand out in this regard:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Those in their mid-to late-60s—74% of seniors in the 65-69 age group go online, and 65% have broadband at home.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Higher-income seniors—Among seniors with an annual household income of $75,000 or more, fully 90% go online and 82% have broadband at home.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

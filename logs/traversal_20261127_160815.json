@@ -1,0 +1,277 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "b6b5b132-78e7-4d9f-8c05-fcfdf8d17869",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "80ffe9c6-1ccd-48c6-a9c1-55de1b0f8c29",
+        "heading": "UNCLASSIFIED",
+        "score": 0.031
+      },
+      {
+        "node_id": "af106fc4-7530-4cae-ac96-130835731e03",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.057
+      },
+      {
+        "node_id": "b8df6236-a6c8-4f19-bfd4-0ca0c34cde60",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.115
+      },
+      {
+        "node_id": "4d04b158-6e12-48bb-81b3-4caac2d972d3",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.236
+      },
+      {
+        "node_id": "a9abda0f-2a07-4842-b21e-bfd79fcdada6",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.82
+      },
+      {
+        "node_id": "10da1990-322c-4ac9-a3c9-32a31ab58ffa",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.145
+      },
+      {
+        "node_id": "3ae7e642-5bc5-422e-95ee-f8db64e05b5b",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.781
+      },
+      {
+        "node_id": "b3000a6c-2d8d-40aa-b6be-583b33372bba",
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.844
+      },
+      {
+        "node_id": "08c7dfaa-75d6-4a8d-8ab7-ac388e3742d8",
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.16
+      },
+      {
+        "node_id": "25b71599-f544-432a-9361-0469c2d4f14b",
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.185
+      },
+      {
+        "node_id": "dcd09dd7-0de1-4a95-9a7e-9cc23058a80c",
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.201
+      },
+      {
+        "node_id": "9c2f0258-e5e5-4741-9bb6-e41026d0dbf7",
+        "heading": "CONCLUSION",
+        "score": 0.078
+      },
+      {
+        "node_id": "32a532f7-e2df-4e63-a0f1-8bf346a363e3",
+        "heading": "CONCLUSION",
+        "score": 0.099
+      }
+    ],
+    "selected_id": "b3000a6c-2d8d-40aa-b6be-583b33372bba",
+    "selected": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+    "timestamp": "2026-11-27T16:07:55.245569"
+  },
+  {
+    "step": 2,
+    "current_node_id": "b3000a6c-2d8d-40aa-b6be-583b33372bba",
+    "current_node": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+    "candidates": [
+      {
+        "node_id": "c4ff25b2-64a0-4e2a-82ba-39217b6b1ecc",
+        "heading": "After years of neglect, the Department of War will restore American military dominance in the Western Hemisphere. We will use it to protect our Homeland and our access to key terrain throughout the region. We will also deny adversaries' ability to position forces or other threatening capabilities in our hemisphere. This is the Trump Corollary to the Monroe Doctrine-a commonsense and potent restoration of American power and prerogatives in this hemisphere, consistent with Americans' interests.",
+        "score": 0.205
+      },
+      {
+        "node_id": "469e4ad2-c994-4ab7-8e1a-97dc7a126fcb",
+        "heading": "Defend America's Skies with President Trump's Golden Dome for America and Other, Drone-Specific Measures.",
+        "score": 0.705
+      },
+      {
+        "node_id": "461aef57-7988-45b0-9ee0-70e3edaa4034",
+        "heading": "Modernize and Adapt U.S. Nuclear Forces.",
+        "score": 0.175
+      },
+      {
+        "node_id": "95f65211-1769-4e15-ba2d-c24a6d173d72",
+        "heading": "Deter and Defend Against Cyber Threats.",
+        "score": 0.895
+      },
+      {
+        "node_id": "f2ced6a7-5108-47fc-9517-bc5d441dd072",
+        "heading": "Counter Islamic Terrorists.",
+        "score": 0.755
+      }
+    ],
+    "selected_id": "95f65211-1769-4e15-ba2d-c24a6d173d72",
+    "selected": "Deter and Defend Against Cyber Threats.",
+    "timestamp": "2026-11-27T16:07:59.066958"
+  },
+  {
+    "step": 3,
+    "current_node_id": "a9abda0f-2a07-4842-b21e-bfd79fcdada6",
+    "current_node": "THE SECURITY ENVIRONMENT",
+    "candidates": [
+      {
+        "node_id": "1e4125a7-71f9-4665-8be4-034bae55396b",
+        "heading": "At its heart, as the NSS lays out, an America First strategy must evaluate, sort, and prioritize. It must practically correlate ends, ways, and means in a realistic fashion. Consistent with this approach, this Strategy is defined by a realistic, practical approach to clearly understanding the threats Americans care about and how realistically and pragmatically those threats can be addressed in ways consistent with American interests.",
+        "score": 0.175
+      },
+      {
+        "node_id": "c83b90cd-b980-4ca7-adb9-bd12c5e2c912",
+        "heading": "This Strategy is fundamentally different from the grandiose strategies of the past post-Cold War administrations, untethered as they were from a concrete focus on Americans' practical interests. It does not conflate Americans' interests with those of the rest of the world\u2014that a threat to a person halfway around the world is the same as to an American. Nor does it see implanting our way of life by force as necessary. It does not seek to solve all the world's problems. Rather, it focuses in practical ways on real, credible threats to Americans' security, freedom, and prosperity. As it does so, it recognizes that some threats\u2014like to our Homeland\u2014are more direct and visceral than others. Yet it also acknowledges that even those that may feel distant\u2014like the importance of maintaining U.S. access to the Indo-Pacific, the world's largest market area\u2014still have exceptionally real\u2014indeed, fundamental\u2014implications for our nation's vital interests.",
+        "score": 0.2
+      },
+      {
+        "node_id": "4688604c-982e-479e-96b9-18cb920610d5",
+        "heading": "As the NSS directs, this Strategy recognizes very clearly that not all threats are of equal severity, gravity, and consequence. But even those of lesser salience still matter and must not be ignored. Therefore, even as this Strategy prioritizes those threats of gravest consequence to our nation's security, freedom, and prosperity, it also positions our nation and our allies and partners to counter the others in an effective, sustainable manner. In doing so, it sets conditions for peace through strength not just over the remainder of the President's term but for many years to come.",
+        "score": 0.225
+      },
+      {
+        "node_id": "0c5cc213-698c-4811-b64d-ff138dc53569",
+        "heading": "HOMELAND AND HEMISPHERE",
+        "score": 0.905
+      },
+      {
+        "node_id": "41e89aa7-7050-4070-a157-04c58a285a30",
+        "heading": "PEOPLE'S REPUBLIC OF CHINA (PRC)",
+        "score": 0.18
+      },
+      {
+        "node_id": "a5de3019-1719-46a1-81f5-d7d4af722b76",
+        "heading": "RUSSIA",
+        "score": 0.085
+      },
+      {
+        "node_id": "29ecf3a2-c541-4a45-8ce6-7815d728066b",
+        "heading": "IRAN",
+        "score": 0.065
+      },
+      {
+        "node_id": "aff9cb2e-5a22-47bd-8cf1-d85fd943beb5",
+        "heading": "DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA (DPRK)",
+        "score": 0.185
+      },
+      {
+        "node_id": "fc1745da-2ebc-4021-849c-655731369a75",
+        "heading": "THE SIMULTANEITY PROBLEM AND IMPLICATIONS FOR ALLIED BURDEN-SHARING",
+        "score": 0.185
+      }
+    ],
+    "selected_id": "0c5cc213-698c-4811-b64d-ff138dc53569",
+    "selected": "HOMELAND AND HEMISPHERE",
+    "timestamp": "2026-11-27T16:08:03.661967"
+  },
+  {
+    "step": 4,
+    "current_node_id": "3ae7e642-5bc5-422e-95ee-f8db64e05b5b",
+    "current_node": "STRATEGIC APPROACH",
+    "candidates": [
+      {
+        "node_id": "2959f309-208d-4bd0-9638-d56d6f7eccd1",
+        "heading": "The Department\u2019s strategic approach rests on the following key lines of effort (LOEs):",
+        "score": 0.17
+      },
+      {
+        "node_id": "39313b4d-e6b5-4dd1-9d3b-58c0e4e3c504",
+        "heading": "1. Defend the U.S. Homeland",
+        "score": 0.895
+      },
+      {
+        "node_id": "834406dd-25d0-4429-b0cc-b78c13cf09be",
+        "heading": "2. Deter China in the Indo-Pacific Through Strength, Not Confrontation",
+        "score": 0.146
+      },
+      {
+        "node_id": "1a2e8641-f81c-473d-9fa1-343af2b46ab5",
+        "heading": "3. Increase Burden-Sharing with U.S. Allies and Partners",
+        "score": 0.164
+      },
+      {
+        "node_id": "0f838a24-e67f-4510-a3a4-f6942f75726a",
+        "heading": "4. Supercharge the U.S. Defense Industrial Base",
+        "score": 0.157
+      },
+      {
+        "node_id": "d6f6a7bc-72d9-40b4-b9af-a4f3dcbdf7f0",
+        "heading": "LINE OF EFFORT 1: DEFEND THE U.S. HOMELAND",
+        "score": 0.865
+      }
+    ],
+    "selected_id": "39313b4d-e6b5-4dd1-9d3b-58c0e4e3c504",
+    "selected": "1. Defend the U.S. Homeland",
+    "timestamp": "2026-11-27T16:08:08.200957"
+  },
+  {
+    "step": 5,
+    "current_node_id": "95f65211-1769-4e15-ba2d-c24a6d173d72",
+    "current_node": "Deter and Defend Against Cyber Threats.",
+    "candidates": [
+      {
+        "node_id": "373ef2c3-f8fd-4053-a112-b7181b15bc85",
+        "heading": "The Department will prioritize bolstering cyber defenses for U.S. military and certain civilian targets. DoW will also develop other options to deter or degrade cyber threats to the U.S. Homeland.",
+        "score": 0.46
+      }
+    ],
+    "selected_id": "373ef2c3-f8fd-4053-a112-b7181b15bc85",
+    "selected": "The Department will prioritize bolstering cyber defenses for U.S. military and certain civilian targets. DoW will also develop other options to deter or degrade cyber threats to the U.S. Homeland.",
+    "timestamp": "2026-11-27T16:08:11.678438"
+  },
+  {
+    "step": 6,
+    "current_node_id": "0c5cc213-698c-4811-b64d-ff138dc53569",
+    "current_node": "HOMELAND AND HEMISPHERE",
+    "candidates": [
+      {
+        "node_id": "8602e4ef-86b8-4774-ab9d-df43da1acecc",
+        "heading": "For decades, America's foreign policy establishment neglected our nation's Homeland defenses. This was partly due to the view that such defenses were no longer necessary. But it was also informed by an increasing desire on the part of Washington decisionmakers to ease border controls and facilitate the illegal migration of people and the unchecked, unfair flow of goods.",
+        "score": 0.138
+      },
+      {
+        "node_id": "b458a60a-492d-464f-98d1-9e370bf3e40a",
+        "heading": "The sorry results speak for themselves. In recent decades, our nation has been overwhelmed by a flood of illegal aliens. At the same time, narcotics have poured across our borders, poisoning hundreds of thousands of Americans. Narcotics traffickers in our hemisphere have profited enormously off this evil and are rightly designated as foreign terrorist organizations (FTOs) as a result\u2014but that is not all. Operation SOUTHERN SPEAR shows that President Trump is deadly",
+        "score": 0.143
+      },
+      {
+        "node_id": "85cd0e37-40ff-4626-ad3c-fc4291a6acb5",
+        "heading": "8",
+        "score": 0.01
+      },
+      {
+        "node_id": "4d4086f8-57e6-470d-bf15-1bf8106e5ef0",
+        "heading": "UNCLASSIFIED",
+        "score": 0.033
+      },
+      {
+        "node_id": "2362de2f-b6d5-43dc-b81a-93fe14e883d2",
+        "heading": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+        "score": 0.175
+      },
+      {
+        "node_id": "48f67717-7004-42db-ae7c-7ccc91593cb7",
+        "heading": "serious about preventing narco-terrorists from trafficking lethal narcotics into our country. The President is also serious about bringing narco-terrorists to justice. Nicolas Maduro, for instance, thought that he could poison Americas with impunity. Operation ABSOLUTE RESOLVE taught him otherwise-and all narco-terrorists should take note.",
+        "score": 0.133
+      },
+      {
+        "node_id": "5880b92c-3853-4504-ae55-b39f2fc713e9",
+        "heading": "More direct military threats to the American Homeland have also grown in recent years, including nuclear threats as well as a variety of conventional strike and space, cyber, electromagnetic warfare capabilities. At the same time, although the United States has severely degraded Islamic terrorist organizations like al Qaeda and ISIS in recent decades, these actors continue to adapt and pose a credible threat.",
+        "score": 0.146
+      },
+      {
+        "node_id": "8aab018d-b270-4f37-92eb-820e37ec740a",
+        "heading": "\"American interests are also under threat throughout the Western Hemisphere.\"",
+        "score": 0.143
+      },
+      {
+        "node_id": "030e771d-da8e-4459-a0fc-436fcd610c70",
+        "heading": "American interests are also under threat throughout the Western Hemisphere. As early as the 19th century, our predecessors recognized that the United States must take a more powerful, leading role in hemispheric affairs in order to safeguard our nation's own economic and national security. It was this insight that gave rise to the Monroe Doctrine and subsequent Roosevelt Corollary. But the wisdom of this approach was lost, as we took our dominant position for granted even as it started to slip away. As a result, we have seen adversaries' influence grow from Greenland in the Arctic to the Gulf of the Americas, the Panama Canal, and locations farther south. This not only threatens U.S. access to key terrain throughout the hemisphere; it also leaves the Americas less stable and secure, undermining both U.S. interests and those of our regional partners.",
+        "score": 0.148
+      }
+    ],
+    "selected_id": "2362de2f-b6d5-43dc-b81a-93fe14e883d2",
+    "selected": "UNCLASSIFIED\nNATIONAL DEFENSE STRATEGY",
+    "timestamp": "2026-11-27T16:08:15.771990"
+  }
+]

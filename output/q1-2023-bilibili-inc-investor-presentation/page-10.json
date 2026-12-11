@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Multi-Scenarios for Different Viewing Preferences",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A composite figure illustrating different viewing scenarios with associated data. The top section displays four categories: 'Total time spent' showing a 19% increase from 22Q1 to 23Q1 via a bar chart; 'On-the-go' with an illustration of a person using a mobile device; 'Interactive' with an illustration of a person using a microphone; and 'Living rooms' with an illustration of a person watching a TV. The bottom section features 'Story Mode' text stating it is gaining popularity for fragmented time, alongside a bar chart for 'Average daily video views' showing a 37% increase in 23Q1, with a legend distinguishing 'Story Mode' and 'PUGV and OGV'.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Notes: (1) Total time spent = DAUs multiplied by average daily time spent per user.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "query": "How does the method identify the most discriminative traits after extracting patch embeddings?",
+  "final_answer": "The method identifies the most discriminative traits using a greedy approach that progressively blurs the least important attention maps until the image is misclassified. The remaining unblurred attention maps highlight the traits that are sufficient for classification.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 2,
+  "paper_name": "promptcam",
+  "final_pages": [
+    "qasper\\promptcam\\page-1.jpg",
+    "qasper\\promptcam\\page-5.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Figure 1. Illustration of PROMPT-CAM. By learning class-specific prompts for a pre-trained Vision Transformer (ViT), PROMPT-CAM enables multiple subnet functionalities. (a) PROMPT-CAM achieves fine-grained image classification using the output logits from the class-specific prompts. (b) PROMPT-CAM enables trait localization by visualizing the multi-head attention maps queried by the true-class specific prompts. (c) PROMPT-CAM identifies common traits shared between species by visualizing the attention maps queried by another-class specific prompt. (d) PROMPT-CAM can identify the most discriminative traits per species (e.g., distinctive yellow chest and black neck for \"Scott Oriole\") by systematically masking out the least important attention heads. See subsection 2.5 for details."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "Which traits are more discriminative? For categories that are so distinctive, like \"Red-winged Blackbird\", a few traits are sufficient to distinguish them from others. To automatically identify these most discriminative traits, we take a greedy approach, progressively blurring the least important attention maps until the image is unrecognizable. The remaining ones are the most important traits that are most discriminative."
+    }
+  ],
+  "status": "success"
+}

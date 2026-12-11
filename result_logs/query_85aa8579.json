@@ -1,0 +1,21 @@
+{
+  "query": "How does the RAG-Sequence model differ from the RAG-Token model in how it marginalizes over latent documents?",
+  "final_answer": "The RAG-Sequence model treats the retrieved document as a single latent variable for the entire output sequence, marginalizing over documents once to generate the complete sequence. In contrast, the RAG-Token model draws a different latent document for each target token, marginalizing over documents independently at each step of the generation process.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "rag",
+  "final_pages": [
+    "qasper\\rag\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce a distribution over generated text. In one approach, RAG-Sequence, the model uses the same document to predict each target token. The second approach, RAG-Token, can predict each target token based on a different document. In the following, we formally introduce both models and then describe the P_n and P_o components, as well as the training and decoding procedure."
+    }
+  ],
+  "status": "success"
+}

@@ -1,0 +1,30 @@
+{
+  "query": "How many times do various sizes of the Eiffel Tower appear in the image?",
+  "final_answer": "The Eiffel Tower does not appear in the image.",
+  "confidence": 0.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "SnapNTell",
+  "final_pages": [
+    "qasper\\SnapNTell\\page-12.jpg"
+  ],
+  "considered_pages": [
+    12
+  ],
+  "used_in_final_answer": [
+    "qasper\\SnapNTell\\page-12.jpg"
+  ],
+  "stop_reason": "verified_sufficient_single_leaf",
+  "multi_page": false,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_id": "8fc7ef26-2934-42c6-bad1-d325e2bcf70f",
+      "node_type": "paragraph",
+      "page_start": 12,
+      "page_end": 12,
+      "text": "More details about the dataset building process are shown in Figure 5."
+    }
+  ],
+  "status": "success"
+}

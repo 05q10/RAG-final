@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "A table comparing model outputs for a visual question about a lake scene. It lists responses from Ground-truth (M0), BLIP-2 (M1), Mini-GPT4 (M2), Open-Flamingo (M3), Instruct-BLIP (M4), LLaVA (M5), and SnapNTell (M6), along with a human rating of their performance.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table comparing model outputs for a visual question about the age of a building. It lists responses from Ground-truth (M0), BLIP-2 (M1), Mini-GPT4 (M2), Open-Flamingo (M3), Instruct-BLIP (M4), LLaVA (M5), and SnapNTell (M6), along with a human rating of their performance.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

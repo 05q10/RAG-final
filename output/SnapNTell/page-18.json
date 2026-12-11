@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "A donut chart displaying the distribution of entries across various categories, including landmark, sculpture, painting, food, fruit, vegetable, mammal, insect, fish, and bird, with corresponding percentage values for each segment.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 9: Statistics of number of entries in each category.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A donut chart illustrating the statistics of all pageviews for different categories, with a prominent blue segment representing the 'celebrity' category and smaller segments for book, sport, transportation, plant, and car.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 10: Statistics of all pageviews for all categories.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A horizontal bar chart showing the average pageview per entity for each category, with 'celebrity' having the highest value extending to approximately 4000, followed by 'landmark' and 'sculpture'.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 11: Average pageview per entity within each category, where average pageview is defined as the sum of pageviews/ number of entity.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

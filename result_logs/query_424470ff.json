@@ -1,0 +1,29 @@
+{
+  "query": "How is the pre-trained neural retriever trained and what parametric generator does the model use?",
+  "final_answer": "The pre-trained neural retriever is based on DPR (Dense Passage Retriever) using a BERT-base query and document encoder. The model uses a BART-large parametric generator.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 2,
+  "paper_name": "rag",
+  "final_pages": [
+    "qasper\\rag\\page-18.jpg",
+    "qasper\\rag\\page-17.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 18,
+      "page_end": 18,
+      "text": "Our RAG models contain the trainable parameters for the BERT-base query and document encoder of DPR, with 110M parameters each (although we do not train the document encoder ourselves) and 406M trainable parameters from BART-large, 406M parameters, making a total of 626M trainable"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 17,
+      "page_end": 17,
+      "text": "C Training setup Details"
+    }
+  ],
+  "status": "success"
+}

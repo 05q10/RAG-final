@@ -1,0 +1,21 @@
+{
+  "query": "What is the accuracy of this model compared to sota?",
+  "final_answer": "The model achieves an F1 score of 0.725 on the AIDA dataset, 0.531 on the ISTEX-1000 dataset, and 0.870 on the OpenTapioca dataset.",
+  "confidence": 0.95,
+  "limitations": "The provided pages do not contain a direct comparison to state-of-the-art (SOTA) models, so the relative accuracy compared to SOTA cannot be determined.",
+  "attempts": 1,
+  "paper_name": "1904.09131",
+  "final_pages": [
+    "qasper\\1904.09131\\page-8.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "table",
+      "page_start": 8,
+      "page_end": 8,
+      "text": "A table showing F1 scores on test datasets for two different datasets, AIDA-CoNLL Microprops 2016 and 15TEX-1000 RSS-500, comparing the performance of various NER systems including AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca across Micro, Macro, and other metrics."
+    }
+  ],
+  "status": "success"
+}

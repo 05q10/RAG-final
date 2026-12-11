@@ -1,0 +1,28 @@
+{
+  "query": "What are the key concepts emphasized in the draft United Nations system input note?",
+  "final_answer": "The provided text introduces the context of the consultation on the ethics of artificial intelligence and mentions the need for a system-wide strategic approach and road map. However, the specific key concepts emphasized in the input note are not visible in this section.",
+  "confidence": 0.4,
+  "limitations": "Need the section containing the actual input note or the summary of the discussion to identify the specific key concepts.",
+  "attempts": 2,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-1.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CEB/2020/6/Add.1"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 7,
+      "text": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence"
+    }
+  ],
+  "status": "partial_success"
+}

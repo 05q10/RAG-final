@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Flexible digital integration",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MORGAN MONEY is built to facilitate your day-to-day operations by integrating with your existing digital infrastructure in a number of ways. This platform is designed to easily connect to client-side tools and systems, including treasury workstations, trust platforms and enterprise resource planning tools. With federated login capabilities, access to one of our integrated partner programs will allow you access to the platform without ever having to leave your system.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to our partner programs, your systems can connect directly to MORGAN MONEY to facilitate end-of-day and intraday reporting of balances and dividends, monthly statements and full trading capabilities.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "(Secure) File Transfer Protocol (SFTP/FTP): The platform allows you to place trades in all entitled funds through file transfer across multiple accounts and multiple settlement instructions without sacrificing the aggregation capabilities of the platform.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "API: The platform allows you to place trades through API integration across multiple accounts and settlement instructions. Further, you will be able to utilize the front-end aggregation tools, retrieve statements and access historical information.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating various digital integration points, including icons for a clock, a shield with a checkmark, a document with a checkmark, a database with a dollar sign, a pie chart, an envelope, and a speech bubble.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "query": "How does the draft recommendation aim to address digital divides and country diversity in AI technology development?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 2,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "CEB/2020/6/Add.1"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 7,
+      "text": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence"
+    }
+  ],
+  "status": "failed"
+}

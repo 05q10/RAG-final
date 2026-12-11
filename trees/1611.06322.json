@@ -1,0 +1,159 @@
+{
+  "id": "3f8d8b10-0c66-45fa-8fad-a6e74e7093d7",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 6,
+  "page_end": 8,
+  "summary": "The study introduces novelty‑based and pseudo‑feedback features that compare unconfirmed content to trusted sources and prior rumors, achieving superior instant detection accuracy—about 60 % higher than Yang 2012 and Liu 2015 baselines—across all thresholds, as shown by a DET plot and Tables 2, 4, 5. A C‑implemented system processes roughly 7,000 Weibo messages per second, surpassing Twitter and Sina Weibo real‑time rates, with kernel hashing and vector similarity enabling constant‑time feature computation. While the advantage diminishes with longer detection delays, the approach remains computationally efficient for continuous streaming environments.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "3546fe6d-db6f-48c8-b33f-146a8f654c8c",
+      "type": "table",
+      "text": "Table 3: Examples of rumours with translation",
+      "level": null,
+      "page_start": 6,
+      "page_end": 6,
+      "summary": "Table 3: Examples of rumours with translation",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "aa6a914a-aef7-41db-9679-ed5737be3563",
+      "type": "table",
+      "text": "Table 4: Detection accuracy at different levels of delay; Asterisk indicates significance (p < 0.05)",
+      "level": null,
+      "page_start": 6,
+      "page_end": 6,
+      "summary": "Table 4 presents detection accuracy measured at various delay levels, with asterisks indicating statistically significant differences (p < 0.05).",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "0e5984d0-d6d6-44eb-be91-6558c9e696e1",
+      "type": "figure",
+      "text": "Figure 1: DET plot, revealing superior effectiveness of our approach for instant rumour detection for the full range of thresholds",
+      "level": null,
+      "page_start": 6,
+      "page_end": 6,
+      "summary": "The figure presents a DET plot that demonstrates the proposed method’s superior performance in instant rumor detection across the entire range of thresholds.",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "2ce3aa62-e668-4b50-8214-af65f416ff68",
+      "type": "heading",
+      "text": "3.3 Rumour detection effectiveness",
+      "level": 2,
+      "page_start": 6,
+      "page_end": 8,
+      "summary": "The study compares new rumor‑detection features to two state‑of‑the‑art early‑detection baselines (Yang 2012 and Liu 2015), showing that both achieve only about 60 % accuracy immediately after publication and that Liu’s claimed real‑time advantage does not materialize. A comparative effectiveness analysis (Table 2) and a feature‑ablation study (Table 5) quantify the proposed approach’s performance against leading baselines and the impact of each feature group, while Figure 2 demonstrates that the C‑implemented system processes roughly 7,000 Weibo messages per second—exceeding the real‑time rates of Twitter and Sina Weibo. The system’s novelty features, computed via kernel hashing or vector similarity in constant time, enable instant rumor detection immediately after publication, ensuring efficient operation in a streaming environment.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "7d3109d3-f1e4-4e36-896b-8a8491d69448",
+          "type": "paragraph",
+          "text": "To evaluate our new features for rumour detection, we compare them with two state-of-the-art early rumour detection baselines Liu et. al (2015) and Yang et. al (2012), which we re-implemented. We chose the algorithm by Yang et. al (2012), dubbed Yang, because they proposed a feature set for early detection tailored to Sina Weibo and were used as a state-of-the-art baseline before by Liu et. al (2015). The algorithm by Liu et. al (2015), dubbed Liu, is said to operate in real-time and outperformed Yang, when only considering features available on Twitter. Both apply various message-, user-, topic- and propagation-based features and rely on an SVM classifier which they also found to perform best. The approaches advertise themselves as suitable for early or real-time detection and performed rumour detection with the smallest latency across all published methods. Yang performs early rumour detection and operates with a delay of 24 hours. Liu is claimed to perform in real-time while, requiring a cluster of 5 repeated messages to judge them for rumours. Note that although these algorithm are state-of-the-art for detecting rumours as quickly as possible, they still require a certain delay to reach their full potential. Table 2 compares the performance of our features with the two classifiers on the 101 rumours and 101 non-rumours of the test set, when detecting rumour instantly after their publication. The table reveals comparable accuracy for Yang and Liu at around 60%. Our observed performance of Yang matches those by Liu et. al (2015). Surprisingly, the algorithm Liu does not perform significantly better than Yang when applied to instantaneous rumour detection although they claimed to operate in real-time. Liu et. al (2015) report performance",
+          "level": null,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "The study evaluates new rumor‑detection features by comparing them to two state‑of‑the‑art early‑detection baselines (Yang 2012 and Liu 2015). Both baselines use message, user, topic, and propagation features with an SVM classifier and claim low latency, yet their real‑time performance is limited by required delays. On a test set of 101 rumours and 101 non‑rumours, both baselines achieve similar accuracy (~60 %) when detecting rumours immediately after publication, showing that Liu’s claimed real‑time advantage does not materialize in instantaneous detection.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "e067c238-a791-4126-9eed-00b906c7e78c",
+          "type": "table",
+          "text": "Table 2: Effectiveness in comparison with two state-of-the-art baselines for instant rumour detection using optimal thresholds",
+          "level": null,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "Table 2 presents a comparative effectiveness analysis of instant rumor detection methods, evaluating performance against two leading state‑of‑the‑art baselines. The comparison uses optimal threshold settings to benchmark detection accuracy and efficiency. The table highlights key metrics that demonstrate how the proposed approach measures up to existing top performers.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "880999de-7971-48c9-82bf-0a095309fef2",
+          "type": "table",
+          "text": "Table 5: Features ablation: impact on performance when removing feature groups. Note: lower accuracy means higher impact; POS: part of speech; PF: pseudo-feedback;",
+          "level": null,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "Table 5 presents a feature ablation study, showing how removing different feature groups affects performance—lower accuracy indicates a greater impact. It defines abbreviations such as POS (part of speech) and PF (pseudo‑feedback).",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "41148a39-fc45-4e1b-a953-66bc984e36c6",
+          "type": "figure",
+          "text": "Figure 2: Throughput of our approach per second in comparison to the average Twitter (Firehose) and Sina Weibo stream",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "Figure 2 displays the throughput, measured in events per second, of our approach alongside the average rates of the Twitter Firehose and Sina Weibo streams.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "a8d6d907-dcbe-4c34-b68d-b91c8b4ca9e3",
+          "type": "paragraph",
+          "text": "ment a rumour detection system and measure its throughput when applied to 100k weibo. We implement our system in C and run it using a single core on a 2.2GHz Intel Core i7-4702HQ. We measure the throughput on an idle machine and average the observed performance over 5 runs. Figure 2 presents performance when processing more and more weibo. The average throughput of our system is around 7,000 weibo per second, which clearly exceeds the average volume of the full Twitter5 (5,700 tweets/sec.) and Sina Weibo6 (1,200 weibo/sec.) stream. Since the number of news articles is relatively small, we find no difference in terms of efficiency between computing novelty features based on kernel hashing and vector similarity. Figure 2 also illustrates that our proposed features can be computed in constant time with respect to the number of messages processed. This is crucial to keep operation in a true streaming environment feasible. Approaches, whose runtime depend on the number of documents processed become progressively slower, which is inapplicable when operating on data streams. Our experiments show that the proposed features perform effectively and their efficiency allows them to detect rumours instantly after their publication.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "The passage describes a rumor‑detection system implemented in C that processes Weibo messages at an average throughput of about 7,000 messages per second, surpassing the real‑time rates of Twitter and Sina Weibo. It highlights that the system’s novelty features—computed via kernel hashing or vector similarity—run in constant time regardless of the number of processed messages, ensuring efficient operation in a streaming environment. The purpose is to demonstrate that these features enable instant rumor detection immediately after publication.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "b7a8015e-ceac-4a15-a231-0cb6d2dc7567",
+      "type": "heading",
+      "text": "4 Conclusion",
+      "level": 1,
+      "page_start": 8,
+      "page_end": 8,
+      "summary": "The paper proposes novelty‑based and pseudo‑feedback features for instant rumor detection, leveraging unconfirmed content against trusted sources and similarity to previously identified rumors. These features outperform existing real‑time baselines immediately after publication, though their advantage wanes as detection delays increase. Additionally, they are computationally efficient enough to process continuous Twitter and Sina Weibo streams.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "0804a8e0-48b6-445e-b425-a06944d12ef2",
+          "type": "paragraph",
+          "text": "We introduced two new categories of features which significantly improve instantaneous rumour detection performance. Novelty based features consider the increased presence of unconfirmed information within a message with respect to trusted sources as an indication of being a rumour. Pseudo feedback features consider messages that are similar to previously detected rumours as more likely to also be a rumour. Pseudo feedback and its variant, recursive pseudo feedback, allow harnessing repeated signals without the need of operating retrospectively. Our evaluation showed that novelty and pseudo feedback based features perform significantly more effective than other real-time and early detection baselines, when detecting rumours instantly after their publication. This advantage vanishes when allowing an increased detection delay. We also showed that the proposed features can be computed efficiently enough to operate on the average Twitter and Sina Weibo stream while keeping time and space requirements constant.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "The paper introduces novelty‑based and pseudo‑feedback features for instant rumor detection, using unconfirmed content relative to trusted sources and similarity to previously detected rumors. These features outperform existing real‑time baselines when detecting rumors immediately after publication, though the advantage diminishes with longer detection delays. They are also computationally efficient enough to run on continuous Twitter and Sina Weibo streams.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "3ae95fef-e712-457d-866c-1fd08e1c7069",
+          "type": "table",
+          "text": "Table 6: Description of features",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "Table 6: Description of features",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "91c337e8-b468-40a9-8601-8b6be50f3533",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "a1247e61-9a2b-42c8-a98c-19eb74b15471",
+        "heading": "A More Details about the Dataset Building",
+        "score": 0.1491
+      },
+      {
+        "node_id": "d095e81c-2257-4d97-8766-72c944ab32f7",
+        "heading": "B More Details about the Filtering Process",
+        "score": 0.1382
+      },
+      {
+        "node_id": "74dc6f9b-9e6d-46c7-a6eb-b5af1495b818",
+        "heading": "C Types of Questions",
+        "score": 0.6491
+      },
+      {
+        "node_id": "edb34969-d390-4301-87c6-e4f80742eae2",
+        "heading": "D Method",
+        "score": 0.0982
+      },
+      {
+        "node_id": "ceffb63b-46d5-40c9-957c-84184387e90e",
+        "heading": "G Some Result Examples and Human Evaluation",
+        "score": 0.0382
+      }
+    ],
+    "selected_id": "74dc6f9b-9e6d-46c7-a6eb-b5af1495b818",
+    "selected": "C Types of Questions",
+    "timestamp": "2026-12-10T22:27:07.576204"
+  },
+  {
+    "step": 2,
+    "current_node_id": "74dc6f9b-9e6d-46c7-a6eb-b5af1495b818",
+    "current_node": "C Types of Questions",
+    "candidates": [
+      {
+        "node_id": "903dfb91-4ef1-41e4-b3f2-c27a198c5b12",
+        "heading": "More introduction of different types of question in the SnapNTell dataset are shown Table 9.",
+        "score": 0.1982
+      }
+    ],
+    "selected_id": "903dfb91-4ef1-41e4-b3f2-c27a198c5b12",
+    "selected": "More introduction of different types of question in the SnapNTell dataset are shown Table 9.",
+    "timestamp": "2026-12-10T22:27:10.802790"
+  },
+  {
+    "step": 3,
+    "current_node_id": "a1247e61-9a2b-42c8-a98c-19eb74b15471",
+    "current_node": "A More Details about the Dataset Building",
+    "candidates": [
+      {
+        "node_id": "8fc7ef26-2934-42c6-bad1-d325e2bcf70f",
+        "heading": "More details about the dataset building process are shown in Figure 5.",
+        "score": 0.1091
+      },
+      {
+        "node_id": "683922b2-1b0f-48db-9510-5d630a86562b",
+        "heading": "Figure 5: The pertinent information collected during dataset building, i.e., from Wikipedia for each entity, which includes the summary of the general introduction, toponym, location information, and so on.",
+        "score": 0.0
+      }
+    ],
+    "selected_id": "8fc7ef26-2934-42c6-bad1-d325e2bcf70f",
+    "selected": "More details about the dataset building process are shown in Figure 5.",
+    "timestamp": "2026-12-10T22:27:13.982778"
+  },
+  {
+    "step": 4,
+    "current_node_id": "d095e81c-2257-4d97-8766-72c944ab32f7",
+    "current_node": "B More Details about the Filtering Process",
+    "candidates": [
+      {
+        "node_id": "a827b7aa-6747-4f44-9ff3-96b3adc395f8",
+        "heading": "More details about the filtering process are shown in Table 8.",
+        "score": 0.1091
+      }
+    ],
+    "selected_id": "a827b7aa-6747-4f44-9ff3-96b3adc395f8",
+    "selected": "More details about the filtering process are shown in Table 8.",
+    "timestamp": "2026-12-10T22:27:17.138351"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2259afa-8e05-4673-ac88-45a942834879",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "061fad4f-6801-48c9-b001-ccad419f74b8",
+        "heading": "United Nations System",
+        "score": 0.1125
+      },
+      {
+        "node_id": "c696e7fd-5ff5-4e3a-bb41-8eab98e2bc4f",
+        "heading": "CEB/2020/6/Add.1",
+        "score": 0.0
+      },
+      {
+        "node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+        "heading": "Chief Executives Board for Coordination",
+        "score": 0.1667
+      },
+      {
+        "node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+        "heading": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+        "score": 0.1375
+      },
+      {
+        "node_id": "ada7048e-b6b0-4076-97cb-616c7a6e263f",
+        "heading": "IV. Other matters",
+        "score": 0.0375
+      }
+    ],
+    "selected_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "selected": "Chief Executives Board for Coordination",
+    "timestamp": "2026-09-08T18:28:26.600394"
+  },
+  {
+    "step": 2,
+    "current_node_id": "80f2ca77-28c3-4896-b4a6-0919f70706fc",
+    "current_node": "Chief Executives Board for Coordination",
+    "candidates": [
+      {
+        "node_id": "5a16c521-7925-4f7f-8790-d98039d62dc7",
+        "heading": "Distr.: General\n21 August 2020\nEnglish only",
+        "score": 0.04
+      },
+      {
+        "node_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+        "heading": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+        "score": 0.2067
+      },
+      {
+        "node_id": "274184d1-28df-45c8-9580-ffef63cfe886",
+        "heading": "B. Recommendations for future United Nations system-wide action on the ethics of artificial intelligence",
+        "score": 0.1817
+      }
+    ],
+    "selected_id": "0203a177-6a71-4131-b46b-1f4ede29a54f",
+    "selected": "High-level Committee on Programmes\nIntersessional meeting (virtual)\n29 July 2020",
+    "timestamp": "2026-09-08T18:28:30.307234"
+  },
+  {
+    "step": 3,
+    "current_node_id": "17538a7c-e66a-470a-b02e-366dd618b0a0",
+    "current_node": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence",
+    "candidates": [
+      {
+        "node_id": "e6b03432-042e-48c6-ac25-1831e5ddbe89",
+        "heading": "28.",
+        "score": 0.0333
+      },
+      {
+        "node_id": "a147ed7d-6d0e-4f6f-81a1-9f56b88326ff",
+        "heading": "29.",
+        "score": 0.0125
+      },
+      {
+        "node_id": "ef4337b3-7d1d-4a61-9af7-a1dad9775590",
+        "heading": "30.",
+        "score": 0.025
+      },
+      {
+        "node_id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+        "heading": "31.",
+        "score": 0.0375
+      }
+    ],
+    "selected_id": "d122f130-abb6-491a-b59e-bc6e1414bcd2",
+    "selected": "31.",
+    "timestamp": "2026-09-08T18:28:33.740877"
+  }
+]

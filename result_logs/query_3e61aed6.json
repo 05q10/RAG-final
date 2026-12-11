@@ -1,0 +1,21 @@
+{
+  "query": "How is intent annotated?",
+  "final_answer": "Intent is annotated by two expert annotators with linguistic training who labeled 3,044 sentences in 100 dialogues, achieving an averaged weighted kappa value of 0.874.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "1911.10742",
+  "final_pages": [
+    "qasper\\1911.10742\\page-9.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 9,
+      "page_end": 9,
+      "text": "We recruited two expert annotators who have linguistic training to annotate 3,044 sentences in 100 dialogs, achieving a 0.874 averaged weighted kappa value. Table 1 shows that there is a vast amount of off-task content in the dataset, which confirms the necessity of a hierarchical on-task/off-task annotation scheme. We observe that sentences from the attacker and user have different intent distributions. Compared to attackers, users produce more refusal (74 vs 19), because users are more likely to refuse to provide requested information for they have detected the attacker. Moreover, users also ask more open questions (173 vs 54) and yes_no_questions (165 vs 117) for off-task content because they are instructed to prolong the conversation after detecting the attacker. Furthermore, attackers and users both have a massive amount of social content (292 in total and 252 in total), suggesting that it is important to have social intent sentences to maintain the conversation."
+    }
+  ],
+  "status": "success"
+}

@@ -1,0 +1,23 @@
+{
+  "query": "Compared to MMDU, how many more QA pairs does SnapNtell have?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 1,
+  "considered_pages": [
+    12
+  ],
+  "stop_reason": "abstained_queue_exhausted",
+  "multi_page": false,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_id": "903dfb91-4ef1-41e4-b3f2-c27a198c5b12",
+      "node_type": "paragraph",
+      "page_start": 12,
+      "page_end": 12,
+      "text": "More introduction of different types of question in the SnapNTell dataset are shown Table 9."
+    }
+  ],
+  "status": "failed"
+}

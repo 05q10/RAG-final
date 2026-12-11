@@ -1,0 +1,14 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Procedures",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "table",
+      "text": "A table detailing the procedures for the PhD Qualifying Examination, divided by roles (Student, TAC/Supervisor, ISEP). It specifies that the Student must submit a PhD Qualifying Examination Form and a detailed written report of up to 30 pages (including abstract, general field, literature review, preliminary results, research plan, and expected outcome) to the supervisor and TAC members before the oral examination. The Student also schedules the examination date and time. The TAC/Supervisor conducts the examination, recommends continuation or termination of candidacy, and forwards the completed form to the ISEP office no later than one week after the examination. The ISEP reviews the comments, approves or disapproves the continuation of the Student's candidature, and notifies the Student and TAC members via email."
+    }
+  ]
+}

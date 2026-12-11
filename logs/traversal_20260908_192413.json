@@ -1,0 +1,127 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "5862821b-8238-4baa-bc9c-076cac151588",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+        "heading": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+        "score": 0.9453
+      },
+      {
+        "node_id": "53afb29b-88d4-47f9-9029-b1186636c748",
+        "heading": "4. Conclusion",
+        "score": 0.0413
+      },
+      {
+        "node_id": "aeff0a53-7b71-4778-9228-8879f6cee541",
+        "heading": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+        "score": 0.128
+      }
+    ],
+    "selected_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+    "selected": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "timestamp": "2026-09-08T19:24:04.589064"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+    "current_node": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "candidates": [
+      {
+        "node_id": "16b7d033-6e56-48fe-8ef3-5e00e065c5c5",
+        "heading": "Arpita Chowdhury\u00b9, Dipanyjoti Paul\u00b2, Zheda Mai\u00b3, Jianyang Gu\u00b9, Ziheng Zhang\u00b9, Kazi Sajeed Mehrab\u00b3, Elizabeth G. Campolongo\u00b9, Daniel Rubenstein\u2074, Charles V. Stewart\u2075, Anuj Karpatne\u00b9, Tanya Berger-Wolf\u00b9, Yu Su\u00b9, Wei-Lun Chao\u00b9\n\u00b9The Ohio State University, \u00b2University of Tsukuba, \u00b3Virginia Tech, \u2074Princeton University, \u2075Rensselaer Polytechnic Institute",
+        "score": 0.1467
+      },
+      {
+        "node_id": "8fd4f02e-78fa-4c7a-9297-dfd8a357d090",
+        "heading": "Figure 1. Illustration of PROMPT-CAM. By learning class-specific prompts for a pre-trained Vision Transformer (ViT), PROMPT-CAM enables multiple subnet functionalities. (a) PROMPT-CAM achieves fine-grained image classification using the output logits from the class-specific prompts. (b) PROMPT-CAM enables trait localization by visualizing the multi-head attention maps queried by the true-class specific prompts. (c) PROMPT-CAM identifies common traits shared between species by visualizing the attention maps queried by another-class specific prompt. (d) PROMPT-CAM can identify the most discriminative traits per species (e.g., distinctive yellow chest and black neck for \"Scott Oriole\") by systematically masking out the least important attention heads. See subsection 2.5 for details.",
+        "score": 0.1733
+      },
+      {
+        "node_id": "b192cb05-48e1-456f-849f-09831912e2db",
+        "heading": "Abstract",
+        "score": 0.0667
+      },
+      {
+        "node_id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+        "heading": "1. Introduction",
+        "score": 0.8067
+      },
+      {
+        "node_id": "418e0061-50cf-43d4-bbc3-e475c430370f",
+        "heading": "2.4. Variants and Extensions",
+        "score": 0.2533
+      },
+      {
+        "node_id": "9cce66d1-5ee9-494a-9681-b556c496c46a",
+        "heading": "2.5. What is PROMPT-CAM suited for?",
+        "score": 0.18
+      },
+      {
+        "node_id": "21f0e9b4-f349-4b80-be78-5807de32d0be",
+        "heading": "3.3. Further Analysis and Discussion",
+        "score": 0.0733
+      }
+    ],
+    "selected_id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+    "selected": "1. Introduction",
+    "timestamp": "2026-09-08T19:24:08.869058"
+  },
+  {
+    "step": 3,
+    "current_node_id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+    "current_node": "1. Introduction",
+    "candidates": [
+      {
+        "node_id": "3178d34b-e861-4910-8f23-abf64e7a56ef",
+        "heading": "Vision Transformers (ViT) [9] pre-trained on huge datasets have greatly improved vision recognition, even for fine-",
+        "score": 0.0
+      },
+      {
+        "node_id": "e1a53c91-bb4f-45dc-b013-4a7488d7802d",
+        "heading": "Figure 3. Overview of Prompt Class Attention Map (PROMPT-CAM). We explore two variants, given a pre-trained ViT with N layers and a downstream task with C classes: (a) PROMPT-CAM-DEEP: insert C learnable \"class-specific\" tokens to the last layer's input and C learnable \"class-agnostic\" tokens to each of the other N - 1 layers' input; (b) PROMPT-CAM-SHALLOW: insert C learnable \"class-specific\" tokens to the first layer's input. During training, only the prompts and the prediction head are updated; while the ViT is frozen. The figure illustrates the architecture of these two variants showing multi-head self-attention and transformer encoder layers.",
+        "score": 0.9467
+      },
+      {
+        "node_id": "9726298e-7930-420f-8b7b-3760f81e0813",
+        "heading": "CAM-SHALLOW has two potential drawbacks. First, the class-specific prompts attend only to every layer's patch features, i.e., En = {e1, e2, ..., eN-1}. However, the features of early layers are often not informative enough but noisy for differentiating classes. Second, the prompts p1, ..., pC have a \"double duty\". Individually, each needs to highlight class-specific traits. Collectively, they need to adapt the pre-trained ViTs to downstream tasks, which is the original purpose of VPT [12]. In our case, the downstream task is a new wage of ViTs for specific fine-grained datasets.",
+        "score": 0.2333
+      },
+      {
+        "node_id": "7c9ce27e-9b41-4133-87c7-d17c916a8cd5",
+        "heading": "To address these issues, we propose the ViT-DEEP's design while deliberately decoupling disjointed prompts' roles. VPT-Deep adds learnable prompts to every layer's input. Denote by PN = [p1, ..., pN-1, ..., pN] the prompts to the i-th Transformer layer, the deepest prompt ViT is formulated as:",
+        "score": 0.2
+      },
+      {
+        "node_id": "1cd6e93d-7adf-4998-8d66-20411bb8590a",
+        "heading": "[Zi, Exi] = LN( [Pi, Exi-1], Ei-1 ), i = 1, ..., N,",
+        "score": 0.0067
+      },
+      {
+        "node_id": "717f7121-3c86-448a-826c-4bbfd5fecdd8",
+        "heading": "(3)",
+        "score": 0.0
+      },
+      {
+        "node_id": "0fb2fade-ec3e-43a1-9ad8-c7b95b66c5c8",
+        "heading": "It is worth noting that the features Z, after the i-th layer are not inputted to the next layer, and they are particularly diverse.",
+        "score": 0.1067
+      },
+      {
+        "node_id": "ff657fec-73f8-4122-acba-2689f6fe235c",
+        "heading": "In PROMPT-CAM-DEEP, we repurpose ZN for class-confidence, following Equation 1. As such, after minimizing the cross entropy loss in Equation 2, the corresponding prompts PN-1 = [p1, ..., pN-1, ..., pN-1] will be class-specific. Prompts to the other layers' inputs, i.e., Pi = [p1, ..., pN-1] for i = 1, ..., N-2 remain class-agnostic. The latter prompts do not particularly serve for the N-th class, unlike PN-1. In other words, PROMPT-CAM-DEEP learns both class-specific prompts for trait localization and class-agnostic prompts for adaptation. The class-specific prompts PN-1 only attend to the patch features EN-1 inputted to the last Transformer layer LN, further addressing the other issue in PROMPT-CAM-SHALLOW.",
+        "score": 0.7867
+      },
+      {
+        "node_id": "d5fe8f56-b966-4d56-8057-2d4d0a85caa5",
+        "heading": "In the following, we focus on PROMPT-CAM-DEEP.",
+        "score": 0.2067
+      }
+    ],
+    "selected_id": "e1a53c91-bb4f-45dc-b013-4a7488d7802d",
+    "selected": "Figure 3. Overview of Prompt Class Attention Map (PROMPT-CAM). We explore two variants, given a pre-trained ViT with N layers and a downstream task with C classes: (a) PROMPT-CAM-DEEP: insert C learnable \"class-specific\" tokens to the last layer's input and C learnable \"class-agnostic\" tokens to each of the other N - 1 layers' input; (b) PROMPT-CAM-SHALLOW: insert C learnable \"class-specific\" tokens to the first layer's input. During training, only the prompts and the prediction head are updated; while the ViT is frozen. The figure illustrates the architecture of these two variants showing multi-head self-attention and transformer encoder layers.",
+    "timestamp": "2026-09-08T19:24:13.590202"
+  }
+]

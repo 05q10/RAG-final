@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Highly Engaged and Interactive Community",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Interactive Features Frequently Engaged by Our Users",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating the 'One Click Triple-Function Combo' with icons for Like, Coin-casting, and Add to Favorite, alongside other interactive feature icons including Bullet-chat, Commentary, Share, Following, Virtual Gifting, and Moment."
+    },
+    {
+      "type": "heading",
+      "text": "Highly Engaged",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "4.1bn avg. daily video views(1) 37% YoY growth"
+    },
+    {
+      "type": "heading",
+      "text": "Highly Interactive",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "14.2bn monthly interactions(1)(2) 15% YoY growth"
+    },
+    {
+      "type": "paragraph",
+      "text": "Notes: (1) In 2021 (2) Interactive features such as bullet-chat, comments, likes, bilibili moment posts and virtual gifting, etc."
+    }
+  ]
+}

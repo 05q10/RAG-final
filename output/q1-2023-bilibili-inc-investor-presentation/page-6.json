@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Golden Opportunity From Videoization",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Video becomes fundamental to information, entertainment and communication",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating the massive video-based industry growth from 1,152 RMB bn in 2022 to 1,877 RMB bn in 2025E (1.6x), driven by infrastructure (5G and video production tools), supply (more diversified content and creators), and demand (rising demand and spending power).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A bar chart showing the increase in video users from 995 mn in 2022 to 1,180 mn in 2025E (+19%) and the increase in time spent on video from 2.9 hours per day in 2022 to 3.6 hours per day in 2025E (+23%).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Notes: 1) According to PwResearch, industry related to video content on video-centric platforms and non-video-centric platforms as well as mobile games. Non-video-centric platforms include social media, instant messaging, e-commerce, browser, and other kinds of platforms. 2) The 5Gth Statistical Report on China's Internet Development 3) According to PwResearch, the average daily time spent on video-based content by China mobile Internet users",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

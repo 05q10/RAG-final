@@ -1,0 +1,107 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "b6b5b132-78e7-4d9f-8c05-fcfdf8d17869",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "80ffe9c6-1ccd-48c6-a9c1-55de1b0f8c29",
+        "heading": "UNCLASSIFIED",
+        "score": 0.1011
+      },
+      {
+        "node_id": "af106fc4-7530-4cae-ac96-130835731e03",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.2611
+      },
+      {
+        "node_id": "b8df6236-a6c8-4f19-bfd4-0ca0c34cde60",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.4316
+      },
+      {
+        "node_id": "0af9ffd1-8e8a-4604-b8a8-1420e9a90143",
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.0716
+      },
+      {
+        "node_id": "4d04b158-6e12-48bb-81b3-4caac2d972d3",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1663
+      },
+      {
+        "node_id": "a9abda0f-2a07-4842-b21e-bfd79fcdada6",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.7821
+      },
+      {
+        "node_id": "10da1990-322c-4ac9-a3c9-32a31ab58ffa",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.6968
+      },
+      {
+        "node_id": "3ae7e642-5bc5-422e-95ee-f8db64e05b5b",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.6221
+      },
+      {
+        "node_id": "b3000a6c-2d8d-40aa-b6be-583b33372bba",
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.1768
+      },
+      {
+        "node_id": "08c7dfaa-75d6-4a8d-8ab7-ac388e3742d8",
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.9021
+      },
+      {
+        "node_id": "25b71599-f544-432a-9361-0469c2d4f14b",
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.1821
+      },
+      {
+        "node_id": "dcd09dd7-0de1-4a95-9a7e-9cc23058a80c",
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.1874
+      },
+      {
+        "node_id": "9c2f0258-e5e5-4741-9bb6-e41026d0dbf7",
+        "heading": "CONCLUSION",
+        "score": 0.0716
+      },
+      {
+        "node_id": "32a532f7-e2df-4e63-a0f1-8bf346a363e3",
+        "heading": "CONCLUSION",
+        "score": 0.0821
+      }
+    ],
+    "selected_id": "08c7dfaa-75d6-4a8d-8ab7-ac388e3742d8",
+    "selected": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+    "timestamp": "2026-11-27T16:12:19.580283"
+  },
+  {
+    "step": 2,
+    "current_node_id": "08c7dfaa-75d6-4a8d-8ab7-ac388e3742d8",
+    "current_node": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+    "candidates": [
+      {
+        "node_id": "88d86935-7e61-480c-b0a6-284cfd0ef8fa",
+        "heading": "The Department of War will follow President Trump's lead in engaging our PLA counterparts through a wide range of formats. As we do so, our focus will be on supporting strategic stability and on deconfliction and de-escalation more broadly. At the same time, President Trump has made clear his desire for a decent peace in the Indo-Pacific, where trade flows openly and fairly, we can all prosper, and our interests are respected. DoW will use these engagements to help communicate that vision and intent to Chinese authorities, while also demonstrating through our behavior that own sincere desire to achieve and sustain such a peaceful and prosperous future.",
+        "score": 0.6326
+      },
+      {
+        "node_id": "a461949c-e706-4e58-9df7-a13464a23a87",
+        "heading": "We will not lose sight, however, of President Trump's most important direction for the Department\u2014peace through strength. Recognizing this, it is our essential responsibility at DoW to ensure that President Trump is always able to negotiate from a position of strength in order to sustain peace in the Indo-Pacific. To that end, as the NSS directs, we will build, posture, and sustain a strong denial defense along the FIC. We will also work closely with our allies and partners in the region to incentivize and enable them to do more for our collective defense, especially in ways that are relevant to an effective denial defense. Through these efforts, we will make clear that any attempt at aggression against U.S. interests will fail and is therefore not worth attempting in the first place. That is the essence of deterrence by denial.",
+        "score": 0.4779
+      },
+      {
+        "node_id": "d79da494-331e-4751-9df3-4fb8c54aab25",
+        "heading": "In this manner, DoW will provide the military strength for President Trump's visionary and realistic diplomacy, thereby setting conditions for a balance of power in the Indo-Pacific that allows all of us\u2014the United States, China, and others in the region\u2014to enjoy a decent peace. At the same time, in the process of erecting a strong denial defense along the FIC, DoW will ensure that the Joint Force always has the ability to conduct devastating strikes and operations against targets anywhere in the world, including directly from the U.S. Homeland, thereby providing the President with second-to-none operational flexibility and agility.",
+        "score": 0.8674
+      }
+    ],
+    "selected_id": "d79da494-331e-4751-9df3-4fb8c54aab25",
+    "selected": "In this manner, DoW will provide the military strength for President Trump's visionary and realistic diplomacy, thereby setting conditions for a balance of power in the Indo-Pacific that allows all of us\u2014the United States, China, and others in the region\u2014to enjoy a decent peace. At the same time, in the process of erecting a strong denial defense along the FIC, DoW will ensure that the Joint Force always has the ability to conduct devastating strikes and operations against targets anywhere in the world, including directly from the U.S. Homeland, thereby providing the President with second-to-none operational flexibility and agility.",
+    "timestamp": "2026-11-27T16:12:24.450326"
+  }
+]

@@ -1,0 +1,77 @@
+
+--- QUERY ON rnn ---
+
+Query:
+What are the applications of RNN?
+
+Loading tree...
+Tree loaded.
+
+Running traversal...
+Traversal log saved: logs/traversal_20260907_001639.json
+
+Attempt 1
+Paper: rnn
+Checking pages: 4 to 4
+Token Usage (vision): CompletionUsage(completion_tokens=57, prompt_tokens=1706, total_tokens=1763, completion_time=0.108396752, completion_tokens_details=None, prompt_time=0.125965638, prompt_tokens_details=None, queue_time=0.114273469, total_time=0.23436239)
+RAW VERIFIER OUTPUT:
+{
+  "useful": true,
+  "need_more_context": false,
+  "answer": "Applications of RNNs include sentiment analysis, video activity recognition, machine translation, and speech recognition.",
+  "confidence": 0.95
+}
+
+Verification: {'status': 'success', 'useful': True, 'need_more_context': False, 'confidence': 0.95, 'answer': 'Applications of RNNs include sentiment analysis, video activity recognition, machine translation, and speech recognition.', 'limitations': '', 'can_answer': True, 'answerability': 1.0, 'completeness': 0.95}
+
+Answer:
+
+Applications of RNNs include sentiment analysis, video activity recognition, machine translation, and speech recognition.
+
+---
+Confidence: 0.95
+Attempts: 1
+Pages: 4 to 4
+
+--- QUERY ON rag ---
+
+Query:
+What is Retrieval-Augmented Generation?
+
+Loading tree...
+Tree loaded.
+
+Running traversal...
+Traversal log saved: logs/traversal_20260907_001716.json
+
+Attempt 1
+Paper: rag
+Checking pages: 1 to 1
+Token Usage (vision): CompletionUsage(completion_tokens=128, prompt_tokens=2730, total_tokens=2858, completion_time=0.25141707, completion_tokens_details=None, prompt_time=0.23736416, prompt_tokens_details=None, queue_time=0.179072602, total_time=0.48878123)
+RAW VERIFIER OUTPUT:
+{
+  "useful": true,
+  "need_more_context": false,
+  "answer": "Retrieval-Augmented Generation (RAG) is a framework for language generation that combines pre-trained parametric memory (the model's internal weights) with non-parametric memory (an external knowledge base, such as a dense vector index of Wikipedia). This approach allows the model to access and utilize external knowledge during generation, addressing limitations of purely parametric models like difficulty in updating knowledge and providing provenance for generated content.",
+  "confidence": 0.95,
+  "limitations": ""
+}
+
+Verification: {'status': 'success', 'useful': True, 'need_more_context': False, 'confidence': 0.95, 'answer': "Retrieval-Augmented Generation (RAG) is a framework for language generation that combines pre-trained parametric memory (the model's internal weights) with non-parametric memory (an external knowledge base, such as a dense vector index of Wikipedia). This approach allows the model to access and utilize external knowledge during generation, addressing limitations of purely parametric models like difficulty in updating knowledge and providing provenance for generated content.", 'limitations': '', 'can_answer': True, 'answerability': 1.0, 'completeness': 0.95}
+
+Answer:
+
+Retrieval-Augmented Generation (RAG) is a framework for language generation that combines pre-trained parametric memory (the model's internal weights) with non-parametric memory (an external knowledge base, such as a dense vector index of Wikipedia). This approach allows the model to access and utilize external knowledge during generation, addressing limitations of purely parametric models like difficulty in updating knowledge and providing provenance for generated content.
+
+---
+Confidence: 0.95
+Attempts: 1
+Pages: 1 to 1
+
+--- QUERY ON promptcam ---
+
+Query:
+What is PromptCAM?
+
+Loading tree...
+Failed to load tree: [Errno 2] No such file or directory: 'trees/promptcam.json'

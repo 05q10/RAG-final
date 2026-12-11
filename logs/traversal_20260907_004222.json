@@ -1,0 +1,142 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "5862821b-8238-4baa-bc9c-076cac151588",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+        "heading": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+        "score": 0.8693
+      },
+      {
+        "node_id": "53afb29b-88d4-47f9-9029-b1186636c748",
+        "heading": "4. Conclusion",
+        "score": 0.0733
+      },
+      {
+        "node_id": "aeff0a53-7b71-4778-9228-8879f6cee541",
+        "heading": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+        "score": 0.844
+      }
+    ],
+    "selected_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+    "selected": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "timestamp": "2026-09-07T00:42:04.669198"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9780c8e5-d6db-40d8-b582-08741a900882",
+    "current_node": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "candidates": [
+      {
+        "node_id": "16b7d033-6e56-48fe-8ef3-5e00e065c5c5",
+        "heading": "Arpita Chowdhury\u00b9, Dipanyjoti Paul\u00b2, Zheda Mai\u00b3, Jianyang Gu\u00b9, Ziheng Zhang\u00b9, Kazi Sajeed Mehrab\u00b3, Elizabeth G. Campolongo\u00b9, Daniel Rubenstein\u2074, Charles V. Stewart\u2075, Anuj Karpatne\u00b9, Tanya Berger-Wolf\u00b9, Yu Su\u00b9, Wei-Lun Chao\u00b9\n\u00b9The Ohio State University, \u00b2University of Tsukuba, \u00b3Virginia Tech, \u2074Princeton University, \u2075Rensselaer Polytechnic Institute",
+        "score": 0.0067
+      },
+      {
+        "node_id": "8fd4f02e-78fa-4c7a-9297-dfd8a357d090",
+        "heading": "Figure 1. Illustration of PROMPT-CAM. By learning class-specific prompts for a pre-trained Vision Transformer (ViT), PROMPT-CAM enables multiple subnet functionalities. (a) PROMPT-CAM achieves fine-grained image classification using the output logits from the class-specific prompts. (b) PROMPT-CAM enables trait localization by visualizing the multi-head attention maps queried by the true-class specific prompts. (c) PROMPT-CAM identifies common traits shared between species by visualizing the attention maps queried by another-class specific prompt. (d) PROMPT-CAM can identify the most discriminative traits per species (e.g., distinctive yellow chest and black neck for \"Scott Oriole\") by systematically masking out the least important attention heads. See subsection 2.5 for details.",
+        "score": 0.2133
+      },
+      {
+        "node_id": "b192cb05-48e1-456f-849f-09831912e2db",
+        "heading": "Abstract",
+        "score": 0.8
+      },
+      {
+        "node_id": "f338d607-c9ff-4ad7-9761-e8f0c9042e5c",
+        "heading": "1. Introduction",
+        "score": 0.0533
+      },
+      {
+        "node_id": "418e0061-50cf-43d4-bbc3-e475c430370f",
+        "heading": "2.4. Variants and Extensions",
+        "score": 0.0333
+      },
+      {
+        "node_id": "9cce66d1-5ee9-494a-9681-b556c496c46a",
+        "heading": "2.5. What is PROMPT-CAM suited for?",
+        "score": 0.1333
+      },
+      {
+        "node_id": "21f0e9b4-f349-4b80-be78-5807de32d0be",
+        "heading": "3.3. Further Analysis and Discussion",
+        "score": 0.1867
+      }
+    ],
+    "selected_id": "b192cb05-48e1-456f-849f-09831912e2db",
+    "selected": "Abstract",
+    "timestamp": "2026-09-07T00:42:09.538660"
+  },
+  {
+    "step": 3,
+    "current_node_id": "aeff0a53-7b71-4778-9228-8879f6cee541",
+    "current_node": "PROMPT-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis",
+    "candidates": [
+      {
+        "node_id": "29fbe8d3-a12f-4cc4-ae5c-2d52b20f8483",
+        "heading": "Supplementary Material",
+        "score": 0.0213
+      },
+      {
+        "node_id": "a886673b-d32d-4a6b-9461-d35bcc6dcc94",
+        "heading": "A. Related Work",
+        "score": 0.8253
+      }
+    ],
+    "selected_id": "a886673b-d32d-4a6b-9461-d35bcc6dcc94",
+    "selected": "A. Related Work",
+    "timestamp": "2026-09-07T00:42:13.788324"
+  },
+  {
+    "step": 4,
+    "current_node_id": "a886673b-d32d-4a6b-9461-d35bcc6dcc94",
+    "current_node": "A. Related Work",
+    "candidates": [
+      {
+        "node_id": "383ad3fc-8831-4a74-adb7-ca2c0b884e1f",
+        "heading": "Pre-trained Vision Transformer.",
+        "score": 0.8533
+      },
+      {
+        "node_id": "0796f3f1-6936-4613-b2a8-3f5b1ef6a596",
+        "heading": "Prompting Vision Transformer.",
+        "score": 0.1733
+      },
+      {
+        "node_id": "5484d41a-92d3-42d7-818d-f43dc618eba6",
+        "heading": "Explainable methods.",
+        "score": 0.0733
+      },
+      {
+        "node_id": "a5d5e5c3-7f30-476a-9dcd-a12ca1be7e46",
+        "heading": "Interpretable methods.",
+        "score": 0.6667
+      },
+      {
+        "node_id": "1bfae690-ac8a-4f79-84dd-3dce4855f64a",
+        "heading": "Attention head vs species.",
+        "score": 0.0667
+      }
+    ],
+    "selected_id": "383ad3fc-8831-4a74-adb7-ca2c0b884e1f",
+    "selected": "Pre-trained Vision Transformer.",
+    "timestamp": "2026-09-07T00:42:18.700542"
+  },
+  {
+    "step": 5,
+    "current_node_id": "b192cb05-48e1-456f-849f-09831912e2db",
+    "current_node": "Abstract",
+    "candidates": [
+      {
+        "node_id": "add19320-e2e4-4392-bf64-c40f0bad1059",
+        "heading": "We present a simple approach to make pre-trained Vision Transformers (ViTs) interpretable for fine-grained analysis, aiming to identify and localize the traits that distinguish visually similar categories, such as bird species. Pre-trained ViTs, such as DINO, have demonstrated remarkable capabilities in extracting localized, discriminative features. However, saliency maps like Grad-CAM often fail to identify these traits, producing blurry coarse heatmaps that highlight object regions only. We propose an easy approach, Prompt Class Attention Map (PROMPT-CAM), to address this limitation. PROMPT-CAM learns class-specific prompts for a pre-trained ViT and uses the corresponding outputs for classification. To correctly classify an image, the true-class prompt must attend to unique image patches not present in other classes' images (i.e., traits). As a result, the true class's multi-head attention map reveals traits and their locations. Implementation-wise, PROMPT-CAM is almost a \"plug-and-play,\" requiring only a modification to the prediction head of Visual Prompt Tuning (VPT). This makes PROMPT-CAM easy to train and apply, and in stark contrast to other interpretable methods that require designing specific models and training processes. Extensive empirical studies on a dozen datasets from various domains (e.g., birds, fishes, insects, fungi, flowers, food, and cars) validate the superior interpretation capability of PROMPT-CAM. The source code and demo are available at https://github.com/imageomics/Prompt_CAM.",
+        "score": 0.9667
+      }
+    ],
+    "selected_id": "add19320-e2e4-4392-bf64-c40f0bad1059",
+    "selected": "We present a simple approach to make pre-trained Vision Transformers (ViTs) interpretable for fine-grained analysis, aiming to identify and localize the traits that distinguish visually similar categories, such as bird species. Pre-trained ViTs, such as DINO, have demonstrated remarkable capabilities in extracting localized, discriminative features. However, saliency maps like Grad-CAM often fail to identify these traits, producing blurry coarse heatmaps that highlight object regions only. We propose an easy approach, Prompt Class Attention Map (PROMPT-CAM), to address this limitation. PROMPT-CAM learns class-specific prompts for a pre-trained ViT and uses the corresponding outputs for classification. To correctly classify an image, the true-class prompt must attend to unique image patches not present in other classes' images (i.e., traits). As a result, the true class's multi-head attention map reveals traits and their locations. Implementation-wise, PROMPT-CAM is almost a \"plug-and-play,\" requiring only a modification to the prediction head of Visual Prompt Tuning (VPT). This makes PROMPT-CAM easy to train and apply, and in stark contrast to other interpretable methods that require designing specific models and training processes. Extensive empirical studies on a dozen datasets from various domains (e.g., birds, fishes, insects, fungi, flowers, food, and cars) validate the superior interpretation capability of PROMPT-CAM. The source code and demo are available at https://github.com/imageomics/Prompt_CAM.",
+    "timestamp": "2026-09-07T00:42:22.253735"
+  }
+]

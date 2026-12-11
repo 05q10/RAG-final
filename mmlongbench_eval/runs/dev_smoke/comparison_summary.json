@@ -1,0 +1,42 @@
+{
+  "single_leaf": {
+    "mode": "single_leaf",
+    "vision_model": "qwen/qwen3.8-27b",
+    "text_model": "openai/gpt-oss-20b",
+    "selected": 2,
+    "evaluated": 2,
+    "unevaluated": 0,
+    "abstentions": 1,
+    "overall_answer_acc": 0.5,
+    "cross_page_answer_acc": 0.0,
+    "unanswerable_acc": 1.0,
+    "unanswerable_precision": 1.0,
+    "unanswerable_recall": 1.0,
+    "page_hit_at_k": 0.0,
+    "page_precision": 0.0,
+    "page_recall": 0.0,
+    "page_f1": 0.0,
+    "avg_latency_s": 12.475,
+    "avg_attempts": 1.0
+  },
+  "multi_page": {
+    "mode": "multi_page",
+    "vision_model": "qwen/qwen3.8-27b",
+    "text_model": "openai/gpt-oss-20b",
+    "selected": 2,
+    "evaluated": 2,
+    "unevaluated": 0,
+    "abstentions": 2,
+    "overall_answer_acc": 0.5,
+    "cross_page_answer_acc": 0.0,
+    "unanswerable_acc": 1.0,
+    "unanswerable_precision": 0.5,
+    "unanswerable_recall": 1.0,
+    "page_hit_at_k": 0.0,
+    "page_precision": 0.0,
+    "page_recall": 0.0,
+    "page_f1": 0.0,
+    "avg_latency_s": 16.035,
+    "avg_attempts": 2.0
+  }
+}

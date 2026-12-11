@@ -2,8 +2,49 @@ import os
 from dotenv import load_dotenv
 from groq import Groq
 from itertools import cycle
+import threading
 
 load_dotenv()
+
+_usage_lock = threading.Lock()
+_usage_events = []
+
+
+def reset_usage_log():
+    with _usage_lock:
+        _usage_events.clear()
+
+
+def get_usage_events():
+    with _usage_lock:
+        return list(_usage_events)
+
+
+def get_usage_summary():
+    with _usage_lock:
+        by_model = {}
+        for ev in _usage_events:
+            m = ev["model"]
+            if m not in by_model:
+                by_model[m] = {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}
+            by_model[m]["calls"] += 1
+            by_model[m]["prompt_tokens"] += ev["prompt_tokens"]
+            by_model[m]["completion_tokens"] += ev["completion_tokens"]
+            by_model[m]["total_tokens"] += ev["total_tokens"]
+        return by_model
+
+
+def _record_usage(model, completion):
+    u = getattr(completion, "usage", None)
+    if u is None:
+        return
+    with _usage_lock:
+        _usage_events.append({
+            "model": model,
+            "prompt_tokens": int(getattr(u, "prompt_tokens", 0) or 0),
+            "completion_tokens": int(getattr(u, "completion_tokens", 0) or 0),
+            "total_tokens": int(getattr(u, "total_tokens", 0) or 0),
+        })
 
 # Load and split keys
 raw_keys = os.getenv("GROQ_API_KEYS", "")
@@ -17,7 +58,7 @@ key_cycle = cycle(api_keys)
 
 
 # 🔥 LLM CALL WRAPPER
-def call_llama(system_prompt, user_prompt, model="llama-3.1-8b-instant"):
+def call_llama(system_prompt, user_prompt, model="openai/gpt-oss-20b"):
     # Get next API key
     api_key = next(key_cycle)
 
@@ -33,10 +74,11 @@ def call_llama(system_prompt, user_prompt, model="llama-3.1-8b-instant"):
         temperature=0.2,
         top_p=1
     )
+    _record_usage(model, completion)
 
     return completion.choices[0].message.content.strip()
 
-def call_llama_no_system(user_prompt, model="llama-3.1-8b-instant"):
+def call_llama_no_system(user_prompt, model="openai/gpt-oss-20b"):
     # Get next API key
     api_key = next(key_cycle)
 
@@ -51,10 +93,12 @@ def call_llama_no_system(user_prompt, model="llama-3.1-8b-instant"):
         temperature=0.2,
         top_p=1
     )
+    _record_usage(model, completion)
 
     return completion.choices[0].message.content.strip()
 
-def call_llama_vision(system_prompt, user_prompt, image_paths=None, model="llama-3.2-11b-vision-preview"):
+# TODO: qwen/qwen3.6-27b is a preview model and may be deprecated on short notice. Re-check before final paper submission.
+def call_llama_vision(system_prompt, user_prompt, image_paths=None, model="qwen/qwen3.8-27b", max_tokens=800):
     import base64
     api_key = next(key_cycle)
     client = Groq(api_key=api_key)
@@ -81,8 +125,13 @@ def call_llama_vision(system_prompt, user_prompt, image_paths=None, model="llama
             {"role": "user", "content": content_list}
         ],
         temperature=0.2,
-        top_p=1
+        top_p=1,
+        max_tokens=max_tokens,
+        reasoning_effort="none"
     )
+    _record_usage(model, completion)
+
+    print(f"Token Usage (vision): {completion.usage}")
 
     return completion.choices[0].message.content.strip()
 
@@ -102,7 +151,7 @@ if __name__ == "__main__":
             client = Groq(api_key=key)
 
             completion = client.chat.completions.create(
-                model="llama-3.1-8b-instant",
+                model="openai/gpt-oss-20b",
                 messages=[
                     {"role": "system", "content": test_system_prompt},
                     {"role": "user", "content": test_user_prompt}

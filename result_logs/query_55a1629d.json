@@ -1,0 +1,21 @@
+{
+  "query": "What is the main topic discussed in the content with key concepts including third-party owned material and copyright protection?",
+  "final_answer": "The main topic is the clearance and reproduction of third-party owned material protected by copyright, specifically regarding the efforts of the publisher (UCLES) to trace copyright holders and the provision of copyright acknowledgements for candidates.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "0500_w23_in_12",
+  "final_pages": [
+    "qasper\\0500_w23_in_12\\page-8.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 8,
+      "page_end": 8,
+      "text": "Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the publisher will be pleased to make amends at the earliest possible opportunity."
+    }
+  ],
+  "status": "success"
+}

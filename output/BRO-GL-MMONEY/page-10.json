@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Analytics continued",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "What-if analysis",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This function allows you to model the potential impact of a trade — whether a purchase or redemption — and see how it might affect exposures at an account, company or full relationship level.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the 'What-if Analysis' interface showing two pie charts representing portfolio allocations before and after a simulated trade, with a list of affected positions and metrics.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the 'Fund Performance' interface displaying a table of fund data with columns for various performance metrics and a list of selected funds on the left.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Fund Performance",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The fund performance tool allows you to compare funds across commonly-used parameters including yield, performance, fund ratings and risk characteristics. Information is displayed across all funds available through the platform, whether entitled to your account or not. Within the fund performance tool, you also have the ability to compare funds side-by-side through plotting funds in a line graph.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

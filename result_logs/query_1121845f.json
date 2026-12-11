@@ -1,0 +1,21 @@
+{
+  "query": "Which compulsory SoC courses does the students must have? Write the answer in list format in ascending order. ",
+  "final_answer": "1. GS6001\n2. GS5002\n3. GS6883A",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "ISEP_student_handbook_2020",
+  "final_pages": [
+    "qasper\\ISEP_student_handbook_2020\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "table",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "A table detailing coursework requirements, including areas such as coursework conducted by NUS faculty and lab rotations, with specific requirements and descriptions for compulsory courses and other modules."
+    }
+  ],
+  "status": "success"
+}

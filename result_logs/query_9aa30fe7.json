@@ -1,0 +1,37 @@
+{
+  "query": "What does RNN stand for?",
+  "final_answer": "RNN stands for Recurrent Neural Network.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 3,
+  "paper_name": "rnn",
+  "final_pages": [
+    "qasper\\rnn\\page-2.jpg",
+    "qasper\\rnn\\page-6.jpg",
+    "qasper\\rnn\\page-4.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "RNN Architecture"
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "Diagram illustrating the unfolding of a Recurrent Neural Network (RNN). It shows a folded representation on the left with a hidden state s, weights W, U, and V, and an input x and output o. An arrow labeled 'Unfold' points to the unfolded representation on the right, showing the network across time steps t-1, t, and t+1, with corresponding inputs (xt-1, xt, xt+1), hidden states (st-1, st, st+1), and outputs (ot-1, ot, ot+1)."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "PROBLEMS THAT REQUIRE SEQUENCES"
+    }
+  ],
+  "status": "success"
+}

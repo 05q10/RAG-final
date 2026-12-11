@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "A table with columns for Image, Question, and Answer, showing three examples from the SnapNTell dataset. The examples include questions about the location of Abel Tasman National Park, the opening date of the Acropolis Museum, and the architectural style of the Saint Alexander Nevsky Cathedral.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Figure 8: Examples from our SnapNTell dataset.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 10: Category statistics of the SnapNTell dataset. The table lists 22 categories (such as landmark, painting, sculpture, insect, food, etc.) with their corresponding number of entities, totaling 7568.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

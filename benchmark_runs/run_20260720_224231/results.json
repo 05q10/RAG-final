@@ -1,0 +1,196 @@
+{
+  "results": [
+    {
+      "id": "q_6d60adc8",
+      "paper_name": "0500_w23_in_12",
+      "question": "What is the main topic discussed in the content?",
+      "category": "factual",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "The content describes a character named Rohaan discovering a large cavern containing the remains of animals, including what appear to be deer antlers, and his initial reactions to the find.",
+      "node_overlap": 0.0,
+      "verdict": "incorrect",
+      "verdict_reason": "The system's answer does not convey the same key facts as the reference answer, which mentions annotation, planning, and reading comprehension.",
+      "num_steps": 3,
+      "latency_seconds": 10.2,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_6d60adc8.json"
+    },
+    {
+      "id": "q_c7b546aa",
+      "paper_name": "0500_w23_in_12",
+      "question": "How long is the world's largest cave, Mountain River Cave, and where is it located?",
+      "category": "multi-hop",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "Mountain River Cave is located in Vietnam, in the heart of Phong Nha-Ke Bang National Park, and it stretches for over 5 kilometres.",
+      "node_overlap": 1.0,
+      "verdict": "correct",
+      "verdict_reason": "The system's answer conveys the same key facts as the reference, including the cave's length and location, despite being worded differently.",
+      "num_steps": 3,
+      "latency_seconds": 7.63,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_c7b546aa.json"
+    },
+    {
+      "id": "q_e027e8dc",
+      "paper_name": "0500_w23_in_12",
+      "question": "What is the difference between the year the cave was discovered and the year it was opened to the public?",
+      "category": "comparative",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "The cave was discovered in 1990 and opened to the public in 2013, resulting in a difference of 23 years.",
+      "node_overlap": 0.6666666666666666,
+      "verdict": "correct",
+      "verdict_reason": "The system's answer conveys the same key fact as the reference, which is the 23-year difference between the discovery and public opening of the cave.",
+      "num_steps": 3,
+      "latency_seconds": 7.38,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_e027e8dc.json"
+    },
+    {
+      "id": "q_6abc4046",
+      "paper_name": "0500_w23_in_12",
+      "question": "What are some key concepts related to cave exploration?",
+      "category": "multi-hop",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "Key concepts related to cave exploration include the physical fitness required to fully explore a cave, the impact of weather (such as heavy rains making caves inaccessible), and the presence of unique internal ecosystems, which can include their own weather systems, stalagmites, and microorganisms.",
+      "node_overlap": 0.3333333333333333,
+      "verdict": "partial",
+      "verdict_reason": "The system's answer touches on some relevant aspects of cave exploration but misses key concepts like cave navigation, risk assessment, and essential equipment mentioned in the reference answer.",
+      "num_steps": 4,
+      "latency_seconds": 11.64,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_6abc4046.json"
+    },
+    {
+      "id": "q_707574e5",
+      "paper_name": "0500_w23_in_12",
+      "question": "explain why the journey to Mountain\nRiver Cave might be seen as difficult.\n",
+      "category": "factual",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "The journey to Mountain River Cave is difficult because visitors must first travel through the only village in the national park, which is accessible only by foot due to being surrounded by dense jungle. From that village, it requires two days of intense jungle trekking to reach the cave entrance.",
+      "node_overlap": 1.0,
+      "verdict": "correct",
+      "verdict_reason": "The system's answer conveys the same key facts as the reference, including the remote location, dense jungle, and intense jungle trekking required to reach the cave.",
+      "num_steps": 3,
+      "latency_seconds": 7.85,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_707574e5.json"
+    },
+    {
+      "id": "q_a7ff0ff8",
+      "paper_name": "0500_w23_in_12",
+      "question": "What is \nthe evidence that Mountain River Cave has existed for a very long time.",
+      "category": "factual",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "Evidence that Mountain River Cave has existed for a very long time includes the fact that it was formed between 400 and 450 million years ago, the presence of fossils dating back millions of years, and a stalagmite standing 80 metres tall, given that stalagmites typically grow no more than 10 centimetres per thousand years.",
+      "node_overlap": 0.0,
+      "verdict": "correct",
+      "verdict_reason": "The system's answer conveys the same key facts as the reference, including the presence of fossils and a large stalagmite, and provides additional relevant information about the cave's age and stalagmite growth rate.",
+      "num_steps": 3,
+      "latency_seconds": 7.25,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_a7ff0ff8.json"
+    },
+    {
+      "id": "q_d3da073f",
+      "paper_name": "0500_w23_in_12",
+      "question": "What is Shaima's main aspiration?",
+      "category": "factual",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "Shaima's main aspiration is to one day go on a real archaeological dig herself, rather than simply writing about the discoveries of others.",
+      "node_overlap": 1.0,
+      "verdict": "correct",
+      "verdict_reason": "The system's answer conveys the same key fact as the reference, which is Shaima's aspiration to participate in an archaeological dig.",
+      "num_steps": 3,
+      "latency_seconds": 10.22,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_d3da073f.json"
+    },
+    {
+      "id": "q_2f5254d0",
+      "paper_name": "0500_w23_in_12",
+      "question": "How do Rohaan's encounters with nature compare in terms of danger and outcome?",
+      "category": "comparative",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "Rohaan's encounter with nature begins with a sudden and dangerous incident where ivy roots collapse, causing him to be trapped and strangled by 'stringy choking fingers' of foliage. However, the outcome of this danger is positive; after freeing himself, he discovers a gaping hole in the rock face that leads to the entrance of a cave, which he then explores using a torch.",
+      "node_overlap": 0.3333333333333333,
+      "verdict": "partial",
+      "verdict_reason": "The system's answer describes Rohaan's encounter with the ivy and the discovery of the cave, but does not explicitly compare the danger and outcome of the two encounters as the reference answer does.",
+      "num_steps": 3,
+      "latency_seconds": 10.52,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_2f5254d0.json"
+    },
+    {
+      "id": "q_c034e23e",
+      "paper_name": "0500_w23_in_12",
+      "question": "What can be inferred about Shaima's and Rohaan's potential collaboration based on their interests and discoveries?",
+      "category": "multi-hop",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 2,
+      "actual_answer": "Shaima and Rohaan could potentially collaborate on a project involving the cavern Rohaan discovered. Shaima is working on an archaeology assignment and expresses a desire to participate in a real archaeological dig rather than just writing about others' discoveries. Rohaan, upon finding the cavern containing animal remains and potentially extinct species, wonders if Shaima could identify them and if the discovery could be a new project to make money.",
+      "node_overlap": 0.5,
+      "verdict": "correct",
+      "verdict_reason": "The system's answer conveys the same key facts as the reference, including Shaima's interest in archaeology and Rohaan's discovery, and their potential collaboration on a project related to the animal bones.",
+      "num_steps": 3,
+      "latency_seconds": 10.61,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_c034e23e.json"
+    },
+    {
+      "id": "q_2a5958fc",
+      "paper_name": "0500_w23_in_12",
+      "question": "What is the main topic discussed in the content with key concepts including third-party owned material and copyright protection?",
+      "category": "factual",
+      "difficulty": "unreviewed",
+      "success": true,
+      "attempts": 1,
+      "actual_answer": "The main topic is the clearance and reproduction of third-party owned material protected by copyright, specifically regarding the efforts of the publisher (UCLES) to trace copyright holders and the provision of copyright acknowledgements for candidates.",
+      "node_overlap": 1.0,
+      "verdict": "correct",
+      "verdict_reason": "The system's answer conveys the same key facts as the reference, including third-party owned material and copyright protection, albeit with more detail and specific examples.",
+      "num_steps": 3,
+      "latency_seconds": 9.97,
+      "log_path": "benchmark_runs\\run_20260720_224231\\q_2a5958fc.json"
+    }
+  ],
+  "summary": {
+    "num_questions": 10,
+    "success_rate": 1.0,
+    "avg_node_overlap": 0.583,
+    "answer_correctness": 0.8,
+    "avg_num_steps": 3.1,
+    "avg_latency_seconds": 9.33,
+    "by_category": {
+      "factual": {
+        "n": 5,
+        "success_rate": 1.0,
+        "answer_correctness": 0.8
+      },
+      "multi-hop": {
+        "n": 3,
+        "success_rate": 1.0,
+        "answer_correctness": 0.833
+      },
+      "comparative": {
+        "n": 2,
+        "success_rate": 1.0,
+        "answer_correctness": 0.75
+      }
+    },
+    "by_difficulty": {
+      "unreviewed": {
+        "n": 10,
+        "success_rate": 1.0,
+        "answer_correctness": 0.8
+      }
+    }
+  }
+}

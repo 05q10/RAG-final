@@ -1,0 +1,29 @@
+{
+  "query": "How does the one-to-many architecture differ from the many-to-many architecture in terms of inputs and outputs?",
+  "final_answer": "In a one-to-many architecture, there is a single input (Tx = 1) that generates a sequence of multiple outputs (Ty > 1). In contrast, a many-to-many architecture processes a sequence of inputs (Tx) to produce a corresponding sequence of outputs (Ty), where the number of input steps equals the number of output steps (Tx = Ty).",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 2,
+  "paper_name": "rnn",
+  "final_pages": [
+    "qasper\\rnn\\page-14.jpg",
+    "qasper\\rnn\\page-16.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 14,
+      "page_end": 14,
+      "text": "Tx = 1, Ty > 1"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 16,
+      "page_end": 16,
+      "text": "Many-to-many"
+    }
+  ],
+  "status": "success"
+}

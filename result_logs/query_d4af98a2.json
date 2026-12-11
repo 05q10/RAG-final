@@ -1,0 +1,21 @@
+{
+  "query": "How many images are shown in the section of trading capabilities?",
+  "final_answer": "4",
+  "confidence": 1.0,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "BRO-GL-MMONEY",
+  "final_pages": [
+    "qasper\\BRO-GL-MMONEY\\page-8.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 8,
+      "page_end": 8,
+      "text": "Screenshot of the J.P. Morgan Money platform's 'New Trade' screen, showing a list of available trades and a trade details panel."
+    }
+  ],
+  "status": "success"
+}

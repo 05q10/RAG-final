@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "VAS Revenue: Solid Growth With Great Potential",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A bar chart displaying VAS Revenue in RMB millions for quarters 22Q1 through 23Q1. The values are 2,052 for 22Q1, 2,103 for 22Q2, 2,210 for 22Q3, 2,350 for 22Q4, and 2,156 for 23Q1. A callout indicates the 23Q1 figure is Up 5% YOY.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

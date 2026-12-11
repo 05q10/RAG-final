@@ -1,0 +1,182 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "b6b5b132-78e7-4d9f-8c05-fcfdf8d17869",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "80ffe9c6-1ccd-48c6-a9c1-55de1b0f8c29",
+        "heading": "UNCLASSIFIED",
+        "score": 0.036
+      },
+      {
+        "node_id": "af106fc4-7530-4cae-ac96-130835731e03",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1587
+      },
+      {
+        "node_id": "b8df6236-a6c8-4f19-bfd4-0ca0c34cde60",
+        "heading": "DEPARTMENT of WAR",
+        "score": 0.1653
+      },
+      {
+        "node_id": "0af9ffd1-8e8a-4604-b8a8-1420e9a90143",
+        "heading": "TABLE OF CONTENTS",
+        "score": 0.1347
+      },
+      {
+        "node_id": "4d04b158-6e12-48bb-81b3-4caac2d972d3",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.136
+      },
+      {
+        "node_id": "a9abda0f-2a07-4842-b21e-bfd79fcdada6",
+        "heading": "THE SECURITY ENVIRONMENT",
+        "score": 0.1493
+      },
+      {
+        "node_id": "10da1990-322c-4ac9-a3c9-32a31ab58ffa",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.0293
+      },
+      {
+        "node_id": "3ae7e642-5bc5-422e-95ee-f8db64e05b5b",
+        "heading": "STRATEGIC APPROACH",
+        "score": 0.0493
+      },
+      {
+        "node_id": "b3000a6c-2d8d-40aa-b6be-583b33372bba",
+        "heading": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+        "score": 0.156
+      },
+      {
+        "node_id": "08c7dfaa-75d6-4a8d-8ab7-ac388e3742d8",
+        "heading": "LINE OF EFFORT 2: DETER CHINA IN THE INDO-PACIFIC THROUGH STRENGTH, NOT CONFRONTATION",
+        "score": 0.136
+      },
+      {
+        "node_id": "25b71599-f544-432a-9361-0469c2d4f14b",
+        "heading": "LINE OF EFFORT 3: INCREASE BURDEN-SHARING WITH U.S. ALLIES AND PARTNERS",
+        "score": 0.1493
+      },
+      {
+        "node_id": "dcd09dd7-0de1-4a95-9a7e-9cc23058a80c",
+        "heading": "LINE OF EFFORT 4: SUPERCHARGE THE U.S. DEFENSE INDUSTRIAL BASE",
+        "score": 0.156
+      },
+      {
+        "node_id": "9c2f0258-e5e5-4741-9bb6-e41026d0dbf7",
+        "heading": "CONCLUSION",
+        "score": 0.0347
+      },
+      {
+        "node_id": "32a532f7-e2df-4e63-a0f1-8bf346a363e3",
+        "heading": "CONCLUSION",
+        "score": 0.0493
+      }
+    ],
+    "selected_id": "b8df6236-a6c8-4f19-bfd4-0ca0c34cde60",
+    "selected": "DEPARTMENT of WAR",
+    "timestamp": "2026-11-27T16:13:05.988743"
+  },
+  {
+    "step": 2,
+    "current_node_id": "b8df6236-a6c8-4f19-bfd4-0ca0c34cde60",
+    "current_node": "DEPARTMENT of WAR",
+    "candidates": [
+      {
+        "node_id": "372d6f6f-b32b-4ec7-bf2d-7d4a98d64c64",
+        "heading": "2026NDS",
+        "score": 0.0667
+      }
+    ],
+    "selected_id": "372d6f6f-b32b-4ec7-bf2d-7d4a98d64c64",
+    "selected": "2026NDS",
+    "timestamp": "2026-11-27T16:13:09.282919"
+  },
+  {
+    "step": 3,
+    "current_node_id": "af106fc4-7530-4cae-ac96-130835731e03",
+    "current_node": "DEPARTMENT of WAR",
+    "candidates": [
+      {
+        "node_id": "fcbcf255-d3fa-417f-bc85-6388e5b75ffb",
+        "heading": "An image featuring the United States flag as a background with a golden American eagle emblem in the center, holding arrows and an olive branch.",
+        "score": 0.1067
+      },
+      {
+        "node_id": "58d852fd-a7ee-4925-b826-29976da2d564",
+        "heading": "2026 NDS",
+        "score": 0.12
+      }
+    ],
+    "selected_id": "58d852fd-a7ee-4925-b826-29976da2d564",
+    "selected": "2026 NDS",
+    "timestamp": "2026-11-27T16:13:12.642419"
+  },
+  {
+    "step": 4,
+    "current_node_id": "b3000a6c-2d8d-40aa-b6be-583b33372bba",
+    "current_node": "TRUMP COROLLARY TO THE MONROE DOCTRINE",
+    "candidates": [
+      {
+        "node_id": "c4ff25b2-64a0-4e2a-82ba-39217b6b1ecc",
+        "heading": "After years of neglect, the Department of War will restore American military dominance in the Western Hemisphere. We will use it to protect our Homeland and our access to key terrain throughout the region. We will also deny adversaries' ability to position forces or other threatening capabilities in our hemisphere. This is the Trump Corollary to the Monroe Doctrine-a commonsense and potent restoration of American power and prerogatives in this hemisphere, consistent with Americans' interests.",
+        "score": 0.16
+      },
+      {
+        "node_id": "469e4ad2-c994-4ab7-8e1a-97dc7a126fcb",
+        "heading": "Defend America's Skies with President Trump's Golden Dome for America and Other, Drone-Specific Measures.",
+        "score": 0.1733
+      },
+      {
+        "node_id": "461aef57-7988-45b0-9ee0-70e3edaa4034",
+        "heading": "Modernize and Adapt U.S. Nuclear Forces.",
+        "score": 0.1733
+      },
+      {
+        "node_id": "95f65211-1769-4e15-ba2d-c24a6d173d72",
+        "heading": "Deter and Defend Against Cyber Threats.",
+        "score": 0.0733
+      },
+      {
+        "node_id": "f2ced6a7-5108-47fc-9517-bc5d441dd072",
+        "heading": "Counter Islamic Terrorists.",
+        "score": 0.0667
+      }
+    ],
+    "selected_id": "469e4ad2-c994-4ab7-8e1a-97dc7a126fcb",
+    "selected": "Defend America's Skies with President Trump's Golden Dome for America and Other, Drone-Specific Measures.",
+    "timestamp": "2026-11-27T16:13:16.265737"
+  },
+  {
+    "step": 5,
+    "current_node_id": "469e4ad2-c994-4ab7-8e1a-97dc7a126fcb",
+    "current_node": "Defend America's Skies with President Trump's Golden Dome for America and Other, Drone-Specific Measures.",
+    "candidates": [
+      {
+        "node_id": "7bdb9047-b6e3-42b0-a76b-ccd1112fde7e",
+        "heading": "The Department will prioritize efforts to develop President Trump's Golden Dome for America, with a specific focus on options to cost-effectively defeat large missile barrages and other advanced aerial attacks. In addition, DoW will develop and deploy capabilities and systems to counter unmanned aerial systems. We will also ensure that U.S. forces have access to the electromagnetic spectrum required to defend the Homeland.",
+        "score": 0.18
+      }
+    ],
+    "selected_id": "7bdb9047-b6e3-42b0-a76b-ccd1112fde7e",
+    "selected": "The Department will prioritize efforts to develop President Trump's Golden Dome for America, with a specific focus on options to cost-effectively defeat large missile barrages and other advanced aerial attacks. In addition, DoW will develop and deploy capabilities and systems to counter unmanned aerial systems. We will also ensure that U.S. forces have access to the electromagnetic spectrum required to defend the Homeland.",
+    "timestamp": "2026-11-27T16:13:19.647148"
+  },
+  {
+    "step": 6,
+    "current_node_id": "461aef57-7988-45b0-9ee0-70e3edaa4034",
+    "current_node": "Modernize and Adapt U.S. Nuclear Forces.",
+    "candidates": [
+      {
+        "node_id": "2fe7c77b-de8e-4c38-949f-48e6862e2a3f",
+        "heading": "The United States requires a strong, secure, and effective nuclear arsenal adapted to the nation's overall and defense strategies. We will modernize and adapt our nuclear forces accordingly with focused attention on deterrence and escalation management amidst the changing global nuclear landscape. The United States should never-will never-be left vulnerable to nuclear blackmail.",
+        "score": 0.1667
+      }
+    ],
+    "selected_id": "2fe7c77b-de8e-4c38-949f-48e6862e2a3f",
+    "selected": "The United States requires a strong, secure, and effective nuclear arsenal adapted to the nation's overall and defense strategies. We will modernize and adapt our nuclear forces accordingly with focused attention on deterrence and escalation management amidst the changing global nuclear landscape. The United States should never-will never-be left vulnerable to nuclear blackmail.",
+    "timestamp": "2026-11-27T16:13:23.046751"
+  }
+]

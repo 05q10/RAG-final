@@ -1,0 +1,117 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "ca5f0ac2-1815-4303-9f35-d1edeb1ffbcb",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "e186acd3-6d98-4ce4-b396-7715a785fd9d",
+        "heading": "Abstract digital background showing binary code, data graphs, and neural network patterns in blue and red tones.",
+        "score": 0.1133
+      },
+      {
+        "node_id": "e5ba1818-0baa-451b-8e50-5243d60e52d5",
+        "heading": "Natural Language Processing",
+        "score": 0.1067
+      },
+      {
+        "node_id": "09ab4056-7e48-4a63-90d0-d525a4bc6a23",
+        "heading": "RNN: SEQUENCE DATA",
+        "score": 0.1667
+      },
+      {
+        "node_id": "9b530da0-c891-40ae-98a0-5f119a5d4e67",
+        "heading": "RNN APPLICATION AREAS",
+        "score": 0.1667
+      },
+      {
+        "node_id": "cd2ef154-5b42-4545-82e9-70933b909b77",
+        "heading": "RNN ARCHITECTURE",
+        "score": 0.46
+      },
+      {
+        "node_id": "eee04ad6-61c2-464a-bd04-edfd5b601a1e",
+        "heading": "CASE STUDY: NAMED ENTITY RECOGNITION",
+        "score": 0.8067
+      },
+      {
+        "node_id": "ad9bc968-6f4c-4522-88a8-6d4ebccd41b9",
+        "heading": "NER EXAMPLE: RNN ARCHITECTURE",
+        "score": 0.6267
+      },
+      {
+        "node_id": "ca982689-86cc-4023-810a-bb0335e1d54e",
+        "heading": "Thank You",
+        "score": 0.0067
+      }
+    ],
+    "selected_id": "eee04ad6-61c2-464a-bd04-edfd5b601a1e",
+    "selected": "CASE STUDY: NAMED ENTITY RECOGNITION",
+    "timestamp": "2026-09-07T00:39:46.275523"
+  },
+  {
+    "step": 2,
+    "current_node_id": "eee04ad6-61c2-464a-bd04-edfd5b601a1e",
+    "current_node": "CASE STUDY: NAMED ENTITY RECOGNITION",
+    "candidates": [
+      {
+        "node_id": "fd79d983-9eb4-4816-ab65-ccc8faaf9d2f",
+        "heading": "Named entities: person, company, location",
+        "score": 0.016
+      },
+      {
+        "node_id": "8c008be7-ed45-436c-9f2c-171dd91f331d",
+        "heading": "RNN Approach: Construct representations of words using one-hot encoding, train using back propagation through time",
+        "score": 0.78
+      },
+      {
+        "node_id": "cb17b570-9f36-481e-95f7-db74a400dbd9",
+        "heading": "DATA REPRESENTATION",
+        "score": 0.0667
+      },
+      {
+        "node_id": "71bcf409-49af-4815-aff2-ef00e2d43847",
+        "heading": "RNN ARCHITECTURE",
+        "score": 0.8133
+      }
+    ],
+    "selected_id": "71bcf409-49af-4815-aff2-ef00e2d43847",
+    "selected": "RNN ARCHITECTURE",
+    "timestamp": "2026-09-07T00:39:49.612522"
+  },
+  {
+    "step": 3,
+    "current_node_id": "71bcf409-49af-4815-aff2-ef00e2d43847",
+    "current_node": "RNN ARCHITECTURE",
+    "candidates": [
+      {
+        "node_id": "12bf51cc-36ff-4e1b-9a2d-a6ad5bbad229",
+        "heading": "Diagram showing the unfolded structure of a Recurrent Neural Network (RNN), illustrating the flow from input x to hidden state s and output o across time steps t-1, t, and t+1, with weights U, W, and V.",
+        "score": 0.236
+      },
+      {
+        "node_id": "bd59e307-31e6-4243-b779-2c1064c095bc",
+        "heading": "There are 3 different types of weights (parameters)",
+        "score": 0.032
+      },
+      {
+        "node_id": "93f9a6f6-4dad-426c-aba2-d05506cedccd",
+        "heading": "U: connects input to hidden",
+        "score": 0.024
+      },
+      {
+        "node_id": "89e0a870-2bab-46bf-b7d1-32a3082b3698",
+        "heading": "W: feedback connections from hidden to hidden",
+        "score": 0.024
+      },
+      {
+        "node_id": "ce328f21-1de9-4f47-a5b0-fe45ec7a283a",
+        "heading": "V: connects hidden to outputs",
+        "score": 0.0307
+      }
+    ],
+    "selected_id": "12bf51cc-36ff-4e1b-9a2d-a6ad5bbad229",
+    "selected": "Diagram showing the unfolded structure of a Recurrent Neural Network (RNN), illustrating the flow from input x to hidden state s and output o across time steps t-1, t, and t+1, with weights U, W, and V.",
+    "timestamp": "2026-09-07T00:39:53.058858"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "id": "13e199f4-1daa-488e-be22-d106b3b83efe",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 2,
+  "page_end": 8,
+  "summary": "The diagram shows an annotated sentence with nodes for employer (P108), Associated Press (Q40469), its contribution from Washington D.C. (Q61), and Julie Pace (Q34666768), linked by arrows to illustrate their relationships. Wikidata, a collaboratively editable wiki storing RDF‑style data identified by Q‑ids, allows items without Wikipedia pages and supports real‑time claim editing, which the study uses to evaluate crowdsourced entity linking without external augmentation. The evaluation compares F1 scores of NER systems—AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca—on AIDA‑CoNLL Microprops 2016 and 15TEX‑1000 RSS‑500 using Micro, Macro, and other metrics, finding that adding Twitter identifiers improves performance on short texts but hurts longer texts that depend on ambient topical context, suggesting future work on entity embeddings to enhance accuracy.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "4cf38663-dbbb-4e1d-bd29-b427add2711a",
+      "type": "figure",
+      "text": "Figure 1. Example of an annotated sentence. The figure displays a diagram with nodes labeled 'employer (P108)', 'Associated Press (Q40469)', 'Associated Press contributed from (Washington D.C. (Q61))', and 'Julie Pace (Q34666768)', connected by arrows to illustrate relationships.",
+      "level": null,
+      "page_start": 2,
+      "page_end": 2,
+      "summary": "The figure illustrates an annotated sentence diagram, showing nodes for “employer (P108)”, “Associated Press (Q40469)”, “Associated Press contributed from (Washington D.C. (Q61))”, and “Julie Pace (Q34666768)”. Arrows connect these nodes to depict the relationships among the entities.",
+      "embedding": null,
+      "paper_name": null,
+      "children": []
+    },
+    {
+      "id": "4c40ff39-425f-4c12-9ac8-21a42d57d803",
+      "type": "heading",
+      "text": "2 Particularities of Wikidata",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 8,
+      "summary": "Wikidata, a collaboratively editable wiki that stores information as RDF‑style structured data identified by Q‑ids, allows items to exist without a Wikipedia page and supports real‑time synchronization for editing claims and aliases, which the study leverages to evaluate crowdsourced entity linking without external augmentation. The evaluation compares F1 scores of NER systems—AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca—across AIDA‑CoNLL Microprops 2016 and 15TEX‑1000 RSS‑500 datasets using Micro, Macro, and other metrics. Incorporating Twitter identifiers directly into Wikidata yields acceptable performance on short texts but degrades on longer texts that rely on ambient topical context, prompting future work to explore entity embeddings to improve accuracy.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "bc3bbf56-35ea-4ded-847a-4b812b3e065b",
+          "type": "paragraph",
+          "text": "Wikidata is a wiki itself, meaning that it can be edited by anyone, but differs from usual wikis by its data model: information about an entity can only be input as structured data, in a format that is similar to RDF.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Wikidata is a collaboratively editable wiki that stores information as structured data, using a data model similar to RDF, rather than free‑text entries.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "223aaff9-903c-4d2c-9e70-0532ebb9a191",
+          "type": "paragraph",
+          "text": "Wikidata stores information about the world in a collection of items, which are structured wiki pages. Items are identified by their Q-id, such as Q40469, and they are made of several data fields. The label stores the preferred name for the entity. It is supported by a description, a short phrase describing the item to disambiguate it from namesakes, and aliases are alternate names for the entity. These three fields are stored separately for each language supported by Wikidata. Items also hold a collection of statements: these are RDF-style claims which have the item as subject. They can be made more precise with qualifiers, which all rely on a controlled vocabulary of properties (similar to RDF predicates). Finally, items can have site links, connecting them to the corresponding page for the entity in other Wikimedia projects (such as Wikipedia). Note that Wikidata items do not need to be associated with any Wikipedia page: in fact, Wikidata's policy on the notability of the subjects it covers is much more permissive than in Wikipedia. For a more detailed introduction to Wikidata's data model we refer the reader to Vrandečić and Krötzsch (2014); Geiβ et al. (2017).",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Wikidata stores world information as items identified by Q‑ids, each containing language‑specific labels, descriptions, aliases, statements with qualifiers, and site links to other Wikimedia projects. Items are RDF‑style claims using a controlled property vocabulary, and can exist without a Wikipedia page, reflecting a more permissive notability policy. For deeper details see Vrandečić & Krötzsch (2014) and Geiβ et al. (2017).",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "4ef4c245-2958-436c-a850-d350930d0d33",
+          "type": "paragraph",
+          "text": "Our goal is to evaluate the usefulness of this crowdsourced structured data for entity linking. We will therefore refrain from augmenting it with any external data (such as phrases and topical information extracted from Wikipedia pages), as is generally done when working with DBpedia or YAGO. By avoiding a complex mash-up of data coming from disparate sources, our entity linking system is also simpler and easier to reproduce. Finally, it is possible keep OntoTaipio in real-time synchronization with the live version of Wikidata, with a lag of a few seconds only. This means that users are able to fix or improve the knowledge graph, for instance by adding a missing alias on an item, and immediately see the benefits on their entity linking task. This contrasts with all other systems we are aware of, where the user either cannot directly intervene on the underlying data, or there is a significant delay in propagating these updates to the entity linking system.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The study evaluates the effectiveness of crowdsourced structured data for entity linking, deliberately avoiding external augmentation (e.g., Wikipedia phrases) to keep the system simple and reproducible. By maintaining near real‑time synchronization with live Wikidata, users can edit the knowledge graph—such as adding aliases—and instantly observe the impact on entity linking, a capability that other systems lack or provide only after significant delays.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "6aec3d8e-5ded-4505-b633-b147ae25278b",
+          "type": "table",
+          "text": "A table showing F1 scores on test datasets for two different datasets, AIDA-CoNLL Microprops 2016 and 15TEX-1000 RSS-500, comparing the performance of various NER systems including AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca across Micro, Macro, and other metrics.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "The text describes a table that compares F1 scores of several NER systems—AIDA, Babelify, DBP Spotlight, FREME NER, and OpenTapioca—on two test datasets, AIDA‑CoNLL Microprops 2016 and 15TEX‑1000 RSS‑500. It presents performance across Micro, Macro, and other metrics to evaluate and contrast the effectiveness of these named‑entity recognition tools.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "88bcd2a4-9c3e-4247-b96b-d28385cfa356",
+          "type": "paragraph",
+          "text": "of Twitter identifiers directly in Wikidata helps us to reach acceptable performance in this domain. The accuracy degrades on longer texts which require relying more on the ambient topical context. In future work, we would like to explore the use of entity embeddings to improve our approach in this regard.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "Incorporating Twitter identifiers directly into Wikidata yields acceptable performance for short texts, but accuracy degrades on longer texts that rely more on ambient topical context. Future work aims to improve the approach by exploring entity embeddings.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

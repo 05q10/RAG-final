@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Audit made easier",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Transaction history",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The platform’s transaction history view provides you with up to two years of past transactions. All information is available for export to Excel or PDF and contains critical audit details, including inputer and approver fields. History can be sorted on almost any dimension and can be filtered at the account, company or account group level.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the transaction history interface showing a list of transactions with various data columns and a sidebar for filtering options.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The entire audit history is exportable to PDF, Excel or CSV.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the 'Show Columns' feature, displaying a list of checkboxes for selecting which data fields to display in the transaction history view.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Convenient filter functionality is built in to the transaction history widget at a top level, providing you with the capability to filter down your account history across a number of factors.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "You can also filter or sort each column, reorder columns and turn on/off display information. After you log out, your preferred views will be saved when you next visit the platform.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Audit history, or trade details, are available for each trade, providing step-by-step details across the life of a trade, including who performed what step.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the 'Trade Details' view, showing a timeline of events and actions taken on a specific trade.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "f3d350e9-e900-4f73-ae7f-1e25e1c41424",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "f3c9f450-788e-4641-837f-e941e4e1a1c3",
+        "heading": "A graphic featuring concentric arcs in green, grey, and blue on a dark background, positioned above the title text.",
+        "score": 0.1673
+      },
+      {
+        "node_id": "b3b8db66-45a8-4cd5-8bf1-97a72fbe63ce",
+        "heading": "MORGAN MONEY",
+        "score": 0.0524
+      },
+      {
+        "node_id": "1c903f0d-661a-4f25-ae2d-d888e861cdf2",
+        "heading": "Contents",
+        "score": 0.0444
+      },
+      {
+        "node_id": "b7ca0843-5193-4463-b646-6917dd6bc15d",
+        "heading": "Introducing Morgan Money",
+        "score": 0.0444
+      },
+      {
+        "node_id": "2991441b-bd2e-4f35-a03f-7d0f3fb66321",
+        "heading": "Simple, intuitive user interface",
+        "score": 0.0262
+      },
+      {
+        "node_id": "ab88ed51-2368-47b8-a673-56f745cce742",
+        "heading": "Trading capabilities",
+        "score": 0.8473
+      },
+      {
+        "node_id": "963b1aac-67b4-41a4-9e18-5bdbe9c7c4fd",
+        "heading": "Trading capabilities continued",
+        "score": 0.7855
+      },
+      {
+        "node_id": "5865c58e-efab-414c-aab3-8b36c54a09f0",
+        "heading": "Analytics",
+        "score": 0.0171
+      },
+      {
+        "node_id": "3df0d37c-a8a8-44ff-8050-15d44f4dbcef",
+        "heading": "Analytics continued",
+        "score": 0.0353
+      },
+      {
+        "node_id": "b1b48ada-80de-415c-b7c3-b419c1ba01ca",
+        "heading": "Reporting",
+        "score": 0.0262
+      },
+      {
+        "node_id": "fed17045-183a-450b-86b0-96ca79ce392a",
+        "heading": "End-to-end compliance controls",
+        "score": 0.0444
+      },
+      {
+        "node_id": "b81bd8cc-9219-42f9-83b6-800fe29b1cc4",
+        "heading": "Self-service administration",
+        "score": 0.0171
+      },
+      {
+        "node_id": "9bfe606b-1d16-4cc0-9d60-34b27af8d681",
+        "heading": "Audit made easier",
+        "score": 0.0353
+      }
+    ],
+    "selected_id": "ab88ed51-2368-47b8-a673-56f745cce742",
+    "selected": "Trading capabilities",
+    "timestamp": "2026-12-10T21:49:07.784519"
+  },
+  {
+    "step": 2,
+    "current_node_id": "ab88ed51-2368-47b8-a673-56f745cce742",
+    "current_node": "Trading capabilities",
+    "candidates": [
+      {
+        "node_id": "1b5accae-5de5-4881-89f9-eab3162afce2",
+        "heading": "MORGAN MONEY simplifies trading across multiple fund providers and currencies from almost anywhere in the tool. The platform also has the ability to combine wires and trade tickets across multiple accounts.",
+        "score": 0.1673
+      },
+      {
+        "node_id": "e5c07854-d22b-4319-bdc5-c8275591011b",
+        "heading": "The portfolio overview screen allows you to trade directly from this screen. Real-time portfolio balances can be viewed on the Portfolio Overview page by clicking the See balances button, providing up-to-the-minute information.",
+        "score": 0.1491
+      },
+      {
+        "node_id": "a4cf3f0e-e4e0-4988-a586-3bff4f798d89",
+        "heading": "Screenshot of the Portfolio Overview screen showing a list of accounts and a 'See balances' button highlighted with a blue arrow.",
+        "score": 0.2382
+      },
+      {
+        "node_id": "f0f9215e-d835-400d-9a82-a64733ac5968",
+        "heading": "Short-cut trading capabilities allow you to trade across as many companies, accounts and funds as you'd like \u2014 saving you valuable time.",
+        "score": 0.1673
+      },
+      {
+        "node_id": "ec85f102-1745-4133-b213-e1af0c304670",
+        "heading": "The patent-pending shopping cart allows you to create and save trades for future execution. Your cart will retain your trades as long as you are logged in to the platform and can be edited at any time. With a built-in aggregation tool, you can see what is in your queue before you execute trades.",
+        "score": 0.1673
+      },
+      {
+        "node_id": "94ce61cb-8a46-43be-b3ab-286ce469776b",
+        "heading": "Screenshot of a shopping cart interface displaying a list of trades with columns for Currency, Cash, and Shares, along with buttons to Clear Cart, Review Trades, or Close.",
+        "score": 0.2382
+      }
+    ],
+    "selected_id": "a4cf3f0e-e4e0-4988-a586-3bff4f798d89",
+    "selected": "Screenshot of the Portfolio Overview screen showing a list of accounts and a 'See balances' button highlighted with a blue arrow.",
+    "timestamp": "2026-12-10T21:49:11.460579"
+  },
+  {
+    "step": 3,
+    "current_node_id": "963b1aac-67b4-41a4-9e18-5bdbe9c7c4fd",
+    "current_node": "Trading capabilities continued",
+    "candidates": [
+      {
+        "node_id": "5051f9e0-4985-4bbe-a388-d29e2f8aab8c",
+        "heading": "Screenshot of the J.P. Morgan Money platform's 'New Trade' screen, showing a list of available trades and a trade details panel.",
+        "score": 0.6782
+      },
+      {
+        "node_id": "1907b856-d336-4d27-8166-472271ded4f8",
+        "heading": "The trade screen allows you to easily search for an account and execute trades for any entitled position across your entire portfolio \u2014 all from one screen.",
+        "score": 0.1891
+      },
+      {
+        "node_id": "4a1b38da-3cb1-45ad-9077-ce072c754963",
+        "heading": "Bulk trading allows you to export your set of entitlements with the click of a button and trade across all of your accounts by importing your trades. Entitlement validation, pre-trade checks and built-in reconciliation allow for convenient and safe trading.",
+        "score": 0.2164
+      },
+      {
+        "node_id": "d9564651-8ee0-4091-b71f-e37ed9b239c4",
+        "heading": "Multiple settlement options",
+        "score": 0.1073
+      }
+    ],
+    "selected_id": "5051f9e0-4985-4bbe-a388-d29e2f8aab8c",
+    "selected": "Screenshot of the J.P. Morgan Money platform's 'New Trade' screen, showing a list of available trades and a trade details panel.",
+    "timestamp": "2026-12-10T21:49:14.770211"
+  }
+]

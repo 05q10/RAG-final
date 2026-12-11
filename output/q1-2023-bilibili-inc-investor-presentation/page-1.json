@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "bilibili logo in the top left corner, an illustration of a character with a television set for a head wearing a business suit and waving, set against a blue background",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Investor Presentation",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "June 2023",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

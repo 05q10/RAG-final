@@ -1,0 +1,21 @@
+{
+  "query": "What is PROMPT-CAM?",
+  "final_answer": "PROMPT-CAM (Prompt Class Attention Map) is a simple approach designed to make pre-trained Vision Transformers (ViTs) interpretable for fine-grained analysis. It learns class-specific prompts for a pre-trained ViT and uses the corresponding outputs for classification. By visualizing multi-head attention maps, PROMPT-CAM can identify and localize specific traits that distinguish visually similar categories, such as bird species, rather than just highlighting entire objects.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "promptcam",
+  "final_pages": [
+    "qasper\\promptcam\\page-1.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 1,
+      "page_end": 1,
+      "text": "Figure 1. Illustration of PROMPT-CAM. By learning class-specific prompts for a pre-trained Vision Transformer (ViT), PROMPT-CAM enables multiple subnet functionalities. (a) PROMPT-CAM achieves fine-grained image classification using the output logits from the class-specific prompts. (b) PROMPT-CAM enables trait localization by visualizing the multi-head attention maps queried by the true-class specific prompts. (c) PROMPT-CAM identifies common traits shared between species by visualizing the attention maps queried by another-class specific prompt. (d) PROMPT-CAM can identify the most discriminative traits per species (e.g., distinctive yellow chest and black neck for \"Scott Oriole\") by systematically masking out the least important attention heads. See subsection 2.5 for details."
+    }
+  ],
+  "status": "success"
+}

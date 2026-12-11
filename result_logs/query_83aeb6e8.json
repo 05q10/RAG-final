@@ -1,0 +1,21 @@
+{
+  "query": "What is the difference between the year the cave was discovered and the year it was opened to the public?",
+  "final_answer": "The cave was discovered in 1990 and opened to the public in 2013, resulting in a difference of 23 years.",
+  "confidence": 1.0,
+  "limitations": "None",
+  "attempts": 1,
+  "paper_name": "0500_w23_in_12",
+  "final_pages": [
+    "qasper\\0500_w23_in_12\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "The cave was re-discovered years later in 2008, by Ho Khanh again, just before August when heavy rains would have made the cave inaccessible. This time, Ho Khanh took note of the path and led two caving experts to the cave for the first expedition. Fortunately, they were physically fit, as exploring the cave fully would have been difficult otherwise. In 2013, the cave was opened to the public, but with a two-year waiting list to visit."
+    }
+  ],
+  "status": "success"
+}

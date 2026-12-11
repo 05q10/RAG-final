@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "GS6889B Academic Skills and Research Ethics (2 MCs, CS/CU) (ONLY for SCELSE/IDS/MBI students)",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The module equips students with the academic know-how to succeed in graduate school. Students shall be coached by university experts on their academic writing and presentation skills and receive guidance on the process of scientific publication, as well as to intellectual property and patent issues. Students shall participate in a two-day ethics workshop, where they will analyze ethical issues and dilemmas associated with mentoring, authorship, conflicts of interest and dealing with ethically sensitive research subjects.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Annex 2",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "Flowchart for Performance Review:",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A flowchart illustrating the performance review process. It begins with 'CAP below 3.80'. If 'Yes', a 'First time: Warning letter' is issued. The student must then 'Read at least 1 module'. If 'CAP below 3.80' is still 'Yes', a 'Second time' action occurs: 'a) Warning letter' and 'b) Suspend educational allowances (EA)'. The student must 'Read at least 1 module' again. If 'CAP below 3.80' is 'Yes' a third time, the 'Third time' actions are: 'a) Warning letter', 'b) Continue to suspend EA', and 'c) Students with CAP between 3.50 - 3.79 (reduction of research scholarship (RS) stipend to faculty level, until CAP recovers / research performance is excellent)' or 'CAP below 3.50 (advise to withdraw; termination of RS and candidature)'. If 'CAP below 3.80' is 'No' at any stage, the process leads to 'Exit Review'.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

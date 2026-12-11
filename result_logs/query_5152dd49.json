@@ -1,0 +1,21 @@
+{
+  "query": "What is the purpose of the global standard-setting instrument on AI ethics being developed by the United Nations system?",
+  "final_answer": "The purpose of the global standard-setting instrument on AI ethics is to ensure strong ethical and human rights guardrails for artificial intelligence.",
+  "confidence": 0.95,
+  "limitations": "",
+  "attempts": 1,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-2.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "7. In her role as moderator, the Assistant Director-General for Social and Human Sciences of UNESCO, Gabriela Ramos, recalled in her introductory remarks that UNESCO was elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation. If adopted by the General"
+    }
+  ],
+  "status": "success"
+}

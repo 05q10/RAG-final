@@ -1,0 +1,49 @@
+{
+  "query": "What are the key concepts included in the draft recommendation to strengthen the international legal framework for digital justice and human rights?",
+  "final_answer": "The draft recommendation includes key concepts such as privacy, data protection, gender and racial biases, and the increase of disinformation. It also emphasizes the importance of capacity-building and policy support to ensure effective implementation.",
+  "confidence": 0.75,
+  "limitations": "Need the full text of the draft recommendation to identify all key concepts included in the framework.",
+  "attempts": 5,
+  "paper_name": "CEB_2020_6_Add.1-EN",
+  "final_pages": [
+    "qasper\\CEB_2020_6_Add.1-EN\\page-3.jpg"
+  ],
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "Several members recommended that the text be more ambitious in its aims. That would include making bold proposals and being more assertive in suggesting that a stronger international legal framework would be needed to ensure justice and the protection of human rights in the digital age. Also emphasised was the need to make the ethical principles and policy actions referenced in the draft recommendation more targeted and tangible, while already considering how to approach possible trade-offs between conflicting principles. In that regard, social dialogue was suggested as a way to agree on which ethical principles should be prioritized. Members further commented including definitions or providing explanations of the terminology used in the draft recommendation (such as ethics and artificial intelligence), as ambiguity could become an obstacle to effective implementation. However, the moderator noted that some terms were not easy to define and might not have universally acceptable definitions within the United Nations system, which was especially true for the notions of artificial intelligence and ethics and might therefore risk detracting from the focus of the recommendation. Moreover, clear and accessible language would be key for translation across countries and cultures."
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 6,
+      "page_end": 7,
+      "text": "III. Follow-up to the system-wide strategic approach and road map for supporting capacity development on artificial intelligence"
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "7. In her role as moderator, the Assistant Director-General for Social and Human Sciences of UNESCO, Gabriela Ramos, recalled in her introductory remarks that UNESCO was elaborating the first global standard-setting instrument on the ethics of artificial intelligence in the form of a recommendation. If adopted by the General"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 1,
+      "page_end": 2,
+      "text": "1. Introduction"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 7,
+      "page_end": 7,
+      "text": "IV. Other matters"
+    }
+  ],
+  "status": "partial_success"
+}

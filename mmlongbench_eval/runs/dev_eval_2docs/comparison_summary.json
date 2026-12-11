@@ -1,0 +1,240 @@
+{
+  "summaries": {
+    "single_leaf": {
+      "mode": "single_leaf",
+      "vision_model": "qwen/qwen3.8-27b",
+      "text_model": "openai/gpt-oss-20b",
+      "selected": 4,
+      "evaluated": 2,
+      "unevaluated": 2,
+      "abstentions": 1,
+      "official_answer_metrics": {
+        "overall_acc": 0.5,
+        "overall_f1": 0.0,
+        "single_page_acc": null,
+        "cross_page_acc": 0.0,
+        "unanswerable_acc": 1.0,
+        "by_evidence_source": {
+          "Figure": {
+            "n": 1,
+            "acc": 0.0
+          }
+        }
+      },
+      "abstention_and_descriptive_confidence": {
+        "unanswerable_precision": 1.0,
+        "unanswerable_recall": 1.0,
+        "unanswerable_f1": 1.0,
+        "mean_conf_correct": 0.0,
+        "mean_conf_incorrect": 0.0,
+        "note": "Confidence is reported descriptively and is not calibrated probability."
+      },
+      "evidence_retrieval": {
+        "page_hit_at_k_note": "Measures >=1 gold page retrieved (not complete coverage).",
+        "page_hit_at_k": 0.0,
+        "page_precision": 0.0,
+        "page_recall": 0.0,
+        "page_f1": 0.0
+      },
+      "grounding_llm_judge_separate": {
+        "judge_model": "openai/gpt-oss-20b",
+        "answer_relevance_mean": 1.0,
+        "claim_grounding_mean": 0.5
+      },
+      "efficiency_and_quota": {
+        "avg_latency_s": 13.99,
+        "avg_attempts": 2.0,
+        "query_model_calls": 11,
+        "query_total_tokens": 17558,
+        "session_usage_by_model": {
+          "openai/gpt-oss-20b": {
+            "calls": 10,
+            "prompt_tokens": 4645,
+            "completion_tokens": 3728,
+            "total_tokens": 8373
+          },
+          "qwen/qwen3.8-27b": {
+            "calls": 11,
+            "prompt_tokens": 33845,
+            "completion_tokens": 6264,
+            "total_tokens": 40109
+          }
+        }
+      },
+      "ingestion_quality": {
+        "total_pages": 47,
+        "pages_attempted": 28,
+        "pages_parsed_clean": 16,
+        "pages_repaired_from_truncation": 0,
+        "pages_failed": 12,
+        "pages_quota_stopped": 1,
+        "page_coverage": 0.3404,
+        "json_validity_rate": 0.5714,
+        "page_failure_rate": 0.4286,
+        "total_retries": 0,
+        "by_document": {
+          "PIP_Seniors-and-Tech-Use_040314": {
+            "total_pages": 27,
+            "parsed": 8,
+            "repaired": 0,
+            "failed": 0,
+            "quota_stopped": 1,
+            "retries": 0
+          },
+          "SnapNTell": {
+            "total_pages": 20,
+            "parsed": 8,
+            "repaired": 0,
+            "failed": 12,
+            "retries": 0,
+            "legacy_cache": true
+          }
+        }
+      }
+    },
+    "multi_page": {
+      "mode": "multi_page",
+      "vision_model": "qwen/qwen3.8-27b",
+      "text_model": "openai/gpt-oss-20b",
+      "selected": 4,
+      "evaluated": 2,
+      "unevaluated": 2,
+      "abstentions": 2,
+      "official_answer_metrics": {
+        "overall_acc": 0.5,
+        "overall_f1": 0.0,
+        "single_page_acc": null,
+        "cross_page_acc": 0.0,
+        "unanswerable_acc": 1.0,
+        "by_evidence_source": {
+          "Figure": {
+            "n": 1,
+            "acc": 0.0
+          }
+        }
+      },
+      "abstention_and_descriptive_confidence": {
+        "unanswerable_precision": 0.5,
+        "unanswerable_recall": 1.0,
+        "unanswerable_f1": 0.6667,
+        "mean_conf_correct": 0.0,
+        "mean_conf_incorrect": 0.0,
+        "note": "Confidence is reported descriptively and is not calibrated probability."
+      },
+      "evidence_retrieval": {
+        "page_hit_at_k_note": "Measures >=1 gold page retrieved (not complete coverage).",
+        "page_hit_at_k": 0.0,
+        "page_precision": 0.0,
+        "page_recall": 0.0,
+        "page_f1": 0.0
+      },
+      "grounding_llm_judge_separate": {
+        "judge_model": "openai/gpt-oss-20b",
+        "answer_relevance_mean": 1.0,
+        "claim_grounding_mean": 1.0
+      },
+      "efficiency_and_quota": {
+        "avg_latency_s": 13.875,
+        "avg_attempts": 1.0,
+        "query_model_calls": 10,
+        "query_total_tokens": 11773,
+        "session_usage_by_model": {
+          "openai/gpt-oss-20b": {
+            "calls": 10,
+            "prompt_tokens": 3676,
+            "completion_tokens": 3512,
+            "total_tokens": 7188
+          },
+          "qwen/qwen3.8-27b": {
+            "calls": 2,
+            "prompt_tokens": 5477,
+            "completion_tokens": 149,
+            "total_tokens": 5626
+          }
+        }
+      },
+      "ingestion_quality": {
+        "total_pages": 47,
+        "pages_attempted": 28,
+        "pages_parsed_clean": 16,
+        "pages_repaired_from_truncation": 0,
+        "pages_failed": 12,
+        "pages_quota_stopped": 1,
+        "page_coverage": 0.3404,
+        "json_validity_rate": 0.5714,
+        "page_failure_rate": 0.4286,
+        "total_retries": 0,
+        "by_document": {
+          "PIP_Seniors-and-Tech-Use_040314": {
+            "total_pages": 27,
+            "parsed": 8,
+            "repaired": 0,
+            "failed": 0,
+            "quota_stopped": 1,
+            "retries": 0
+          },
+          "SnapNTell": {
+            "total_pages": 20,
+            "parsed": 8,
+            "repaired": 0,
+            "failed": 12,
+            "retries": 0,
+            "legacy_cache": true
+          }
+        }
+      }
+    }
+  },
+  "paired_comparison": [
+    {
+      "benchmark_id": "SnapNTell.pdf::q441",
+      "doc_id": "SnapNTell.pdf",
+      "gold_pages": [
+        1,
+        6,
+        13,
+        15
+      ],
+      "single_leaf_score": 0.0,
+      "multi_page_score": 0.0,
+      "score_diff": 0.0,
+      "single_leaf_pages": [
+        12
+      ],
+      "multi_page_pages": []
+    },
+    {
+      "benchmark_id": "SnapNTell.pdf::q437",
+      "doc_id": "SnapNTell.pdf",
+      "gold_pages": [],
+      "single_leaf_score": 1.0,
+      "multi_page_score": 1.0,
+      "score_diff": 0.0,
+      "single_leaf_pages": [],
+      "multi_page_pages": []
+    },
+    {
+      "benchmark_id": "PIP_Seniors-and-Tech-Use_040314.pdf::q221",
+      "doc_id": "PIP_Seniors-and-Tech-Use_040314.pdf",
+      "gold_pages": [
+        7,
+        8
+      ],
+      "single_leaf_score": null,
+      "multi_page_score": null,
+      "score_diff": null,
+      "single_leaf_pages": [],
+      "multi_page_pages": []
+    },
+    {
+      "benchmark_id": "PIP_Seniors-and-Tech-Use_040314.pdf::q220",
+      "doc_id": "PIP_Seniors-and-Tech-Use_040314.pdf",
+      "gold_pages": [],
+      "single_leaf_score": null,
+      "multi_page_score": null,
+      "score_diff": null,
+      "single_leaf_pages": [],
+      "multi_page_pages": []
+    }
+  ]
+}

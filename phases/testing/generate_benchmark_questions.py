@@ -74,7 +74,7 @@ def draft_questions_for_nodes(nodes: list, n: int, paper_name: str) -> list:
     raw = call_llama(
         system_prompt="You are a strict JSON generator.",
         user_prompt=prompt,
-        model="llama-3.3-70b-versatile"
+        model="openai/gpt-oss-20b"
     )
     
     cleaned = clean_json_output(raw)
@@ -94,7 +94,7 @@ def generate(tree_path: str, out_path: str, n: int, nodes_per_batch: int = 20):
         tree = json.load(f)
 
     filename_paper = os.path.basename(tree_path).replace(".json", "")
-    paper_name = tree.get("paper_name") or tree.get("id")
+    paper_name = tree.get("paper_name")
     if not paper_name or paper_name == "ROOT":
         paper_name = filename_paper
         

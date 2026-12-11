@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "A graphic featuring concentric arcs in green, grey, and blue on a dark background, positioned above the title text.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "MORGAN MONEY",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "J.P. Morgan's state-of-the-art trading and analytics platform",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "FOR INSTITUTIONAL / WHOLESALE / PROFESSIONAL CLIENTS AND QUALIFIED INVESTORS ONLY - NOT FOR RETAIL USE OR DISTRIBUTION",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "J.P.Morgan ASSET MANAGEMENT",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

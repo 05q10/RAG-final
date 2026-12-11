@@ -1,0 +1,77 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "f3d350e9-e900-4f73-ae7f-1e25e1c41424",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "f3c9f450-788e-4641-837f-e941e4e1a1c3",
+        "heading": "A graphic featuring concentric arcs in green, grey, and blue on a dark background, positioned above the title text.",
+        "score": 0.1273
+      },
+      {
+        "node_id": "b3b8db66-45a8-4cd5-8bf1-97a72fbe63ce",
+        "heading": "MORGAN MONEY",
+        "score": 0.0364
+      },
+      {
+        "node_id": "1c903f0d-661a-4f25-ae2d-d888e861cdf2",
+        "heading": "Contents",
+        "score": 0.0182
+      },
+      {
+        "node_id": "b7ca0843-5193-4463-b646-6917dd6bc15d",
+        "heading": "Introducing Morgan Money",
+        "score": 0.0273
+      },
+      {
+        "node_id": "2991441b-bd2e-4f35-a03f-7d0f3fb66321",
+        "heading": "Simple, intuitive user interface",
+        "score": 0.0455
+      },
+      {
+        "node_id": "ab88ed51-2368-47b8-a673-56f745cce742",
+        "heading": "Trading capabilities",
+        "score": 0.0273
+      },
+      {
+        "node_id": "963b1aac-67b4-41a4-9e18-5bdbe9c7c4fd",
+        "heading": "Trading capabilities continued",
+        "score": 0.0364
+      },
+      {
+        "node_id": "5865c58e-efab-414c-aab3-8b36c54a09f0",
+        "heading": "Analytics",
+        "score": 0.0273
+      },
+      {
+        "node_id": "3df0d37c-a8a8-44ff-8050-15d44f4dbcef",
+        "heading": "Analytics continued",
+        "score": 0.0455
+      },
+      {
+        "node_id": "b1b48ada-80de-415c-b7c3-b419c1ba01ca",
+        "heading": "Reporting",
+        "score": 0.0182
+      },
+      {
+        "node_id": "fed17045-183a-450b-86b0-96ca79ce392a",
+        "heading": "End-to-end compliance controls",
+        "score": 0.0364
+      },
+      {
+        "node_id": "b81bd8cc-9219-42f9-83b6-800fe29b1cc4",
+        "heading": "Self-service administration",
+        "score": 0.0182
+      },
+      {
+        "node_id": "9bfe606b-1d16-4cc0-9d60-34b27af8d681",
+        "heading": "Audit made easier",
+        "score": 0.0364
+      }
+    ],
+    "selected_id": "f3c9f450-788e-4641-837f-e941e4e1a1c3",
+    "selected": "A graphic featuring concentric arcs in green, grey, and blue on a dark background, positioned above the title text.",
+    "timestamp": "2026-12-10T21:49:19.459591"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "step": 1,
+    "current_node_id": "d2f2e6c4-d7dc-4532-a5ca-dc5d5c141bb9",
+    "current_node": "ROOT",
+    "candidates": [
+      {
+        "node_id": "efdfdefe-21dd-4e3d-af96-e6a5da8042f1",
+        "heading": "Cambridge Assessment International Education",
+        "score": 0.0
+      },
+      {
+        "node_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+        "heading": "Cambridge IGCSE",
+        "score": 0.68
+      }
+    ],
+    "selected_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+    "selected": "Cambridge IGCSE",
+    "timestamp": "2026-07-20T22:46:22.616268"
+  },
+  {
+    "step": 2,
+    "current_node_id": "9ef4cd60-319d-4510-8ee8-b6d547d8b85b",
+    "current_node": "Cambridge IGCSE",
+    "candidates": [
+      {
+        "node_id": "ed8bc78e-528b-46d1-9207-b9bc59029e09",
+        "heading": "FIRST LANGUAGE ENGLISH",
+        "score": 0.0
+      },
+      {
+        "node_id": "013f37fb-62b5-4e38-b411-1cdbe76f14d8",
+        "heading": "0500/12",
+        "score": 0.0
+      },
+      {
+        "node_id": "f987719c-a1da-48fd-98d5-4a55fc724d42",
+        "heading": "Paper 1 Reading October/November 2023",
+        "score": 0.0
+      },
+      {
+        "node_id": "9a47fb0b-5b9d-4b46-a463-c5541b5ae866",
+        "heading": "INSERT 2 hours",
+        "score": 0.0
+      },
+      {
+        "node_id": "96a8f9b5-8626-4348-997b-3f02eac1462b",
+        "heading": "INFORMATION",
+        "score": 0.0267
+      },
+      {
+        "node_id": "b5d66bbf-661d-47e7-ac13-9c6db1dc52fe",
+        "heading": "Text A: Mountain River Cave",
+        "score": 0.78
+      },
+      {
+        "node_id": "1dbee6b2-2eb4-4723-82a5-14aa53663ba3",
+        "heading": "Text B: Visiting a cave",
+        "score": 0.1133
+      },
+      {
+        "node_id": "94157af3-21f0-486b-bdeb-c7252796c6bf",
+        "heading": "Text C: The lost cave",
+        "score": 0.1267
+      }
+    ],
+    "selected_id": "b5d66bbf-661d-47e7-ac13-9c6db1dc52fe",
+    "selected": "Text A: Mountain River Cave",
+    "timestamp": "2026-07-20T22:46:26.137224"
+  },
+  {
+    "step": 3,
+    "current_node_id": "b5d66bbf-661d-47e7-ac13-9c6db1dc52fe",
+    "current_node": "Text A: Mountain River Cave",
+    "candidates": [
+      {
+        "node_id": "c71eb761-3f17-426b-95c7-596c94a729cc",
+        "heading": "This text is about the world's largest cave, located in Vietnam.",
+        "score": 0.1267
+      },
+      {
+        "node_id": "2e5882c3-3ab9-4183-9f96-bceda7197e46",
+        "heading": "Vietnam is home to many spectacular landscapes. From cascading rice terraces to mazes of rivers with rice paddies, there are many sights to see. A little-known fact, however, is that Vietnam is also home to the world's largest cave, Mountain River Cave, located in the heart of Phong Nha-Ke Bang National Park. The cave was formed between 400 and 450 million years ago, stretches for over 5 kilometres and reaches heights of 200 metres.",
+        "score": 0.7933
+      },
+      {
+        "node_id": "2e4cd2e6-4a3e-4e2e-b9b2-1ea5e4c4b715",
+        "heading": "Mountain River Cave was first discovered in 1990 by a local called Ho Khanh who would trek the jungles of the national park in search of food and timber to sell. He saw a dark opening, and when he peered tentatively inside, he saw clouds and heard the strange gurgle of a river. He was wary about investigating further, so he went home and forgot where he'd found the cave entrance.",
+        "score": 0.14
+      },
+      {
+        "node_id": "3bf7b217-514a-4146-b54c-e026e50eba4e",
+        "heading": "The cave was re-discovered years later in 2008, by Ho Khanh again, just before August when heavy rains would have made the cave inaccessible. This time, Ho Khanh took note of the path and led two caving experts to the cave for the first expedition. Fortunately, they were physically fit, as exploring the cave fully would have been difficult otherwise. In 2013, the cave was opened to the public, but with a two-year waiting list to visit.",
+        "score": 0.1333
+      },
+      {
+        "node_id": "af4e0d62-d4bb-404f-812c-b8dcdff6009c",
+        "heading": "The ecosystem created within the cave has its own weather system. A visitor will find a stalagmite standing at 80 metres tall, which is impressive as cave stalagmites tend to grow no more than 10 centimetres per thousand years. Collapsed ceilings have created openings above, allowing foliage to grow inside the cave. There are jungles and rivers enveloped by misty clouds, and microorganisms thriving in the darkness. Fossils date back millions of years.",
+        "score": 0.1333
+      },
+      {
+        "node_id": "6f6f5fd7-5262-4e4f-8af3-f0098664dbf0",
+        "heading": "To reach Mountain River Cave, a visitor needs to pass through the only village located inside the national park. This village is only accessible by foot, as it is surrounded by dense jungle. It is sometimes possible to buy some provisions here. It then takes two days of intense jungle trekking from the village to reach the Mountain River Cave entrance.",
+        "score": 0.14
+      },
+      {
+        "node_id": "78852708-1b17-49f6-a51f-1022d8fc760e",
+        "heading": "\u00a9 UCLES 2023 11_0500_12_2023_1.12",
+        "score": 0.0
+      },
+      {
+        "node_id": "17932622-bf9e-4923-9243-5c98f032c695",
+        "heading": "Read Text B, and then answer Question 1(f) on the question paper.",
+        "score": 0.12
+      }
+    ],
+    "selected_id": "2e5882c3-3ab9-4183-9f96-bceda7197e46",
+    "selected": "Vietnam is home to many spectacular landscapes. From cascading rice terraces to mazes of rivers with rice paddies, there are many sights to see. A little-known fact, however, is that Vietnam is also home to the world's largest cave, Mountain River Cave, located in the heart of Phong Nha-Ke Bang National Park. The cave was formed between 400 and 450 million years ago, stretches for over 5 kilometres and reaches heights of 200 metres.",
+    "timestamp": "2026-07-20T22:46:29.868444"
+  }
+]

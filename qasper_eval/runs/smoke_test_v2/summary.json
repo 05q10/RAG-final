@@ -1,0 +1,43 @@
+{
+  "split": "test",
+  "vision_model": "qwen/qwen3.8-27b",
+  "text_model": "openai/gpt-oss-20b",
+  "num_examples": 2,
+  "estimate": {
+    "papers": 1,
+    "questions": 2,
+    "estimated_phase1_vlm_calls": 12,
+    "estimated_phase2_llm_calls": 40,
+    "estimated_phase3_llm_calls": 12,
+    "estimated_phase4_vlm_calls": 3,
+    "estimated_total_calls": 67
+  },
+  "official_metrics": {
+    "Answer F1": 0.3257142857142857,
+    "Answer F1 by type": {
+      "extractive": 0.5714285714285714,
+      "abstractive": 0.08,
+      "boolean": 0.0,
+      "none": 0.0
+    },
+    "Evidence F1": 0.0,
+    "Missing predictions": 0
+  },
+  "answerable_metrics": {
+    "Answer F1": 0.3257142857142857,
+    "Answer F1 by type": {
+      "extractive": 0.5714285714285714,
+      "abstractive": 0.08,
+      "boolean": 0.0,
+      "none": 0.0
+    },
+    "Evidence F1": 0.0,
+    "Missing predictions": 0,
+    "count": 2
+  },
+  "unanswerable_metrics": {
+    "Answer F1": 0.0,
+    "Evidence F1": 0.0,
+    "count": 0
+  }
+}

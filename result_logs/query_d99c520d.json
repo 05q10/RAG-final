@@ -1,0 +1,38 @@
+{
+  "query": "What are the applications of RNN?",
+  "final_answer": "",
+  "confidence": 0.0,
+  "limitations": "No useful information found",
+  "attempts": 4,
+  "visited_nodes": [
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 4,
+      "page_end": 4,
+      "text": "Given an audio signal of a person speaking, can we recognize what the person is speaking? --> Speech Recognition"
+    },
+    {
+      "paper_name": null,
+      "node_type": "heading",
+      "page_start": 2,
+      "page_end": 2,
+      "text": "OUTLINE"
+    },
+    {
+      "paper_name": null,
+      "node_type": "figure",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "Musical notation showing a sequence of notes on a staff, illustrating music composition using RNNs."
+    },
+    {
+      "paper_name": null,
+      "node_type": "paragraph",
+      "page_start": 3,
+      "page_end": 3,
+      "text": "• Time Dependent Data (stock)\n• Sentences\n• Audio\n• Music ...\n(sequences)"
+    }
+  ],
+  "status": "failed"
+}

@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Self-service administration",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MORGAN MONEY puts user maintenance back where it needs to be – into the hands of our clients. To facilitate user entitlement management and save time, the self-service administration tool allows client-side resources to manage fund permissions at the user level.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Make entitlement changes to multiple users all at once, saving you time and energy when adding new companies, accounts and funds to your profiles.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Screenshot of the Morgan Money administration interface showing a user management dashboard with a list of users and their associated permissions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Client-side administrators are determined by you, and you have the option to set up a maker-checker process that would require approval for any changes made.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Diagram illustrating self-service administration features. It highlights the 'Add', 'Delete', 'Clone', 'Reset Pin', and 'Entitlement Report' buttons. Annotations explain that 'Self-service user creation and removal' allows designated administrators to add or remove users quickly with an optional maker/checker workflow; 'Clone' creates a new profile from an existing user; 'Reset PIN' allows resetting a user's PIN; and 'User entitlement report' generates an Excel file listing trading and approval capabilities.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Client-side administrators have the ability to create approval levels at a company, account or position level, allowing you to adjust and maintain optional dual-entry security level requirements, or set up levels where a third approval is necessary.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}
