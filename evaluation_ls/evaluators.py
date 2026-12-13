@@ -6,6 +6,7 @@ def _norm(s):
 
 
 def _num(s):
+    """Only accept a prediction that is, in full, a number (so 'FLAN-T5' is not read as 5)."""
     s = str(s).strip().rstrip(".")
     m = re.fullmatch(r"-?\d+(?:,\d{3})*(?:\.\d+)?", s)
     return float(m.group().replace(",", "")) if m else None
@@ -16,8 +17,15 @@ def _is_abstain(s):
     return s == "" or "not answerable" in s or "fail to answer" in s
 
 
+def _skipped(outputs):
+    return outputs.get("status") == "skipped"
+
+
 def answer_correct(outputs, reference_outputs):
     """Format-aware match, loosely following MMLongBench-Doc's rule-based scoring."""
+    if _skipped(outputs):                       # oracle condition skips unanswerable rows
+        return {"key": "answer_correct", "score": None}
+
     gold, pred = reference_outputs["answer"], outputs.get("answer") or ""
     fmt = reference_outputs["answer_format"]
 
@@ -38,11 +46,25 @@ def answer_correct(outputs, reference_outputs):
     return {"key": "answer_correct", "score": float(ok)}
 
 
-def abstention(outputs, reference_outputs):
-    """1 if the system's abstain/answer decision matches the gold answerability."""
-    abstained = _is_abstain(outputs.get("answer") or "")
-    return {"key": "abstention_correct",
-            "score": float(abstained == (not reference_outputs["answerable"]))}
+def abstained(outputs):
+    """1 if the system abstained (empty / 'not answerable'). Use with answerable flag offline."""
+    if _skipped(outputs):
+        return {"key": "abstained", "score": None}
+    return {"key": "abstained", "score": float(_is_abstain(outputs.get("answer") or ""))}
+
+
+def abstain_recall(outputs, reference_outputs):
+    """Unanswerable questions only: did the system correctly abstain?"""
+    if reference_outputs["answerable"] or _skipped(outputs):
+        return {"key": "abstain_recall", "score": None}
+    return {"key": "abstain_recall", "score": float(_is_abstain(outputs.get("answer") or ""))}
+
+
+def false_abstain(outputs, reference_outputs):
+    """Answerable questions only: did the system wrongly give up?"""
+    if not reference_outputs["answerable"] or _skipped(outputs):
+        return {"key": "false_abstain", "score": None}
+    return {"key": "false_abstain", "score": float(_is_abstain(outputs.get("answer") or ""))}
 
 
 def page_recall(outputs, reference_outputs):

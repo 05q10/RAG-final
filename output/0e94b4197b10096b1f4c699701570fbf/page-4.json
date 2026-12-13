@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "US SPACE TRAVEL",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "A TIMELINE OF MANNED NASA FLIGHTS",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "On July 20, 1969, the men Apollo 11 flight carried out the first crewed lunar landing. The 12 space missions of the Apollo program were the first to land humans on the Moon and return them to Earth. This timeline shows the progression of these historic flights.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "MISSION",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Apollo 11: First crewed lunar landing. Apollo 12: Second crewed lunar landing. Apollo 13: Intended third crewed lunar landing, aborted due to accident. Apollo 14: Fourth crewed lunar landing. Apollo 15: Fifth crewed lunar landing. Apollo 16: Sixth crewed lunar landing. Apollo 17: Seventh and final crewed lunar landing.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "CREW",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Apollo 11: Neil Armstrong, Michael Collins, Buzz Aldrin. Apollo 12: Charles Conrad, Richard Gordon, Alan Bean. Apollo 13: James Lovell, John Swigert, Fred Haise. Apollo 14: Alan Shepard, Stuart Roosa, Edgar Mitchell. Apollo 15: David Scott, Alfred Worden, James Irwin. Apollo 16: John Young, Ken Mattingly, Charles Duke. Apollo 17: Eugene Cernan, Ronald Evans, Harrison Schmitt.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "PROFILE",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Details on the mission profiles, including launch dates, landing sites, and mission durations.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "SYSTEM",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Information on the spacecraft systems used during the Apollo missions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "APOLLO AND THE MOON",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Overview of the Apollo program's impact on lunar exploration and scientific discovery.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "SPACE SHUTTLE",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Brief history of the Space Shuttle program and its missions.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A spiral timeline diagram illustrating the sequence of Apollo missions, with each mission represented by a radial line extending from the center. The diagram includes labels for mission names and key events. A legend at the bottom shows different types of spacecraft used during the missions.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

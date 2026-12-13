@@ -1,0 +1,10 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "A table titled '4. Service Component Reference Model (SRM) Table' listing service components such as Team/Org Management, Workforce Acquisition/Optimization, Awards Management, and Benefit Management, with columns for Agency Component Name, Description, FEA SRM Service Domain, FEA SRM Service Type, and Reuse status.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "2018 midterms: Interest and voter preferences",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nearly six months before the congressional midterm elections in November, just 19% of Americans say they are following news about the candidates and campaign in their state or district very closely, while 32% say they are following them fairly closely. About half of Americans (49%) say they are following election news not too closely or not at all closely.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "There are differences in attentiveness by race, education and ideology. Blacks are significantly more likely than either whites or Hispanics to say they have been following campaign news very closely (30% of blacks compared with 18% of whites and 13% of Hispanics).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Only about a third of those younger than 30 (32%) are tracking news about the congressional elections even fairly closely, with just 6% following this news very closely. Nearly half of those ages 30 to 49 (47%) are following news about the midterms very or fairly closely, as are a majority of those 50 and older (61%).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Identical shares of Republicans and Republican leaners and Democrats and Democratic leaners (52% each) say they have been following news about the upcoming elections very or fairly closely. And liberal Democrats (62%) are about as likely as conservative Republicans (60%) to say they have followed news about the elections at least fairly closely.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Young people far less likely than older adults to follow news about midterms. % who say they have followed news about congressional elections in their state or district ...",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A bar chart showing the percentage of people who say they have followed news about congressional elections in their state or district, categorized by race, age, and political affiliation. The data is split into 'Very closely' and 'Fairly closely' with a 'NET' total. Categories include Total, White, Black, Hispanic, Ages 18-29, 30-49, 50-64, 65+, Rep/Lean Rep, Conserv, Mod/Lib, Dem/Lean Dem, Cons/Mod, and Liberal.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

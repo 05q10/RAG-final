@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Evaluations of Trump's job performance",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The public's evaluation of the way Donald Trump is handling his job as president is little changed in recent months – and is roughly on par with ratings at the outset of his presidency.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Today, 39% of adults approve of the way Trump is handling his job, while 54% disapprove.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Roughly a quarter of Americans approve very strongly (27%), while 11% say they approve not so strongly.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Evaluations are more intense among disapprovers: 42% of the public disapproves of the way Trump is handling his job very strongly, while 12% say they disapprove not so strongly.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "There is an 18-point gender gap in approval ratings of the president: 48% of men approve of Trump's performance, while just 30% of women say the same.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "And there continue to be significant differences in views of Trump by race, age and education: Younger adults, those with higher levels of education and non-whites are more likely to disapprove of the job Trump is doing.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table showing the percentage of adults who approve or disapprove of the way Donald Trump is handling his job as president, broken down by gender, race, age, education, political affiliation, and religious group.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

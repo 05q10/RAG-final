@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "However, partisans are somewhat less positive about their own party in views on whether it has high ethical standards, though majorities of Republicans (66%) and Democrats (64%) describe their party this way.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Combining views of both political parties on ethics, a quarter of the public says “high ethical standards” describes neither the Republican Party nor the Democratic Party; 47% say it describes one party but not the other; and 17% say the description applies to both.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Nearly a third of college graduates say neither party has ‘high ethical standards’\n\n% who say “high ethical standards” ...\n\nDescribes both parties | Describes one party, not the other | Describes neither party\nTotal: 17 | 47 | 25\nCollege grad*: 17 | 43 | 31\nSome college: 15 | 49 | 26\nHS or less: 17 | 47 | 20\nRepublican: 19 | 59 | 19\nDemocrat: 19 | 55 | 18\nIndependent: 18 | 34 | 34\nLean Rep: 16 | 41 | 33\nLean Dem: 17 | 37 | 33\n\nNote: Independents include all those who do not identify as Republican or Democrat.\nSource: Survey of U.S. adults conducted April 25-May 1, 2018.\nPEW RESEARCH CENTER",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Among those with at least a college degree, 31% say “high ethical standards” does not describe the GOP or the Democratic Party; 43% say it describes one and not the other, and 17% think it describes both.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "By comparison, fewer of those with some college experience (26%) or a high school degree or less education (20%) think neither party has high ethical standards.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "And independents are significantly more likely than partisans to say neither party has “high ethical standards.” About a third of independents (34%), including equal shares of Republican leaners and Democratic leaners (33% each) say neither party has high ethical standards. By comparison, only about two-in-ten Republicans (19%) or Democrats (18%) say this.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

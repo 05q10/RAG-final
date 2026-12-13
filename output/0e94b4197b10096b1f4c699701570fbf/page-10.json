@@ -1,0 +1,10 @@
+{
+  "blocks": [
+    {
+      "type": "figure",
+      "text": "A 3D map of the United States titled 'Tracking the West Nile Virus'. The map uses colored regions and vertical bars to represent data. A legend on the left states 'Height is Based on Number of Confirmed Human Cases' with 'Shortest prism = 0' and 'Tallest prism = 661'. A legend on the right shows 'Approximate Distance from the Mississippi River (miles)' with a color scale: red for 0-375, orange for 375-750, light orange for 750-1125, and yellow for 1125-1500.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

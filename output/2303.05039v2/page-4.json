@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "according to the domain. In our study, we choose two domains: beauty and music. We construct datasets separately for these two domains since we want to study whether personality has different influences on users' behaviours for different domains. Studies have shown that people with different personalities prefer different kinds of music [11]. For example, people with a high degree of openness like to listen to rock music, while neurotic people like jazz. Therefore, we choose music as one of the domains to be studied. In order to study the role of personality in different domains, we randomly select beauty for comparison. Table 1 shows a sample of the original Amazon dataset, which contains the user (reviewerID, reviewerName), the product's Amazon Standard Identification Number (asin), the review text for the product (reviewText), and the overall rating given to the product (overall).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 1: An example of Receptriviti score for a specific, anonymized user.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2 Dataset Construction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Since we do not know the personality for each user in the Amazon dataset, we need to infer them. We first retrieve each user's review texts and then use the Receptriviti API, a computational language psychology platform for understanding human behavior, to infer a personality. The API can take a long piece of human-written text (more than 300 words), and output a faceted personality score with 35 factors, including OCEAN scores.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "For each user that wrote reviews in either of the two domains, we collect all his/her review texts and concatenate them together into a single document. Afterward, we send the concatenated text to Receptriviti to infer a personality. We select the personality scores corresponding to the five-dimensional personality traits defined in the OCEAN model [12] (Table 2). Each personality score is normalized to a range from 1 to 100. The higher the score, the more overt the personality trait. Note that each of the five OCEAN scores is independent of the other.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 2: An example of Receptriviti score for a specific, anonymized user.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "To improve the personality prediction process, we only analyze the personality traits for active users who bought many products and wrote a sufficient number of product reviews. To be specific, we select users that 1) wrote product reviews for at least 10 different items they purchased, and where 2) each product review contains between 30 to 80 words. Table 3 shows the statistics after the filtration. For example, using these criteria, 1,791 active users are selected for the Amazon-music dataset. Each user in the Amazon-music dataset has an average of 990.48 review words over all of his/her reviews, averaging 51.01 words for each review.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.3 Dataset Statistics",
+      "level": 2,
+      "indexing_type": "numeric"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Stephen E. Robertson and Hugo Zaragoza. 2009. The probabilistic relevance framework: BM25 and be- yond. Journal of Foundations and Trends in Infor- mation Retrieval, 3(4):333-389.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Chris Samaras, Wynne Hsu, and Mong-Li Lee. 2021. Improving evidence retrieval for automated explain- able fact-checking. In Proceedings of the 2021 Con- ference of the North American Chapter of the As- sociation for Computational Linguistics: Human Language Technologies: System Demonstrations, (NAACL-HLT), pages 84-91.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Avi Sil, Jaydeep Sen, Bhavani Iyer, Martin Franz, Kahi- tij Fadnis, Mihaela Bornea, Sara Rosenthal, J. Scott McCartney, Rong Zhang, Vishwapat Kumar, Yulong Li, Md. Arafat Sultan, Riyaz Bhat, Jürgen Broß, Radu Florian, and Salim Roukos. 2023. Primeqa: The prime repository for state-of-the-art multilingual question answering research and development. In Proceedings of the 61st Annual Meeting of the Associ- ation for Computational Linguistics: System Demon- strations (ACL), pages 51-62.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Zhiqing Sun, Xuezhi Wang, Yi Tay, Yiming Yang, and Denny Zhou. 2023. Recitation-augmented language models. In Proceedings of the 11th International Conference on Learning Representations (ICLR).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aurélien Rodriguez, Armand Joulin, Edouard Grave, and Guillaume Lample. 2023. Llama: Open and efficient foundation language models. CoRR, abs/2302.13971.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed H. Chi, Quoc Le, and Denny Zhou. 2022. Chain of thought prompting elicits reasoning in large language models. CoRR, abs/2201.11903.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Rui Xing, Shraey Bhatia, Timothy Baldwin, and Jey Han Lau. 2022. Automatic explanation generation for climate science claims. In Proceedings of The 20th Annual Workshop of the Australasian Lan- guage Technology Association (ALTA), pages 122- 129.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Wenhao Yu, Dan Iter, Shuohang Wang, Yichong Xu, Mingxuan Ju, Soumya Sanyal, Chenguang Zhu, Michael Zeng, and Meng Jiang. 2023. Generate rather than retrieve: Large language models are strong context generators. In Proceedings of the 11th International Conference on Learning Representa- tions (ICLR).",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

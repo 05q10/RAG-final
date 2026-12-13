@@ -1,0 +1,112 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "6. Technical Reference Model (TRM) Table.",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "a. To demonstrate how this major IT investment aligns with the FEA Technical Reference Model (TRM), please list the Service Areas, Categories, Standards, and Service Specifications supporting this IT investment.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table listing FEA SRM Components, FEA TRIM Service Areas, FEA TRIM Service Categories, and Service Specifications supporting the IT investment.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "a. Service Components identified in the previous question should be entered in this column. Please enter multiple rows for FEA SRM Components supported by multiple TRIM Service Specifications.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "b. In the Service Specification field, agencies should provide information on the specified technical standard or vendor product mapped to the FEA TRIM Service Standard, including model or version numbers, as appropriate.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Will the application leverage existing components and/or applications across the Government (i.e., FirstGov, Pay.Gov, etc?)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Exhibit 300: Part II: Planning, Acquisition and Performance Information",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Section B: Risk Management (All Capital Assets)",
+      "level": 4,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "You should have performed a risk assessment during the early planning and initial concept phase of this investment's life-cycle, developed a risk-adjusted life-cycle cost estimate and a plan to eliminate, mitigate or manage risk, and be actively managing risk throughout the investment's life-cycle.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Does the investment have a Risk Management Plan?",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "a. If \"yes,\" what is the date of the plan?",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "7/26/2007",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "b. Has the Risk Management Plan been significantly changed since last year's submission to OMB?",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "No",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "c. If \"yes,\" describe any significant changes:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "N/A",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "2. If there currently is no plan, will a plan be developed?",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

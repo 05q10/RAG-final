@@ -4,6 +4,62 @@
     "error": null,
     "pages": 10,
     "pages_parsed": 10,
-    "seconds": 684.3
+    "seconds": 867.7
+  },
+  "2303.05039v2": {
+    "status": "ok",
+    "error": null,
+    "pages": 9,
+    "pages_parsed": 9,
+    "seconds": 879.5
+  },
+  "0e94b4197b10096b1f4c699701570fbf": {
+    "status": "ok",
+    "error": null,
+    "pages": 15,
+    "pages_parsed": 15,
+    "seconds": 937.7
+  },
+  "7c3f6204b3241f142f0f8eb8e1fefe7a": {
+    "status": "ok",
+    "error": null,
+    "pages": 15,
+    "pages_parsed": 15,
+    "seconds": 271.0
+  },
+  "936c0e2c2e6c8e0c07c51bfaf7fd0a83": {
+    "status": "ok",
+    "error": null,
+    "pages": 15,
+    "pages_parsed": 15,
+    "seconds": 739.2
+  },
+  "a5879805d70c854ea4361e43a84e3bb2": {
+    "status": "ok",
+    "error": null,
+    "pages": 15,
+    "pages_parsed": 15,
+    "seconds": 1138.5
+  },
+  "05-03-18-political-release": {
+    "status": "ok",
+    "error": null,
+    "pages": 17,
+    "pages_parsed": 17,
+    "seconds": 453.3
+  },
+  "BRO-GL-MMONEY": {
+    "status": "ok",
+    "error": null,
+    "pages": 16,
+    "pages_parsed": 16,
+    "seconds": 219.6
+  },
+  "3276a5b991c49cf5f9a4af0f7d6fce67": {
+    "status": "ok",
+    "error": null,
+    "pages": 16,
+    "pages_parsed": 16,
+    "seconds": 224.1
   }
 }

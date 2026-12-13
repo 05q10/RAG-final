@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "QACHECK: A Demonstration System for Question-Guided Multi-Hop Fact-Checking",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Liangming Pan1,2 Xinyuan Lu1 Min-Yen Kan3 Preslav Nakov1\n1MBZUAI 2University of California, Santa Barbara 3National University of Singapore\nliangmingpan@ucsb.edu luxinyuan@u.nus.edu\nkanmy@comp.nus.edu preslav.nakov@mbzuai.ac.ae",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Abstract",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fact-checking real-world claims often requires complex, multi-step reasoning due to the absence of direct evidence to support or refute them. However, existing fact-checking systems often lack transparency in their decision-making, making it challenging for users to comprehend their reasoning process. To address this, we propose the Question-guided Multi-hop Fact-Checking (QACHECK) system, which guides the model's reasoning process by asking a series of questions critical for verifying a claim. QACHECK has five key modules: a claim verifier, a question generator, a question-answering module, a QA validator, and a reasoner. Users can input a claim into QACHECK, which then predicts its veracity and provides a comprehensive report detailing its reasoning process, guided by a sequence of (question, answer) pairs. QACHECK also provides the source of evidence supporting each question, fostering a transparent, explainable, and user-friendly fact-checking process.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 1: An example of question-guided reasoning for fact-checking complex real-world claims. The figure shows a flowchart starting with the claim 'Sunlight can travel to the deepest part of the Black Sea', followed by two questions (Q1: What is the greatest depth of the Black Sea? and Q2: How far can sunlight penetrate water?) and their respective answers (A1: Black sea has a maximum depth of 2,212 meters and A2: Sunlight does not penetrate water below 1,000 meters), leading to the conclusion that the claim is FALSE.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "1 Introduction",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In our age characterized by large amounts of both true and false information, fact-checking is not only crucial for countercatering misinformation but also plays a vital role in fostering trust in AI systems. However, the process of validating real-world claims is rarely straightforward. Unlike the simplicity of supporting or refuting a claim with a single piece of direct evidence, real-world claims often resemble multi-layered puzzles that require complex and multi-step reasoning to solve (Jiang et al., 2020; Nguyen et al., 2020; Aly and Vlachos, 2022; Chen et al., 2022; Pan et al., 2023).",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

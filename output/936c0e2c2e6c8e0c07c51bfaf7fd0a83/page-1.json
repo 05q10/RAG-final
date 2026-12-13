@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Exhibit 300: Capital Asset Plan and Business Case Summary",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Part I: Summary Information And Justification (All Capital Assets)",
+      "level": 2,
+      "indexing_type": "roman"
+    },
+    {
+      "type": "heading",
+      "text": "Section A: Overview (All Capital Assets)",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Date of Submission: 9/10/2007",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Agency: Department of State",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Bureau: Hr/Ex/Sdd",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Name of this Capital Asset: Exhibit 300 - Integrated Personnel Management System (IPMS)",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Unique Project (Investment) Identifier: (For IT investment only, see section 53. For all other, use agency ID system.) 014-00-01-02-01-1177-00",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "6. What kind of investment will this be in FY2009? (Please NOTE: Investments moving to O&M in FY2009, with Planning/Acquisition activities prior to FY2009 should not select O&M. These investments should indicate their current status.) Mixed Life Cycle",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Provide a brief summary and justification for this investment, including a brief description of how this closes in part or in whole an identified agency performance gap:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "The Integrated Personnel Management System (IPMS) is a multi-year, mixed lifecycle program initiative that provides the Department of State (DoS) with superior human capital management in support of its diplomatic mission. The program's objectives include the continued upgrade of HR's technical architecture to meet availability, scalability, and security requirements; unification of disparate hardware platforms; elimination of redundant processes and duplicate data entry; and enhancement of business applications with amended regulations and legislation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "IPMS incorporates input from the DoS/USAID Joint Management Council (JMC) and is aligned with the Joint Overseas HR Segment Architecture. IPMS supports the Secretary of State's Transformational Diplomacy and Diplomatic Readiness initiatives to improve the Department's institutional capacity to execute the President's foreign policy agenda, as well as four goals of the President's Management Agenda (PMA).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "IPMS is comprised of four main integrated business components: the Global Employment Management System (GEMS), the HR Knowledge Center (KC), the Post Personnel System (PPS), and the Human Resources Online (HROnline) web portal. Together, these components reduce transaction-processing overhead, enhance enterprise-wide data sharing, improve data integrity and quality, and empower employees/supervisors with the ability to independently manage their personal assets.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

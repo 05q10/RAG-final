@@ -1,73 +1,984 @@
 {
-  "id": "dfa7534c-1b98-409d-b8da-24ed5ccadc0c",
+  "id": "114b8534-bcb7-4596-8441-3e9e0ccb36f6",
   "type": "heading",
   "text": "ROOT",
   "level": 0,
-  "page_start": 5,
-  "page_end": 5,
-  "summary": "QACHECK lets users submit a claim and then follows a step‑by‑step question‑answering reasoning process that displays reasoning depth, generated questions, retrieved evidence, and predicted answers, ending with a final prediction label and supporting rationale. The reasoner, invoked when the verifier deems the context sufficient or after five iterations, is a QA model that outputs true/false with rationale, available as an end‑to‑end FLAN‑T5 or an InstructGPT implementation. Evaluated on the complex, multi‑step reasoning datasets HOVER and FEVEROUS, QACHECK demonstrates transparent, evidence‑based claim verification across diverse claims.",
+  "page_start": 1,
+  "page_end": 10,
+  "summary": "QACHECK is a question‑guided multi‑hop fact‑checking system that generates verification questions, retrieves evidence from the KILT Wikipedia dump or parametric knowledge, and produces a veracity prediction and evidence‑rich report, achieving macro‑F1 scores surpassing baselines on HOVER and FEVEROUS but remaining limited to True/False claims and external APIs. Recent advances emphasize explainable probabilistic reasoning, logical rules, structured sub‑question decomposition, instruction‑finetuned language models, and knowledge‑enriched evaluation tools such as FactKB and SCITAB, while graph‑centric methods like GCAN and FANG use co‑attention and graph representations to detect fake news and propaganda techniques via PRRA; developments such as GPT‑4’s probabilistic relevance framework, evidence retrieval, multilingual QA repositories (Primeqa), recitation‑augmented models, the Llama foundation family, chain‑of‑thought prompting, and climate‑science explanation generation further highlight a growing focus on structured reasoning, contextual generation, and explainability. The structured claim‑verification process illustrated with examples of Superdrag, Collective Soul, and Lars Onsager demonstrates how QA evidence can confirm or refute specific claims, underscoring the need for incremental evaluation and cross‑checking facts in claim verification.",
   "embedding": null,
   "paper_name": null,
   "children": [
     {
-      "id": "112c7b5b-28a3-4bd0-bf4f-26860dcce34d",
-      "type": "figure",
-      "text": "Figure 4: The screenshot of the QACHECK user interface showing its key annotated functions. First, users have the option to select a claim or manually input a claim that requires verification. Second, users can start the verification process by clicking the Submit button. Third, the system shows a step-by-step question-answering guided reasoning process. Each step includes the reasoning depth, the generated question, relevant retrieved evidence, and the corresponding predicted answer. Finally, it presents the final prediction label with the supporting rationale.",
-      "level": null,
-      "page_start": 5,
-      "page_end": 5,
-      "summary": "The QACHECK interface allows users to select or input a claim, submit it for verification, and then follows a step‑by‑step question‑answering reasoning process. Each step displays the reasoning depth, generated question, retrieved evidence, and predicted answer, culminating in a final prediction label with supporting rationale. This design supports transparent, evidence‑based claim verification.",
-      "embedding": null,
-      "paper_name": null,
-      "children": []
-    },
-    {
-      "id": "5a04ed08-ea82-4163-80e7-c510fc4de6ec",
+      "id": "1dbaf1a1-2467-459e-9f65-37db0b828e8f",
       "type": "heading",
-      "text": "3.5 Reasoner",
-      "level": 2,
-      "page_start": 5,
-      "page_end": 5,
-      "summary": "The reasoner is invoked when the claim verifier deems the context sufficient or after five iterations. It functions as a question‑answering model that receives the context \\(C\\) and claim \\(c\\) and outputs whether the claim is true or false along with a rationale. Two implementations are available: an end‑to‑end QA model based on FLAN‑T5 and an InstructGPT model that follows prompts described in Appendix A.4.",
+      "text": "QACHECK: A Demonstration System for Question-Guided Multi-Hop Fact-Checking",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 9,
+      "summary": "QACHECK is a question‑guided multi‑hop fact‑checking system that generates verification questions, retrieves evidence from the KILT Wikipedia dump or parametric knowledge, and produces a veracity prediction and evidence‑rich report; it achieves macro‑F1 scores surpassing baselines on HOVER and FEVEROUS but is currently limited to True/False claims and relies on external APIs. Recent advances in automated fact‑checking emphasize explainable probabilistic reasoning, logical rules, structured sub‑question decomposition, instruction‑finetuned language models, and knowledge‑enriched evaluation tools such as FactKB and SCITAB, while graph‑centric methods like GCAN and FANG use co‑attention and graph representations to detect fake news and propaganda techniques via PRRA. Parallel developments—including GPT‑4’s probabilistic relevance framework, evidence retrieval, multilingual QA repositories (Primeqa), recitation‑augmented models, the Llama foundation family, chain‑of‑thought prompting, and climate‑science explanation generation—highlight a growing focus on structured reasoning, contextual generation, and explainability across NLP fact‑checking research.",
       "embedding": null,
       "paper_name": null,
       "children": [
         {
-          "id": "870edf99-3033-4f7f-9b37-88f4e36dc07d",
+          "id": "e90577f2-97b8-4ef2-887d-9cce04af100d",
           "type": "paragraph",
-          "text": "The reasoner is called when the claim verifier determines that the context C is sufficient to verify the claim or the system hits the maximum allowed iterations, set to 5 by default. The reasoner is a special question-answering model which takes the context C and the claim c as inputs and then answers the question \"Is the claim true or false?\". The model is also requested to output the rationale with the prediction. We provide two different implementations for the reasoner: 1) the end-to-end QA model based on FLAN-T5, and 2) the InstructGPT model with the prompts given in Appendix A.4.",
+          "text": "Liangming Pan1,2 Xinyuan Lu1 Min-Yen Kan3 Preslav Nakov1\n1MBZUAI 2University of California, Santa Barbara 3National University of Singapore\nliangmingpan@ucsb.edu luxinyuan@u.nus.edu\nkanmy@comp.nus.edu preslav.nakov@mbzuai.ac.ae",
           "level": null,
-          "page_start": 5,
-          "page_end": 5,
-          "summary": "The reasoner is invoked when the claim verifier deems the context sufficient or the maximum of five iterations is reached; it is a question‑answering model that takes the context \\(C\\) and claim \\(c\\) and outputs whether the claim is true or false along with a rationale. Two implementations are provided: an end‑to‑end QA model based on FLAN‑T5 and an InstructGPT model using prompts described in Appendix A.4.",
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The text lists authors Liangming Pan, Xinyuan Lu, Min‑Yen Kan, and Preslav Nakov, along with their affiliations: MBZUAI, University of California, Santa Barbara, and National University of Singapore, and provides their email addresses.",
           "embedding": null,
           "paper_name": null,
           "children": []
+        },
+        {
+          "id": "33b90898-e215-4f7a-a2d0-31277ec2ea94",
+          "type": "heading",
+          "text": "Abstract",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "QACHECK is a question‑guided multi‑hop fact‑checking system that enhances transparency by generating and answering a sequence of verification questions, employing a claim verifier, question generator, QA module, QA validator, and reasoner to produce a veracity prediction and a detailed evidence‑rich report. The system aims to make fact‑checking more explainable and user‑friendly by providing a step‑by‑step reasoning trail. For example, the claim “Sunlight can travel to the deepest part of the Black Sea” is broken into sub‑questions about the Black Sea’s maximum depth (2,212 m) and sunlight penetration depth (≈1,000 m), leading the system to conclude the claim is false.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "589275c4-79fd-43c0-ba95-b8a63c9557d7",
+              "type": "paragraph",
+              "text": "Fact-checking real-world claims often requires complex, multi-step reasoning due to the absence of direct evidence to support or refute them. However, existing fact-checking systems often lack transparency in their decision-making, making it challenging for users to comprehend their reasoning process. To address this, we propose the Question-guided Multi-hop Fact-Checking (QACHECK) system, which guides the model's reasoning process by asking a series of questions critical for verifying a claim. QACHECK has five key modules: a claim verifier, a question generator, a question-answering module, a QA validator, and a reasoner. Users can input a claim into QACHECK, which then predicts its veracity and provides a comprehensive report detailing its reasoning process, guided by a sequence of (question, answer) pairs. QACHECK also provides the source of evidence supporting each question, fostering a transparent, explainable, and user-friendly fact-checking process.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The paper introduces QACHECK, a question‑guided multi‑hop fact‑checking system that enhances transparency by generating and answering a sequence of verification questions. It comprises a claim verifier, question generator, QA module, QA validator, and reasoner, producing a veracity prediction and a detailed report with evidence sources for each question. The goal is to make fact‑checking more explainable and user‑friendly.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "ed5d5135-7b3f-42a8-8f1e-ba4541310526",
+              "type": "figure",
+              "text": "Figure 1: An example of question-guided reasoning for fact-checking complex real-world claims. The figure shows a flowchart starting with the claim 'Sunlight can travel to the deepest part of the Black Sea', followed by two questions (Q1: What is the greatest depth of the Black Sea? and Q2: How far can sunlight penetrate water?) and their respective answers (A1: Black sea has a maximum depth of 2,212 meters and A2: Sunlight does not penetrate water below 1,000 meters), leading to the conclusion that the claim is FALSE.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The figure demonstrates question‑guided reasoning for fact‑checking complex claims. It uses the example claim “Sunlight can travel to the deepest part of the Black Sea,” breaking it into two sub‑questions: the maximum depth of the Black Sea and the depth of sunlight penetration in water. The answers (2,212 m depth and 1,000 m light penetration) lead to the conclusion that the claim is false.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "cddc5925-2cd0-4aee-b5e6-1bc0b46a6a29",
+          "type": "heading",
+          "text": "1 Introduction",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 2,
+          "summary": "Fact‑checking combats misinformation but real‑world claims demand complex, multi‑step reasoning that current systems rarely provide, often relying on a single document and lacking detailed visualizations. QACHECK addresses this by guiding verification through a sequence of self‑generated questions, comprising a claim verifier, question generator, QA module, QA validator, and reasoner that outputs a veracity label. The modular, customizable system supports retriever‑reader, FLAN‑T5, and GPT‑3 QA implementations, offers a user interface that visualizes the question‑guided reasoning process, and presents evaluation results and future work.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "2820a1a5-f8eb-4fb9-adef-53900f4aa9ff",
+              "type": "paragraph",
+              "text": "In our age characterized by large amounts of both true and false information, fact-checking is not only crucial for countercatering misinformation but also plays a vital role in fostering trust in AI systems. However, the process of validating real-world claims is rarely straightforward. Unlike the simplicity of supporting or refuting a claim with a single piece of direct evidence, real-world claims often resemble multi-layered puzzles that require complex and multi-step reasoning to solve (Jiang et al., 2020; Nguyen et al., 2020; Aly and Vlachos, 2022; Chen et al., 2022; Pan et al., 2023).",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Fact‑checking is essential for combating misinformation and building trust in AI systems, yet validating real‑world claims is rarely straightforward. Unlike simple evidence‑based judgments, such claims often form multi‑layered puzzles that demand complex, multi‑step reasoning.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "1876c4ba-98f3-49dd-849e-033bcd6dfcaa",
+              "type": "paragraph",
+              "text": "searching and visualizing the supporting evidence for a given claim. However, these systems primarily validate a claim from a single document, and do not provide a detailed, step-by-step visualization of the reasoning process as shown in Figure 1.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "The text discusses systems that search for and visualize supporting evidence for a claim, noting that these systems typically validate the claim using only a single document and fail to provide a detailed, step‑by‑step visualization of the reasoning process.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "75894504-ceb2-41e6-a30b-143c50b8d93b",
+              "type": "paragraph",
+              "text": "We introduce the Question-guided Multi-hop Fact-Checking (QACHECK) system, which addresses the aforementioned issues by generating multi-step explanations via question-guided reasoning. To facilitate an explainable reasoning process, QACHECK manages the reasoning process by guiding the model to self-generate a series of questions vital for claim verification. Our system, as depicted in Figure 2, is composed of five modules: 1) a claim verifier that assesses whether sufficient information has been gathered to verify the claim, 2) a question generator to generate the next relevant question, 3) a question-answering module to answer the raised question, 4) a QA validator to evaluate the usefulness of the generated (Q, A) pair, and 5) a reasoner to output the final veracity label based on all collected contexts.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "QACHECK is a Question‑guided Multi‑hop Fact‑Checking system that generates explainable, multi‑step explanations by having the model self‑generate and answer a sequence of verification questions. It comprises five modules: a claim verifier, a question generator, a QA module, a QA validator, and a reasoner that outputs the final veracity label. The system’s purpose is to guide reasoning through relevant questions to improve claim verification accuracy and transparency.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "1f3dace9-9747-4a93-9972-91c674680770",
+              "type": "paragraph",
+              "text": "QACHECK offers enough adaptability, allowing users to customize the design of each module by integrating with different models. For example, we provide three alternative implementations for the QA component: the retriever-reader model, the FLAN-T5 model, and the GPT3-based retriever-reader model. Furthermore, we offer a user-friendly interface for users to fact-check any input claim and visualize its detailed question-guided reasoning process. The screenshot of our user interface is shown in Figure 4. We will discuss the implementation details of the system modules in Section 3 and some evaluation results in Section 4. Finally, we present the details of the user interface in Section 5, and conclude and discuss future work in Section 6.",
+              "level": null,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "QACHECK is a flexible fact‑checking system that allows users to customize each module, offering three QA implementations (retriever‑reader, FLAN‑T5, and GPT‑3 based). It provides a user interface for fact‑checking claims and visualizing the detailed question‑guided reasoning process. The paper discusses module implementation, evaluation results, UI details, and future work.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "3674002f-a75f-4a9c-a145-3920235e5b95",
+          "type": "heading",
+          "text": "2 Related Work",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 5,
+          "summary": "QACHECK tackles the limitation of single‑document fact‑checking by performing question‑led multi‑step reasoning, iteratively cycling through a verifier, question generator, QA model, validator, and reasoner until sufficient evidence is gathered. It leverages InstructGPT for few‑shot sufficiency checks and QA validation, FLAN‑T5 for end‑to‑end QA, and a GPT‑based Reciter‑Reader that flexibly switches between retrieval‑augmented evidence from the KILT Wikipedia dump (BM25 + RoBERTa‑large reader fine‑tuned on SQuAD) and parametric knowledge. The system’s UI guides users through each reasoning step, displaying generated questions, retrieved evidence, and a final Supported/Refuted label with a supporting rationale.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "b4f03365-3393-4208-9068-9adaf2e5dd57",
+              "type": "heading",
+              "text": "Fact-Checking Systems.",
+              "level": 3,
+              "page_start": 2,
+              "page_end": 2,
+              "summary": "Recent automated fact‑checking research focuses on mitigating misinformation, yet most systems validate claims using only a single document, leaving a gap for multi‑step reasoning. QACHECK addresses this by performing question‑led multi‑step reasoning, providing explanations and evidence at each step, thereby supporting real‑world claims that require complex reasoning and enhancing transparency for users.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "4181b957-0ae8-44a8-bed8-3e4925ff30d7",
+                  "type": "paragraph",
+                  "text": "The recent surge in automated fact-checking research aims to mitigate the spread of misinformation. Various fact-checking systems, for example, TANBIH (Zhang et al., 2019), PRTA (Martino et al., 2020), and WHATTHEWIKIFACT (Chernyavskiy et al., 2021) predominantly originating from Wikipedia and claims within political or scientific domains, have facilitated this endeavor. However, the majority of these systems limit the validation or refutation of a claim to a single document, indicating a gap in systems for multi-step reasoning (Pan et al., 2023). The system most similar to ours is Quin+ (Samarinas et al., 2021), which demonstrates evidence retrieval in a single step. In contrast, our QACHECK shows a question-led multi-step reasoning process with explanations and retrieved evidence for each reasoning step. In summary, our system 1) supports fact-checking real-world claims that require multi-step reasoning, and 2) enhances transparency and helps users have a clear understanding of the reasoning process.",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "Recent automated fact‑checking research focuses on mitigating misinformation, yet most systems validate claims using only a single document, leaving a gap for multi‑step reasoning. QACHECK addresses this by performing question‑led multi‑step reasoning, providing explanations and evidence at each step, thereby supporting real‑world claims that require complex reasoning and enhancing transparency for users.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "b58232df-fde9-4e2d-990f-3b0c28ef6f1e",
+              "type": "heading",
+              "text": "Explanation Generation.",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The QACHECK system verifies claims through an iterative cycle of modules: a verifier checks whether the current context is sufficient, a question generator produces needed queries, a question‑answering model supplies answers and evidence, and a validator decides whether to add the (q, a) pair to the context. This loop repeats until the verifier confirms enough information, after which a reasoner uses the accumulated context to label the claim as Supported or Refuted. The process systematically gathers and validates evidence for claim verification.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "5022f6f6-073a-49cd-8e0f-0618e6dadbe9",
+                  "type": "paragraph",
+                  "text": "Verifier D, a Question Generator Q, a Question-Answering Model A, a Validator V, and a Reasoner R. We first initialize an empty context C = Ø. Upon the receipt of a new input claim c, the system first utilizes the claim verifier to determine the sufficiency of the existing context to validate the claim, i.e., D(c, C) -> {True, False}. If the output is False, the question generator learns to generate the next question that is necessary for verifying the claim, i.e., Q(c, C) -> q. The question-answering model is then applied to answer the question and provide the supported evidence, i.e., A(q) -> a, e, where a is the predicted answer, and e is the retrieved evidence that supports the answer. Afterward, the validator is used to validate the usefulness of the newly-generated (Q, A) pair based on the existing context and the claim, i.e., V(c, (q, a), C) -> {True, False}. If the output is True, the (q, a) pair is added into the context C. Otherwise, the question generator is asked to generate another question. We repeat this process of calling D -> Q -> A -> V until the claim verifier returns a True indicating that the current context C contains sufficient information to verify the claim. In this case, the reasoner module is called to utilize the stored relevant context to justify the veracity of the claim and outputs the final label, i.e., R(c, C) -> {Supported, Refuted}. The subsequent sections provide a comprehensive description of the five key modules in QACHECK.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text outlines the QACHECK system, which verifies claims through an iterative cycle of modules: a verifier (D) checks context sufficiency, a question generator (Q) produces needed queries, a question‑answering model (A) supplies answers and evidence, and a validator (V) decides whether to add the (q, a) pair to the context. This loop repeats until the verifier confirms enough information, after which a reasoner (R) uses the accumulated context to label the claim as Supported or Refuted. The purpose is to systematically gather and validate evidence for claim verification.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "d88bac59-5553-4f31-9150-520b9be9f1bf",
+              "type": "heading",
+              "text": "3.1 Claim Verifier",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The Claim Verifier in QACHECK uses InstructGPT’s in‑context learning, prompting the model with ten example claim–context pairs to decide if the supplied context is sufficient for verification. It presents a new claim, its context, and an instruction to assess sufficiency; a “no” response triggers the question generator module, whereas a “yes” directs the process to the reasoner module. This few‑shot approach efficiently determines verification readiness and determines the subsequent workflow branch.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "243238a5-f4cf-4039-9f6c-5271a9f7de1f",
+                  "type": "paragraph",
+                  "text": "The claim verifier is a central component of QACHECK, with the specific role of determining if the current context information is sufficient to verify the claim. This module is to ensure that the system can efficiently complete the claim verification process without redundant reasoning. We build the claim verifier based on InstructGPT (Ouyang et al., 2022), utilizing its powerful in-context learning ability. Recent large language models such as InstructGPT (Ouyang et al., 2022) and GPT-4 (OpenAI, 2023) have demonstrated strong few-shot generalization ability via in-context learning, in which the model can efficiently learn a task when prompted with the instruction of the task together with a small number of demonstrations. We take advantage of InstructGPT's in-context learning ability to implement the claim verifier. We prompt InstructGPT with ten distinct in-context examples as detailed in Appendix A.1, where each example consists of a claim and relevant question-answer pairs. We then prompt the model with the claim, the context, and the following instruction:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The claim verifier in QACHECK uses InstructGPT’s in‑context learning to decide whether the available context suffices for claim verification, thereby avoiding unnecessary reasoning. It is prompted with ten example claim–context pairs and then given a new claim, its context, and an instruction to assess sufficiency. This approach leverages the few‑shot generalization of large language models to efficiently determine verification readiness.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "3d12b3a6-c19d-49ac-a35a-e81297533c4f",
+                  "type": "paragraph",
+                  "text": "Claim = CLAIM\nWe already know the following:\nCONTEXT\nCan we know whether the claim is true or false now? Yes or no?",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text presents a claim and its surrounding context, then asks whether the truth value of the claim can be determined at this moment.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "6de3dbc4-ef79-4aa5-b364-7eaa382c6793",
+                  "type": "paragraph",
+                  "text": "If the response is 'no', we proceed to the question generator module. Conversely, if the response is 'yes', the process jumps to call the reasoner module.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The passage explains a conditional workflow: a 'no' response triggers the question generator module, while a 'yes' response directs the process to the reasoner module. It outlines the branching logic used to determine which module is invoked based on the answer.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "36f30f18-b241-43d7-bb86-7971cd99c22d",
+              "type": "heading",
+              "text": "3.2 Question Generator",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 4,
+              "summary": "The system includes a question‑generator module that, when a claim lacks sufficient context, uses InstructGPT with distinct prompts to produce the next relevant question for verification. It also employs a retrieval‑augmented QA pipeline that retrieves evidence from the KILT Wikipedia dump via a BM25 sparse retriever (Pyserini) and reads it with a RoBERTa‑large reader fine‑tuned on SQuAD through PrimeQA2, but this fixed corpus limits verification beyond Wikipedia. To overcome this, the system adds FLAN‑T5 to generate answers and evidence from parametric knowledge and now defaults to GPT Reciter‑Reader, which uses Instruct‑GPT or GPT‑4 to recite evidence that a reader model turns into an answer, switching flexibly between methods based on claim context.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "6055b8c8-0fcb-4c59-a430-814e0d86d82a",
+                  "type": "paragraph",
+                  "text": "The question generator module is called when the initial claim lacks the necessary context for verification. This module aims to generate the next relevant question needed for verifying the claim. Similar to the claim verifier, we also leverage InstructGPT for in-context learning. We use slightly different prompts for generating the initial question and the follow-up questions. The detailed prompts are in Appendix A.2. For the initial question generation, the instruction is:",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The text describes a question‑generator module that activates when a claim lacks sufficient context for verification, producing the next relevant question needed for assessment. It employs InstructGPT with in‑context learning, using distinct prompts for initial and follow‑up questions (details in Appendix A.2). The module’s purpose is to generate context‑rich queries that facilitate claim verification.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "e19d4e8d-2bde-4f9b-af78-7092a0c517e7",
+                  "type": "paragraph",
+                  "text": "corpus, and then a reader predicts an answer conditioned on the retrieved documents. For the evidence corpus, we use the Wikipedia dump provided by the Knowledge-Intensive Language Tasks (KILT) benchmark (Petroni et al., 2021), in which the Wikipedia articles have been pre-processed and separated into paragraphs. For the retriever, we apply the widely-used sparse retrieval based on BM25 (Robertson and Zaragoza, 2009), implemented with the Pyserini toolkit (Lin et al., 2021). For the reader, we use the RoBERTa-large (Liu et al., 2019) model fine-tuned on the SQuAD dataset (Rajpurkar et al., 2016), using the implementation from PrimeQA2 (Sil et al., 2023).",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The passage describes a retrieval‑augmented question‑answering pipeline that uses the KILT Wikipedia dump as its evidence corpus, a BM25 sparse retriever implemented with Pyserini, and a RoBERTa‑large reader fine‑tuned on SQuAD via PrimeQA2 to predict answers from the retrieved documents.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "a4dbdf3f-4fe7-4b64-a4f0-a31cfebd4408",
+                  "type": "heading",
+                  "text": "FLAN-T5.",
+                  "level": 4,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The retriever‑reader framework’s reliance on a fixed evidence corpus limits its ability to verify claims outside Wikipedia, so the system adds FLAN‑T5—a Seq2Seq model pre‑trained on 1.8K instruction‑tuned tasks—to generate both answers and evidence from its parametric knowledge. GPT Reciter‑Reader, which uses Instruct‑GPT or GPT‑4 to “recite” evidence that a reader model then turns into an answer, offers a more reliable parametric knowledge base and is now the default QA module, switching flexibly between methods depending on the claim and available context.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "3b411ebe-bb05-4216-91dc-92b7d0c9e25f",
+                      "type": "paragraph",
+                      "text": "While effective, the retriever-reader framework is constrained by its reliance on the evidence corpus. In scenarios where a user's claim is outside the scope of Wikipedia, the system might fail to produce a credible response. To enhance flexibility, we also incorporate the FLAN-T5 model (Chung et al., 2022), a Seq2Seq model pre-trained on more than 1.8K tasks with instruction tuning. It directly takes the question as input and then generates the answer and the evidence, based on the model's parametric knowledge.",
+                      "level": null,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "The retriever‑reader framework is limited by its dependence on a fixed evidence corpus, so it may fail when a user’s claim lies outside Wikipedia. To increase flexibility, the system incorporates FLAN‑T5, a Seq2Seq model pre‑trained on 1.8K tasks with instruction tuning, which can generate both answer and evidence directly from its parametric knowledge. This addition aims to provide credible responses even when the evidence corpus is insufficient.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "b8db1689-647d-4a46-ab34-b90291954452",
+                      "type": "heading",
+                      "text": "GPT Reciter-Reader.",
+                      "level": 5,
+                      "page_start": 4,
+                      "page_end": 4,
+                      "summary": "GPT Reciter‑Reader uses Instruct‑GPT or GPT‑4 to “recite” evidence in response to a question, which is then fed to a reader model to generate an answer, providing a more reliable parametric knowledge base than FLAN‑T5. Recent studies confirm that such GPT models can act as robust knowledge repositories retrievable via prompting. The QA module is designed to flexibly switch between methods based on the claim being verified and available context, with GPT Reciter‑Reader serving as its default implementation.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": [
+                        {
+                          "id": "3122f940-580e-4e3d-80e8-cb68ee87b443",
+                          "type": "paragraph",
+                          "text": "Recent studies (Sun et al., 2023; Yu et al., 2023) have demonstrated the great potential of the GPT series, such as Instruct-GPT (Ouyang et al., 2022) and GPT-4 (OpenAI, 2023), to function as robust knowledge repositories. The knowledge can be retrieved by properly prompting the model. Drawing from this insight, we introduce the GPT Reciter-Reader approach. Given a question, we prompt the InstructGPT to \"recite\" the knowledge stored within it, and InstructGPT responds with relevant evidence. The evidence is then fed into a reader model to produce the corresponding answer. While this method, like FLAN-T5, does not rely on a specific corpus, it stands out by using InstructGPT. This offers a more dependable parametric knowledge base than FLAN-T5.",
+                          "level": null,
+                          "page_start": 4,
+                          "page_end": 4,
+                          "summary": "Recent studies show GPT models such as Instruct‑GPT and GPT‑4 can serve as robust knowledge repositories retrievable via prompting. The paper introduces the GPT Reciter‑Reader approach, where a question prompts Instruct‑GPT to “recite” relevant evidence, which is then fed to a reader model to generate an answer, providing a more dependable parametric knowledge base than FLAN‑T5.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": []
+                        },
+                        {
+                          "id": "e0ccffb0-f2d2-4ac7-ab66-a108a27daea3",
+                          "type": "paragraph",
+                          "text": "The above three methods provide a flexible and robust QA module, allowing for switching between the methods as required, depending on the claim being verified and the available contextual information. In the following, we use GPT Reciter-Reader as the default implementation for our QA module.",
+                          "level": null,
+                          "page_start": 4,
+                          "page_end": 4,
+                          "summary": "The passage describes a flexible and robust QA module that can switch between different methods based on the claim being verified and the available contextual information. It highlights the use of GPT Reciter-Reader as the default implementation for this module.",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "e84f2547-063d-4d01-99c8-470da73f2226",
+              "type": "heading",
+              "text": "3.4 QA Validator",
+              "level": 3,
+              "page_start": 4,
+              "page_end": 5,
+              "summary": "The QA Validator module verifies newly-generated QA pairs by ensuring they add new information to the current context and help confirm the original claim, using InstructGPT prompted with ten demonstration examples. Its user interface, QACHECK, allows users to select or enter a claim, submit it, and then follows a step‑by‑step reasoning process that displays reasoning depth, generated questions, retrieved evidence, and predicted answers. The system concludes with a final prediction label and a supporting rationale.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "9e0ef4a1-417a-4fa5-bf78-dceca2105ae3",
+                  "type": "paragraph",
+                  "text": "The validator module ensures the usefulness of the newly-generated QA pairs. For a QA pair to be valid, it must satisfy two criteria: 1) it brings additional information to the current context C, and 2) it is useful for verifying the original claim. We again implement the validator by prompting InstructGPT with a suite of ten demonstrations shown in Appendix A.3. The instruction is as follows:",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "The validator module checks newly-generated QA pairs for validity by ensuring they add new information to the current context and help verify the original claim. It is implemented by prompting InstructGPT with a set of ten demonstration examples.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "cc350dc5-9474-404f-a89c-65113bc4843a",
+                  "type": "figure",
+                  "text": "Figure 4: The screenshot of the QACHECK user interface showing its key annotated functions. First, users have the option to select a claim or manually input a claim that requires verification. Second, users can start the verification process by clicking the Submit button. Third, the system shows a step-by-step question-answering guided reasoning process. Each step includes the reasoning depth, the generated question, relevant retrieved evidence, and the corresponding predicted answer. Finally, it presents the final prediction label with the supporting rationale.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The screenshot displays the QACHECK user interface, highlighting its core functions: selecting or entering a claim, initiating verification with a Submit button, and presenting a step‑by‑step question‑answering guided reasoning process that includes reasoning depth, generated questions, retrieved evidence, and predicted answers. Finally, the system outputs a final prediction label along with the supporting rationale.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "b9b53885-339a-4baa-a0b8-aa3d68bd8dfe",
+              "type": "heading",
+              "text": "3.5 Reasoner",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The reasoner activates when the claim verifier deems the context sufficient or after five iterations, acting as a question‑answering model that evaluates the claim as true or false and supplies a rationale. It processes the claim and context together to produce this verdict. Two implementations are available: an end‑to‑end FLAN‑T5 QA model and an InstructGPT model that follows the prompts outlined in Appendix A.4.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "000f87c0-37c3-4e27-90a1-184a382def58",
+                  "type": "paragraph",
+                  "text": "The reasoner is called when the claim verifier determines that the context C is sufficient to verify the claim or the system hits the maximum allowed iterations, set to 5 by default. The reasoner is a special question-answering model which takes the context C and the claim c as inputs and then answers the question \"Is the claim true or false?\". The model is also requested to output the rationale with the prediction. We provide two different implementations for the reasoner: 1) the end-to-end QA model based on FLAN-T5, and 2) the InstructGPT model with the prompts given in Appendix A.4.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The reasoner is invoked when the claim verifier finds the context sufficient or the maximum of five iterations is reached. It is a question‑answering model that takes the context and claim, outputs whether the claim is true or false, and provides a rationale. Two implementations are offered: an end‑to‑end FLAN‑T5 QA model and an InstructGPT model using the prompts described in Appendix A.4.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ee25f847-6a75-4bfa-a3b8-570757fe9030",
+          "type": "heading",
+          "text": "4 Performance Evaluation",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 6,
+          "summary": "QACHECK was evaluated on the multi‑step reasoning datasets HOVER and FEVEROUS, achieving macro‑F1 scores of 55.67, 54.67, and 52.35 for two‑, three‑, and four‑hop HOVER claims and 59.47 on FEVEROUS. These results surpass baselines such as InstructGPT (direct and chain‑of‑thought prompting), Codex, and FLAN‑T5, and match claim‑decomposition methods like ProgramFC and CoT. The study demonstrates that breaking down complex claims into simpler, question‑guided steps improves reasoning accuracy, particularly for deeper‑hop claims.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "98505d3a-2438-4c1a-9d09-97158eac407a",
+              "type": "paragraph",
+              "text": "To evaluate the performance of our QACHECK, we use two fact-checking datasets that contain complex claims requiring multi-step reasoning: HOVER (Jiang et al., 2020) and FEVEROUS (Aly et al., 2021), following the same experimental set-",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The passage describes evaluating the QACHECK system using two fact‑checking datasets—HOVER and FEVEROUS—that feature complex, multi‑step reasoning claims. It highlights the purpose of assessing QACHECK’s performance on these challenging datasets.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "b0a50039-29ac-40ba-a4b7-cbed137b3dca",
+              "type": "table",
+              "text": "Table 1: Evaluation of F1 scores for different models. The bold text shows the best results for each setting.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The table presents F1 score comparisons across multiple models, with bolded values indicating the best performance for each setting. It serves to evaluate and compare the effectiveness of different models.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "88d3f035-f6b2-456f-ac1d-d80aefb2dfa9",
+              "type": "paragraph",
+              "text": "tings used in Pan et al. (2023). HOVER contains 1,126 two-hop claims, 1,835 three-hop claims, and 1,039 four-hop claims, while FEVEROUS has 2,962 multi-hop claims. We compare our method with the baselines of directly applying InstructGPT with two different prompting methods: (i) direct prompting with the claim, and (ii) CoT (Wei et al., 2022) or chain-of-thought prompting with few-shot demonstrations of reasoning explanations. We also compare with ProgramFC (Pan et al., 2023), FLAN-T5 (Chung et al., 2022), and Codex (Chen et al., 2021). We use the reported results for the baseline models from Pan et al. (2023).",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The passage outlines a comparison of a new method against several baselines on multi‑hop claim datasets HOVER and FEVEROUS, detailing the number of two‑, three‑, and four‑hop claims in each. It lists the baseline approaches—InstructGPT with direct prompting and chain‑of‑thought prompting, ProgramFC, FLAN‑T5, and Codex—and notes that the reported results from Pan et al. (2023) are used for evaluation.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "edc5ec81-4a4c-43c0-b813-555a37ae79ae",
+              "type": "paragraph",
+              "text": "The evaluation results are shown in Table 1. Our QACHECK system achieves a macro-F1 score of 55.67, 54.67, and 52.35 on HOVER two-hop, three-hop, and four-hop claims, respectively. It achieves a 59.47 F1 score on FEVEROUS. These scores are better than directly using InstructGPT, Codex, or FLAN-T5. They are also on par with the systems that apply claim decomposition strategies, i.e., CoT, and ProgramFC. The results demonstrate the effectiveness of our QACHECK system. Especially, the QACHECK has better improvement over the end-to-end models on claims with high reasoning depth.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The QACHECK system achieves macro‑F1 scores of 55.67, 54.67, and 52.35 on HOVER two‑, three‑, and four‑hop claims, and 59.47 on FEVEROUS, outperforming InstructGPT, Codex, and FLAN‑T5 and matching claim‑decomposition methods such as CoT and ProgramFC. These results demonstrate QACHECK’s effectiveness, particularly its superior performance on claims requiring deeper reasoning.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "7844d50b-3b7f-40d2-a4ca-9c88cd0f9070",
+              "type": "paragraph",
+              "text": "This indicates that decomposing a complex claim into simpler steps with question-guided reasoning can facilitate more accurate reasoning.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "Breaking down complex claims into simpler, question‑guided steps improves reasoning accuracy.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "975114c0-102a-44e8-9839-3450f61fb319",
+          "type": "heading",
+          "text": "5 User Interface",
+          "level": 2,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "QACHECK is a Flask‑based demo system that lets users enter any claim or select from predefined ones, visualizing each reasoning step—question, predicted answer, and supporting evidence—before delivering a final veracity prediction with a detailed rationale. The interface supports switching among three different question‑answering models to suit user needs, and the system will be released as open‑source under the Apache‑2.0 license.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "7685f4d0-c935-4f48-9e3a-986fa3507614",
+              "type": "paragraph",
+              "text": "We create a demo system based on Flask6 for verifying open-domain claims with QACHECK, as shown in Figure 4. The QACHECK demo is designed to be intuitive and user-friendly, enabling users to input any claim or select from a list of pre-defined claims (top half of Figure 4).",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "A Flask-based demo system called QACHECK is presented for verifying open-domain claims. It offers an intuitive interface where users can enter any claim or choose from predefined ones, as illustrated in Figure 4.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "6c23ac4d-66d1-4dfd-a5a0-0f0c00e049eb",
+              "type": "paragraph",
+              "text": "Upon selecting or inputting a claim, the user can start the fact-checking process by clicking the \"Submit\" button. The bottom half of Figure 4 shows a snapshot of QACHECK's output for the input claim \"Lars Onsager won the Nobel prize when he was 30 years old\". The system visualizes the detailed question-guided reasoning process. For each reasoning step, the system shows the index of the reasoning step, the generated question, and the predicted answer to the question. The retrieved evidence to support the answer is shown on the right for each step. The system then shows the final veracity prediction for the original claim accompanied by a comprehensive rationale in the \"Prediction with rationale\" section. This step-by-step illustration not only enhances the understanding of our system's fact-checking process but also offers transparency to its functioning.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "QACHECK visualizes its fact‑checking workflow by displaying each reasoning step—question, predicted answer, and supporting evidence—for a claim such as “Lars Onsager won the Nobel prize when he was 30 years old.” The system culminates in a final veracity prediction with a detailed rationale, aiming to clarify and transparently demonstrate its decision process.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "2ff3a381-dc20-4619-ae53-aa24edfab4f7",
+              "type": "paragraph",
+              "text": "QACHECK also allows users to change the underlying question-answering model. As shown at the top of Figure 4, users can select between the three different QA models introduced in Section 3.3, depending on their specific requirements or preferences. Our demo system will be open-sourced under the Apache-2.0 license.",
+              "level": null,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "QACHECK enables users to switch between three different question‑answering models (introduced in Section 3.3) to meet their specific needs, as illustrated in Figure 4. The demo system will be released as open‑source under the Apache‑2.0 license.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "58bdd956-8d57-4581-a06a-3c3af16f1c2f",
+          "type": "heading",
+          "text": "Limitations",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "QACHECK’s current limitations include its dependence on external API-based large language models, which slows response times, and its restriction to evaluating only True/False claims. To address these issues, the proposal suggests integrating locally run open‑source models such as LLaMA to improve speed and expanding the system to handle Not Enough Information claims in future versions.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "5cec5c9a-4818-4146-b7ee-589626614157",
+              "type": "paragraph",
+              "text": "We identify two main limitations of QACHECK. First, several modules of our QACHECK currently utilize external API-based large language models, such as InstructGPT. This reliance on external APIs tends to prolong the response time of our system. As a remedy, we are considering the integration of open-source, locally-run large language models like LLaMA (Touvron et al., 2023). Secondly, the current scope of our QACHECK is confined to evaluating True/False claims. Recognizing the significance of also addressing Not Enough Information claims, we plan to devise strategies to incorporate these in upcoming versions of the system.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The text outlines two limitations of QACHECK: its reliance on external API-based large language models, which slows response times, and its current restriction to evaluating only True/False claims. It proposes integrating locally run open‑source models such as LLaMA to improve speed and expanding the system to handle Not Enough Information claims in future versions.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "f2cb447a-a399-4d19-babd-88ed78d174f7",
+          "type": "heading",
+          "text": "Ethics Statement",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "Large language models consume substantial energy during training, contributing to global warming. Our approach uses few‑shot in‑context learning with InstructGPT’s API, which reduces the training footprint. However, it still incurs significant inference energy costs.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "64f36118-a954-4f37-b0f9-58ca5acb58f3",
+              "type": "paragraph",
+              "text": "The use of large language models requires a significant amount of energy for computation for training, which contributes to global warming. Our work performs few-shot in-context learning instead of training models from scratch, so the energy footprint of our work is less. The large language model (InstructGPT) whose API we use for inference consumes significant energy.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "Large language models consume substantial energy during training, contributing to global warming. Our approach uses few‑shot in‑context learning with InstructGPT’s API, reducing the training footprint while still incurring significant inference energy costs.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "55c209c4-27a7-40ef-a9d4-aaceb5f55a4a",
+          "type": "heading",
+          "text": "Acknowledgement",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "The project was funded by Singapore’s Ministry of Education through an AcRF Tier 3 grant (MOE‑MOET32022‑0001). Computational work was performed using resources at the National Supercomputing Centre, Singapore.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "8475ed56-183b-4564-8cfc-0b0a8333c884",
+              "type": "paragraph",
+              "text": "This project is supported by the Ministry of Education, Singapore, under its MOE AcRF TIER 3 Grant (MOE-MOET32022-0001). The computational work for this article was partially performed on resources of the National Supercomputing Centre, Singapore.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The project received funding from Singapore’s Ministry of Education through an AcRF Tier 3 grant (MOE‑MOET32022‑0001) and performed part of its computational work using resources at the National Supercomputing Centre, Singapore.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "765181c2-c463-4c92-b4ba-9c5e69870436",
+          "type": "heading",
+          "text": "References",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 9,
+          "summary": "Recent advances in automated fact‑checking combine explainable probabilistic reasoning with logical rules, structured sub‑question decomposition, and instruction‑finetuned language models, while knowledge‑enriched evaluation tools such as FactKB and the SCITAB benchmark extend verification to scientific tables. Graph‑centric methods like GCAN and FANG use co‑attention and graph representations to detect fake news, and the PRRA tool identifies propaganda techniques, enhancing transparency across media. Parallel work on GPT‑4’s probabilistic relevance framework (BM25, term weighting, relevance estimation) and evidence retrieval, along with multilingual QA repositories (Primeqa), recitation‑augmented models, the Llama foundation family, chain‑of‑thought prompting, and climate‑science explanation generation, underscores a growing focus on structured reasoning, contextual generation, and explainability in NLP.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "20a8f1f1-7372-41cd-aa51-0dcb4033d3b5",
+              "type": "paragraph",
+              "text": "Naser Ahmadi, Joohyung Lee, Paolo Papotti, and Mohammed Saeed. 2019. Explainable fact checking with probabilistic answer set programming. In Proceedings of the Association for Computational Linguistics (ACL), pages 1870–1879.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The paper presents a method for explainable fact checking that leverages probabilistic answer set programming. It focuses on integrating probabilistic reasoning with logical rules to assess the veracity of claims and generate interpretable explanations. The work aims to improve transparency and reliability in automated fact‑checking systems.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "4b0ce6a8-f92b-4682-916b-8c79f6c880ba",
+              "type": "paragraph",
+              "text": "Jifan Chen, Aniruddh Sriram, Eunsoo Choi, and Greg Durrett. 2022. Generating literal and implied sub-questions to fact-check complex claims. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 3495–3516.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The paper presents methods for automatically generating both literal and implied sub‑questions to aid the fact‑checking of complex claims. It focuses on decomposing intricate assertions into manageable sub‑queries, leveraging natural language processing techniques to improve verification accuracy. The goal is to enhance fact‑checking systems by providing a structured, question‑driven approach to evaluate nuanced statements.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "0405ffa8-2a32-4e98-97a3-25a26bdcaf15",
+              "type": "paragraph",
+              "text": "Hyung Won Chang, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Eric Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, Albert Webson, Shixiang Shane Gu, Zhuyun Dai, Mirac Suzgun, Xinyun Chen, Aakanksha Chowdhery, Sharan Narang, Gaurav Mishra, Adams Yu, Vincent Y. Zhao, Yanping Huang, Andrew M. Dai, Hongkun Yu, Slav Petrov, Ed H. Chi, Jeff Dean, Jacob Devlin, Adam Roberts, Denny Zhou, Quoc V. Le, and Jason Wei. 2022. Scaling instruction-finetuned language models. CoRR, abs/2210.11416.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "The paper discusses the scaling of instruction‑finetuned language models, exploring how larger models can be trained to better follow human instructions. It focuses on techniques for fine‑tuning language models on instruction datasets and evaluates performance gains as model size increases. The work aims to advance the development of more capable, instruction‑aware AI systems.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "7f18d9dd-9995-4a7b-921a-1c95b626947e",
+              "type": "paragraph",
+              "text": "Shangbin Feng, Vidisha Balachandran, Yuyang Bai, and Yulia Tsvetkov. 2023. Factkb: Generalizable factuality evaluation using knowledge models enhanced with factual knowledge. CoRR, abs/2305.08281.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "FactKB presents a method for generalizable factuality evaluation that leverages knowledge models enriched with factual knowledge. The paper focuses on assessing the truthfulness of textual claims by integrating external factual knowledge into evaluation models. Its purpose is to improve the accuracy and applicability of factuality assessment across diverse domains.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "ce858f19-a00a-4374-9cd7-2bd7aa8fa897",
+              "type": "paragraph",
+              "text": "Zhijiang Guo, Michael Sejr Schlichtkrull, and Andreas Vlachos. 2022. A survey on automated fact-checking. Transactions of the Association for Computational Linguistics (TACL), 10:178–206.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "A 2022 survey on automated fact‑checking by Zhijiang Guo, Michael Sejr Schlichtkrull, and Andreas Vlachos, published in the Transactions of the Association for Computational Linguistics (TACL).",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "1c7071f0-8cb2-42a2-8eca-74cac96294b8",
+              "type": "paragraph",
+              "text": "Xinyuan Lu, Liangming Pan, Qian Liu, Preslav Nakov, and Min-Yen Kan. 2023. SCITAB: A challenging benchmark for compositional reasoning and claim verification on scientific tables. CoRR, abs/2305.13186.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "SCITAB is a 2023 benchmark introduced by Lu et al. that challenges models on compositional reasoning and claim verification over scientific tables. It provides a dataset and evaluation framework for assessing how well systems can interpret and verify claims derived from tabular scientific data. The work aims to advance research in automated reasoning and fact-checking within the scientific domain.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "afe5dbab-b6df-4bfa-a56c-4f79e13a1801",
+              "type": "paragraph",
+              "text": "Yi-Ju Lu and Cheng-Te Li. 2020. GCAN: graph-aware co-attention networks for explainable fake news detection on social media. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL), pages 505–514.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "GCAN introduces a graph‑aware co‑attention network designed to detect fake news on social media while providing explainability. The model leverages graph structures and co‑attention mechanisms to capture interactions between textual content and social context. It aims to improve detection accuracy and transparency in fake news identification.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "27ee6dad-6fea-4016-950d-1da6f93d74a3",
+              "type": "paragraph",
+              "text": "Giovanni Du San Martino, Shaden Shaar, Yifan Zhang, Seungwhak Yu, Alberto Barrón-Cedeño, and Preslav Nakov. 2020. Prra: A system to support the analysis of propaganda techniques in the news. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics: System Demonstrations (ACL), pages 287–293.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "A 2020 ACL System Demonstration paper introduces PRRA, a computational tool designed to aid the analysis of propaganda techniques within news articles. The system focuses on identifying and categorizing various propaganda strategies, leveraging natural language processing methods to support researchers and practitioners in media studies. Its purpose is to provide a structured, automated approach for detecting and examining persuasive tactics in journalistic content.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "b68bb2b0-fded-4a90-984a-128003c5925b",
+              "type": "paragraph",
+              "text": "Van-Hoang Nguyen, Kazunari Sugiyama, Preslav Nakov, and Min-Yen Kan. 2020. FANG: leveraging social context for fake news detection using graph representation. In Proceedings of the 29th ACM International Conference on Information and Knowledge Management (CIKM), pages 1165–1174.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "The paper introduces FANG, a method that leverages social context for fake news detection using graph representation techniques. It presents a novel approach to identify misinformation by modeling relationships among users, posts, and content within a graph framework.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "d6127b93-95b5-4c45-a6e7-1de86ccab516",
+              "type": "paragraph",
+              "text": "OpenAI. 2023. GPT-4 technical report. CoRR, abs/2303.08774.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "OpenAI. 2023. GPT-4 technical report. CoRR, abs/2303.08774.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "3fd86809-36e7-4006-9319-312a20f163b5",
+              "type": "paragraph",
+              "text": "Stephen E. Robertson and Hugo Zaragoza. 2009. The probabilistic relevance framework: BM25 and be- yond. Journal of Foundations and Trends in Infor- mation Retrieval, 3(4):333-389.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper reviews the probabilistic relevance framework in information retrieval, with a focus on the BM25 ranking function and its extensions. It discusses key concepts such as probabilistic term weighting, relevance estimation, and the theoretical foundations that underpin BM25 and related models.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "2a2ccc62-2604-4ba6-9971-162ca1040317",
+              "type": "paragraph",
+              "text": "Chris Samaras, Wynne Hsu, and Mong-Li Lee. 2021. Improving evidence retrieval for automated explain- able fact-checking. In Proceedings of the 2021 Con- ference of the North American Chapter of the As- sociation for Computational Linguistics: Human Language Technologies: System Demonstrations, (NAACL-HLT), pages 84-91.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper discusses methods to enhance evidence retrieval for automated, explainable fact‑checking systems. It focuses on computational linguistics techniques to improve the accuracy and transparency of fact‑checking by providing better supporting evidence. The work is presented as a system demonstration at NAACL‑HLT 2021.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "afcf8c48-0eb6-46ea-bef9-f9a014f180f8",
+              "type": "paragraph",
+              "text": "Avi Sil, Jaydeep Sen, Bhavani Iyer, Martin Franz, Kahi- tij Fadnis, Mihaela Bornea, Sara Rosenthal, J. Scott McCartney, Rong Zhang, Vishwapat Kumar, Yulong Li, Md. Arafat Sultan, Riyaz Bhat, Jürgen Broß, Radu Florian, and Salim Roukos. 2023. Primeqa: The prime repository for state-of-the-art multilingual question answering research and development. In Proceedings of the 61st Annual Meeting of the Associ- ation for Computational Linguistics: System Demon- strations (ACL), pages 51-62.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Primeqa is introduced as a comprehensive repository for state‑of‑the‑art multilingual question answering research and development. The paper outlines its purpose as a central resource for researchers and practitioners to access, benchmark, and advance multilingual QA systems. It is presented in the proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL).",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "fe367159-6b34-434d-8eae-65c8c9c1b9fa",
+              "type": "paragraph",
+              "text": "Zhiqing Sun, Xuezhi Wang, Yi Tay, Yiming Yang, and Denny Zhou. 2023. Recitation-augmented language models. In Proceedings of the 11th International Conference on Learning Representations (ICLR).",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Recitation-augmented language models is a 2023 ICLR paper by Sun, Wang, Tay, Yang, and Zhou that explores augmenting language models with recitation techniques, focusing on the concepts of recitation and language modeling to enhance model performance.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "70021565-180a-4981-9f54-80def439be37",
+              "type": "paragraph",
+              "text": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aurélien Rodriguez, Armand Joulin, Edouard Grave, and Guillaume Lample. 2023. Llama: Open and efficient foundation language models. CoRR, abs/2302.13971.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The cited work introduces Llama, a family of open‑source foundation language models designed for efficiency and broad accessibility. It discusses the architecture, training methodology, and performance of these models, emphasizing their suitability for a wide range of natural language processing tasks. The paper aims to provide the community with scalable, high‑quality language models that can be readily adopted and extended.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "6c3e1090-4afd-4556-bad2-5958496f32ae",
+              "type": "paragraph",
+              "text": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed H. Chi, Quoc Le, and Denny Zhou. 2022. Chain of thought prompting elicits reasoning in large language models. CoRR, abs/2201.11903.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper investigates how chain‑of‑thought prompting can induce reasoning behavior in large language models. It demonstrates that providing step‑by‑step reasoning prompts improves the models’ ability to solve complex tasks. The study highlights the effectiveness of this prompting strategy for eliciting structured reasoning in AI systems.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "6e94efee-a004-442d-b4b3-87dc7c528d28",
+              "type": "paragraph",
+              "text": "Rui Xing, Shraey Bhatia, Timothy Baldwin, and Jey Han Lau. 2022. Automatic explanation generation for climate science claims. In Proceedings of The 20th Annual Workshop of the Australasian Lan- guage Technology Association (ALTA), pages 122- 129.",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "This paper introduces methods for automatically generating explanations for climate science claims, leveraging natural language processing techniques. It discusses the challenges of explaining scientific assertions and proposes a system evaluated at the 20th Annual Workshop of the Australasian Language Technology Association. The work aims to improve transparency and understanding of climate‑related claims through automated explanation generation.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "4d436992-60d8-4628-8d76-d9de8685a8ef",
+              "type": "paragraph",
+              "text": "Wenhao Yu, Dan Iter, Shuohang Wang, Yichong Xu, Mingxuan Ju, Soumya Sanyal, Chenguang Zhu, Michael Zeng, and Meng Jiang. 2023. Generate rather than retrieve: Large language models are strong context generators. In Proceedings of the 11th International Conference on Learning Representa- tions (ICLR).",
+              "level": null,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "The paper argues that large language models excel at generating contextual information rather than relying on retrieval methods. It examines the strengths of LLMs as context generators and contrasts this approach with traditional retrieval-based techniques. The study is presented at the 11th International Conference on Learning Representations (ICLR) 2023.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
         }
       ]
     },
     {
-      "id": "6ba90b30-e277-405e-a36a-6303b78e8cf2",
+      "id": "2b535c40-b95f-49e4-9c63-53ad88d8ec6f",
       "type": "heading",
-      "text": "4 Performance Evaluation",
+      "text": "A Prompts",
       "level": 1,
-      "page_start": 5,
-      "page_end": 5,
-      "summary": "The authors evaluate the QACHECK system using two fact‑checking datasets—HOVER (Jiang et al., 2020) and FEVEROUS (Aly et al., 2021)—both of which contain complex claims that require multi‑step reasoning. This evaluation demonstrates QACHECK’s capability to handle intricate, multi‑step reasoning tasks across diverse datasets.",
+      "page_start": 10,
+      "page_end": 10,
+      "summary": "The passages describe a structured claim‑verification process that uses QA evidence to confirm whether Superdrag and Collective Soul are rock bands, noting that evidence confirms Superdrag but leaves the overall claim uncertain and highlighting the need for incremental evaluation. A verification strategy is outlined with a simple question (“Is Superdrag a rock band?”) and a set of demonstrations, followed by a follow‑up question to confirm Collective Soul’s status. A separate Q&A example about Lars Onsager illustrates how factual details such as his 1903 birth year can refute an incorrect claim that he won the Nobel Prize in 1968, demonstrating the broader application of cross‑checking facts in claim verification.",
       "embedding": null,
       "paper_name": null,
       "children": [
         {
-          "id": "a7f9a238-2c7d-4f5a-a5e0-7d3eaed30834",
-          "type": "paragraph",
-          "text": "To evaluate the performance of our QACHECK, we use two fact-checking datasets that contain complex claims requiring multi-step reasoning: HOVER (Jiang et al., 2020) and FEVEROUS (Aly et al., 2021), following the same experimental set-",
-          "level": null,
-          "page_start": 5,
-          "page_end": 5,
-          "summary": "The authors evaluate the QACHECK system using two fact‑checking datasets—HOVER (Jiang et al., 2020) and FEVEROUS (Aly et al., 2021)—both of which contain complex claims that require multi‑step reasoning.",
+          "id": "7319b322-77d1-4a65-bfb8-0518301218e3",
+          "type": "heading",
+          "text": "A.1 Prompts for Claim Verifier",
+          "level": 2,
+          "page_start": 10,
+          "page_end": 10,
+          "summary": "The text outlines a claim‑verification process for the assertion that Superdrag and Collective Soul are rock bands, noting that QA evidence confirms Superdrag but leaves the overall claim uncertain. It presents a template for assessing whether new QA pairs add evidence to support or refute the claim, emphasizing the need for incremental evaluation. The goal is to illustrate a structured, evidence‑based approach to claim verification.",
           "embedding": null,
           "paper_name": null,
-          "children": []
+          "children": [
+            {
+              "id": "17fecce8-1602-450e-bf74-a09ee277572a",
+              "type": "paragraph",
+              "text": "Claim = Superdrag and Collective Soul are both rock bands. We already know the following: Question 1 = Is Superdrag a rock band? Answer 1 = Yes Can we know whether the claim is true or false now? Yes or no? Prediction = No, we cannot know. <10 demonstrations in total> Claim = [[CLAIM]] We already know the following: [[QA_CONTEXTS]] Can we further know: [[NEW_QA_PAIR]] Does the QA pair have additional knowledge useful for verifying the claim? The answer:",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The text discusses verifying a claim that Superdrag and Collective Soul are rock bands, using a QA context that confirms Superdrag is a rock band but leaves the overall claim’s truth uncertain. It presents a template for evaluating whether new QA pairs provide additional evidence to confirm or refute a claim, highlighting the uncertainty in the prediction. The purpose is to illustrate a structured approach to claim verification through incremental QA evidence.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "7c570d4f-534c-46e7-be3d-ba186b83eb53",
+          "type": "heading",
+          "text": "A.2 Prompts for Question Generation",
+          "level": 2,
+          "page_start": 10,
+          "page_end": 10,
+          "summary": "The text describes a verification strategy for confirming that Superdrag and Collective Soul are rock bands, using a straightforward question such as “Is Superdrag a rock band?” and a set of 10 demonstrations to support the process. It outlines a QA scenario where the first question establishes Superdrag’s status, then asks what the next question should be to complete the verification for Collective Soul. The goal is to identify the follow‑up question needed to confirm that Collective Soul is also a rock band.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "696fc01f-5b76-4402-8e87-07a7da65e18d",
+              "type": "heading",
+              "text": "Prompts for the initial question generation",
+              "level": 3,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The text outlines a verification strategy for confirming that Superdrag and Collective Soul are rock bands. It suggests posing a straightforward question—such as “Is Superdrag a rock band?”—and cites a set of 10 demonstrations to support the verification process.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "02f181d8-2dfa-4fc8-9c56-6d099579d501",
+                  "type": "paragraph",
+                  "text": "Claim = Superdrag and Collective Soul are both rock bands. To verify the above claim, we can first ask a simple question: Question = Is Superdrag a rock band? <10 demonstrations in total> Claim = [[CLAIM]] To verify the above claim, we can first ask a simple question: Question =",
+                  "level": null,
+                  "page_start": 10,
+                  "page_end": 10,
+                  "summary": "The text describes a verification strategy for the claim that Superdrag and Collective Soul are rock bands. It proposes asking a simple question—e.g., “Is Superdrag a rock band?”—and references a set of 10 demonstrations to support the verification process.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "fadbf43a-65f3-4efb-817a-3b8a1ef6caff",
+              "type": "heading",
+              "text": "Prompts for the follow-up question generation",
+              "level": 3,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The text explains how to verify a claim that both Superdrag and Collective Soul are rock bands. It outlines a QA scenario where the first question confirms Superdrag as a rock band, then asks what the next question should be to complete the verification. The goal is to identify the follow‑up question needed to confirm that Collective Soul is also a rock band.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "b40e7f88-baf1-470c-a2ce-f06769e286c2",
+                  "type": "paragraph",
+                  "text": "Claim = Superdrag and Collective Soul are both rock bands. We already know the following: Question 1 = Is Superdrag a rock band? Answer 1 = Yes To verify the claim, what is the next question we need to know the answer to? Question 2 = Is Collective Soul a rock band? <10 demonstrations in total> Claim = [[CLAIM]] We already know the following: [[QA_CONTEXTS]] To verify the claim, what is the next question we need to know the answer to? Question [[Q_INDEX]] =",
+                  "level": null,
+                  "page_start": 10,
+                  "page_end": 10,
+                  "summary": "The text discusses verifying a claim that Superdrag and Collective Soul are both rock bands. It presents a QA context where the first question confirms Superdrag as a rock band, and then asks what the next question should be to complete verification—specifically whether Collective Soul is a rock band. The purpose is to identify the subsequent question needed to confirm the claim.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3e85d9b1-640a-4092-ac00-55274baf55a1",
+          "type": "heading",
+          "text": "A.3 Prompts for Validator",
+          "level": 2,
+          "page_start": 10,
+          "page_end": 10,
+          "summary": "The text asserts that both Superdrag and Collective Soul are rock bands, confirms that Superdrag is indeed a rock band, and indicates that additional information will follow. It emphasizes the genre classification of the two groups and hints at forthcoming details.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "d61daed0-41d3-4dad-a355-f7ceb4203fef",
+              "type": "paragraph",
+              "text": "Claim = Superdrag and Collective Soul are both rock bands. We already know the following: Question 1 = Is Superdrag a rock band? Answer 1 = Yes Now we further know:",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The text asserts that both Superdrag and Collective Soul are rock bands, confirms that Superdrag is indeed a rock band, and indicates that additional information will follow.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "ae29baa8-5035-4744-b849-3f69b9fb558a",
+          "type": "heading",
+          "text": "A.4 Prompts for Reasoner",
+          "level": 2,
+          "page_start": 10,
+          "page_end": 10,
+          "summary": "The text describes a Q&A about Lars Onsager, noting he was born in 1903 and that the claim he won the Nobel Prize in 1968 is false. It uses his birth year to refute the incorrect prize year, illustrating a claim‑verification process. The passage highlights how factual details can be cross‑checked to assess the validity of a statement.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "8e5b023d-de57-4b3a-be19-4350348986c3",
+              "type": "paragraph",
+              "text": "Contexts: Q1: When Lars Onsager won the Nobel Prize? A1: 1968 Q2: When was Lars Onsager born? A2: 1903 Claim = Lars Onsager won the Nobel Prize in 1968. Is this claim true or false? Answer: Lars Onsager was born in 1903. Therefore, the final answer is: False <10 demonstrations in total> Contexts: [[CONTEXTS]] Claim = [[CLAIM]] Is this claim true or false? Answer: Therefore, the final answer is",
+              "level": null,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "The text presents a Q&A about Lars Onsager, stating he won the Nobel Prize in 1968 and was born in 1903. It then evaluates the claim that he won the prize in 1968, concluding the claim is false by referencing his birth year. The purpose is to illustrate a claim‑verification process.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
         }
       ]
     }

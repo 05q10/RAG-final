@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Currently, 48% of registered voters say they would vote for the Democratic Party's candidate for Congress in their district, compared with 43% who say they would vote for or lean toward the Republican Party's candidate.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "A majority of adults under 30 (58%) favor the Democrat in their district. In contrast, those in older age groups are more divided.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "There are sizable educational differences in early midterm vote preferences: Those with a postgraduate degree favor the Democratic candidate over the Republican by roughly two-to-one (62% to 30%) and those with a four-year college degree favor the Democrat, 53% to 40%. Preferences are more divided among voters who do not have a college degree.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Divisions in congressional vote preferences by gender, race, education",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A horizontal bar chart titled 'Divisions in congressional vote preferences by gender, race, education' showing the percentage of registered voters who say they support or lean toward the Democratic or Republican candidate for Congress in their district. The chart is divided into sections for 'All registered voters' (Men, Women), race (White, Black, Hispanic), age (18-29, 30-49, 50-64, 65+), education (Postgrad, College grad, Some coll, HS or less), and party affiliation (Rep/Lean Rep, Dem/Lean Dem). It also includes a specific breakdown for 'Among whites' by education level (College grad +, No college degree).",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

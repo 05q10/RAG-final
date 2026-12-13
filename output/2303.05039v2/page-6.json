@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "A table listing personality labels, their corresponding scores, and associated review texts.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 2: Distribution of personality traits in Amazon-beauty and Amazon-music datasets. The x-axis represents the score for each trait; the y-axis represents the number of users. The red line represents the median for each trait.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "We observe a similar trend in both domains: agreeable people have the highest median score, and neurotic people have the lowest median score. A possible reason is that neurotic people are more",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "A broad spectrum of investment options",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "MORGAN MONEY offers you an extensive menu of more than 100 short-term investment solutions managed by J.P. Morgan Asset Management and other leading investment management firms, allowing you the flexibility to build a multi-manager, multi-currency liquidity portfolio.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating a spectrum of investment options with three labeled points: Money Market Funds (daily +), Ultra-Short Funds (6 months +), and Short Duration Funds (1 year +).",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Money Market Funds (daily +)",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "...designed to manage \"operating cash\" and other short-term funding needs. Includes AAA-rated U.S. and international offerings that are expected to be relatively stable.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Ultra-Short Funds (6 months +)",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "...designed for \"reserve cash\" investments expected to be relatively stable investments for six months or longer and typically providing a higher yield than money market funds.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Short Duration Funds (1 year +)",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "...designed for \"strategic cash\" investments expected to be relatively stable investments for a year or longer with a longer duration than ultra-short funds, but less interest rate risk than longer-term bond funds.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Separately Managed Accounts",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "provide direct ownership of securities and can be customized to specific client needs and investment parameters. Available through J.P. Morgan Asset Management only.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Availability",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "table",
+      "text": "A table showing the availability of Money market funds, Ultra-short funds, and Short duration funds across different currencies: USD, GBP, EUR, AUD, SGD, and RMB.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Products subject to availability in your jurisdiction. Please contact your J.P. Morgan representative for available products.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

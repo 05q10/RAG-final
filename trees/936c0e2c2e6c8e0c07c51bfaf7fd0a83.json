@@ -1,0 +1,1192 @@
+{
+  "id": "5e637f12-80a1-4627-a023-d80863ea14a3",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 15,
+  "summary": "IPMS Revision 6 is a multi‑year Level 2 IT investment that modernizes human‑capital management by unifying hardware, enhancing business applications, and integrating GEMS, the HR Knowledge Center, PPS, and HROnline to support DoS/USAID Joint Management Council and Transformational Diplomacy goals. Performance tables for FY 2005‑2008 track strategic goals, technology reliability, and consumer‑management capabilities, while a privacy table lists key assets (GTS, HR NET, IPMS) with required PIAs and SORNs, and the investment is mapped into the agency’s Enterprise Architecture, Capital Planning, and Investment Control processes. Exhibit 300’s Service Component Reference Model catalogs funded components—knowledge management, content management, CRM, workforce acquisition, system resource monitoring—aligned with the FEA Technical Reference Model, requiring vendor/product details and TRM compliance, leveraging FirstGov and Pay.Gov, with risk management addressed through early‑phase assessment, risk‑adjusted life‑cycle cost estimates, continuous oversight, and a conservative schedule based on bottom‑up effort analysis and lessons learned.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "c4672066-8540-4ffd-a7bd-2da9f9e6e80d",
+      "type": "heading",
+      "text": "Exhibit 300: Capital Asset Plan and Business Case Summary",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 15,
+      "summary": "IPMS Revision 6 is a multi‑year Level 2 IT investment that modernizes human‑capital management by unifying hardware, enhancing business applications, and integrating GEMS, the HR Knowledge Center, PPS, and HROnline to support DoS/USAID Joint Management Council and Transformational Diplomacy goals. Performance tables for FY 2005‑2008 track strategic goals, technology reliability, and consumer‑management capabilities, while a privacy table lists key assets (GTS, HR NET, IPMS) with required PIAs and SORNs, and the investment is mapped into the agency’s Enterprise Architecture, Capital Planning, and Investment Control processes. Exhibit 300’s Service Component Reference Model catalogs funded components—knowledge management, content management, CRM, workforce acquisition, system resource monitoring—aligned with the FEA Technical Reference Model, requiring vendor/product details and TRM compliance, leveraging existing government components such as FirstGov and Pay.Gov, and risk management is addressed through early‑phase assessment, risk‑adjusted life‑cycle cost estimates, continuous oversight, and a conservative schedule based on bottom‑up effort analysis and lessons learned.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "88468fee-c558-4de2-bf94-532d788f4b48",
+          "type": "heading",
+          "text": "Part I: Summary Information And Justification (All Capital Assets)",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 15,
+          "summary": "IPMS Revision 6 is a multi‑year Level 2 IT investment that modernizes human‑capital management by unifying hardware, enhancing business applications, and integrating GEMS, the HR Knowledge Center, PPS, and HROnline to support DoS/USAID Joint Management Council and Transformational Diplomacy goals. Performance tables for FY 2005‑2008 track strategic goals, technology reliability, and consumer‑management capabilities, while a privacy table lists key assets (GTS, HR NET, IPMS) with required PIAs and SORNs, and the investment is mapped into the agency’s Enterprise Architecture, Capital Planning, and Investment Control processes. Exhibit 300’s Service Component Reference Model catalogs funded components—knowledge management, content management, CRM, workforce acquisition, system resource monitoring—aligning them with the FEA Technical Reference Model, requiring vendor/product details and TRM compliance, leveraging existing government components such as FirstGov and Pay.Gov, and risk management is addressed through early‑phase assessment, risk‑adjusted life‑cycle cost estimates, continuous oversight, and a conservative schedule based on bottom‑up effort analysis and lessons learned.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "ba25bc3a-90e3-4d2e-902a-68dc9f48746e",
+              "type": "heading",
+              "text": "Section A: Overview (All Capital Assets)",
+              "level": 3,
+              "page_start": 1,
+              "page_end": 2,
+              "summary": "On 9/10/2007 the State Department’s HR/Ex/Sdd bureau submitted a capital asset record for Exhibit 300, the Integrated Personnel Management System (IPMS) (project ID 014‑00‑01‑02‑01‑1177‑00), a mixed‑life‑cycle investment for FY2009, requesting a concise summary and justification to address agency performance gaps. IPMS is a multi‑year program that modernizes human‑capital management by upgrading its technical architecture for availability, scalability, and security, unifying disparate hardware platforms, eliminating redundant processes, and enhancing business applications with updated regulations, while integrating GEMS, the HR Knowledge Center, PPS, and HROnline to streamline transactions, improve data sharing and integrity, and empower staff, and aligning with the DoS/USAID Joint Management Council, the Joint Overseas HR Segment Architecture, and the Secretary of State’s Transformational Diplomacy and Diplomatic Readiness initiatives to strengthen the Department’s capacity to execute the President’s foreign‑policy agenda and the four goals of the President’s Management Agenda. The accompanying survey requires respondents to confirm support for initiatives such as Human Capital, Budget Performance Integration, Expanded E‑Government, and Right‑Sized Overseas Presence, verify that the investment is PART‑assessed, IT‑related, Level 2 per CIO Council PM Guidance, has a qualified project manager, is not high risk per the Q4 FY 2007 report, and, if a financial management system, meets FFMSA compliance, while also ensuring public information products will be published online per OMB Memorandum 05‑04, records are scheduled with NARA approval, Question 23 is answered affirmatively, and Question 24 is answered by all investments.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "561d131d-ca2c-4edd-b64d-e26cd2248d22",
+                  "type": "paragraph",
+                  "text": "1. Date of Submission: 9/10/2007",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "1. Date of Submission: 9/10/2007",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "1b8858fd-bbd0-49ce-85a0-9c734d57da12",
+                  "type": "paragraph",
+                  "text": "2. Agency: Department of State",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "2. Agency: Department of State",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "621e6c0a-61e9-490b-8b45-890128ae7a05",
+                  "type": "paragraph",
+                  "text": "3. Bureau: Hr/Ex/Sdd",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "3. Bureau: Hr/Ex/Sdd",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "76371406-768c-4101-9c73-92d305b0834c",
+                  "type": "paragraph",
+                  "text": "4. Name of this Capital Asset: Exhibit 300 - Integrated Personnel Management System (IPMS)",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "The text identifies a capital asset named “Exhibit 300,” which refers to the Integrated Personnel Management System (IPMS).",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "d9c60e53-052d-4ff5-b0be-7032a6e9006b",
+                  "type": "paragraph",
+                  "text": "5. Unique Project (Investment) Identifier: (For IT investment only, see section 53. For all other, use agency ID system.) 014-00-01-02-01-1177-00",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "The text specifies a Unique Project (Investment) Identifier, noting that it applies only to IT investments (refer to section 53) and that other projects should use the agency ID system. The identifier is given as 014‑00‑01‑02‑01‑1177‑00.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "96f426b9-7723-47c7-bd52-663203064ecc",
+                  "type": "paragraph",
+                  "text": "6. What kind of investment will this be in FY2009? (Please NOTE: Investments moving to O&M in FY2009, with Planning/Acquisition activities prior to FY2009 should not select O&M. These investments should indicate their current status.) Mixed Life Cycle",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "The text asks what type of investment will occur in FY2009, noting that investments transitioning to O&M in FY2009—after planning or acquisition before FY2009—should not be classified as O&M but should state their current status. It identifies the investment as a Mixed Life Cycle.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "82f4fcd8-c4af-43b2-95dd-73ad9a8bcf0b",
+                  "type": "paragraph",
+                  "text": "8. Provide a brief summary and justification for this investment, including a brief description of how this closes in part or in whole an identified agency performance gap:",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "The instruction requests a concise summary and justification for an investment, detailing how it addresses an identified agency performance gap, either partially or fully.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "1b5fb6ee-83bd-4f75-ba5a-a6acfe0ff34a",
+                  "type": "paragraph",
+                  "text": "The Integrated Personnel Management System (IPMS) is a multi-year, mixed lifecycle program initiative that provides the Department of State (DoS) with superior human capital management in support of its diplomatic mission. The program's objectives include the continued upgrade of HR's technical architecture to meet availability, scalability, and security requirements; unification of disparate hardware platforms; elimination of redundant processes and duplicate data entry; and enhancement of business applications with amended regulations and legislation.",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "The Integrated Personnel Management System (IPMS) is a multi‑year, mixed‑lifecycle program that upgrades the Department of State’s human capital management. It aims to modernize HR’s technical architecture for availability, scalability, and security, unify disparate hardware platforms, eliminate redundant processes and duplicate data entry, and enhance business applications with updated regulations and legislation.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "f8026ff5-3311-48ca-b046-7f86e4197032",
+                  "type": "paragraph",
+                  "text": "IPMS incorporates input from the DoS/USAID Joint Management Council (JMC) and is aligned with the Joint Overseas HR Segment Architecture. IPMS supports the Secretary of State's Transformational Diplomacy and Diplomatic Readiness initiatives to improve the Department's institutional capacity to execute the President's foreign policy agenda, as well as four goals of the President's Management Agenda (PMA).",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "IPMS integrates input from the DoS/USAID Joint Management Council and aligns with the Joint Overseas HR Segment Architecture. It supports the Secretary of State’s Transformational Diplomacy and Diplomatic Readiness initiatives, strengthening the Department’s capacity to execute the President’s foreign policy agenda and the four goals of the President’s Management Agenda.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "18051b74-5801-479a-9b68-9dc02fde6298",
+                  "type": "paragraph",
+                  "text": "IPMS is comprised of four main integrated business components: the Global Employment Management System (GEMS), the HR Knowledge Center (KC), the Post Personnel System (PPS), and the Human Resources Online (HROnline) web portal. Together, these components reduce transaction-processing overhead, enhance enterprise-wide data sharing, improve data integrity and quality, and empower employees/supervisors with the ability to independently manage their personal assets.",
+                  "level": null,
+                  "page_start": 1,
+                  "page_end": 1,
+                  "summary": "IPMS consists of four integrated components—GEMS, the HR Knowledge Center, PPS, and HROnline—designed to streamline transaction processing, enhance enterprise-wide data sharing and data integrity, and empower employees and supervisors to independently manage their personal assets.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "9e93d91b-b986-4259-9a38-06561c5449c0",
+                  "type": "paragraph",
+                  "text": "initatives?\nIf \"yes,\" check all that apply:\nHuman Capital\nBudget Performance Integration\nExpanded E-Government\nRight Sized Overseas Presence",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text presents a survey question asking respondents to indicate whether they support certain initiatives. The options listed are Human Capital, Budget Performance Integration, Expanded E‑Government, and Right‑Sized Overseas Presence. The purpose is to collect feedback on these specific organizational or policy initiatives.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "3666facd-7926-49de-8621-b50a3378785b",
+                  "type": "paragraph",
+                  "text": "14. Does this investment support a program assessed using the Program Assessment Rating Tool (PART)? (For more information about the PART, visit www.whitehouse.gov/omb/part.)\nNo\na. If \"yes,\" does this investment address a weakness found during a PART review?\nNo\nb. If \"yes,\" what is the name of the PARTed program?\nc. If \"yes,\" what rating does the PART receive?",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text asks whether an investment supports a program that has been evaluated with the Program Assessment Rating Tool (PART). It confirms that the investment does not support a PART‑assessed program, and therefore the follow‑up questions about addressing PART weaknesses, program name, and rating are not applicable.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "3eeee859-c90e-4f25-83c2-b81a0430dcd0",
+                  "type": "paragraph",
+                  "text": "15. Is this investment for information technology?\nYes\nIf the answer to Question 15 is \"Yes,\" complete questions 16-23. If the answer is \"No,\" do not answer questions 16-23.\nFor information technology investments only:",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "Question 15 asks whether the investment is for information technology. If the answer is “Yes,” the respondent must complete questions 16‑23; if “No,” those subsequent questions are omitted. This instruction applies exclusively to IT‑related investments.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "62f38d82-3498-42f8-b308-7a6be6d0c49e",
+                  "type": "paragraph",
+                  "text": "16. What is the level of the IT Project? (per CIO Council PM Guidance)\nLevel 2",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The IT project is classified as Level 2 according to the CIO Council Project Management Guidance.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "76b8a550-a605-47c2-b1c7-176f6212a95f",
+                  "type": "paragraph",
+                  "text": "17. What project management qualifications does the Project Manager have? (per CIO Council PM Guidance)\n(1) Project manager has been validated as qualified for this investment",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The question asks for the project manager’s qualifications as required by CIO Council PM Guidance. It confirms that the project manager has been validated as qualified for this investment.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "63510deb-0213-4b02-81d6-afcbd695ebd6",
+                  "type": "paragraph",
+                  "text": "18. Is this investment or any project(s) within this investment identified as \"high risk\" on the Q4 - FY 2007 agency high risk report (per OMB Memorandum M-05-23)?\nNo",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The query asks whether the investment or any of its projects are identified as high risk in the Q4 FY 2007 agency high‑risk report, as required by OMB Memorandum M‑05‑23. The answer is no.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "7ce47b9e-86af-445a-a40d-6ace21f790b5",
+                  "type": "paragraph",
+                  "text": "19. Is this a financial management system?\nNo\na. If \"yes,\" does this investment address a FFMSA compliance area?\nN/A\n1. If \"yes,\" which compliance area:\n2. If \"no,\" what does it address?\nb. If \"yes,\" please identify the system name(s) and system acronym(s) as reported in the most recent financial systems inventory update required by Circular A-11 section 52\nN/A",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text asks whether an investment is a financial management system and, if so, whether it addresses a FFMSA compliance area. It requests identification of the compliance area, the system name(s) and acronym(s), and references the most recent financial systems inventory update required by Circular A‑11 section 52. The purpose is to confirm compliance and system details.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "fb64c1b7-d071-4d83-9ad4-2036a3e9868c",
+                  "type": "paragraph",
+                  "text": "21. If this project produces information dissemination products for the public, are these products published to the Internet in conformance with OMB Memorandum 05-04 and included in your agency inventory, schedules and priorities?\nYes",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The project confirms that any public information dissemination products will be published online in accordance with OMB Memorandum 05‑04 and will be incorporated into the agency’s inventory, schedules, and priorities.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "9e14a46c-cd52-403a-b48c-1ea3c5d0eaf9",
+                  "type": "paragraph",
+                  "text": "23. Are the records produced by this investment appropriately scheduled with the National Archives and Records Administration's approval?\nYes\nQuestion 24 must be answered by all Investments:",
+                  "level": null,
+                  "page_start": 2,
+                  "page_end": 2,
+                  "summary": "The text confirms that the records produced by the investment are appropriately scheduled with the National Archives and Records Administration (NARA) approval. It states that Question 23 has been answered affirmatively. Additionally, it notes that Question 24 must be answered by all investments.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "a33ceebd-6569-45a5-bc00-06a417eca8ed",
+              "type": "heading",
+              "text": "Section D: Performance Information (All Capital Assets)",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 5,
+              "summary": "The Integrated Personnel Management System (IPMS) Revision 6 performance information tables cover fiscal years 2005‑2007, 2007‑2008, and 2008, detailing strategic goals, measurement areas, categories, and indicators. Each table lists baselines, targets, and actual results to evaluate system performance, with the 2008 table specifically focusing on strengthening consumer and management capabilities. The 2008 data tracks technology reliability and availability through an SOA services indicator, noting a baseline of 69 HISM services, a target of 70, and plans to record actual results at fiscal year’s end.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "6f7a7126-7c5e-4f5b-b376-dd652abec4a2",
+                  "type": "table",
+                  "text": "Performance Information Table for the Integrated Personnel Management System (IPMS) (Revision 6), detailing fiscal years 2005 through 2007 with columns for Strategic Goal(s) Supported, Measurement Area, Measurement Category, Measurement Grouping, Measurement Indicator, Baseline, Target, and Actual Results.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The document is a performance information table for the Integrated Personnel Management System (IPMS) Revision 6, covering fiscal years 2005‑2007. It lists strategic goals supported, measurement areas, categories, groupings, indicators, baseline, target, and actual results to track and evaluate system performance.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "5ffe45a0-17df-4f04-93a2-9a1c832db482",
+                  "type": "table",
+                  "text": "Performance Information Table for the Integrated Personnel Management System (IPMS) covering fiscal years 2007 and 2008, detailing strategic goals, measurement areas, categories, indicators, baselines, targets, and actual results.",
+                  "level": null,
+                  "page_start": 4,
+                  "page_end": 4,
+                  "summary": "Performance Information Table for the Integrated Personnel Management System (IPMS) covering fiscal years 2007 and 2008, outlining strategic goals, measurement areas, categories, and indicators. It includes baselines, targets, and actual results to assess the system’s performance.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "7b161e8c-a14e-4be0-b972-41fa714a65d2",
+                  "type": "table",
+                  "text": "Performance Information Table listing fiscal year 2008, strategic goal of strengthening consumer and management capabilities, measurement area of technology, measurement category of reliability and availability, and measurement indicator of SOA services with a baseline of 69 HISM services, target to increase to 70, and actual results to be collected at the end of the fiscal year.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The document outlines a performance information table for fiscal year 2008, focusing on the strategic goal of strengthening consumer and management capabilities. It tracks technology reliability and availability through an SOA services indicator, with a baseline of 69 HISM services, a target of 70, and plans to collect actual results at the fiscal year’s end.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "98e441c4-5950-459b-8640-ee7b0af08fe9",
+              "type": "heading",
+              "text": "Section E: Security and Privacy (IT Capital Assets only)",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The privacy table for Planning & Operational Systems lists key IT assets—Gateway to State (GTS) ITASM 643, HR NET ITASM 866, and IPMS ITASM 951—indicating whether each is new, if a Privacy Impact Assessment (PIA) is required, and providing relevant links or explanations. It documents privacy assessment status and offers quick access to related resources. The instructions for completing columns d and f require a working link to a publicly posted PIA or an explanation if none exists, and similarly a link to a current SORN in the federal register or an explanation if absent, with a reminder that only functional, specific links are acceptable.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "64b517ea-f40a-4e6d-bc15-cd6e24e6554e",
+                  "type": "table",
+                  "text": "Planning & Operational Systems - Privacy Table listing systems such as Gateway to State (GTS) - ITASM 643, HR NET - ITASM 866, and IPMS - ITASM 951, indicating whether they are new systems, if a Privacy Impact Assessment (PIA) is required, and providing internet links or explanations.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "A privacy table for Planning & Operational Systems lists key systems—Gateway to State (GTS) ITASM 643, HR NET ITASM 866, and IPMS ITASM 951—showing whether each is a new system, if a Privacy Impact Assessment (PIA) is required, and providing relevant internet links or explanations. The table serves to document privacy assessment status and provide quick access to related resources for these systems.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "d3ef7dab-6e6a-4491-81f1-0f97c634baec",
+                  "type": "paragraph",
+                  "text": "Details for Text Options: Column (d): If yes to (c), provide the link(s) to the publicly posted PIA(s) with which this system is associated. If no to (c), provide an explanation why the PIA has not been publicly posted or why the PIA has not been conducted. Column (f): If yes to (e), provide the link(s) to where the current and up to date SORN is published in the federal register. If no to (e), provide an explanation why the SORN has not been published or why there is not a current and up to date SORN. Note: Working links must be provided to specific documents not general privacy websites. Non-working links will be considered as a blank field.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The text specifies how to complete columns d and f of a form: if a system has a publicly posted PIA, a working link to the specific document must be provided; otherwise an explanation is required. Similarly, if a current SORN exists, a link to its federal‑register publication is required; if not, an explanation must be given, with a reminder that only functional, specific links count.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "73e73b23-01fb-4ae0-8c34-95d5bbfd2091",
+              "type": "heading",
+              "text": "Section F: Enterprise Architecture (EA) (IT Capital Assets only)",
+              "level": 3,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The investment must be incorporated into the agency’s Enterprise Architecture (EA) and Capital Planning and Investment Control (CPIC) process, and mapped to support the Functional Enterprise Architecture (FEA). The business case must demonstrate how the investment links to the business, performance, data, services, application, and technology layers of the EA. The investment is included in the agency’s target enterprise architecture and EA Transition Strategy, and was identified in the most recent annual EA Assessment as IPMS.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "93cccfa6-4aa3-4613-92c7-48ad3f526b55",
+                  "type": "paragraph",
+                  "text": "In order to successfully address this area of the capital asset plan and business case, the investment must be included in the agency's EA and Capital Planning and Investment Control (CPIC) process and mapped to and supporting the FEA. The business case must demonstrate the relationship between the investment and the business, performance, data, services, application, and technology layers of the agency's EA.",
+                  "level": null,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The investment must be incorporated into the agency’s Enterprise Architecture (EA) and Capital Planning and Investment Control (CPIC) process, and mapped to support the Functional Enterprise Architecture (FEA). The business case must demonstrate how the investment links to the business, performance, data, services, application, and technology layers of the EA.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "3f5188c6-a069-440b-9093-4c93d6134d4a",
+                  "type": "heading",
+                  "text": "1. Is this investment included in your agency's target enterprise architecture?",
+                  "level": 4,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The investment is included in the agency's target enterprise architecture. No explanation is required because the answer is affirmative.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "35c505de-76bd-41db-913d-9b43b0976f06",
+                      "type": "paragraph",
+                      "text": "Yes",
+                      "level": null,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "Yes",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "a9b5cbfa-3e26-4938-898e-6e432dd2b196",
+                      "type": "heading",
+                      "text": "a. If \"no,\" please explain why?",
+                      "level": 5,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "a. If \"no,\" please explain why?",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "dcd4f8ac-55a5-4bc7-a45a-14030e63934f",
+                  "type": "heading",
+                  "text": "2. Is this investment included in the agency's EA Transition Strategy?",
+                  "level": 4,
+                  "page_start": 5,
+                  "page_end": 5,
+                  "summary": "The investment is included in the agency’s EA Transition Strategy. The investment identified in the most recent annual EA Assessment is IPMS.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "17eff5db-7e45-478f-976c-b51309defd64",
+                      "type": "paragraph",
+                      "text": "Yes",
+                      "level": null,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "Yes",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "6ca7cb16-1122-4bf8-8458-2f6ddb01fff1",
+                      "type": "heading",
+                      "text": "a. If \"yes,\" provide the investment name as identified in the Transition Strategy provided in the agency's most recent annual EA Assessment.",
+                      "level": 5,
+                      "page_start": 5,
+                      "page_end": 5,
+                      "summary": "If the answer is “yes,” provide the investment name identified in the Transition Strategy of the agency’s most recent annual EA Assessment. The investment in question is IPMS.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": [
+                        {
+                          "id": "a9b4e461-470c-4419-9ff4-e263affa964d",
+                          "type": "paragraph",
+                          "text": "IPMS",
+                          "level": null,
+                          "page_start": 5,
+                          "page_end": 5,
+                          "summary": "IPMS",
+                          "embedding": null,
+                          "paper_name": null,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "4c769d72-2400-400e-9dc0-9f9ceb6151f7",
+              "type": "heading",
+              "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+              "level": 3,
+              "page_start": 6,
+              "page_end": 6,
+              "summary": "The exhibit details a major IT investment in knowledge, content, and customer‑relationship management, guided by eGov.gov, and catalogs the Integrated Personnel Management System (IPMS) components. It lists key services—Data Mart, Data Warehouse, Extraction & Transformation, Loading & Archiving, Meta Data Management, Data Integration, and Enterprise Application Integration—along with their descriptions, FEA SRM service domains, service types, reuse status, and funding percentages. This structured overview provides a comprehensive view of IPMS services and their allocation.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "d8818238-8e64-43a4-a9b0-f5988f2956ee",
+                  "type": "heading",
+                  "text": "4. Service Component Reference Model (SRM) Table.",
+                  "level": 4,
+                  "page_start": 6,
+                  "page_end": 6,
+                  "summary": "The table outlines the service components funded by a major IT investment in knowledge management, content management, customer relationship management, and related capabilities, following guidance from eGov.gov. It catalogs IPMS components such as Data Mart, Data Warehouse, Extraction and Transformation, Loading and Archiving, Meta Data Management, Data Integration, and Enterprise Application Integration, detailing each component’s name, description, FEA SRM service domain, service type, reuse status, and funding percentage. This structured overview provides a comprehensive view of the IPMS services and their allocation.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "3c63c381-b62e-48d3-a374-fcef78ce3b36",
+                      "type": "paragraph",
+                      "text": "Identify the service components funded by this major IT investment in knowledge management, content management, customer relationship management, and other related capabilities. For guidance regarding components, please refer to http://www.egov.gov.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "Identify the service components funded by a major IT investment in knowledge management, content management, customer relationship management, and related capabilities, using guidance from http://www.egov.gov.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "ec85723f-0f7e-484a-84e1-4a446a448a8f",
+                      "type": "table",
+                      "text": "A table listing service components for the Integrated Personnel Management System (IPMS), including columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, Internal or External Reuse, and BY Funding Percentage. Rows include Data Mart, Data Warehouse, Extraction and Transformation, Loading and Archiving, Meta Data Management, Data Integration, and Enterprise Application Integration.",
+                      "level": null,
+                      "page_start": 6,
+                      "page_end": 6,
+                      "summary": "The text describes a table of Integrated Personnel Management System (IPMS) service components, listing each component’s name, description, FEA SRM service domain, service type, reuse status, and funding percentage. It catalogs components such as Data Mart, Data Warehouse, Extraction and Transformation, Loading and Archiving, Meta Data Management, Data Integration, and Enterprise Application Integration to provide a structured overview of IPMS services.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "012459b1-4efc-40a5-9131-fc88082adb56",
+              "type": "heading",
+              "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+              "level": 3,
+              "page_start": 7,
+              "page_end": 8,
+              "summary": "The Integrated Personnel Management System (IPMS) Revision 6 includes a “4. Service Component Reference Model (SRM) Table” that catalogs key agency service components—such as knowledge management, content management, customer relationship management, instrumentation and testing, software development, resource planning, skills management, team/org management, workforce acquisition, awards, and benefit management—detailing each component’s name, description, FEA SRM service domain, service type, reuse status, and funding percentage. This table, appearing on page 7 of 15 and dated September 11, 2007, serves as a reference for identifying and reusing components within the FEA SRM framework and directs readers to http://www.e.gov.gov for guidance on major IT investment funding. It provides a structured overview for service management and funding analysis.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "ef632c61-9058-4a1f-a293-2dcc3e242107",
+                  "type": "heading",
+                  "text": "4. Service Component Reference Model (SRM) Table.",
+                  "level": 4,
+                  "page_start": 7,
+                  "page_end": 8,
+                  "summary": "The “4. Service Component Reference Model (SRM) Table” catalogs key agency service components—such as knowledge management, content management, customer relationship management, instrumentation and testing, software development, resource planning and allocation, skills management, team/org management, workforce acquisition/optimization, awards management, and benefit management—providing each component’s name, description, FEA SRM service domain, service type, reuse status, and funding percentage. It serves as a reference for identifying and reusing these components within the FEA SRM framework and directs readers to http://www.e.gov.gov for guidance on major IT investment funding. The table appears on page 7 of 15, dated Tuesday, September 11, 2007 at 12:16 AM, offering a structured overview for service management and funding analysis.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "5d07bab9-4a21-4d1c-afec-bb79f01f08d2",
+                      "type": "paragraph",
+                      "text": "Identify the service components funded by this major IT investment (e.g., knowledge management, content management, customer relationship management, etc.). To provide guidance regarding components, please refer to http://www.e.gov.gov.",
+                      "level": null,
+                      "page_start": 7,
+                      "page_end": 7,
+                      "summary": "The text requests identification of the service components funded by a major IT investment, such as knowledge management, content management, and customer relationship management, and directs the reader to http://www.e.gov.gov for guidance.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "5febe38f-fa22-489e-a6b7-a56b2d4fd860",
+                      "type": "table",
+                      "text": "A table listing service components with columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, Service Component Reused UPN, Internal or External Reuse, and BY Funding Percentage. Rows include Instrumentation and Testing, Software Development, Resource Planning and Allocation, and Skills Management.",
+                      "level": null,
+                      "page_start": 7,
+                      "page_end": 7,
+                      "summary": "The table catalogs agency service components, listing each component’s name, description, FEA SRM service domain and type, reuse status (internal or external), and funding percentage. It includes components such as Instrumentation and Testing, Software Development, Resource Planning and Allocation, and Skills Management, providing a structured overview for service management and funding analysis.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "7b135ee7-ea13-4e0b-8428-b254644e0aff",
+                      "type": "paragraph",
+                      "text": "Tuesday, September 11, 2007 - 12:16 AM Page 7 of 15",
+                      "level": null,
+                      "page_start": 7,
+                      "page_end": 7,
+                      "summary": "Timestamp: Tuesday, September 11, 2007 at 12:16 AM; page reference: page 7 of 15.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "49c2edc4-ff7f-4177-b98f-b50f7659ef3a",
+                      "type": "table",
+                      "text": "A table titled '4. Service Component Reference Model (SRM) Table' listing service components such as Team/Org Management, Workforce Acquisition/Optimization, Awards Management, and Benefit Management, with columns for Agency Component Name, Description, FEA SRM Service Domain, FEA SRM Service Type, and Reuse status.",
+                      "level": null,
+                      "page_start": 8,
+                      "page_end": 8,
+                      "summary": "The table “4. Service Component Reference Model (SRM) Table” catalogs key service components—Team/Org Management, Workforce Acquisition/Optimization, Awards Management, and Benefit Management—alongside their Agency Component Name, Description, FEA SRM Service Domain, Service Type, and Reuse status. It serves as a reference for identifying and reusing these components within the FEA SRM framework.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "249129c1-3534-4312-8398-e6da67bee872",
+              "type": "heading",
+              "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+              "level": 3,
+              "page_start": 9,
+              "page_end": 9,
+              "summary": "Exhibit 300 (Revision 6) presents the Integrated Personnel Management System (IPMS) and its Service Component Reference Model (SRM), which lists service components funded by a major IT investment and links to detailed guidance at http://www.egov.gov. The SRM table catalogs each component’s name, description, FEA SRM service domain and type, reused name and UPID, reuse status, and funding percentage, covering areas such as Career Development, Education/Training, Health and Safety, Personnel Administration, and Recruiting. This structured overview facilitates effective management of service components across the organization.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "f372b8d2-1ef0-46ea-82b6-09266af2ec54",
+                  "type": "heading",
+                  "text": "4. Service Component Reference Model (SRM) Table.",
+                  "level": 4,
+                  "page_start": 9,
+                  "page_end": 9,
+                  "summary": "The Service Component Reference Model (SRM) table identifies service components funded by a major IT investment and directs readers to http://www.egov.gov for detailed guidance. It catalogs each component’s name, description, FEA SRM service domain and type, reused name and UPID, reuse status, and funding percentage, covering areas such as Career Development and Retention, Education/Training, Health and Safety, Personnel Administration, and Recruiting. This structured overview supports effective service component management.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "b3e0d2c8-126f-48ac-8c38-9dfe264cb3d2",
+                      "type": "paragraph",
+                      "text": "Identify the service components funded by this major IT investment (e.g., ...). For detailed guidance regarding components, please refer to http://www.egov.gov.",
+                      "level": null,
+                      "page_start": 9,
+                      "page_end": 9,
+                      "summary": "The text requests identification of the service components funded by a major IT investment, and directs readers to http://www.egov.gov for detailed guidance on those components.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "ed6187c1-5c70-423a-8396-20425ae40512",
+                      "type": "table",
+                      "text": "A table listing service components with columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, Service Component Reused Name, Service Component Reused UPID, Internal or External Reuse, and BY Funding Percentage. Rows include entries for Career Development and Retention, Education/Training, Health and Safety, Personnel Administration, and Recruiting.",
+                      "level": null,
+                      "page_start": 9,
+                      "page_end": 9,
+                      "summary": "The table catalogs service components, listing each component’s name, description, FEA SRM service domain and type, reused name and UPID, reuse status (internal or external), and funding percentage. It includes components such as Career Development and Retention, Education/Training, Health and Safety, Personnel Administration, and Recruiting, providing a structured overview for service component management.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "f6e50455-3a28-4625-b12d-8a3cc56c19de",
+                      "type": "paragraph",
+                      "text": "Tuesday, September 11, 2007 - 12:16 AM Page 9 of 15",
+                      "level": null,
+                      "page_start": 9,
+                      "page_end": 9,
+                      "summary": "Timestamp: Tuesday, September 11, 2007 at 12:16 AM; page reference: page 9 of 15.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d7657d77-d9ca-4449-ac7f-4a5cfca0c16c",
+              "type": "heading",
+              "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+              "level": 3,
+              "page_start": 10,
+              "page_end": 10,
+              "summary": "Exhibit 300 presents the Integrated Personnel Management System (IPMS) Revision 6, detailing the Service Component Reference Model (SRM) table that lists service components funded by a major IT investment. The table catalogs each component’s name, description, FEA SRM service domain and type, reused component name and UPI, and indicates whether reuse is internal or external, along with the BY funding percentage. This documentation captures component details, reuse relationships, and funding allocation, directing readers to a specific website for further guidance.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "fafa07d2-695a-4418-9d24-314f3f0a992e",
+                  "type": "heading",
+                  "text": "4. Service Component Reference Model (SRM) Table.",
+                  "level": 4,
+                  "page_start": 10,
+                  "page_end": 10,
+                  "summary": "The Service Component Reference Model (SRM) table identifies service components funded by a major IT investment and directs readers to a specific website for detailed guidance. It catalogs each component’s name, description, FEA SRM service domain and type, reused component name and UPI, and indicates whether the reuse is internal or external, along with the BY funding percentage. This documentation captures component details, reuse relationships, and funding allocation for organizational service management.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "0e3fd04f-3c41-46dc-b007-1aef39e087b9",
+                      "type": "paragraph",
+                      "text": "Identify the service components funded by this major IT investment (e.g., ...). For detailed guidance regarding components, please refer to http://www.e.gov.gov.",
+                      "level": null,
+                      "page_start": 10,
+                      "page_end": 10,
+                      "summary": "The text requests identification of the service components funded by a major IT investment and directs readers to a specific website for detailed guidance on those components.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "c68e5d5d-248b-4f2d-9475-1f45ad6339b8",
+                      "type": "table",
+                      "text": "A table listing service components with columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, Service Component Reused Name, Service Component Reused UPI, Internal or External Reuse, and BY Funding Percentage.",
+                      "level": null,
+                      "page_start": 10,
+                      "page_end": 10,
+                      "summary": "A table catalogs service components, listing each component’s name and description, its FEA SRM service domain and type, the reused component name and UPI, whether the reuse is internal or external, and the BY funding percentage. The table serves to document component details, reuse relationships, and funding allocation for organizational service management.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "5e73674c-ff0c-4303-867d-e9d2c8a84c48",
+              "type": "heading",
+              "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+              "level": 3,
+              "page_start": 11,
+              "page_end": 11,
+              "summary": "Exhibit 300 presents the Integrated Personnel Management System (IPMS) Revision 6, detailing the Service Component Reference Model (SRM) table that catalogs agency service components funded by a major IT investment. The table lists each component’s name, description, FEA SRM service domain, service type, and additional details, with examples such as Management, Organizational Management, Assistance: Request, Information Mapping/Taxonomy, Information Sharing, Knowledge Capture, Record Linking/Association, Query, and Identification and Authentication. The entry, dated Tuesday, September 11, 2007 at 12:16 AM, appears on page 11 of 15 and directs readers to http://www.egov.gov for further guidance.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "8dda12ad-46c3-4060-ba23-c207c8e4b266",
+                  "type": "heading",
+                  "text": "4. Service Component Reference Model (SRM) Table.",
+                  "level": 4,
+                  "page_start": 11,
+                  "page_end": 11,
+                  "summary": "The document outlines the Service Component Reference Model (SRM) table, cataloging agency service components funded by a major IT investment and directing readers to http://www.egov.gov for detailed guidance. The table lists each component’s name, description, FEA SRM service domain, service type, and additional details, including examples such as Management, Organizational Management, Assistance: Request, Information Mapping/Taxonomy, Information Sharing, Knowledge Capture, Record Linking/Association, Query, and Identification and Authentication. The entry is dated Tuesday, September 11, 2007 at 12:16 AM and appears on page 11 of 15.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "48c5f86f-a2bb-4b25-b426-c127c78b12eb",
+                      "type": "paragraph",
+                      "text": "Identify the service components funded by this major IT investment (e.g., ...). For detailed guidance regarding components, please refer to http://www.egov.gov.",
+                      "level": null,
+                      "page_start": 11,
+                      "page_end": 11,
+                      "summary": "The text requests identification of the service components funded by a major IT investment, and directs readers to http://www.egov.gov for detailed guidance on those components.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "e7ff2be4-0277-4d66-a913-2b54fdd0fa43",
+                      "type": "table",
+                      "text": "A table listing service components with columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, and other details. Rows include Management, Organizational Management, Assistance: Request, Information Mapping / Taxonomy, Information Sharing, Knowledge Capture, Record Linking / Association, Query, and Identification and Authentication.",
+                      "level": null,
+                      "page_start": 11,
+                      "page_end": 11,
+                      "summary": "The text describes a table that catalogs agency service components, listing each component’s name, description, FEA SRM service domain, service type, and additional details. It includes components such as Management, Organizational Management, Assistance: Request, Information Mapping/Taxonomy, Information Sharing, Knowledge Capture, Record Linking/Association, Query, and Identification and Authentication, illustrating the scope of services within the FEA SRM framework.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "f2b1ec65-c286-43b5-a591-da9c9033dcca",
+                      "type": "paragraph",
+                      "text": "Tuesday, September 11, 2007 - 12:16 AM Page 11 of 15",
+                      "level": null,
+                      "page_start": 11,
+                      "page_end": 11,
+                      "summary": "The text provides a timestamp and page reference: Tuesday, September 11, 2007 at 12:16 AM, page 11 of 15.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "4c9d36fa-5dfa-4c6b-90d8-0141ebe3baeb",
+              "type": "heading",
+              "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+              "level": 3,
+              "page_start": 12,
+              "page_end": 14,
+              "summary": "Exhibit 300 (Revision 6) presents the Integrated Personnel Management System (IPMS) and a Service Component Reference Model (SRM) table that catalogs funded components—such as knowledge management, content management, customer relationship management, and system resource monitoring—listing each component’s name, description, FEA SRM service domain, service type, and BY funding percentage, with new items marked “NEW” and reused components identified by name and UPI to distinguish internal versus external reuse, including E‑Gov services. The table also records funding allocations, noting that percentages may not sum to 100 % if funds are transferred to another agency. A mapping table aligns these SRM components (e.g., software development, information sharing, identification and authentication) with the FEA Technical Reference Model (TRM) service areas, categories, standards, and detailed service specifications, requiring agencies to provide vendor or product names, technical standards, model or version numbers, and to demonstrate compliance with TRM. The application will leverage existing government components such as FirstGov and Pay.Gov.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "d7702864-beb1-4ab2-bb1b-82b607a407b5",
+                  "type": "heading",
+                  "text": "4. Service Component Reference Model (SRM) Table.",
+                  "level": 4,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "The Service Component Reference Model (SRM) table catalogs funded service components—such as knowledge management, content management, customer relationship management, and System Resource Monitoring—listing each component’s name, description, FEA SRM service domain, service type, and BY funding percentage, with new or unlisted items marked “NEW.” Reused components must be identified by their specific name and the Unique Project Identifier (UPI) from the OMB Ex 300 or Ex 53 submission, distinguishing internal reuse within a department from external reuse across agencies, including E‑Gov services. The table also records the percentage of requested funding allocated to each component, noting that these percentages may not sum to 100 % if funds are transferred to another agency.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "58fa6c70-e16e-4c0f-8b13-755b733e1f7c",
+                      "type": "paragraph",
+                      "text": "Identify the service components funded by this major IT investment (e.g., knowledge management, content management, customer relationship management, etc.). Provide this information in the format of the following table. For detailed guidance regarding components, please refer to http://www.e.gov.gov.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "The text requests identification of the service components funded by a major IT investment, listing examples such as knowledge management, content management, and customer relationship management. It asks for this information to be presented in a table format and directs readers to a guidance URL for detailed component definitions.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "e856d80e-a662-4435-affb-c031f87d4eee",
+                      "type": "table",
+                      "text": "A table listing service components with columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, and BY Funding Percentage. It includes entries for components such as 'System Resource Monitoring' and 'System Resource Monitoring' with descriptions related to user authentication and system capabilities.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "The text describes a table that catalogs service components, listing columns for component name, description, FEA SRM service domain, service type, and BY funding percentage. It includes entries such as “System Resource Monitoring,” with descriptions covering user authentication and system capabilities, indicating the table’s purpose is to document and classify these components.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "51b5ff06-c65a-4583-8a72-3f29e6dbff10",
+                      "type": "paragraph",
+                      "text": "a. Use existing SRM Components or identify as \"NEW\". A \"NEW\" component is one not already identified as a service component in the FEA SRM.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "Use existing SRM components or label new ones as “NEW” if they are not already identified as a service component in the FEA SRM.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "978b9196-21ea-4734-a7b8-ae2efb4c62f9",
+                      "type": "paragraph",
+                      "text": "b. A reused component is one being funded by another investment. Rather than answer yes or no, identify the reused service component funded by the other investment using the Unique Project Identifier (UPI) code from the OMB Ex 300 or Ex 53 submission.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "The text explains that a reused component is one funded by another investment and requires identification of the specific component rather than a simple yes/no answer. It instructs to use the Unique Project Identifier (UPI) code from the OMB Ex 300 or Ex 53 submission to specify the reused service component.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "0efd8c4f-9731-410e-b572-7d658b01f82f",
+                      "type": "paragraph",
+                      "text": "c. \"Internal\" reuse is within an agency. For example, one agency within a department is reusing a service component provided by another agency within the same department. \"External\" reuse is one agency within a department reusing a service component provided by another agency in another department. A good example of this is an E-Gov initiative service being reused by multiple organizations across the federal government.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "The passage distinguishes between “internal” reuse—where one agency within a department reuses a service component from another agency in the same department—and “external” reuse—where an agency reuses a component from an agency in a different department, such as an E‑Gov service used across the federal government. It highlights the scope and examples of service component sharing across agencies.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "79e48412-c5f9-4948-954b-9f04e1c29bf8",
+                      "type": "paragraph",
+                      "text": "d. Please provide the percentage of the BY requested funding amount used for each service component listed in the table. If a funding amount is transferred to another agency to pay for the service. The percentages in the column can, but are not required to, add up to 100%.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "The text requests the percentage of the requested funding allocated to each service component listed in a table, noting that if funds are transferred to another agency, the percentages may not sum to 100%.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1d8ea17e-b856-4724-81a5-610be198f76a",
+                  "type": "heading",
+                  "text": "5. Technical Reference Model (TRM) Table.",
+                  "level": 4,
+                  "page_start": 12,
+                  "page_end": 12,
+                  "summary": "The request requires demonstrating how a major IT investment aligns with the FEA Technical Reference Model (TRM) by listing relevant Service Areas, Categories, Standards, and Service Specifications. A mapping table is provided that aligns FEA SRM components—such as Software Development, Information Sharing, and Identification and Authentication—with corresponding TRM service areas, categories, standards, and specifications. This table shows the specific standards and specifications that support each component, illustrating the investment’s compliance with the TRM framework.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "7dbc2643-1591-4a4d-93d7-e88e1a9a2605",
+                      "type": "paragraph",
+                      "text": "To demonstrate how this major IT investment aligns with the FEA Technical Reference Model (TRM), please list the Service Areas, Categories, Standards, and Service Specifications supporting this IT investment.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "The request asks to demonstrate how a major IT investment aligns with the FEA Technical Reference Model (TRM) by listing the relevant Service Areas, Categories, Standards, and Service Specifications that support the investment.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "398bf580-f99b-49ed-8cbc-5c3a37804bdc",
+                      "type": "table",
+                      "text": "A table mapping FEA SRM Components to FEA TRM Service Areas, FEA TRM Service Category, FEA TRM Service Standard, and Service Specification. It lists various components like Software Development, Information Sharing, and Identification and Authentication with their corresponding standards and specifications.",
+                      "level": null,
+                      "page_start": 12,
+                      "page_end": 12,
+                      "summary": "The text describes a mapping table that aligns FEA SRM components with FEA TRM service areas, categories, standards, and specifications. It lists components such as Software Development, Information Sharing, and Identification and Authentication along with their corresponding standards and specifications.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "4478cb8e-5be1-4b2e-b78d-40b5c228cf35",
+                  "type": "heading",
+                  "text": "6. Technical Reference Model (TRM) Table.",
+                  "level": 4,
+                  "page_start": 13,
+                  "page_end": 13,
+                  "summary": "The table demonstrates how a major IT investment aligns with the FEA Technical Reference Model (TRM) by mapping relevant Service Areas, Categories, Standards, and Service Specifications. It catalogs FEA SRM components alongside TRM service areas, categories, and standards, and includes detailed service specifications such as vendor and product names. This organization provides a clear reference for components, services, and compliance criteria within the FEA framework.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "31a6bbdd-8f61-4272-acea-81842956bb70",
+                      "type": "paragraph",
+                      "text": "To demonstrate how this major IT investment aligns with the FEA Technical Reference Model (TRM), please list the Service Areas, Categories, Standards, and Service Specifications supporting this IT investment.",
+                      "level": null,
+                      "page_start": 13,
+                      "page_end": 13,
+                      "summary": "The request asks to demonstrate how a major IT investment aligns with the FEA Technical Reference Model (TRM) by listing the relevant Service Areas, Categories, Standards, and Service Specifications that support the investment.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "8321d1f5-4885-4ca8-bf68-b020422ec63e",
+                      "type": "table",
+                      "text": "A table listing FEA SRM Components, FEA TRM Service Areas, FEA TRM Service Categories, FEA TRM Service Standards, and Service Specifications (e.g., vendor and product name).",
+                      "level": null,
+                      "page_start": 13,
+                      "page_end": 13,
+                      "summary": "The content describes a table that catalogs FEA SRM components alongside FEA TRM service areas, categories, and standards, and includes detailed service specifications such as vendor and product names. It serves to organize and reference the components, services, and compliance criteria within the FEA framework.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "8b685905-ece8-48aa-8b93-d45e4aca8e7c",
+                  "type": "heading",
+                  "text": "6. Technical Reference Model (TRM) Table.",
+                  "level": 4,
+                  "page_start": 14,
+                  "page_end": 14,
+                  "summary": "The Technical Reference Model (TRM) table aligns a major IT investment with the FEA TRM by cataloging FEA SRM components, TRIM service areas, categories, and detailed service specifications, with each SRM component listed in separate rows when supported by multiple TRIM specifications. Agencies must populate the Service Specification column with the technical standard or vendor product, mapping it to the corresponding TRIM Service Standard and including model or version numbers to ensure clear identification of the service’s technical basis and versioning. The application will utilize existing government components such as FirstGov and Pay.Gov.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "20ba72d6-8f9a-48e8-8b99-97358db1089c",
+                      "type": "paragraph",
+                      "text": "a. To demonstrate how this major IT investment aligns with the FEA Technical Reference Model (TRM), please list the Service Areas, Categories, Standards, and Service Specifications supporting this IT investment.",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "The request asks to show how a major IT investment aligns with the FEA Technical Reference Model (TRM) by listing the relevant Service Areas, Categories, Standards, and Service Specifications that support the investment.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "159da65f-092d-44ab-ac5e-278375e1c3e9",
+                      "type": "table",
+                      "text": "A table listing FEA SRM Components, FEA TRIM Service Areas, FEA TRIM Service Categories, and Service Specifications supporting the IT investment.",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "The content describes a table that catalogs FEA SRM components, FEA TRIM service areas, service categories, and detailed service specifications, all aimed at supporting an IT investment.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "7891ecf0-b8a0-43ce-b7de-561bd0652720",
+                      "type": "paragraph",
+                      "text": "a. Service Components identified in the previous question should be entered in this column. Please enter multiple rows for FEA SRM Components supported by multiple TRIM Service Specifications.",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "Enter the service components identified earlier into this column, creating separate rows for each FEA SRM component that is supported by multiple TRIM Service Specifications.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "e84325b6-ebc5-45e7-9ada-54bf9de0cf96",
+                      "type": "paragraph",
+                      "text": "b. In the Service Specification field, agencies should provide information on the specified technical standard or vendor product mapped to the FEA TRIM Service Standard, including model or version numbers, as appropriate.",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "Agencies must list the technical standard or vendor product in the Service Specification field, mapping it to the FEA TRIM Service Standard and including model or version numbers as needed. This ensures clear identification of the service’s technical basis and versioning.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "8d1eb68b-5415-4626-8a61-55a9f09c5aaa",
+                      "type": "paragraph",
+                      "text": "6. Will the application leverage existing components and/or applications across the Government (i.e., FirstGov, Pay.Gov, etc?)",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "The question asks whether the application will utilize existing government components or applications, such as FirstGov and Pay.Gov.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "f37b880b-a258-4440-93d4-56fd43e7868b",
+                      "type": "paragraph",
+                      "text": "Yes",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "Yes",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ee22893e-62e0-4866-9f43-e113f676ce9a",
+              "type": "heading",
+              "text": "Exhibit 300: Part II: Planning, Acquisition and Performance Information",
+              "level": 3,
+              "page_start": 14,
+              "page_end": 14,
+              "summary": "Risk management for capital assets requires an early‑phase assessment, a risk‑adjusted life‑cycle cost estimate, and a strategy to eliminate, mitigate, or manage risk, with continuous oversight throughout the investment’s life‑cycle. The Risk Management Plan, established on 7/26/2007, has remained largely unchanged since the last OMB submission. If a plan does not yet exist, one will be developed.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "c1e1544c-567c-45b7-8fb7-9d8f7f6d0e71",
+                  "type": "heading",
+                  "text": "Section B: Risk Management (All Capital Assets)",
+                  "level": 4,
+                  "page_start": 14,
+                  "page_end": 14,
+                  "summary": "Risk management for all capital assets requires an early‑phase risk assessment, a risk‑adjusted life‑cycle cost estimate, and a strategy to eliminate, mitigate, or manage risk, with continuous active oversight throughout the investment’s life‑cycle. The investment’s Risk Management Plan was established on 7/26/2007 and has not been significantly altered since the previous OMB submission. If a plan does not yet exist, one will be developed.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": [
+                    {
+                      "id": "06357d7e-fc2d-4e40-b0f2-c9cc2c1ee153",
+                      "type": "paragraph",
+                      "text": "You should have performed a risk assessment during the early planning and initial concept phase of this investment's life-cycle, developed a risk-adjusted life-cycle cost estimate and a plan to eliminate, mitigate or manage risk, and be actively managing risk throughout the investment's life-cycle.",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "The text emphasizes that a risk assessment should be conducted during the early planning and concept phase of an investment, followed by the creation of a risk‑adjusted life‑cycle cost estimate and a strategy to eliminate, mitigate, or manage risk, with continuous active risk management throughout the investment’s life‑cycle.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "80f48b35-abe4-43e5-93f9-5cfcb1f6bcb7",
+                      "type": "paragraph",
+                      "text": "1. Does the investment have a Risk Management Plan?",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "1. Does the investment have a Risk Management Plan?",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "37d897c3-d6ea-4e1c-b0e1-a095ee0bd9ff",
+                      "type": "paragraph",
+                      "text": "a. If \"yes,\" what is the date of the plan?",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "The text poses a conditional question: if the answer is “yes,” it requests the date of the plan.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "860f6301-1a82-4036-bace-5f9a82c02aa3",
+                      "type": "paragraph",
+                      "text": "7/26/2007",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "7/26/2007",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "5e47b513-e607-4bfa-8eb5-dc51308b04b3",
+                      "type": "paragraph",
+                      "text": "b. Has the Risk Management Plan been significantly changed since last year's submission to OMB?",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "Question about whether the Risk Management Plan has been significantly altered since the previous year's submission to OMB.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "07c16a95-ba38-410d-868b-756b9d6c41ec",
+                      "type": "paragraph",
+                      "text": "No",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "No",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "60d8e666-8e98-4e22-8e2f-5f91b27c95c3",
+                      "type": "paragraph",
+                      "text": "c. If \"yes,\" describe any significant changes:",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "c. If \"yes,\" describe any significant changes:",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "2bddd333-1b37-44c0-b9ee-366c4fce4453",
+                      "type": "paragraph",
+                      "text": "N/A",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "N/A",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    },
+                    {
+                      "id": "c3f91834-6177-4fbc-8e9c-63010ba5cb5e",
+                      "type": "paragraph",
+                      "text": "2. If there currently is no plan, will a plan be developed?",
+                      "level": null,
+                      "page_start": 14,
+                      "page_end": 14,
+                      "summary": "Question about whether a plan will be developed if none currently exists.",
+                      "embedding": null,
+                      "paper_name": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "10a2285d-f2e6-48fc-8a75-daff6d4dc24f",
+              "type": "heading",
+              "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+              "level": 3,
+              "page_start": 15,
+              "page_end": 15,
+              "summary": "The exhibit presents a risk‑adjusted life‑cycle cost estimate for the Integrated Personnel Management System (IPMS), incorporating both identified and potential future risks. It outlines a conservative schedule grounded in realistic maintenance and implementation timelines for IPMS applications. A detailed bottom‑up effort analysis, informed by lessons learned, is used to set realistic budget and schedule expectations.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "776470b7-1d9d-4209-8fac-c391667b946a",
+                  "type": "paragraph",
+                  "text": "The life cycle cost estimate is risk adjusted to account for currently identified program risks and also takes into account the likelihood that additional risks will materialize throughout the project life cycle. The project schedule is based on a conservative estimate of the time required to maintain and implement new applications within IPMS. A detailed analysis of the program's subprojects (\"bottoms-up\" analysis), taking into account lessons learned, is conducted by management and subject matter experts to assess the current and future level of effort required to meet the investment's objectives. This more conservative approach uses realistic expectations, rather than best case scenarios to develop the investment's budget and schedule.",
+                  "level": null,
+                  "page_start": 15,
+                  "page_end": 15,
+                  "summary": "The text explains a risk‑adjusted life‑cycle cost estimate that incorporates both identified and potential future risks, and a conservative schedule based on realistic maintenance and implementation times for IPMS applications. It also describes a detailed bottom‑up effort analysis that uses lessons learned to set realistic budget and schedule expectations.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

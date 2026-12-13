@@ -12,8 +12,9 @@ from huggingface_hub import hf_hub_download
 from langsmith import evaluate
 
 from hipath.graph import query_graph
-from evaluation_ls.evaluators import (answer_correct, abstention, page_recall,
-                                      page_precision, n_attempts, pages_verified)
+from evaluation_ls.evaluators import (answer_correct, abstained, abstain_recall,
+                                      false_abstain, page_recall, page_precision,
+                                      n_attempts, pages_verified)
 
 DATASET = "mmlb-pilot-v1"
 
@@ -87,10 +88,10 @@ if __name__ == "__main__":
         evaluate(
             target,
             data=DATASET,
-            evaluators=[answer_correct, abstention, page_recall,
-                        page_precision, n_attempts, pages_verified],
+            evaluators=[answer_correct, abstained, abstain_recall, false_abstain,
+                        page_recall, page_precision, n_attempts, pages_verified],
             experiment_prefix=f"hipath-{name}",
             metadata={**knobs, "condition": name, "run_group": str(uuid.uuid4())[:8]},
             num_repetitions=3,
-            max_concurrency=1,          # free-tier rate limits
+            max_concurrency=1,           # free-tier rate limits
         )

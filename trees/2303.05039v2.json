@@ -1,0 +1,930 @@
+{
+  "id": "f97ef9d0-6810-47e5-adbf-41efb9034f17",
+  "type": "heading",
+  "text": "ROOT",
+  "level": 0,
+  "page_start": 1,
+  "page_end": 9,
+  "summary": "Authors Xinyuan Lu and Min‑Yen Kan automatically infer OCEAN personality scores from Amazon product reviews using the Receptiviti API, creating silver‑standard beauty and music datasets of 30–80‑word reviews and embedding 35‑factor profiles into neural collaborative filtering and MLP models. Integrating all five traits consistently boosts Hit Rate and NDCG by 3–28 % across Amazon‑beauty, Amazon‑music, and Personality2018, with extraversion, agreeableness, and openness particularly enhancing music recommendations and conscientiousness improving beauty suggestions, while agreeableness is the most common trait and neuroticism the least. The study also analyzes trait distributions—extroversion and openness higher in music—and suggests future work on graph‑based recommenders, richer user data, fairness in the OCEAN model, and user‑study validation. Contextual references to Allport’s five‑factor model, Hird and Peterson’s linguistic links, privacy concerns post‑Cambridge Analytica, and explainable AI approaches underscore the interdisciplinary nature of the research.",
+  "embedding": null,
+  "paper_name": null,
+  "children": [
+    {
+      "id": "8686f7e1-ccd5-4051-916d-71d6545b9fe1",
+      "type": "heading",
+      "text": "Improving Recommendation Systems with User Personality Inferred from Product Reviews",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "summary": "Authors Xinyuan Lu and Min‑Yen Kan from the National University of Singapore propose automatically inferring user personality traits from public product reviews to enhance recommendation systems, evaluating three context‑aware architectures on Amazon‑beauty and Amazon‑music datasets with 3–28 % performance gains. Analysis shows openness and extroversion most improve music recommendations, while conscientiousness best benefits beauty product suggestions, illustrating how distinct traits influence recommendation quality. By integrating psychological insights into recommender systems, the work demonstrates an interdisciplinary approach that supports personalized interventions and decision‑making, and was presented at the 16th ACM WSDM 2023 workshop on Interactive Recommender Systems.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "b2c5aa69-d201-45c6-a0b1-379f712405b5",
+          "type": "paragraph",
+          "text": "Xinyuan Lu1,2 Min-Yen Kan2 1Integrative Sciences and Engineering Programme (ISEP), NUS Graduate School 2School of Computing, National University of Singapore, Singapore luxinyuan@u.nus.edu, kanmy@comp.nus.edu.sg",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Authors Xinyuan Lu and Min‑Yen Kan are affiliated with the Integrative Sciences and Engineering Programme (ISEP) and the School of Computing at the National University of Singapore, respectively. Their contact emails are luxinyuan@u.nus.edu and kanmy@comp.nus.edu.sg.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "e0b04c5d-c398-4f99-91ee-89308ccdfa6b",
+          "type": "heading",
+          "text": "ABSTRACT",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The paper proposes that modeling user personalities can enhance recommendation systems, but obtaining profiles is costly. It introduces a method to automatically infer personality traits from public product reviews and evaluates three context‑aware recommendation architectures that incorporate these inferred profiles. Experiments on the Amazon‑beauty and Amazon‑music personality datasets confirm the hypothesis, achieving 3–28 % performance improvements. Analysis reveals that personality traits influence recommendation quality differently: openness and extroversion most benefit music recommendations, while conscientiousness most benefits beauty product recommendations.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "7b2bb40c-0614-4e47-a372-426c3bfc6f14",
+              "type": "paragraph",
+              "text": "Personality is a psychological factor that reflects people's preferences, which in turn influences their decision-making. We hypothesize that accurate modeling of users' personalities improves recommendation systems' performance. However, acquiring such personality profiles is both sensitive and expensive. We address this problem by introducing a novel method to automatically extract personality profiles from public product review text. We then design and assess three context-aware recommendation architectures that leverage the profiles to test our hypothesis.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The paper proposes that modeling user personalities can enhance recommendation systems, but obtaining profiles is costly. It introduces a method to automatically infer personality traits from public product reviews and evaluates three context‑aware recommendation architectures that incorporate these inferred profiles.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "8c3a9bfe-9571-448e-804c-5498ff7c82f2",
+              "type": "paragraph",
+              "text": "Experiments on our two newly contributed personality datasets - Amazon-beauty and Amazon-music - validate our hypothesis, showing performance boosts of 3-28%. Our analysis uncovers that varying personality types contribute differently to recommendation performance: open and extroverted personalities are most helpful in music recommendation, while a conscientious personality is most helpful in beauty product recommendation.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Experiments on the Amazon‑beauty and Amazon‑music personality datasets confirm the hypothesis, achieving 3–28 % performance improvements. Analysis reveals that personality traits influence recommendation quality differently: openness and extroversion most benefit music recommendations, while conscientiousness most benefits beauty product recommendations.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "72717488-a054-4973-82f3-45988bba3c53",
+          "type": "heading",
+          "text": "CCS CONCEPTS",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The paper focuses on recommender systems within the broader domain of information systems, emphasizing their application in psychology. It explores how computational techniques can be leveraged to personalize psychological interventions and support decision-making processes.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "5b682dd5-895a-45f1-9386-56f4a1998dd8",
+              "type": "paragraph",
+              "text": "Information systems Recommender systems Applied computing Psychology.",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Information systems Recommender systems Applied computing Psychology.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "f3ef4f39-4747-48f6-8b1d-f61fdab89378",
+          "type": "heading",
+          "text": "KEYWORDS",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Recommender systems increasingly incorporate psychological insights to better predict user preferences. By analyzing personality traits extracted from review texts, these systems can tailor suggestions that align with individual behavioral patterns. This interdisciplinary approach enhances recommendation relevance and user satisfaction.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "607e9c6a-9ff9-405c-b632-2fc19de820a7",
+              "type": "paragraph",
+              "text": "Recommender Systems, Psychology, Personality, Review Texts",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "Recommender Systems, Psychology, Personality, Review Texts",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "69116d3c-342a-4a32-b131-f0bba4878d72",
+          "type": "heading",
+          "text": "ACM Reference Format:",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "The paper discusses enhancing recommendation systems by inferring user personality traits from product reviews. It focuses on integrating personality-based insights into interactive recommender systems to improve recommendation relevance. The study was presented at the 16th ACM WSDM 2023 workshop on Interactive Recommender Systems.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "2affb628-bf49-4b19-a04e-4933702a5866",
+              "type": "paragraph",
+              "text": "Xinyuan Lu1,2, Min-Yen Kan2. 2023. Improving Recommendation Systems with User Personality Inferred from Product Reviews. In Workshop on Interactive Recommender Systems of the 16th ACM International Conference on Web Search and Data Mining (WSDM '23), February 27-March 3, 2023, Singapore. ACM, New York, NY, USA, 9 pages. https://doi.org/XXXXXXXX.XXXXXXX",
+              "level": null,
+              "page_start": 1,
+              "page_end": 1,
+              "summary": "The paper discusses enhancing recommendation systems by inferring user personality traits from product reviews. It focuses on integrating personality-based insights into interactive recommender systems to improve recommendation relevance. The study was presented at the 16th ACM WSDM 2023 workshop on Interactive Recommender Systems.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7906c9b-efa6-4136-914c-5f12cbdbaf05",
+      "type": "heading",
+      "text": "1 INTRODUCTION",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 5,
+      "summary": "The study shows that dynamic personality traits automatically inferred from publicly available short product reviews via the Receptiviti API can be integrated into neural recommendation systems, yielding consistent performance gains of 3% to 28% across beauty and music domains. Using newly constructed silver‑standard datasets of concatenated 30–80‑word reviews, the authors generate 35‑factor OCEAN profiles (normalized 1–100) and embed them in a 4‑layer MLP and a Neural Collaborative Filtering framework through three strategies—selecting the most salient trait, a soft‑labeled learnable vector via Softmax weighting, or a hard‑coded 5‑dimensional vector—demonstrating that traits such as extraversion and agreeableness particularly boost recommendation relevance. While the exact mechanisms remain unclear, the work highlights the feasibility of leveraging publicly available review text to address privacy concerns and suggests future research to infer personality from additional auxiliary data such as browsing histories.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "dbaac941-350a-405c-be85-b7652ea8028c",
+          "type": "paragraph",
+          "text": "Online recommendation systems are algorithms that help users to find their favorite items. In recommendation systems, the user's profile is important as people with different ages, educational backgrounds exhibit different preferences. Besides static attributes such as gender, the user's psychological factors, especially personality, can be viewed as a user's dynamic profile and also vital in recommendations.",
+          "level": null,
+          "page_start": 1,
+          "page_end": 1,
+          "summary": "Online recommendation systems use algorithms to help users discover favorite items, relying on user profiles that include static attributes such as gender and dynamic psychological factors like personality. These factors vary with age and educational background, influencing preferences and shaping the recommendations.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "8e3ba849-9264-4eff-8f8c-08239fd79969",
+          "type": "paragraph",
+          "text": "their choice of words [17]. For example, when showing their dislike on the same shampoo, an agreeable person may comment \"I bought this shampoo for my husband. The smell is not good\", while a neurotic and aggressive person might comment \"Arrived opened and leaking all over the box. Tried shampoo but didn't help at all. Still so itchy!!!\". In addition, review text is easy to obtain and made publicly available by users in full disclosure on online commercial websites, which helps to solve both time and privacy issues.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The passage contrasts how agreeable versus neurotic/aggressive reviewers express dislike for a shampoo, illustrating polite, indirect complaints versus harsh, explicit criticisms. It highlights that such review text is publicly available, making it easy to obtain and thereby addressing time and privacy concerns.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "9036aef8-aa87-4211-a29c-cbd7a40b8126",
+          "type": "paragraph",
+          "text": "In our experiments, we explore the possibility of automatically inferring users' personality traits from their review texts and then use this information to help recommendations. We do this by leveraging an Application Programming Interface (API) to automatically analyze the user's personality. There already exist deployed, production-level APIs for automatic personality detection, such as IBM Personality Insights2, Humantic AI3, and Receptiviti4 that purport to yield personality profiles. In our work here, we use the Receptiviti API, because it is a widely-validated and widely-used psychology-based language analysis platform for understanding human emotion, personality, motivation, and psychology from language. Receptiviti's API outputs scores for the commonly-used OCEAN personality model: five values, one for each of the five personality aspects of Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism (each corresponding to one letter of \"OCEAN\"). Finally, this inferred personality is fed as input to a recommendation system, to test whether it can improve recommendation performance.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The study investigates automatic inference of users' personality traits from review texts using the Receptiviti API, which provides OCEAN scores, and then incorporates these inferred traits into a recommendation system to evaluate performance improvements.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "6b4e326d-2df0-47f0-8ce2-03c2970dcc9b",
+          "type": "paragraph",
+          "text": "To conduct our study, we first construct two new datasets extending from an existing Amazon review dataset, in the beauty and music domains. We first extract the user reviews that are between 30 to 80 words. Afterward, we concatenate all the valid review texts of each user and input their concatenation to the Receptiviti API to output each user's inferred personality scores. As a quality check, we evaluate the accuracy of personality detection, by plotting the personality distribution for each dataset. We observe the users with extremely high/low personality scores and find that these are reliable indicators of personality, and use the such confidently labeled output as ground truth (silver data).",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The study builds two new datasets from Amazon beauty and music reviews, selecting 30–80 word reviews, concatenating them per user, and using the Receptiviti API to infer personality scores. The authors validate the personality detection by visualizing score distributions, noting extreme scores as reliable indicators, and use these confidently labeled outputs as silver-standard ground truth.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "43af331e-50ac-4117-9e8b-397c5f6fc299",
+          "type": "paragraph",
+          "text": "We incorporate these personality scores into the recommendation process and investigate their effect on current neural-based recommendation systems. We observe consistent improvements on the performance of such recommendation systems. When we consider different personality groups, we find that extraversion and agreeableness benefit the recommendation performances across all the domains. However, we lack an in-depth understanding of how these personalities affect recommendations and users' behavior. This points to future directions in utilizing other auxiliary information to infer users' personality traits, e.g., users' browsing histories.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The study integrates personality scores into neural recommendation systems, showing consistent performance gains, especially for users high in extraversion and agreeableness across all domains. However, the mechanisms by which these traits influence recommendations and user behavior remain unclear, suggesting future work to infer personality from auxiliary data such as browsing histories.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "8c76a4d9-1677-42b1-be1a-35617715918c",
+          "type": "paragraph",
+          "text": "In summary, our contributions are:",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "In summary, our contributions are:",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "4b2161bb-56da-4701-a37e-11d41c8add2f",
+          "type": "paragraph",
+          "text": "We construct two new datasets in the music and beauty domains that combine users' public product reviews alongside automatically inferred personality scores. This directly addresses the lack of personality-based datasets for recommendation, while avoiding privacy issues by using public data.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Two new datasets—one for music and one for beauty—merge users’ public product reviews with automatically inferred personality scores, filling a gap in personality‑based recommendation data while avoiding privacy concerns by using only publicly available information.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "d5a8948d-3e7d-49c7-bdf6-696923f6a5e1",
+          "type": "paragraph",
+          "text": "We conduct empirical experiments over these datasets, finding that leveraging personality information indeed improves the recommendation performance, from 3% to 28%.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "Empirical experiments on the datasets demonstrate that incorporating personality information significantly enhances recommendation performance, improving results by 3% to 28%.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "78058fad-06ec-413e-bbc6-c7663905d619",
+          "type": "paragraph",
+          "text": "We analyze the influence of personality traits in these domains and find the personality traits of extraversion and agreeableness improve the recommendation performance across all domains.",
+          "level": null,
+          "page_start": 2,
+          "page_end": 2,
+          "summary": "The study investigates how personality traits influence recommendation systems across multiple domains, finding that extraversion and agreeableness positively affect recommendation performance.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "8700044c-9511-4d17-8e34-a741a75dbe31",
+          "type": "heading",
+          "text": "Systems",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "summary": "The study compares personality inventories, noting that longer questionnaires such as the NEO‑PI‑R and Big‑Five Inventory contain many items, while practitioners favor shorter tools like the BFI‑10 and TIPI for their time‑saving convenience. Self‑report questionnaires suffer from high subjectivity, self‑bias, and participant burden, whereas automated personality detection infers traits from social‑media text—offering convenience but lower accuracy—and is already widely deployed via cloud APIs. To address the lack of explicit trait data in large datasets, the authors propose automatically inferring personality from publicly available product reviews, aiming to enhance recommendation systems by modeling this inferred information.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "c22e9c39-82d5-4d8a-ad49-82e8528f7501",
+              "type": "paragraph",
+              "text": "and strongly disagree). Such personality inventories differ with respect to the number and content of their questions. Common long questionnaires include the NEO Five-Factor Inventory (60 items) [2], NEO-Personality-Inventory Revised (240 items) [6], and the Big-Five Inventory (BFI, 44 items) [18]. Practitioners prefer using shorter instruments, such as the BFI-10 and Ten-Item Personality Inventory (TIPI) [7, 20], as they are time-saving and easier to fill out.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "The passage compares personality inventories, noting that longer questionnaires such as the NEO Five‑Factor Inventory (60 items), NEO‑PI‑R (240 items), and the Big‑Five Inventory (44 items) contain many items. Practitioners prefer shorter instruments like the BFI‑10 and Ten‑Item Personality Inventory (TIPI) because they save time and are easier to complete.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "15aa8300-9e37-4891-812c-00a894e48c73",
+              "type": "paragraph",
+              "text": "However, using questionnaires for self-report has two major drawbacks. First, questions that assess personality are often quite subjective, such as \"Do you easily get nervous?\". Answers for such questions are easily affected by a self-bias [16] or reference-group effects [24]. For example, an introverted engineer might think he is an extrovert if he/she is working with a group of individuals that may be more introverted. Consequently, the results of questionnaires are often hard to reproduce. Second, assessing a personality by questionnaires can be inconvenient, as the subjects are necessary to participate in the studies.",
+              "level": null,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Self‑report questionnaires for personality assessment suffer from two main drawbacks: they are highly subjective, prone to self‑bias and reference‑group effects that make results difficult to reproduce; and they require participants’ active involvement, making the process inconvenient.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "c830533e-035c-46bc-a6cd-e44a60b93025",
+              "type": "heading",
+              "text": "2.2.2 Automatic Personality Detection.",
+              "level": 3,
+              "page_start": 3,
+              "page_end": 3,
+              "summary": "Automated personality detection infers traits from user data—especially social‑media text—by analyzing lexical and grammatical choices, offering convenience over questionnaires but with lower accuracy; these methods are proven, widely deployed at scale, and available through cloud‑based APIs. The study examines whether adding inferred personality information can enhance recommendation systems and investigates how to model such data. Because large datasets lack explicit personality traits and questionnaires are impractical, the authors propose automatically inferring personality from publicly available product reviews, which are abundant, expressive of traits, and accessible.",
+              "embedding": null,
+              "paper_name": null,
+              "children": [
+                {
+                  "id": "3609d56c-dd30-41bb-84e5-f4d6051e2980",
+                  "type": "paragraph",
+                  "text": "To make personality detection more convenient and reproducible, practitioners prefer automated personality detection, which infers a personality type based on user data. Such methods are less accurate than personality questionnaires - as it relies on the input user data typifying personality traits - but has the advantage of not requiring inputs to be answers to questionnaires. For example, social media texts that exhibit opinions and viewpoints are a prime source of text data useful for personality detection. Individuals have different language use behaviors that reveal personality traits [10]. Automatic, text-based personality detection infer users' personalities by analyzing users' word choice (lexical selection) and sentence structure (grammatical selection). Such technology has been sufficiently proven, making them commonplace and deployed at scale in production, and available as a service through cloud-based application APIs.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "Automated personality detection infers personality types from user data—especially social media text—by analyzing lexical and grammatical choices, offering convenience over questionnaires but with lower accuracy. These text‑based methods are proven, widely deployed at scale, and available through cloud‑based application APIs.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                },
+                {
+                  "id": "c9a57f28-0095-44e9-9318-083fb6b9faf4",
+                  "type": "paragraph",
+                  "text": "We study whether knowing users' personality information can lead to better recommendations, and also, how users' personality information can be modeled in recommendation systems to improve performance. While large-scale recommendation datasets exist, they universally lack users' personality information. It is infeasible to ask to obtain this information via questionnaires since the identity of users is usually confidential. Therefore, we utilize automatic personality detection to infer personality from product reviews written by users. Product reviews are ideal: they are widely available on online commercial websites, they often demonstrate personality traits, and they are public (the texts are meant to be read by others). Hence, they can serve as a good source for automatically detecting personality in an economic but accurate way.",
+                  "level": null,
+                  "page_start": 3,
+                  "page_end": 3,
+                  "summary": "The study investigates whether incorporating users’ personality information can improve recommendation systems and explores how to model such data. Because large datasets lack personality traits and questionnaires are impractical, the authors propose automatically inferring personality from publicly available product reviews, which are abundant, expressive of traits, and accessible.",
+                  "embedding": null,
+                  "paper_name": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5e8838c1-1c2f-4393-b093-5d896c86d6c4",
+          "type": "heading",
+          "text": "2.3 Personality-based Recommendation Systems",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 4,
+          "summary": "The study constructs separate beauty and music datasets from Amazon reviews to examine how personality traits shape user behavior across domains, extending prior evidence that personality influences music preference. Each dataset records reviewer IDs, product IDs, review text, and overall ratings, enabling domain‑specific analysis of personality effects. Table 1 illustrates this by providing an example of a Receptriviti score calculated for a specific anonymized user.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "f8c05a83-93a3-4fe0-b5e2-74870629f69c",
+              "type": "paragraph",
+              "text": "according to the domain. In our study, we choose two domains: beauty and music. We construct datasets separately for these two domains since we want to study whether personality has different influences on users' behaviours for different domains. Studies have shown that people with different personalities prefer different kinds of music [11]. For example, people with a high degree of openness like to listen to rock music, while neurotic people like jazz. Therefore, we choose music as one of the domains to be studied. In order to study the role of personality in different domains, we randomly select beauty for comparison. Table 1 shows a sample of the original Amazon dataset, which contains the user (reviewerID, reviewerName), the product's Amazon Standard Identification Number (asin), the review text for the product (reviewText), and the overall rating given to the product (overall).",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The study builds separate beauty and music datasets from Amazon reviews to investigate how personality traits influence user behavior across domains, building on prior evidence that personality affects music preference. The dataset records reviewer identifiers, product IDs, review text, and overall ratings, enabling domain‑specific analysis of personality effects.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "18d577fd-6317-469b-bfca-7b881394fc20",
+              "type": "table",
+              "text": "Table 1: An example of Receptriviti score for a specific, anonymized user.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The text refers to Table 1, which provides an example of a Receptriviti score calculated for a specific anonymized user.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "869d0c6f-1dbc-4744-8ef9-6e6b84838b17",
+          "type": "heading",
+          "text": "3.2 Dataset Construction",
+          "level": 2,
+          "page_start": 4,
+          "page_end": 4,
+          "summary": "The study constructs a dataset of Amazon review texts by concatenating user reviews from two domains into a single document per user and filtering for active users who have at least 10 reviews of 30–80 words, yielding 1,791 users with an average of 51 words per review (≈990 words total). These aggregated texts are processed by the Receptriviti API, a computational language‑psychology tool that outputs a faceted personality profile with 35 factors, including the OCEAN dimensions. The resulting OCEAN scores are normalized to a 1–100 range, with higher values indicating stronger trait expression, and an example of such a score is shown in Table 2.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "e1789080-9584-4bfd-8e3b-a2694c546144",
+              "type": "paragraph",
+              "text": "Since we do not know the personality for each user in the Amazon dataset, we need to infer them. We first retrieve each user's review texts and then use the Receptriviti API, a computational language psychology platform for understanding human behavior, to infer a personality. The API can take a long piece of human-written text (more than 300 words), and output a faceted personality score with 35 factors, including OCEAN scores.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The text describes inferring user personalities from Amazon review texts by using the Receptriviti API, a computational language‑psychology tool. The API processes long user reviews (over 300 words) and outputs a faceted personality profile with 35 factors, including the OCEAN dimensions. The goal is to generate personality scores for users whose traits are otherwise unknown.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "866f0055-66d7-4901-8d4e-ba371f51d9ee",
+              "type": "paragraph",
+              "text": "For each user that wrote reviews in either of the two domains, we collect all his/her review texts and concatenate them together into a single document. Afterward, we send the concatenated text to Receptriviti to infer a personality. We select the personality scores corresponding to the five-dimensional personality traits defined in the OCEAN model [12] (Table 2). Each personality score is normalized to a range from 1 to 100. The higher the score, the more overt the personality trait. Note that each of the five OCEAN scores is independent of the other.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "User review texts from two domains are concatenated into a single document per user and processed by Receptriviti to infer personality traits. The system outputs five independent OCEAN (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism) scores, each normalized to a 1–100 range where higher values indicate stronger expression of the trait. This approach enables quantitative personality profiling based on aggregated review content.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "a82a6e08-ac82-4282-8369-a02dfd4f2005",
+              "type": "table",
+              "text": "Table 2: An example of Receptriviti score for a specific, anonymized user.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "Table 2 presents an example of a Receptriviti score calculated for a specific anonymized user.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "52f57f24-fad2-45ec-8bc8-ee9c85403041",
+              "type": "paragraph",
+              "text": "To improve the personality prediction process, we only analyze the personality traits for active users who bought many products and wrote a sufficient number of product reviews. To be specific, we select users that 1) wrote product reviews for at least 10 different items they purchased, and where 2) each product review contains between 30 to 80 words. Table 3 shows the statistics after the filtration. For example, using these criteria, 1,791 active users are selected for the Amazon-music dataset. Each user in the Amazon-music dataset has an average of 990.48 review words over all of his/her reviews, averaging 51.01 words for each review.",
+              "level": null,
+              "page_start": 4,
+              "page_end": 4,
+              "summary": "The study refines personality prediction by selecting only active users who have reviewed at least 10 purchased items, with each review containing 30–80 words. This filtering yields 1,791 users in the Amazon‑music dataset, whose reviews average 51 words each (≈990 words total per user).",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "718c808b-37fa-4144-b1d5-634ac23b540c",
+          "type": "heading",
+          "text": "3.3 Dataset Statistics",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 5,
+          "summary": "A 4‑layer Multi‑layer Perceptron (MLP) is used to predict the probability that a user will purchase a target item, based on 16‑dimensional embeddings for users and items.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "345550ed-6096-4012-a871-d813d947ec77",
+              "type": "paragraph",
+              "text": "projects them through a Multi-layer Perceptron (MLP) to predict a probability score, representing the probability that a user would buy a target item. In our implementation, we use a 4-layer MLP and a 16-dimensional user and item embedding.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "A 4‑layer Multi‑layer Perceptron (MLP) is used to predict the probability that a user will purchase a target item, based on 16‑dimensional embeddings for users and items.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "88987ca5-2941-41cb-ac84-311ef08cb79f",
+          "type": "heading",
+          "text": "4.2 Personality-enhanced NCF",
+          "level": 2,
+          "page_start": 5,
+          "page_end": 5,
+          "summary": "The paper proposes a personality‑enhanced Neural Collaborative Filtering (NCF) framework that embeds user OCEAN traits in three ways: selecting the most salient trait, using all five traits as a soft‑labeled learnable vector, or fixing a hard‑coded 5‑dimensional vector. In the soft‑labeled variant, a Softmax converts the trait scores into a probability distribution that weights five personality vectors whose weighted sum is concatenated with the user’s latent vector and fed into an MLP, while the hard‑coded variant scales the scores to a fixed vector that is concatenated with the latent representation and remains unchanged during training. The most salient‑trait approach assigns the dominant trait as the user’s label, learns a 4‑dimensional vector for each personality type, and concatenates the selected personality vector with the user latent vector to improve recommendation relevance.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "e3f55d31-3ebf-4ca5-83f6-801ac03a38f3",
+              "type": "paragraph",
+              "text": "We then propose three different ways to incorporate the personality information into the NCF model, as shown in Fig. 1. We first design NCF + Most salient Personality by using the most salient personality trait as input into NCF. We also design NCF + Soft-labeled Personality and NCF + Hard-coded Personality to incorporate all the five personality traits of OCEAN. The difference between the two latter versions is that the personality vector in NCF + Soft-labeled Personality is learnable, while in NCF + Hard-coded Personality, the vector is predetermined and fixed.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The text proposes three methods for integrating personality traits into a Neural Collaborative Filtering (NCF) model: using the most salient trait, incorporating all five OCEAN traits as a learnable vector (Soft‑labeled Personality), and using a fixed, predetermined vector (Hard‑coded Personality). These approaches differ in whether the personality representation is dynamic or static, aiming to enhance recommendation performance by embedding personality information.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "6435e57e-4ee6-406d-8bab-f734081b897d",
+              "type": "figure",
+              "text": "Figure 1: The overall structure of our model. In this example, the user's OCEAN score is [30,70,50,30,20]. The NCF + Most salient personality selects the personality with the highest score, i.e., conscientiousness as the personality embedding vector. NCF + Soft-labeled personality takes all five OCEAN scores as a personality embedding matrix. NCF + Hard-coded personality predetermines and fixes the personality vector as [0.3,0.7,0.5,0.3,0.2].",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The figure illustrates the architecture of a recommendation model that incorporates user personality traits. It shows a user with OCEAN scores [30,70,50,30,20] and three ways to embed these traits: (1) selecting the most salient trait (conscientiousness) as a single vector, (2) using all five scores as a soft‑labeled embedding matrix, and (3) fixing a hard‑coded personality vector [0.3,0.7,0.5,0.3,0.2]. The purpose is to demonstrate how different personality‑embedding strategies can be integrated into the model.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "12fa95fd-d50b-4165-83ca-bbc57281579c",
+              "type": "paragraph",
+              "text": "1. NCF + Most Salient Personality. In this model, we introduce a 4-dimensional personality vector for each of the five types of personalities, which are learned during training. We treat the most salient personality as the user's personality label and concatenate the corresponding personality vector with the user's latent vector.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The model integrates Neural Collaborative Filtering with a personality component by learning a 4‑dimensional vector for each of five personality types. It assigns the most salient personality as the user’s label and concatenates the corresponding personality vector with the user’s latent vector to enhance recommendation relevance.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "ffc8233d-d764-4e57-bc86-8dbd44dd9736",
+              "type": "paragraph",
+              "text": "2. NCF + Soft-labeled Personality. In this model, we make full use of all five personality trait scores. We first apply a Softmax function to map the personality scores into a probability distribution of personality. Afterward, the probability distribution is used as the weight to calculate the weighted sum of the five personality vectors. The output vector is then concatenated with the user's latent vector as the input of the MLP.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The NCF + Soft‑labeled Personality model incorporates all five personality trait scores by first applying a Softmax to convert them into a probability distribution. This distribution weights the five personality vectors, whose weighted sum is concatenated with the user’s latent vector and fed into an MLP. The approach aims to embed personality information into the recommendation process.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "ea2c9739-d153-463e-a5da-aeee1f851f6b",
+              "type": "paragraph",
+              "text": "3. NCF + Hard-coded Personality. This model also considers all the user's five personality traits information. However, instead of introducing learnable personality vectors, we directly scale each personality score to sum to a unit value (here, 100) to get a hard-coded 5-dimensional vector to represent the user's personality information. This vector is concatenated with the user's latent vector, but is fixed during training.",
+              "level": null,
+              "page_start": 5,
+              "page_end": 5,
+              "summary": "The NCF + Hard‑coded Personality model incorporates a user’s five personality traits by scaling them to a fixed 5‑dimensional vector that sums to 100. This hard‑coded vector is concatenated with the user’s latent representation and remains unchanged during training, allowing personality information to influence the recommendation process.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4c0d79d-0313-4b88-b9bf-402364400acb",
+      "type": "heading",
+      "text": "5 EXPERIMENTS",
+      "level": 1,
+      "page_start": 5,
+      "page_end": 8,
+      "summary": "The study evaluates a personality‑enhanced recommendation approach across Amazon‑beauty, Amazon‑music, and Personality2018 datasets, addressing four research questions about personality detection accuracy, trait distribution, recommendation impact, and domain effects. Analyses reveal that agreeableness is the most common trait among reviewers, neuroticism the least, with extroversion and openness higher in music than beauty, and that personality scores follow a normal distribution with introverts publishing less. Incorporating all five personality traits into a Neural Collaborative Filtering model consistently improves Hit Rate and NDCG compared to baselines and single‑trait variants, demonstrating that comprehensive personality integration enhances recommendation performance across domains.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "b6fac97b-57b0-4acc-9d72-dcf774175e57",
+          "type": "paragraph",
+          "text": "We evaluate our proposed method on our three datasets by answering the following four research questions. We first evaluate whether we can accurately detect personality from texts (RQ1, Section 5.1). Afterward, we analyze the distribution of personality in review texts (RQ2, Section 5.2). Then, we explore whether adding personality information can improve recommendation performance (RQ3, Section 5.3). Finally, we analyze the influence of personality information on different domains (RQ4, Section 5.4).",
+          "level": null,
+          "page_start": 5,
+          "page_end": 5,
+          "summary": "The study evaluates a proposed method on three datasets to answer four research questions: (1) the accuracy of detecting personality from text, (2) the distribution of personality traits in review texts, (3) the effect of incorporating personality information on recommendation performance, and (4) the domain‑specific influence of personality data. The purpose is to assess how personality modeling can enhance text‑based recommendation systems across different domains.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "4bdf849f-773d-413e-b084-ac91a3a61ace",
+          "type": "table",
+          "text": "A table listing personality labels, their corresponding scores, and associated review texts.",
+          "level": null,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "The content describes a table that lists personality labels, their corresponding scores, and the review texts associated with each label.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "0a31cf4c-8bfe-4406-a02a-e24fb22e4fd9",
+          "type": "figure",
+          "text": "Figure 2: Distribution of personality traits in Amazon-beauty and Amazon-music datasets. The x-axis represents the score for each trait; the y-axis represents the number of users. The red line represents the median for each trait.",
+          "level": null,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "Figure 2 displays the distribution of personality trait scores for users in the Amazon‑beauty and Amazon‑music datasets, with the x‑axis showing trait scores and the y‑axis indicating user counts. A red line marks the median score for each trait, highlighting central tendencies across the two datasets. The figure aims to illustrate how personality traits vary among users in these specific Amazon product categories.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "ef53e543-625d-438b-98b4-5a4b133d79af",
+          "type": "paragraph",
+          "text": "We observe a similar trend in both domains: agreeable people have the highest median score, and neurotic people have the lowest median score. A possible reason is that neurotic people are more",
+          "level": null,
+          "page_start": 6,
+          "page_end": 6,
+          "summary": "The text notes that in both domains agreeable individuals achieve the highest median scores, whereas neurotic individuals attain the lowest, indicating a potential link between personality traits and performance.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "b409bb1a-5fa0-46cf-bc99-8ffc26645e16",
+          "type": "paragraph",
+          "text": "introverted and are less likely to publish their opinions publicly. Meanwhile, people are more willing to share their thoughts. Another observation is that the personalities of each dataset are generally bell-curved. This indicates that each personality trait is normally distributed.",
+          "level": null,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "The text discusses how introverted individuals tend to be less likely to publish their opinions publicly, while others are more willing to share their thoughts. It also notes that personality traits in each dataset follow a bell‑curve, indicating a normal distribution.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "86a1e376-23fd-49d1-96fd-bef395dacc04",
+          "type": "paragraph",
+          "text": "We also examine the difference in personality distributions between the two domains. In the Amazon-music dataset, the average scores of extroversion and openness are higher than those in the Amazon-beauty dataset. This indicates that the personality characteristics of extroverts and open people are more obvious in the music domain than in the beauty domain.",
+          "level": null,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "The study compares personality distributions across Amazon‑music and Amazon‑beauty datasets, finding that extroversion and openness scores are higher in the music domain, indicating these traits are more pronounced among music consumers.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "9a2b0785-8a81-4a82-a80c-695a63cd491f",
+          "type": "paragraph",
+          "text": "From the above figures, we draw the following conclusions. First, the personality traits of users are not evenly distributed. There are more instances of people with certain personality traits (e.g., agreeableness) than others (e.g., neuroticism). A possible reason is that people with certain personalities are more willing to write product reviews. 2) The distributions for the two domains are generally the same, with higher agreeable scores and lower neurotic scores. However, there is a slight difference. For example, the scores of extroverts in music are generally higher than that in the beauty domain. This could be explained by the possibility that people who are passionate about music may be more emotional.",
+          "level": null,
+          "page_start": 7,
+          "page_end": 7,
+          "summary": "User personality traits are unevenly distributed, with higher agreeableness and lower neuroticism among reviewers, suggesting that certain personalities are more inclined to write product reviews. Across domains, the distributions are largely similar, but extroversion scores are slightly higher in music than in beauty, possibly reflecting greater emotional engagement with music.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "f68ba275-c46c-470c-b40d-8993b5d3736e",
+          "type": "heading",
+          "text": "5.3 Does incorporating personality improve recommendation performance? (RQ3)",
+          "level": 2,
+          "page_start": 7,
+          "page_end": 8,
+          "summary": "The study shows that a personality‑enhanced Neural Collaborative Filtering (NCF) model consistently outperforms baseline NCFs on Amazon‑beauty, Amazon‑music, and Personality2018, as measured by Hit Rate (HR) @ K and Normalized Discounted Cumulative Gain (NDCG) @ K. Experiments with random or single‑trait personality assignments (e.g., all users set to “open”) confirm that adding no predictive signal yields lower scores, while integrating all five traits (Soft‑labeled/Hard‑coded) produces the highest NDCG and HR values. Tables 4–6 illustrate these gains, highlighting the best results in bold and demonstrating that comprehensive personality integration is more effective than relying on a single salient trait.",
+          "embedding": null,
+          "paper_name": null,
+          "children": [
+            {
+              "id": "7ee741ac-9b74-4a6d-8cae-dc026bb1d5c4",
+              "type": "paragraph",
+              "text": "Next, we want to explore whether adding the induced user personality benefits the recommendation quality. To this end, we compare the personality-enhanced NCF with the following two baseline models that do not utilize personality information.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The study investigates whether incorporating induced user personality improves recommendation quality by comparing a personality‑enhanced Neural Collaborative Filtering (NCF) model to two baseline models that do not use personality information.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "138eb6ed-28c5-49ae-922a-62e9687fa162",
+              "type": "paragraph",
+              "text": "1. NCF with random personality (NCF + Random). We randomly assign each user with a random personality label, regardless of his/her original, inferred personality scores.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "A variant of NCF assigns each user a random personality label, ignoring their inferred personality scores.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "bae6725e-ec51-432d-aec0-67bdddd1e3f5",
+              "type": "paragraph",
+              "text": "2. NCF with same personality (NCF + Same). We assign each user to a single personality trait. To be specific, we assume every user is \"open\" and assign the corresponding personality vector to NCF. Although the personality vector does not provide any additional signal to the model in this case, it can serve as a placeholder to keep the network structure identical to the personality-enhanced model, resulting in a fair comparison.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "This section describes a variant of NCF where every user is assigned the same personality trait (“open”) and the corresponding personality vector is used as a placeholder. The vector adds no predictive signal but keeps the network structure identical to the personality‑enhanced model, enabling a fair comparison.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "0e226ef9-8d5f-4f65-8e79-d62f202aba12",
+              "type": "paragraph",
+              "text": "Evaluation Metrics. We use two metrics to measure the performance of our proposed recommendation models: Hit Rate (HR) @ K and Normalized Discounted Cumulative Gain (NDCG) @ K (K = 3, 5, 10). Larger HR and NDCG demonstrate better accuracy.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The text explains that the performance of the proposed recommendation models is evaluated using Hit Rate (HR) @ K and Normalized Discounted Cumulative Gain (NDCG) @ K (with K = 3, 5, 10), and notes that higher HR and NDCG values indicate better accuracy.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "4c7f5ffd-e22f-4620-bcc3-b9be4fb9441c",
+              "type": "paragraph",
+              "text": "Experiment Results. Table 5 shows the experimental results in the Amazon-beauty and the Amazon-music, and Personality2018 datasets, respectively. In Amazon-beauty and Amazon-music, we find that the three personality-enhanced NCF models outperform the two baseline models, in terms of both NDCG and HR. Especially, the first three rows show that the NCF with the most salient personality label outperforms NCF with the same or random personality label. This indicates that adding personality information into NCF improves recommendation performance. From the last three rows, we further find that NCF + Soft-labeled/Hard-coded outperforms NCF + Most salient personality in terms of NDCG. This shows that utilizing all five personality traits is better than using the most salient personality trait in NCF.",
+              "level": null,
+              "page_start": 7,
+              "page_end": 7,
+              "summary": "The experiments on Amazon‑beauty, Amazon‑music, and Personality2018 demonstrate that personality‑enhanced NCF models outperform baseline NCFs in both NDCG and HR, confirming that adding personality information improves recommendation quality. Moreover, using all five personality traits (Soft‑labeled/Hard‑coded) yields higher NDCG than relying on a single most salient trait, indicating that comprehensive personality integration is more effective.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "9244c11a-0bec-4696-ba50-1bfd4f9416cc",
+              "type": "table",
+              "text": "Table 4: Hit Rate (H) and NDCG (N) @ K in the Amazon-beauty, Amazon-music, and Personality2018 datasets. The best performance is in bold.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "Table 4 reports recommendation performance metrics—Hit Rate (H) and NDCG (N)—at various cutoff values (K) for three datasets: Amazon‑beauty, Amazon‑music, and Personality2018. The table highlights the best results in bold, enabling a quick comparison of model effectiveness across these domains.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "94cc1e60-4ffc-499f-bb28-f3c200c64bd6",
+              "type": "table",
+              "text": "Table 5: Hit Rate (H) and NDCG (N) @ K in the Amazon-beauty, Amazon-music, and Personality2018 datasets. The best performance is in bold.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "Table 5 reports Hit Rate (H) and NDCG (N) @ K for three recommendation datasets—Amazon‑beauty, Amazon‑music, and Personality2018—highlighting the best results in bold. The table compares model performance across these domains using standard ranking metrics.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            },
+            {
+              "id": "a51ff547-2ec6-48f4-8f3e-ced67c64a959",
+              "type": "table",
+              "text": "Table 6: HR and NDCG results group by 5 personality traits in Amazon-beauty, Amazon-music, and Personality2018 datasets. \"*\" represents the NCF+Soft-labeled model with personality information, and \"-\" represents the NCF+Same model (without personality information). The best performance is in bold.",
+              "level": null,
+              "page_start": 8,
+              "page_end": 8,
+              "summary": "Table 6 presents HR and NDCG scores for Amazon‑beauty, Amazon‑music, and Personality2018 datasets, grouped by five personality traits. It contrasts the NCF+Soft‑labeled model (with personality information, marked “*”) against the NCF+Same baseline (without personality, marked “-”), showing that the personality‑aware model generally achieves higher performance, with the best results highlighted in bold.",
+              "embedding": null,
+              "paper_name": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a281de88-40a4-4c40-8055-a7ccb0fd6826",
+      "type": "heading",
+      "text": "7 CONCLUSION AND FUTURE WORKS",
+      "level": 1,
+      "page_start": 8,
+      "page_end": 8,
+      "summary": "The study introduces a method that automatically extracts OCEAN personality scores from Amazon review texts using the Recetiviti API, generating new beauty and music datasets and demonstrating that these scores can be integrated into neural collaborative filtering to boost recommendation accuracy by 3–28 %. Openness, extraversion, and agreeableness particularly enhance music recommendations, while conscientiousness improves beauty recommendations. Future work aims to employ advanced graph‑based recommendation models, incorporate richer user data such as purchase and browsing history, address fairness in the OCEAN model, and validate the personality‑recommendation link through user studies.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "972a7bdd-5404-4db8-84b4-2f55a21781ec",
+          "type": "paragraph",
+          "text": "In this work, we explore a new way of automatically extracting personality information from review texts and applying it to recommendation systems. We first construct two new datasets based on the Amazon dataset in the beauty and music domains and include OCEAN personality scores automatically inferred by the Recetiviti API, a commercial service. We then analyze the accuracy of using texts to obtain personality profiles and output personality score distributions. To explore the effectiveness of using personality in current recommendation systems, we conduct a few experiments with the standard neural collaborative filtering (NCF) recommendation algorithm and our variants, finding that incorporating personality information improves recommendation performance by 3% to 28%. In terms of the relationship between personality and domain, we find that openness, extraversion, and agreeableness are helpful in music recommendation, while conscientiousness is most helpful in the beauty recommendation.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "The study presents a method to automatically extract OCEAN personality scores from Amazon review texts using the Recetiviti API, creating new beauty and music datasets. It evaluates the accuracy of text‑derived personality profiles and shows that integrating these scores into neural collaborative filtering improves recommendation accuracy by 3–28%, with openness, extraversion, and agreeableness benefiting music recommendations and conscientiousness benefiting beauty recommendations.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "93a9885b-0f63-4698-881a-3d4ee7df50a5",
+          "type": "paragraph",
+          "text": "In the future, more advanced models graph recommendation models can be used in the experiments. In addition, collecting more information beyond review texts (e.g., purchase history, browsing history) is a potential direction. Moreover, except for the accuracy-based performance, it is possible to improve the fairness by using the OCEAN model [13]. To explore the inner relationship between personality and recommendation systems, doing a user study is also a possible way to further validate the findings.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "Future work proposes using advanced graph‑based recommendation models and incorporating richer data such as purchase and browsing history. It also suggests improving fairness with the OCEAN model and validating the link between personality traits and recommendation outcomes through user studies.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "94cba7d7-3db3-4817-abef-819c7efa9745",
+      "type": "heading",
+      "text": "ACKNOWLEDGMENT",
+      "level": 1,
+      "page_start": 8,
+      "page_end": 8,
+      "summary": "The author expresses gratitude to Dr. Liangming Pan for his assistance in proofreading the work.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "9caa3278-27be-4997-ac2f-ed9ec137fcd8",
+          "type": "paragraph",
+          "text": "We sincerely appreciate Dr. Liangming Pan's efforts in help in proofreading this work.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "Thank you is expressed to Dr. Liangming Pan for his assistance in proofreading the work.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "e2606e26-f347-48a5-80d1-889f08aa8704",
+      "type": "heading",
+      "text": "REFERENCES",
+      "level": 1,
+      "page_start": 8,
+      "page_end": 9,
+      "summary": "Allport’s 1961 study and the five‑factor model overview trace how personality traits develop and shape behavior, while Hird and Peterson’s 2009 work links those traits to linguistic patterns in self‑narratives. Recent research examines how personality biases affect music recommendation quality and user satisfaction, proposes mitigation strategies, and demonstrates emotion‑driven multimedia suggestions via facial expression recognition in Face2Face. Parallel investigations address privacy concerns after the Cambridge Analytica scandal, exploring public trust and policy implications, and advance explainable AI in recommender systems by extracting distinctive subsequences and feature‑generated explanations.",
+      "embedding": null,
+      "paper_name": null,
+      "children": [
+        {
+          "id": "826e42a5-a3e5-4040-8439-016cd5e018d6",
+          "type": "paragraph",
+          "text": "[1] G.W. Allport. 1961. Pattern and Growth in Personality. Holt, Rinehart and Winston.",
+          "level": null,
+          "page_start": 8,
+          "page_end": 8,
+          "summary": "Allport’s 1961 book investigates the patterns and developmental processes underlying personality, focusing on how individual traits and characteristics evolve and interact over time.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "70a5335a-6e47-473a-bc8f-5f2de603801f",
+          "type": "paragraph",
+          "text": "Robert Black Cummings, Eugene Agichtein, and Eugene Agichtein (Eds.). ACM, 171-181. https://doi.org/10.1145/3331185.3331119.",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "Citation for a work by Robert Black Cummings and Eugene Agichtein, published by ACM on pages 171‑181, with DOI https://doi.org/10.1145/3331185.3331119.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "4886baa1-d9d2-4678-8ee0-b14ffac33542",
+          "type": "paragraph",
+          "text": "[9] Joanna Hird, Emma J. Williams, and Adam N. Joinson. 2020. \"It wouldn't happen to me\": Privacy concerns and perspectives following the Cambridge Analytica scandal. PLoS One 15, 4, e0231294. https://doi.org/10.1371/journal.pone.0231294.",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "The study investigates how people’s privacy concerns and attitudes evolved after the Cambridge Analytica scandal, focusing on the “it wouldn’t happen to me” mindset. It examines public perceptions of data misuse, trust in social media platforms, and the broader implications for privacy policy and individual behavior. The research aims to inform strategies for addressing privacy awareness and protecting user data.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "6197be84-01a2-49d6-a873-06eb543917b7",
+          "type": "paragraph",
+          "text": "[10] Jacob B Hird and Jordan B Peterson. 2009. Personality and language use in self-narratives. Journal of research in personality 43, 1 (2009), 524-527.",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "This 2009 study by Hird and Peterson investigates how personality traits influence language use in self‑narratives, analyzing linguistic patterns to understand the interplay between individual differences and narrative expression.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "b17c9a4f-3912-4483-be54-4d5be7c8351a",
+          "type": "paragraph",
+          "text": "[11] Mahesh Babu Marupaka, Youngchul Suk, and Balakrishnan Prabhakar. 2012. Face2Face: A User Emotion Driven Multimedia Content Recommendation System Based on Facial Expression Recognition. In 2012 IEEE International Symposium on Multimedia. DSM 2012, Irvine, CA, USA, December 10-12, 2012. IEEE Computer Society, 84-87. https://doi.org/10.1109/ISM.2012.24",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "Face2Face is a multimedia recommendation system that uses facial expression recognition to detect user emotions and drive content suggestions. The paper presents the system’s architecture and evaluates its effectiveness in matching multimedia items to users’ emotional states.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "69c2bc14-a8d1-48b0-8125-5921b70754df",
+          "type": "paragraph",
+          "text": "[12] Robert B McRae and Oliver P John. 1992. An introduction to the five-factor model and its applications. Journal of personality 61, 1 (1992), 175-215.",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "This article provides an overview of the five‑factor model of personality, outlining its theoretical foundations, measurement approaches, and practical applications in psychological research.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "fcd2e8e1-2f95-4271-b0ce-db58b7115fa2",
+          "type": "paragraph",
+          "text": "[13] Alexander M Mchale, Eva Ziegler, and Mathias Scholl. 2020. Personality bias in music recommendation algorithms. In Fourteenth ACM conference on recommender systems. 535-538.",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "The paper investigates how personality bias influences music recommendation algorithms, analyzing its effects on recommendation quality and user satisfaction. It presents findings and potential mitigation strategies, and was presented at the 2020 ACM Recommender Systems conference.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "f5e76127-6507-46e9-a3a6-5fcccf190c40",
+          "type": "paragraph",
+          "text": "[14] Tim T Nguyen, F Maxwell Harper, Loren Terveen, and Joseph A Konstan. 2018. User Personality and User Satisfaction with Recommender Systems. IUI Symp. Frontiers 26, 6 (2018), 1173-1189. https://doi.org/10.1007/s10730-017-9375-y",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "This paper investigates how individual user personality traits influence satisfaction with recommender systems. It presents empirical findings from a study conducted at the IUI Symposium, highlighting key concepts such as user personality, user satisfaction, and recommender system effectiveness.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        },
+        {
+          "id": "a9ba0312-4229-41b7-b14a-0a757d670050",
+          "type": "paragraph",
+          "text": "[15] Jiamou Niu, Juncheng Li, and Julian J McAuley. 2019. Justifying Recommendations Using Distinctive Subsequences and Feature-Generated Explanations. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP 2019). Hong Kong, China, November 3-7, 2019. Kentaro Inui, Jing Jiang, Vincent Ng, and Xiaojun Wan (Eds.). Association for Computational Linguistics, 188-197. https://doi.org/10.18653/v1/D19-1022",
+          "level": null,
+          "page_start": 9,
+          "page_end": 9,
+          "summary": "The cited work presents a method for justifying recommender system outputs by leveraging distinctive subsequences and feature-generated explanations. It focuses on extracting salient patterns from user-item interactions and mapping them to interpretable features to provide transparent recommendation rationales. The paper was presented at EMNLP‑IJCNLP 2019 and contributes to the field of explainable AI in recommendation systems.",
+          "embedding": null,
+          "paper_name": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

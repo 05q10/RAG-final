@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "6. Technical Reference Model (TRM) Table.",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To demonstrate how this major IT investment aligns with the FEA Technical Reference Model (TRM), please list the Service Areas, Categories, Standards, and Service Specifications supporting this IT investment.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table listing FEA SRM Components, FEA TRM Service Areas, FEA TRM Service Categories, FEA TRM Service Standards, and Service Specifications (e.g., vendor and product name).",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

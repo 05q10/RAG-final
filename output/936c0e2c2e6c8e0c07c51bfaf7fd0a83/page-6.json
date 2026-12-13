@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "4. Service Component Reference Model (SRM) Table.",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Identify the service components funded by this major IT investment in knowledge management, content management, customer relationship management, and other related capabilities. For guidance regarding components, please refer to http://www.egov.gov.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table listing service components for the Integrated Personnel Management System (IPMS), including columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, Internal or External Reuse, and BY Funding Percentage. Rows include Data Mart, Data Warehouse, Extraction and Transformation, Loading and Archiving, Meta Data Management, Data Integration, and Enterprise Application Integration.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

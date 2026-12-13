@@ -1,0 +1,91 @@
+{
+  "cache_key": null,
+  "vision_model": "qwen/qwen3.8-27b",
+  "prompt_version": "v1.1-repair",
+  "total_pages": 9,
+  "tokens_used_in_doc": 98487,
+  "quota_stopped": false,
+  "pages": {
+    "1": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 8529,
+      "completion_tokens": 3000,
+      "total_tokens": 11529,
+      "error": "truncated_json_repaired"
+    },
+    "2": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 9321,
+      "completion_tokens": 3000,
+      "total_tokens": 12321,
+      "error": "truncated_json_repaired"
+    },
+    "3": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 9321,
+      "completion_tokens": 3000,
+      "total_tokens": 12321,
+      "error": "truncated_json_repaired"
+    },
+    "4": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 8934,
+      "completion_tokens": 3000,
+      "total_tokens": 11934,
+      "error": "truncated_json_repaired"
+    },
+    "5": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 8799,
+      "completion_tokens": 3000,
+      "total_tokens": 11799,
+      "error": "truncated_json_repaired"
+    },
+    "6": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2935,
+      "completion_tokens": 224,
+      "total_tokens": 3159,
+      "error": null
+    },
+    "7": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 8805,
+      "completion_tokens": 3000,
+      "total_tokens": 11805,
+      "error": "truncated_json_repaired"
+    },
+    "8": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 8694,
+      "completion_tokens": 3000,
+      "total_tokens": 11694,
+      "error": "truncated_json_repaired"
+    },
+    "9": {
+      "status": "repaired",
+      "attempts": 3,
+      "repaired": true,
+      "prompt_tokens": 8925,
+      "completion_tokens": 3000,
+      "total_tokens": 11925,
+      "error": "truncated_json_repaired"
+    }
+  }
+}

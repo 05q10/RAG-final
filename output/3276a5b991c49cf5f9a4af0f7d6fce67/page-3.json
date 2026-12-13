@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Violation Statutes",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "9.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title 18, United States Code, Section 1341 makes it a federal offense for anyone, having devised any scheme or artifice to defraud, to place in any post office or authorized depository for mail or cause to be delivered by mail in interstate or foreign commerce any matter for the purpose of executing such scheme or artifice.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "10.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title 18, United States Code, Section 1343 makes it a federal offense for anyone, having devised any scheme or artifice to defraud, to transmit or cause to be transmitted in interstate or foreign commerce a wire communication for the purpose of executing such scheme or artifice.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "11.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title 18, United States Code, Section 1956(a)(1)(B)(i) makes it a federal offense for anyone, knowing that property involved in a financial transaction represents the proceeds of some form of unlawful activity, to conduct or attempt to conduct such a financial transaction, which in fact involves the proceeds of specified unlawful activity, knowing that the transaction is designed in whole or in part to conceal or disguise the nature, the location, the source, the ownership, or the control of the proceeds of specified unlawful activity.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "12.",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Title 18, United States Code, Section 1957 makes it unlawful for any person to knowingly engage or attempt to engage in a monetary transaction in",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

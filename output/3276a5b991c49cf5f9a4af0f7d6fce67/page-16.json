@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "VERIFICATION",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "I, Marc Silski, am a Special Agent of the Federal Bureau of Investigation (\"FBI\"). I have read the foregoing Complaint for Forfeiture, and declare under penalty of perjury of the laws of the United States of America that the facts contained therein are true to the best of my knowledge and belief, based upon knowledge possessed by me and/or on information received from other law enforcement agents.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Special Agent Marc Silski\nFederal Bureau of Investigation",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Dated: September 6, 2018",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

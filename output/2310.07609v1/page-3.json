@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Verifier D, a Question Generator Q, a Question-Answering Model A, a Validator V, and a Reasoner R. We first initialize an empty context C = Ø. Upon the receipt of a new input claim c, the system first utilizes the claim verifier to determine the sufficiency of the existing context to validate the claim, i.e., D(c, C) -> {True, False}. If the output is False, the question generator learns to generate the next question that is necessary for verifying the claim, i.e., Q(c, C) -> q. The question-answering model is then applied to answer the question and provide the supported evidence, i.e., A(q) -> a, e, where a is the predicted answer, and e is the retrieved evidence that supports the answer. Afterward, the validator is used to validate the usefulness of the newly-generated (Q, A) pair based on the existing context and the claim, i.e., V(c, (q, a), C) -> {True, False}. If the output is True, the (q, a) pair is added into the context C. Otherwise, the question generator is asked to generate another question. We repeat this process of calling D -> Q -> A -> V until the claim verifier returns a True indicating that the current context C contains sufficient information to verify the claim. In this case, the reasoner module is called to utilize the stored relevant context to justify the veracity of the claim and outputs the final label, i.e., R(c, C) -> {Supported, Refuted}. The subsequent sections provide a comprehensive description of the five key modules in QACHECK.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.1 Claim Verifier",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The claim verifier is a central component of QACHECK, with the specific role of determining if the current context information is sufficient to verify the claim. This module is to ensure that the system can efficiently complete the claim verification process without redundant reasoning. We build the claim verifier based on InstructGPT (Ouyang et al., 2022), utilizing its powerful in-context learning ability. Recent large language models such as InstructGPT (Ouyang et al., 2022) and GPT-4 (OpenAI, 2023) have demonstrated strong few-shot generalization ability via in-context learning, in which the model can efficiently learn a task when prompted with the instruction of the task together with a small number of demonstrations. We take advantage of InstructGPT's in-context learning ability to implement the claim verifier. We prompt InstructGPT with ten distinct in-context examples as detailed in Appendix A.1, where each example consists of a claim and relevant question-answer pairs. We then prompt the model with the claim, the context, and the following instruction:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Claim = CLAIM\nWe already know the following:\nCONTEXT\nCan we know whether the claim is true or false now? Yes or no?",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "If the response is 'no', we proceed to the question generator module. Conversely, if the response is 'yes', the process jumps to call the reasoner module.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "3.2 Question Generator",
+      "level": 3,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "The question generator module is called when the initial claim lacks the necessary context for verification. This module aims to generate the next relevant question needed for verifying the claim. Similar to the claim verifier, we also leverage InstructGPT for in-context learning. We use slightly different prompts for generating the initial question and the follow-up questions. The detailed prompts are in Appendix A.2. For the initial question generation, the instruction is:",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

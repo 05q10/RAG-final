@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Table 4: Hit Rate (H) and NDCG (N) @ K in the Amazon-beauty, Amazon-music, and Personality2018 datasets. The best performance is in bold.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 5: Hit Rate (H) and NDCG (N) @ K in the Amazon-beauty, Amazon-music, and Personality2018 datasets. The best performance is in bold.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "Table 6: HR and NDCG results group by 5 personality traits in Amazon-beauty, Amazon-music, and Personality2018 datasets. \"*\" represents the NCF+Soft-labeled model with personality information, and \"-\" represents the NCF+Same model (without personality information). The best performance is in bold.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "7 CONCLUSION AND FUTURE WORKS",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "In this work, we explore a new way of automatically extracting personality information from review texts and applying it to recommendation systems. We first construct two new datasets based on the Amazon dataset in the beauty and music domains and include OCEAN personality scores automatically inferred by the Recetiviti API, a commercial service. We then analyze the accuracy of using texts to obtain personality profiles and output personality score distributions. To explore the effectiveness of using personality in current recommendation systems, we conduct a few experiments with the standard neural collaborative filtering (NCF) recommendation algorithm and our variants, finding that incorporating personality information improves recommendation performance by 3% to 28%. In terms of the relationship between personality and domain, we find that openness, extraversion, and agreeableness are helpful in music recommendation, while conscientiousness is most helpful in the beauty recommendation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "In the future, more advanced models graph recommendation models can be used in the experiments. In addition, collecting more information beyond review texts (e.g., purchase history, browsing history) is a potential direction. Moreover, except for the accuracy-based performance, it is possible to improve the fairness by using the OCEAN model [13]. To explore the inner relationship between personality and recommendation systems, doing a user study is also a possible way to further validate the findings.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "ACKNOWLEDGMENT",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We sincerely appreciate Dr. Liangming Pan's efforts in help in proofreading this work.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "REFERENCES",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "[1] G.W. Allport. 1961. Pattern and Growth in Personality. Holt, Rinehart and Winston.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

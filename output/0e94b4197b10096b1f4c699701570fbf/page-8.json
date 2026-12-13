@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Gestalt Principles of Visual Perception",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "Closure.",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "We tend to perceive objects such as shapes, letters, pictures, etc., as being whole when they are not complete. Specifically, when parts of a whole picture are missing, our perception fills in the visual gap.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating the principle of closure, showing a circle and a square formed by dashed lines where the brain fills in the missing parts to perceive complete shapes.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Continuity.",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Elements of objects tend to be grouped together, and therefore integrated into perceptual wholes if they are aligned within an object. In cases where there is an intersection between objects, individuals tend to perceive the two objects as two single uninterrupted entities.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating the principle of continuity, showing intersecting lines that are perceived as continuous paths rather than broken segments.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

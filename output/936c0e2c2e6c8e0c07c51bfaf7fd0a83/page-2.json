@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "initatives?\nIf \"yes,\" check all that apply:\nHuman Capital\nBudget Performance Integration\nExpanded E-Government\nRight Sized Overseas Presence",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "14. Does this investment support a program assessed using the Program Assessment Rating Tool (PART)? (For more information about the PART, visit www.whitehouse.gov/omb/part.)\nNo\na. If \"yes,\" does this investment address a weakness found during a PART review?\nNo\nb. If \"yes,\" what is the name of the PARTed program?\nc. If \"yes,\" what rating does the PART receive?",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "15. Is this investment for information technology?\nYes\nIf the answer to Question 15 is \"Yes,\" complete questions 16-23. If the answer is \"No,\" do not answer questions 16-23.\nFor information technology investments only:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "16. What is the level of the IT Project? (per CIO Council PM Guidance)\nLevel 2",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "17. What project management qualifications does the Project Manager have? (per CIO Council PM Guidance)\n(1) Project manager has been validated as qualified for this investment",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "18. Is this investment or any project(s) within this investment identified as \"high risk\" on the Q4 - FY 2007 agency high risk report (per OMB Memorandum M-05-23)?\nNo",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "19. Is this a financial management system?\nNo\na. If \"yes,\" does this investment address a FFMSA compliance area?\nN/A\n1. If \"yes,\" which compliance area:\n2. If \"no,\" what does it address?\nb. If \"yes,\" please identify the system name(s) and system acronym(s) as reported in the most recent financial systems inventory update required by Circular A-11 section 52\nN/A",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "21. If this project produces information dissemination products for the public, are these products published to the Internet in conformance with OMB Memorandum 05-04 and included in your agency inventory, schedules and priorities?\nYes",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "23. Are the records produced by this investment appropriately scheduled with the National Archives and Records Administration's approval?\nYes\nQuestion 24 must be answered by all Investments:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Section D: Performance Information (All Capital Assets)",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    }
+  ]
+}

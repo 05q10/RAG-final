@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "The life cycle cost estimate is risk adjusted to account for currently identified program risks and also takes into account the likelihood that additional risks will materialize throughout the project life cycle. The project schedule is based on a conservative estimate of the time required to maintain and implement new applications within IPMS. A detailed analysis of the program's subprojects (\"bottoms-up\" analysis), taking into account lessons learned, is conducted by management and subject matter experts to assess the current and future level of effort required to meet the investment's objectives. This more conservative approach uses realistic expectations, rather than best case scenarios to develop the investment's budget and schedule.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

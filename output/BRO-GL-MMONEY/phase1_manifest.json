@@ -1,0 +1,154 @@
+{
+  "cache_key": null,
+  "vision_model": "qwen/qwen3.8-27b",
+  "prompt_version": "v1.1-repair",
+  "total_pages": 16,
+  "tokens_used_in_doc": 7550,
+  "quota_stopped": false,
+  "pages": {
+    "1": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "2": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "3": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "4": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "5": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2888,
+      "completion_tokens": 835,
+      "total_tokens": 3723,
+      "error": null
+    },
+    "6": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "7": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "8": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "9": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "10": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "11": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "12": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "13": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "14": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "15": {
+      "status": "parsed_cached",
+      "attempts": 0,
+      "repaired": false,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "error": null
+    },
+    "16": {
+      "status": "parsed",
+      "attempts": 1,
+      "repaired": false,
+      "prompt_tokens": 2928,
+      "completion_tokens": 899,
+      "total_tokens": 3827,
+      "error": null
+    }
+  }
+}

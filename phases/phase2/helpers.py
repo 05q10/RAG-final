@@ -51,9 +51,16 @@ def build_tree_from_pages(folder):
         with open(os.path.join(folder, file), "r", encoding="utf-8") as f:
             data = json.load(f)
 
-        blocks = data.get("blocks", [])
+        if isinstance(data, list):
+            blocks = data
+        elif isinstance(data, dict):
+            blocks = data if isinstance(data, list) else data.get("blocks", [])
+        else:
+            blocks = []
 
         for i, block in enumerate(blocks):
+            if not isinstance(block, dict):
+                continue
             btype = block.get("type")
 
             # ------------------------

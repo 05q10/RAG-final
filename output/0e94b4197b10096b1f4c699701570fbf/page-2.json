@@ -1,0 +1,32 @@
+[
+  {
+    "type": "heading",
+    "text": "Gestalt Principles of Visual Perception",
+    "level": 1,
+    "indexing_type": "none"
+  },
+  {
+    "type": "paragraph",
+    "text": "Gestalt psychology was conceived in the Berlin School of Experimental Psychology, and tries to understand the laws of our ability to acquire and maintain meaningful perceptions.",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "paragraph",
+    "text": "(German: Gestalt [geˈʃtalt] \"shape, form\")",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "paragraph",
+    "text": "Key principle: when the human mind perceives a form, the whole has a reality of its own, independent of the parts.",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "paragraph",
+    "text": "This allowed the development of 8 Gestalt Laws of Grouping. Here we are highlighting only the most relevant 5 for data presentation. You can read more details about them on Wikipedia: https://en.wikipedia.org/wiki/Gestalt_psychology",
+    "level": null,
+    "indexing_type": null
+  }
+]

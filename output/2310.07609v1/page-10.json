@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "A Prompts",
+      "level": 1,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "A.1 Prompts for Claim Verifier",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Claim = Superdrag and Collective Soul are both rock bands. We already know the following: Question 1 = Is Superdrag a rock band? Answer 1 = Yes Can we know whether the claim is true or false now? Yes or no? Prediction = No, we cannot know. <10 demonstrations in total> Claim = [[CLAIM]] We already know the following: [[QA_CONTEXTS]] Can we further know: [[NEW_QA_PAIR]] Does the QA pair have additional knowledge useful for verifying the claim? The answer:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "A.2 Prompts for Question Generation",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "Prompts for the initial question generation",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Claim = Superdrag and Collective Soul are both rock bands. To verify the above claim, we can first ask a simple question: Question = Is Superdrag a rock band? <10 demonstrations in total> Claim = [[CLAIM]] To verify the above claim, we can first ask a simple question: Question =",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Prompts for the follow-up question generation",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Claim = Superdrag and Collective Soul are both rock bands. We already know the following: Question 1 = Is Superdrag a rock band? Answer 1 = Yes To verify the claim, what is the next question we need to know the answer to? Question 2 = Is Collective Soul a rock band? <10 demonstrations in total> Claim = [[CLAIM]] We already know the following: [[QA_CONTEXTS]] To verify the claim, what is the next question we need to know the answer to? Question [[Q_INDEX]] =",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "A.3 Prompts for Validator",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Claim = Superdrag and Collective Soul are both rock bands. We already know the following: Question 1 = Is Superdrag a rock band? Answer 1 = Yes Now we further know:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "A.4 Prompts for Reasoner",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Contexts: Q1: When Lars Onsager won the Nobel Prize? A1: 1968 Q2: When was Lars Onsager born? A2: 1903 Claim = Lars Onsager won the Nobel Prize in 1968. Is this claim true or false? Answer: Lars Onsager was born in 1903. Therefore, the final answer is: False <10 demonstrations in total> Contexts: [[CONTEXTS]] Claim = [[CLAIM]] Is this claim true or false? Answer: Therefore, the final answer is",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

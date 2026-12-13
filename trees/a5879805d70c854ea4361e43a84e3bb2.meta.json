@@ -1,0 +1,6 @@
+{
+  "cache_key": null,
+  "vision_model": "qwen/qwen3.8-27b",
+  "text_model": "openai/gpt-oss-20b",
+  "prompt_version": "v1.1-repair"
+}

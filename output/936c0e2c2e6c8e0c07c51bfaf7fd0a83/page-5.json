@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "table",
+      "text": "Performance Information Table listing fiscal year 2008, strategic goal of strengthening consumer and management capabilities, measurement area of technology, measurement category of reliability and availability, and measurement indicator of SOA services with a baseline of 69 HISM services, target to increase to 70, and actual results to be collected at the end of the fiscal year.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Section E: Security and Privacy (IT Capital Assets only)",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "table",
+      "text": "Planning & Operational Systems - Privacy Table listing systems such as Gateway to State (GTS) - ITASM 643, HR NET - ITASM 866, and IPMS - ITASM 951, indicating whether they are new systems, if a Privacy Impact Assessment (PIA) is required, and providing internet links or explanations.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Details for Text Options: Column (d): If yes to (c), provide the link(s) to the publicly posted PIA(s) with which this system is associated. If no to (c), provide an explanation why the PIA has not been publicly posted or why the PIA has not been conducted. Column (f): If yes to (e), provide the link(s) to where the current and up to date SORN is published in the federal register. If no to (e), provide an explanation why the SORN has not been published or why there is not a current and up to date SORN. Note: Working links must be provided to specific documents not general privacy websites. Non-working links will be considered as a blank field.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Section F: Enterprise Architecture (EA) (IT Capital Assets only)",
+      "level": 3,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to successfully address this area of the capital asset plan and business case, the investment must be included in the agency's EA and Capital Planning and Investment Control (CPIC) process and mapped to and supporting the FEA. The business case must demonstrate the relationship between the investment and the business, performance, data, services, application, and technology layers of the agency's EA.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "1. Is this investment included in your agency's target enterprise architecture?",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "a. If \"no,\" please explain why?",
+      "level": 5,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "heading",
+      "text": "2. Is this investment included in the agency's EA Transition Strategy?",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "a. If \"yes,\" provide the investment name as identified in the Transition Strategy provided in the agency's most recent annual EA Assessment.",
+      "level": 5,
+      "indexing_type": "alphabetic"
+    },
+    {
+      "type": "paragraph",
+      "text": "IPMS",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

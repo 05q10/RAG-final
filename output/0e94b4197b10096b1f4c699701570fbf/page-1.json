@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Data Presentation",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "figure",
+      "text": "A diagram illustrating Gestalt principles with the word GESTALT, where each letter is styled to represent a specific principle: Segregação, Proximidade, Semelhança, Fechamento, Continuidade, and Pregnança, with arrows indicating their relationships and Unidade on the side.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

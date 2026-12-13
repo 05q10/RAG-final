@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "4. Service Component Reference Model (SRM) Table.",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Identify the service components funded by this major IT investment (e.g., ...). For detailed guidance regarding components, please refer to http://www.egov.gov.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table listing service components with columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, Service Component Reused Name, Service Component Reused UPID, Internal or External Reuse, and BY Funding Percentage. Rows include entries for Career Development and Retention, Education/Training, Health and Safety, Personnel Administration, and Recruiting.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Tuesday, September 11, 2007 - 12:16 AM Page 9 of 15",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "type": "heading",
+    "text": "Gestalt Principles of Visual Perception",
+    "level": 1,
+    "indexing_type": "none"
+  },
+  {
+    "type": "heading",
+    "text": "Law of good Gestalt.",
+    "level": 2,
+    "indexing_type": "none"
+  },
+  {
+    "type": "paragraph",
+    "text": "Elements of objects tend to be perceptually grouped together if they form a pattern that is regular, simple, and orderly. This law implies that as individuals perceive the world, they eliminate complexity and unfamiliarity so they can observe a reality in its most simplistic form. Eliminating extraneous stimuli helps the mind create meaning.",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "paragraph",
+    "text": "This meaning created by perception implies a global regularity, which is often mentally prioritized over spatial relations. The law of good gestalt focuses on the idea of conciseness, which is what all of gestalt theory is based on.",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "figure",
+    "text": "A black and white graphic illustration showing two abstract shapes: a top shape composed of three curved segments forming a triangle, and a bottom shape composed of radiating spikes forming a star-like circle.",
+    "level": null,
+    "indexing_type": null
+  }
+]

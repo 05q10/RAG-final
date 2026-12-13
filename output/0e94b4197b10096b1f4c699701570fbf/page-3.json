@@ -1,0 +1,44 @@
+[
+  {
+    "type": "heading",
+    "text": "Gestalt Principles of Visual Perception",
+    "level": 1,
+    "indexing_type": "none"
+  },
+  {
+    "type": "heading",
+    "text": "Proximity.",
+    "level": 2,
+    "indexing_type": "none"
+  },
+  {
+    "type": "paragraph",
+    "text": "We tend to see objects that are visually close together as belonging to part of a group.",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "figure",
+    "text": "A diagram illustrating the principle of proximity, showing a grid of small circles arranged in two distinct clusters based on their spatial closeness.",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "heading",
+    "text": "Similarity.",
+    "level": 2,
+    "indexing_type": "none"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objects that are similar in shape and color as belonging to part of a group.",
+    "level": null,
+    "indexing_type": null
+  },
+  {
+    "type": "figure",
+    "text": "A diagram illustrating the principle of similarity, showing a grid of circles where rows of black circles and rows of white circles are perceived as distinct groups based on color.",
+    "level": null,
+    "indexing_type": null
+  }
+]

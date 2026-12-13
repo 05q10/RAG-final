@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Improving Recommendation Systems with User Personality Inferred from Product Reviews",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Xinyuan Lu1,2 Min-Yen Kan2 1Integrative Sciences and Engineering Programme (ISEP), NUS Graduate School 2School of Computing, National University of Singapore, Singapore luxinyuan@u.nus.edu, kanmy@comp.nus.edu.sg",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "ABSTRACT",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Personality is a psychological factor that reflects people's preferences, which in turn influences their decision-making. We hypothesize that accurate modeling of users' personalities improves recommendation systems' performance. However, acquiring such personality profiles is both sensitive and expensive. We address this problem by introducing a novel method to automatically extract personality profiles from public product review text. We then design and assess three context-aware recommendation architectures that leverage the profiles to test our hypothesis.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "Experiments on our two newly contributed personality datasets - Amazon-beauty and Amazon-music - validate our hypothesis, showing performance boosts of 3-28%. Our analysis uncovers that varying personality types contribute differently to recommendation performance: open and extroverted personalities are most helpful in music recommendation, while a conscientious personality is most helpful in beauty product recommendation.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "CCS CONCEPTS",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Information systems Recommender systems Applied computing Psychology.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "KEYWORDS",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Recommender Systems, Psychology, Personality, Review Texts",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "ACM Reference Format:",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Xinyuan Lu1,2, Min-Yen Kan2. 2023. Improving Recommendation Systems with User Personality Inferred from Product Reviews. In Workshop on Interactive Recommender Systems of the 16th ACM International Conference on Web Search and Data Mining (WSDM '23), February 27-March 3, 2023, Singapore. ACM, New York, NY, USA, 9 pages. https://doi.org/XXXXXXXX.XXXXXXX",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "1 INTRODUCTION",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Online recommendation systems are algorithms that help users to find their favorite items. In recommendation systems, the user's profile is important as people with different ages, educational backgrounds exhibit different preferences. Besides static attributes such as gender, the user's psychological factors, especially personality, can be viewed as a user's dynamic profile and also vital in recommendations.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

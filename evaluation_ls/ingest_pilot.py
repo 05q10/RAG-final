@@ -4,7 +4,17 @@ import fitz  # PyMuPDF
 sys.path.append(os.path.abspath("."))
 from complete_paper import run_tree_pipeline
 
-PILOT = ["2310.07609v1.pdf"]
+PILOT = [
+    "2310.07609v1.pdf",                       # 10 pp, 8 qs (re-ingest at temperature 0)
+    "2303.05039v2.pdf",                       # 9 pp,  8 qs
+    "0e94b4197b10096b1f4c699701570fbf.pdf",   # 15 pp, 7 qs
+    "7c3f6204b3241f142f0f8eb8e1fefe7a.pdf",   # 15 pp, 6 qs
+    "936c0e2c2e6c8e0c07c51bfaf7fd0a83.pdf",   # 15 pp, 7 qs
+    "a5879805d70c854ea4361e43a84e3bb2.pdf",   # 15 pp, 10 qs
+    "05-03-18-political-release.pdf",         # 17 pp, 12 qs
+    "BRO-GL-MMONEY.pdf",                      # 16 pp, 6 qs
+    "3276a5b991c49cf5f9a4af0f7d6fce67.pdf",   # 16 pp, 8 qs
+]
 SRC = "evaluation_ls/mmlb/documents"
 REPORT = "evaluation_ls/ingest_report.json"
 

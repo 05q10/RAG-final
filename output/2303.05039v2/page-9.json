@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Robert Black Cummings, Eugene Agichtein, and Eugene Agichtein (Eds.). ACM, 171-181. https://doi.org/10.1145/3331185.3331119.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[9] Joanna Hird, Emma J. Williams, and Adam N. Joinson. 2020. \"It wouldn't happen to me\": Privacy concerns and perspectives following the Cambridge Analytica scandal. PLoS One 15, 4, e0231294. https://doi.org/10.1371/journal.pone.0231294.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[10] Jacob B Hird and Jordan B Peterson. 2009. Personality and language use in self-narratives. Journal of research in personality 43, 1 (2009), 524-527.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[11] Mahesh Babu Marupaka, Youngchul Suk, and Balakrishnan Prabhakar. 2012. Face2Face: A User Emotion Driven Multimedia Content Recommendation System Based on Facial Expression Recognition. In 2012 IEEE International Symposium on Multimedia. DSM 2012, Irvine, CA, USA, December 10-12, 2012. IEEE Computer Society, 84-87. https://doi.org/10.1109/ISM.2012.24",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[12] Robert B McRae and Oliver P John. 1992. An introduction to the five-factor model and its applications. Journal of personality 61, 1 (1992), 175-215.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[13] Alexander M Mchale, Eva Ziegler, and Mathias Scholl. 2020. Personality bias in music recommendation algorithms. In Fourteenth ACM conference on recommender systems. 535-538.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[14] Tim T Nguyen, F Maxwell Harper, Loren Terveen, and Joseph A Konstan. 2018. User Personality and User Satisfaction with Recommender Systems. IUI Symp. Frontiers 26, 6 (2018), 1173-1189. https://doi.org/10.1007/s10730-017-9375-y",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "[15] Jiamou Niu, Juncheng Li, and Julian J McAuley. 2019. Justifying Recommendations Using Distinctive Subsequences and Feature-Generated Explanations. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP 2019). Hong Kong, China, November 3-7, 2019. Kentaro Inui, Jing Jiang, Vincent Ng, and Xiaojun Wan (Eds.). Association for Computational Linguistics, 188-197. https://doi.org/10.18653/v1/D19-1022",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

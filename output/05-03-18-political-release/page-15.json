@@ -1,0 +1,52 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Acknowledgements",
+      "level": 1,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "This report is a collaborative effort based on the input and analysis of the following individuals:",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Research team",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Carroll Doherty, Director, Political Research\nJocelyn Kiley, Associate Director, Political Research\nAlec Tyson, Senior Researcher\nBradley Jones, Research Associate\nBaxter Oliphant, Research Associate\nHannah Fingerhut, Research Analyst\nHannah Hartig, Research Analyst",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Communications and editorial",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bridget Johnson, Communications Associate",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "Graphic design and web publishing",
+      "level": 2,
+      "indexing_type": "none"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peter Bell, Design Director\nAlissa Scheller, Information Graphics Designer",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

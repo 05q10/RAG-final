@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "projects them through a Multi-layer Perceptron (MLP) to predict a probability score, representing the probability that a user would buy a target item. In our implementation, we use a 4-layer MLP and a 16-dimensional user and item embedding.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "4.2 Personality-enhanced NCF",
+      "level": 2,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We then propose three different ways to incorporate the personality information into the NCF model, as shown in Fig. 1. We first design NCF + Most salient Personality by using the most salient personality trait as input into NCF. We also design NCF + Soft-labeled Personality and NCF + Hard-coded Personality to incorporate all the five personality traits of OCEAN. The difference between the two latter versions is that the personality vector in NCF + Soft-labeled Personality is learnable, while in NCF + Hard-coded Personality, the vector is predetermined and fixed.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "figure",
+      "text": "Figure 1: The overall structure of our model. In this example, the user's OCEAN score is [30,70,50,30,20]. The NCF + Most salient personality selects the personality with the highest score, i.e., conscientiousness as the personality embedding vector. NCF + Soft-labeled personality takes all five OCEAN scores as a personality embedding matrix. NCF + Hard-coded personality predetermines and fixes the personality vector as [0.3,0.7,0.5,0.3,0.2].",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "1. NCF + Most Salient Personality. In this model, we introduce a 4-dimensional personality vector for each of the five types of personalities, which are learned during training. We treat the most salient personality as the user's personality label and concatenate the corresponding personality vector with the user's latent vector.",
+      "level": null,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "2. NCF + Soft-labeled Personality. In this model, we make full use of all five personality trait scores. We first apply a Softmax function to map the personality scores into a probability distribution of personality. Afterward, the probability distribution is used as the weight to calculate the weighted sum of the five personality vectors. The output vector is then concatenated with the user's latent vector as the input of the MLP.",
+      "level": null,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "3. NCF + Hard-coded Personality. This model also considers all the user's five personality traits information. However, instead of introducing learnable personality vectors, we directly scale each personality score to sum to a unit value (here, 100) to get a hard-coded 5-dimensional vector to represent the user's personality information. This vector is concatenated with the user's latent vector, but is fixed during training.",
+      "level": null,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "heading",
+      "text": "5 EXPERIMENTS",
+      "level": 1,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "We evaluate our proposed method on our three datasets by answering the following four research questions. We first evaluate whether we can accurately detect personality from texts (RQ1, Section 5.1). Afterward, we analyze the distribution of personality in review texts (RQ2, Section 5.2). Then, we explore whether adding personality information can improve recommendation performance (RQ3, Section 5.3). Finally, we analyze the influence of personality information on different domains (RQ4, Section 5.4).",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}

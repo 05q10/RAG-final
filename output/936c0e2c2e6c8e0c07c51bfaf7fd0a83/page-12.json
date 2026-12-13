@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Exhibit 300: Exhibit 300 - Integrated Personnel Management System (IPMS) (Revision 6)",
+      "level": 3,
+      "indexing_type": "none"
+    },
+    {
+      "type": "heading",
+      "text": "4. Service Component Reference Model (SRM) Table.",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "Identify the service components funded by this major IT investment (e.g., knowledge management, content management, customer relationship management, etc.). Provide this information in the format of the following table. For detailed guidance regarding components, please refer to http://www.e.gov.gov.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table listing service components with columns for Agency Component Name, Agency Component Description, FEA SRM Service Domain, FEA SRM Service Type, and BY Funding Percentage. It includes entries for components such as 'System Resource Monitoring' and 'System Resource Monitoring' with descriptions related to user authentication and system capabilities.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "a. Use existing SRM Components or identify as \"NEW\". A \"NEW\" component is one not already identified as a service component in the FEA SRM.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "b. A reused component is one being funded by another investment. Rather than answer yes or no, identify the reused service component funded by the other investment using the Unique Project Identifier (UPI) code from the OMB Ex 300 or Ex 53 submission.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "c. \"Internal\" reuse is within an agency. For example, one agency within a department is reusing a service component provided by another agency within the same department. \"External\" reuse is one agency within a department reusing a service component provided by another agency in another department. A good example of this is an E-Gov initiative service being reused by multiple organizations across the federal government.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "paragraph",
+      "text": "d. Please provide the percentage of the BY requested funding amount used for each service component listed in the table. If a funding amount is transferred to another agency to pay for the service. The percentages in the column can, but are not required to, add up to 100%.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "heading",
+      "text": "5. Technical Reference Model (TRM) Table.",
+      "level": 4,
+      "indexing_type": "numeric"
+    },
+    {
+      "type": "paragraph",
+      "text": "To demonstrate how this major IT investment aligns with the FEA Technical Reference Model (TRM), please list the Service Areas, Categories, Standards, and Service Specifications supporting this IT investment.",
+      "level": null,
+      "indexing_type": null
+    },
+    {
+      "type": "table",
+      "text": "A table mapping FEA SRM Components to FEA TRM Service Areas, FEA TRM Service Category, FEA TRM Service Standard, and Service Specification. It lists various components like Software Development, Information Sharing, and Identification and Authentication with their corresponding standards and specifications.",
+      "level": null,
+      "indexing_type": null
+    }
+  ]
+}
