@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "hipath_query": "./hipath/graph.py:query_graph"
+  },
+  "env": ".env"
+}

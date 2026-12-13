@@ -317,7 +317,8 @@ def call_with_retry(system_prompt, user_prompt, image_path):
         for attempt in range(3):
             print(f"--- Attempt {attempt + 1} ---")
             try:
-                raw_output = call_llama_vision(SYSTEM_PROMPT, user_prompt, [compressed_path], max_tokens=1600)
+                raw_output = call_llama_vision(SYSTEM_PROMPT, user_prompt,
+[compressed_path], max_tokens=1000)
             except Exception as e:
                 last_err = str(e)
                 if is_rate_limit_error(e):
@@ -522,7 +523,7 @@ def process_pages(input_folder, output_folder, cache_key=None, quota_budget=None
             last_headings = new_headings
 
         print(f"Updated headings: {last_headings}\n")
-        time.sleep(1)
+        time.sleep(60)
 
     manifest["quota_stopped"] = False
     _save_manifest(manifest_path, manifest)

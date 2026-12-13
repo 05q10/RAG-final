@@ -178,4 +178,8 @@ docs/_build/
 
 # ----------------------
 
+.langgraph_api/
 .*.swp
+evaluation_ls/mmlb/
+evaluation_ls/qasper_raw/
+logs/

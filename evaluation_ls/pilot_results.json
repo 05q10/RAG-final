@@ -1,0 +1,110 @@
+[
+  {
+    "question": "How many numbers with blue color are mentioned in the example figure of question-guidue reasoning?",
+    "gold": "2",
+    "gold_pages": [
+      1
+    ],
+    "pred": "2",
+    "status": "success",
+    "pages_seen": [
+      1
+    ],
+    "attempts": 1
+  },
+  {
+    "question": "How many numbers with purple color are mentioned in the example figure of question-guidue reasoning?",
+    "gold": "Not answerable",
+    "gold_pages": [],
+    "pred": "2",
+    "status": "success",
+    "pages_seen": [
+      1
+    ],
+    "attempts": 1
+  },
+  {
+    "question": "In the proposed system, how many modules are implemented with Large Language Models backbone?",
+    "gold": "5",
+    "gold_pages": [
+      2
+    ],
+    "pred": "Three modules are implemented with a Large Language Model backbone: the Claim Verifier, the Question Generator, and the Reasoner.",
+    "status": "success",
+    "pages_seen": [
+      2,
+      3
+    ],
+    "attempts": 2
+  },
+  {
+    "question": "In the proposed system, how many modules are implemented with BERT's backbone?",
+    "gold": "Not answerable",
+    "gold_pages": [],
+    "pred": "Two modules",
+    "status": "success",
+    "pages_seen": [
+      2,
+      3
+    ],
+    "attempts": 2
+  },
+  {
+    "question": "In the figure that locates at the top of page 5, what is the final step? Please write down the answer in string format.",
+    "gold": "4. The final prediction result with rationale.",
+    "gold_pages": [
+      5
+    ],
+    "pred": "The final prediction result with rationale",
+    "status": "success",
+    "pages_seen": [
+      5,
+      6
+    ],
+    "attempts": 2
+  },
+  {
+    "question": "What is the color of the model rectangle in the figure of page 4 that appears both in QA model and Reasone moduler in the paper?",
+    "gold": "Yellow",
+    "gold_pages": [
+      2,
+      4,
+      5
+    ],
+    "pred": "Red",
+    "status": "success",
+    "pages_seen": [
+      5,
+      6
+    ],
+    "attempts": 2
+  },
+  {
+    "question": "How many prompts instruction examples are listed in the main body of the paper? Please writhe down the answer in float format.",
+    "gold": "4",
+    "gold_pages": [
+      3,
+      4
+    ],
+    "pred": "4.0",
+    "status": "success",
+    "pages_seen": [
+      6,
+      10
+    ],
+    "attempts": 2
+  },
+  {
+    "question": "What is the average performance gap between the ProgramFC performance and our proposed system in the HOVER dataset? Please write down the answer in float format with 2 decimals.",
+    "gold": "0.45",
+    "gold_pages": [
+      6
+    ],
+    "pred": "1.20",
+    "status": "success",
+    "pages_seen": [
+      6
+    ],
+    "attempts": 1
+  }
+]
