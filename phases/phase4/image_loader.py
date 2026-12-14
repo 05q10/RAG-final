@@ -67,7 +67,7 @@ class ImageLoader:
         ):
 
             filepath = os.path.join(
-                "qasper",
+                os.getenv("HIPATH_IMAGE_ROOT", "qasper"),
                 self.paper_name,
                 f"page-{page_num}.jpg"
             )

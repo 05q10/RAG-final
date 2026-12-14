@@ -20,6 +20,9 @@ DATASET = "mmlb-v1"
 CHUNK_SIZE = 22          # questions per run; keeps one run inside a day's vision quota
 REPETITIONS = 1
 
+# Verifier statuses that mean the model call itself failed
+ERROR_STATUSES = ("api_error", "image_limit_exceeded", "input_too_large")
+
 CONDITIONS = {
     "full":         dict(max_attempts=5, use_backtracking=True),
     "no-backtrack": dict(max_attempts=1, use_backtracking=False),
@@ -67,6 +70,12 @@ def make_oracle_target():
                     imgs.append(img)
 
         v = Verifier().verify_batched(inputs["question"], imgs, max_images_per_call=2)
+
+        # a failed model call is an error, not an empty answer
+        if v.get("status") in ERROR_STATUSES:
+            return {"answer": "", "status": "error",
+                    "pages_seen": sorted(pages), "n_attempts": 1}
+
         return {"answer": v.get("answer", ""), "status": "oracle",
                 "pages_seen": sorted(pages), "n_attempts": 1}
     return target
@@ -81,13 +90,17 @@ def get_chunk(chunk_idx):
 
 if __name__ == "__main__":
     # usage: python evaluation_ls\run_experiment.py <condition> <chunk_index>
+    # optional: set HIPATH_IMAGE_ROOT (e.g. qasper_150) to change the page-image folder
     name = sys.argv[1] if len(sys.argv) > 1 else "full"
     chunk_idx = int(sys.argv[2]) if len(sys.argv) > 2 else 0
+
+    image_root = os.getenv("HIPATH_IMAGE_ROOT", "qasper")
+    tag = "" if image_root == "qasper" else "-" + image_root.replace("qasper_", "dpi")
 
     chunk, total = get_chunk(chunk_idx)
     if not chunk:
         raise SystemExit(f"Chunk {chunk_idx} is empty (dataset has {total} examples).")
-    print(f"{name}: chunk {chunk_idx} -> {len(chunk)} of {total} examples")
+    print(f"{name}{tag}: chunk {chunk_idx} -> {len(chunk)} of {total} examples (images: {image_root})")
 
     knobs = CONDITIONS[name]
     target = make_oracle_target() if name == "oracle" else make_target(knobs)
@@ -97,9 +110,10 @@ if __name__ == "__main__":
         data=chunk,
         evaluators=[answer_correct, abstained, abstain_recall, false_abstain,
                     page_recall, page_precision, n_attempts, pages_verified],
-        experiment_prefix=f"hipath-{name}-c{chunk_idx}",
+        experiment_prefix=f"hipath-{name}{tag}-c{chunk_idx}",
         metadata={**knobs, "condition": name, "chunk": chunk_idx,
-                  "dataset": DATASET, "run_group": str(uuid.uuid4())[:8]},
+                  "dataset": DATASET, "image_root": image_root,
+                  "run_group": str(uuid.uuid4())[:8]},
         num_repetitions=REPETITIONS,
         max_concurrency=1,          # free-tier rate limits
     )

@@ -24,13 +24,14 @@ def _is_abstain(s):
 
 
 def _skipped(outputs):
-    return outputs.get("status") == "skipped"
+    # rows with no valid result (oracle skips, or a failed model call) get no score
+    return outputs.get("status") in ("skipped", "error")
 
 
 def answer_correct(outputs, reference_outputs):
     """Format-aware match, loosely following MMLongBench-Doc's rule-based scoring.
     List answers return None (not auto-scored)."""
-    if _skipped(outputs):                       # oracle condition skips unanswerable rows
+    if _skipped(outputs):
         return {"key": "answer_correct", "score": None}
 
     gold, pred = reference_outputs["answer"], outputs.get("answer") or ""
@@ -76,7 +77,7 @@ def false_abstain(outputs, reference_outputs):
 
 def page_recall(outputs, reference_outputs):
     gold = set(reference_outputs["evidence_pages"])
-    if not gold:
+    if not gold or outputs.get("status") == "error":
         return {"key": "page_recall", "score": None}
     seen = set(outputs.get("pages_seen", []))
     return {"key": "page_recall", "score": len(gold & seen) / len(gold)}
@@ -85,7 +86,7 @@ def page_recall(outputs, reference_outputs):
 def page_precision(outputs, reference_outputs):
     gold = set(reference_outputs["evidence_pages"])
     seen = set(outputs.get("pages_seen", []))
-    if not gold or not seen:
+    if not gold or not seen or outputs.get("status") == "error":
         return {"key": "page_precision", "score": None}
     return {"key": "page_precision", "score": len(gold & seen) / len(seen)}
 

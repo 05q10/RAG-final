@@ -10,6 +10,9 @@ from phase4.image_loader import ImageLoader
 from hipath.config import cfg
 from hipath.registry import get_ctx
 
+# Verifier statuses that mean the model call itself failed (not "no info on this page")
+ERROR_STATUSES = {"api_error", "image_limit_exceeded", "input_too_large"}
+
 
 def load_tree(state, config: RunnableConfig):
     """Load the paper's tree and create the live objects for this run."""
@@ -44,6 +47,8 @@ def traverse(state, config: RunnableConfig):
         "page_start": result.page_start,
         "page_end": result.page_end,
     }
+
+
 def verify(state, config: RunnableConfig):
     """One attempt: register the visit, load images, verify, track best partial."""
     ctx = get_ctx(state["run_id"])
@@ -76,6 +81,15 @@ def verify(state, config: RunnableConfig):
         v = ctx.verifier.verify_batched(state["question"], all_images, max_images_per_call=2)
     else:
         v = ctx.verifier.verify(state["question"], all_images)
+
+    # a failed model call is an error, not "no information on this page"
+    if v.get("status") in ERROR_STATUSES:
+        return {
+            "all_images": all_images,
+            "considered_pages": considered,
+            "verification": v,
+            "stop_reason": "api_error",
+        }
 
     # track best useful partial answer
     best = state["best"]
@@ -111,6 +125,8 @@ def verify(state, config: RunnableConfig):
             "verification": v,
         }],
     }
+
+
 def backtrack(state, config: RunnableConfig):
     """Pull the next path from the queue, as your original loop did."""
     ctx = get_ctx(state["run_id"])
@@ -129,10 +145,20 @@ def backtrack(state, config: RunnableConfig):
 
 
 def finalize(state, config: RunnableConfig):
-    """Decide success / partial_success / failed, same three outcomes as before."""
+    """Decide success / partial_success / failed / error."""
     v = state.get("verification") or {}
     best = state.get("best")
     stop = state.get("stop_reason")
+
+    # model call failed (e.g. rate limit): record as an error, not as an answer
+    if stop == "api_error":
+        return {
+            "status": "error",
+            "stop_reason": "api_error",
+            "final_answer": "",
+            "confidence": 0.0,
+            "limitations": str(v.get("limitations", ""))[:300],
+        }
 
     sufficient = not v.get("need_more_context", True)
 
